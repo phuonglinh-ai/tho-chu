@@ -1,0 +1,1238 @@
+[
+  {
+    "id": "gay-kho-khan",
+    "tu": "gây khó khăn",
+    "loai": "cum_tu",
+    "tu_loai": "cụm động từ",
+    "linh_vuc": ["hành chính", "chính luận"],
+    "nghia": [
+      {
+        "dinh_nghia": "Làm cho việc thực hiện trở nên vất vả, trở ngại đối với người khác.",
+        "nhom": [
+          {
+            "ten": "Nhóm trung tính",
+            "muc_do": "trung_tinh",
+            "muc": [
+              { "tu": "gây trở ngại", "sac_thai": "Gần tương đương, trang trọng hơn một chút." },
+              { "tu": "gây vướng mắc", "sac_thai": "Nhấn vào việc bị tắc ở một khâu cụ thể, hay dùng khi nói về thủ tục, quy định." },
+              {
+                "tu": "làm tăng chi phí tuân thủ",
+                "sac_thai": "Cách nói của văn bản góp ý chính sách: chỉ ra hệ quả đo đếm được (thời gian, tiền bạc) thay vì nhận xét cảm tính."
+              }
+            ]
+          },
+          {
+            "ten": "Nhóm giảm nhẹ, tế nhị",
+            "muc_do": "nhe",
+            "muc": [
+              {
+                "tu": "có thể gây lúng túng",
+                "sac_thai": "Nhẹ, thận trọng; nhấn vào việc không biết phải làm thế nào.",
+                "vi_du": "Cách làm này có thể gây khó khăn, lúng túng cho người dân trong quá trình thực hiện."
+              },
+              { "tu": "chưa thật sự thuận tiện", "sac_thai": "Rất nhẹ, mang tính xây dựng; nói giảm bằng cách phủ định mặt tích cực." }
+            ]
+          },
+          {
+            "ten": "Nhóm mạnh hơn, phê phán",
+            "muc_do": "manh",
+            "muc": [
+              { "tu": "gây phiền hà", "sac_thai": "Tiêu cực, thường ngụ ý lỗi ở người thi hành." },
+              { "tu": "gây cản trở", "sac_thai": "Mạnh hơn: không chỉ làm vất vả mà còn ngăn việc tiến hành được." }
+            ]
+          },
+          {
+            "ten": "Nhóm khẩu ngữ",
+            "muc": [
+              {
+                "tu": "làm khó",
+                "sac_thai": "Khẩu ngữ, thường ngụ ý cố tình; dùng trong lời nói hoặc báo chí, tránh trong văn bản chính thức.",
+                "vi_du": "Đừng làm khó bà con nữa."
+              }
+            ]
+          }
+        ],
+        "goi_y": [
+          { "muc_dich": "Góp ý nhẹ nhàng, mang tính xây dựng", "nen_dung": ["chưa thật sự thuận tiện", "có thể gây lúng túng"] },
+          { "muc_dich": "Lập luận theo tiêu chí chính sách", "nen_dung": ["làm tăng chi phí tuân thủ"] },
+          { "muc_dich": "Phản ánh mạnh, có ý phê phán", "nen_dung": ["gây phiền hà", "gây cản trở"] }
+        ],
+        "luu_y": [
+          "Không dùng \"nhũng nhiễu\" thay thế: từ này quy lỗi cho hành vi của cán bộ.",
+          "\"Gây phiền hà\" và \"làm khó\" đều ngụ ý có người chịu trách nhiệm; nếu chỉ muốn nói quy định chưa hợp lý thì dùng \"gây vướng mắc\"."
+        ],
+        "trai_nghia": [{ "tu": "tạo thuận lợi" }, { "tu": "tạo điều kiện", "ghi_chu": "Thường đi kèm \"cho\": tạo điều kiện cho người dân." }]
+      }
+    ],
+    "lien_quan": ["kho-khan", "phuc-tap", "thao-go-vuong-mac", "tao-dieu-kien", "chua-phu-hop"],
+    "da_duyet": false,
+    "cap_nhat": "2026-12-09"
+  },
+  {
+    "id": "trien-khai",
+    "tu": "triển khai",
+    "loai": "tu",
+    "tu_loai": "động từ",
+    "linh_vuc": ["hành chính"],
+    "nghia": [
+      {
+        "dinh_nghia": "Bắt đầu đưa một chủ trương, kế hoạch, chính sách vào thực hiện trên phạm vi rộng.",
+        "nhom": [
+          {
+            "ten": "Nhóm trung tính",
+            "muc_do": "trung_tinh",
+            "muc": [
+              { "tu": "thực hiện", "sac_thai": "Thông dụng, ngắn gọn; thay được trong hầu hết trường hợp." },
+              { "tu": "tổ chức thực hiện", "sac_thai": "Văn bản hành chính; nhấn vào cả việc phân công, điều phối." },
+              { "tu": "áp dụng", "sac_thai": "Đưa quy định, giải pháp, mô hình vào sử dụng.", "vi_du": "áp dụng quy trình mới" },
+              { "tu": "đưa vào thực tiễn", "sac_thai": "Nhấn vào việc biến chủ trương trên giấy thành việc làm thật." }
+            ]
+          },
+          {
+            "ten": "Nhóm thận trọng, phạm vi hẹp",
+            "muc_do": "nhe",
+            "muc": [
+              { "tu": "thí điểm", "sac_thai": "Làm thử trên phạm vi hẹp trước khi áp dụng rộng." },
+              { "tu": "bước đầu triển khai", "sac_thai": "Thận trọng; cho biết mới ở giai đoạn đầu." }
+            ]
+          },
+          {
+            "ten": "Nhóm mạnh hơn",
+            "muc_do": "manh",
+            "muc": [
+              { "tu": "triển khai quyết liệt", "sac_thai": "Cụm hay dùng trong chỉ đạo, nhấn vào sự dứt khoát." },
+              { "tu": "nhân rộng", "sac_thai": "Mở rộng ra nhiều nơi một mô hình đã thành công.", "vi_du": "nhân rộng mô hình điểm" }
+            ]
+          }
+        ],
+        "goi_y": [
+          { "muc_dich": "Câu văn gọn, tránh lặp từ", "nen_dung": ["thực hiện", "áp dụng"] },
+          { "muc_dich": "Mô tả giai đoạn làm thử", "nen_dung": ["thí điểm"] }
+        ],
+        "luu_y": [
+          "Cụm \"triển khai thực hiện\" rất phổ biến nhưng thừa chữ; có thể rút gọn còn \"triển khai\" hoặc \"thực hiện\".",
+          "\"Thí điểm\" chỉ phạm vi làm thử; không dùng khi chính sách đã áp dụng rộng."
+        ]
+      },
+      {
+        "dinh_nghia": "(Quân sự, kỹ thuật) Bố trí lực lượng, thiết bị, hệ thống vào vị trí để hoạt động.",
+        "nhom": [
+          {
+            "ten": "Nhóm kỹ thuật",
+            "muc": [
+              { "tu": "bố trí", "sac_thai": "Sắp đặt người, thiết bị vào vị trí." },
+              { "tu": "lắp đặt", "sac_thai": "Dùng cho thiết bị, máy móc, hệ thống vật lý." },
+              { "tu": "đưa vào vận hành", "sac_thai": "Bắt đầu cho hệ thống, công trình hoạt động chính thức." }
+            ]
+          },
+          { "ten": "Nhóm quân sự", "muc": [{ "tu": "dàn quân", "sac_thai": "Quân sự; bố trí lực lượng theo đội hình." }] }
+        ]
+      }
+    ],
+    "lien_quan": ["thuc-hien", "chi-dao"],
+    "da_duyet": false,
+    "cap_nhat": "2026-12-09"
+  },
+  {
+    "id": "tang-cuong",
+    "tu": "tăng cường",
+    "loai": "tu",
+    "tu_loai": "động từ",
+    "linh_vuc": ["hành chính"],
+    "nghia": [
+      {
+        "dinh_nghia": "Làm cho mạnh hơn, nhiều hơn, có hiệu lực hơn.",
+        "nhom": [
+          {
+            "ten": "Nhóm trung tính",
+            "muc_do": "trung_tinh",
+            "muc": [
+              { "tu": "củng cố", "sac_thai": "Làm vững chắc thêm cái đã có.", "vi_du": "củng cố niềm tin" },
+              { "tu": "nâng cao", "sac_thai": "Dùng cho chất lượng, năng lực, trình độ." },
+              { "tu": "bổ sung", "sac_thai": "Thêm vào cho đủ; dùng cho nhân lực, nguồn lực.", "vi_du": "bổ sung 5 cán bộ" }
+            ]
+          },
+          {
+            "ten": "Nhóm mạnh hơn",
+            "muc_do": "manh",
+            "muc": [
+              { "tu": "đẩy mạnh", "sac_thai": "Tăng cường độ, tốc độ của một hoạt động." },
+              { "tu": "siết chặt", "sac_thai": "Làm chặt chẽ hơn; dùng cho quản lý, kỷ luật, kiểm soát.", "vi_du": "siết chặt quản lý" }
+            ]
+          },
+          {
+            "ten": "Nhóm nhẹ hơn",
+            "muc_do": "nhe",
+            "muc": [{ "tu": "chú trọng hơn", "sac_thai": "Nhẹ: dành nhiều sự quan tâm hơn, chưa có biện pháp cụ thể." }]
+          }
+        ],
+        "luu_y": [
+          "\"Tăng cường\" bị dùng rất dày trong văn bản; nên thay bằng hành động cụ thể: \"tăng cường kiểm tra\" → \"kiểm tra hằng tháng\".",
+          "\"Gia tăng\" chỉ xu hướng tự diễn ra (tai nạn gia tăng), ít dùng cho hành động chủ động; không thay được \"tăng cường\"."
+        ],
+        "trai_nghia": [{ "tu": "giảm bớt" }, { "tu": "nới lỏng", "ghi_chu": "Dùng cho quản lý, kiểm soát." }, { "tu": "làm suy yếu" }]
+      }
+    ],
+    "lien_quan": ["day-manh", "nang-cao"],
+    "da_duyet": false,
+    "cap_nhat": "2026-12-09"
+  },
+  {
+    "id": "bao-dam",
+    "tu": "bảo đảm",
+    "loai": "tu",
+    "tu_loai": "động từ",
+    "linh_vuc": ["hành chính"],
+    "nghia": [
+      {
+        "dinh_nghia": "Làm cho chắc chắn thực hiện được, giữ gìn được điều gì.",
+        "nhom": [
+          {
+            "ten": "Nhóm trung tính",
+            "muc": [
+              { "tu": "đảm bảo", "sac_thai": "Biến thể của \"bảo đảm\", nghĩa như nhau, rất phổ biến." },
+              { "tu": "giữ vững", "sac_thai": "Nhấn vào việc không để suy giảm.", "vi_du": "giữ vững an ninh trật tự" },
+              { "tu": "duy trì", "sac_thai": "Giữ cho tiếp tục ở trạng thái hiện có." },
+              { "tu": "đáp ứng", "sac_thai": "Thỏa mãn một yêu cầu, tiêu chuẩn.", "vi_du": "đáp ứng tiêu chuẩn kỹ thuật" }
+            ]
+          },
+          {
+            "ten": "Nhóm pháp lý",
+            "muc": [
+              { "tu": "bảo vệ", "sac_thai": "Giữ không để bị xâm phạm.", "vi_du": "bảo vệ quyền lợi hợp pháp" },
+              { "tu": "bảo hộ", "sac_thai": "Nhà nước dùng pháp luật để bảo vệ.", "vi_du": "bảo hộ quyền sở hữu trí tuệ" }
+            ]
+          }
+        ],
+        "luu_y": [
+          "\"Bảo đảm\" và \"đảm bảo\" đều đúng; văn bản quy phạm pháp luật thường dùng \"bảo đảm\". Nên thống nhất một cách viết trong cùng văn bản."
+        ]
+      },
+      {
+        "dinh_nghia": "Cam kết, chịu trách nhiệm rằng điều gì đó chắc chắn đúng hoặc sẽ xảy ra.",
+        "nhom": [
+          {
+            "ten": "Nhóm trung tính",
+            "muc": [
+              {
+                "tu": "cam đoan",
+                "sac_thai": "Khẳng định chắc chắn và chịu trách nhiệm về lời nói.",
+                "vi_du": "Tôi xin cam đoan những thông tin trên là đúng sự thật."
+              },
+              { "tu": "hứa", "sac_thai": "Khẩu ngữ, thân mật; nhấn vào lời hứa sẽ làm." },
+              { "tu": "chắc chắn", "sac_thai": "Khẩu ngữ: nói để người nghe yên tâm." }
+            ]
+          },
+          {
+            "ten": "Nhóm trang trọng",
+            "muc_do": "manh",
+            "muc": [
+              { "tu": "cam kết", "sac_thai": "Trang trọng, có tính ràng buộc, thường bằng văn bản." },
+              { "tu": "bảo lãnh", "sac_thai": "Thuật ngữ pháp lý, ngân hàng: chịu trách nhiệm thay người khác." }
+            ]
+          }
+        ],
+        "luu_y": ["\"Bảo lãnh\" là thuật ngữ pháp lý (bảo lãnh vay vốn, bảo lãnh tại ngoại); không dùng như \"bảo đảm\" thông thường."]
+      }
+    ],
+    "da_duyet": false,
+    "cap_nhat": "2026-12-09"
+  },
+  {
+    "id": "quan-triet",
+    "tu": "quán triệt",
+    "loai": "tu",
+    "tu_loai": "động từ",
+    "linh_vuc": ["hành chính", "chính luận"],
+    "nghia": [
+      {
+        "dinh_nghia": "Hiểu thấu và nắm vững để thực hiện đúng (thường là chủ trương, nghị quyết, chỉ thị).",
+        "nhom": [
+          {
+            "ten": "Nhóm thông dụng",
+            "muc": [
+              { "tu": "nắm vững", "sac_thai": "Hiểu chắc, đầy đủ; dùng được cả ngoài văn bản Đảng, nhà nước." },
+              { "tu": "hiểu rõ", "sac_thai": "Thông dụng, nhẹ hơn; không mang sắc thái chính trị." }
+            ]
+          },
+          {
+            "ten": "Nhóm văn kiện, chính luận",
+            "muc": [
+              {
+                "tu": "thấm nhuần",
+                "sac_thai": "Hiểu sâu đến mức thành nhận thức của chính mình; văn kiện.",
+                "vi_du": "thấm nhuần tư tưởng"
+              },
+              { "tu": "thông suốt", "sac_thai": "Hiểu không còn vướng mắc; hay đi với \"tư tưởng\".", "vi_du": "thông suốt tư tưởng" },
+              { "tu": "học tập, quán triệt", "sac_thai": "Cụm cố định trong văn bản Đảng về việc phổ biến nghị quyết." }
+            ]
+          }
+        ],
+        "goi_y": [
+          { "muc_dich": "Văn bản thông thường, ngoài khu vực công", "nen_dung": ["nắm vững", "hiểu rõ"] },
+          { "muc_dich": "Văn bản Đảng, cơ quan nhà nước", "nen_dung": ["quán triệt", "thấm nhuần"] }
+        ],
+        "luu_y": [
+          "\"Quán triệt\" là từ đặc thù của văn bản Đảng, cơ quan nhà nước; trong văn bản thông thường nên dùng \"nắm vững\", \"hiểu rõ\".",
+          "\"Phổ biến\" là truyền đạt cho người khác biết, còn \"quán triệt\" là tự mình thấm nhuần. Cụm \"phổ biến, quán triệt\" thường đi cùng nhau."
+        ]
+      }
+    ],
+    "da_duyet": false,
+    "cap_nhat": "2026-12-09"
+  },
+  {
+    "id": "thao-go-vuong-mac",
+    "tu": "tháo gỡ vướng mắc",
+    "loai": "cum_tu",
+    "tu_loai": "cụm động từ",
+    "linh_vuc": ["hành chính"],
+    "nghia": [
+      {
+        "dinh_nghia": "Giải quyết những trở ngại về cơ chế, thủ tục đang làm chậm hoặc cản trở việc thực hiện.",
+        "nhom": [
+          {
+            "ten": "Nhóm trung tính",
+            "muc_do": "trung_tinh",
+            "muc": [
+              { "tu": "giải quyết vướng mắc", "sac_thai": "Thông dụng, trung tính." },
+              { "tu": "tháo gỡ khó khăn", "sac_thai": "Rộng hơn: không chỉ về thủ tục mà cả nguồn lực, thị trường." },
+              { "tu": "gỡ khó", "sac_thai": "Báo chí, ngắn gọn; hay dùng ở tiêu đề.", "vi_du": "Gỡ khó cho doanh nghiệp" }
+            ]
+          },
+          {
+            "ten": "Nhóm mạnh hơn, triệt để",
+            "muc_do": "manh",
+            "muc": [
+              { "tu": "khơi thông", "sac_thai": "Làm cho thông suốt trở lại; thường đi với nguồn lực, dòng vốn." },
+              { "tu": "gỡ nút thắt", "sac_thai": "Báo chí; xử lý điểm then chốt đang gây tắc nghẽn." },
+              { "tu": "dỡ bỏ rào cản", "sac_thai": "Loại bỏ hẳn trở ngại mang tính cơ chế." }
+            ]
+          },
+          {
+            "ten": "Nhóm thận trọng",
+            "muc_do": "nhe",
+            "muc": [
+              { "tu": "từng bước tháo gỡ", "sac_thai": "Thận trọng; thừa nhận cần thời gian." },
+              { "tu": "kiến nghị tháo gỡ", "sac_thai": "Dùng khi cơ quan mình không có thẩm quyền giải quyết trực tiếp." }
+            ]
+          }
+        ],
+        "luu_y": ["\"Khơi thông\" dùng cho dòng chảy (nguồn lực, vốn, hàng hóa); không nói \"khơi thông thủ tục\"."],
+        "trai_nghia": [{ "tu": "gây vướng mắc" }, { "tu": "gây ách tắc" }]
+      }
+    ],
+    "lien_quan": ["gay-kho-khan", "khac-phuc"],
+    "da_duyet": false,
+    "cap_nhat": "2026-12-09"
+  },
+  {
+    "id": "chua-phu-hop",
+    "tu": "chưa phù hợp",
+    "loai": "cum_tu",
+    "tu_loai": "cụm tính từ",
+    "linh_vuc": ["hành chính"],
+    "nghia": [
+      {
+        "dinh_nghia": "Không khớp, chưa đáp ứng đúng yêu cầu hoặc điều kiện thực tế (cách nói giảm, mang tính góp ý).",
+        "nhom": [
+          {
+            "ten": "Nhóm nhẹ hơn, tế nhị",
+            "muc_do": "nhe",
+            "muc": [
+              { "tu": "chưa thật sự phù hợp", "sac_thai": "Rất nhẹ, mang tính xây dựng." },
+              { "tu": "chưa sát với thực tế", "sac_thai": "Nhấn vào khoảng cách giữa quy định và thực tiễn." },
+              { "tu": "cần được xem xét lại", "sac_thai": "Không nhận xét trực tiếp, chỉ đề nghị cân nhắc." }
+            ]
+          },
+          {
+            "ten": "Nhóm trung tính",
+            "muc_do": "trung_tinh",
+            "muc": [
+              { "tu": "chưa hợp lý", "sac_thai": "Nhấn vào lập luận, cách tính chưa thỏa đáng." },
+              {
+                "tu": "bất cập",
+                "sac_thai": "Văn bản hành chính; có chỗ chưa đáp ứng yêu cầu thực tế.",
+                "vi_du": "Quy định này còn bất cập."
+              },
+              { "tu": "thiếu tính khả thi", "sac_thai": "Khó thực hiện được trên thực tế." }
+            ]
+          },
+          {
+            "ten": "Nhóm mạnh hơn",
+            "muc_do": "manh",
+            "muc": [
+              { "tu": "không phù hợp", "sac_thai": "Khẳng định dứt khoát, không còn sắc thái \"có thể sửa\"." },
+              { "tu": "không còn phù hợp", "sac_thai": "Đã lạc hậu so với tình hình mới." },
+              { "tu": "trái với", "sac_thai": "Mâu thuẫn trực tiếp; ngụ ý vi phạm.", "vi_du": "trái với quy định của Luật" }
+            ]
+          }
+        ],
+        "goi_y": [
+          { "muc_dich": "Góp ý dự thảo, giữ thiện chí", "nen_dung": ["chưa thật sự phù hợp", "chưa sát với thực tế"] },
+          { "muc_dich": "Chỉ ra mâu thuẫn pháp lý", "nen_dung": ["trái với", "không phù hợp"] }
+        ],
+        "luu_y": [
+          "\"Chưa\" ngụ ý có thể sửa được, mềm hơn \"không\".",
+          "\"Trái với\" mang ý vi phạm, nặng hơn nhiều; chỉ dùng khi có căn cứ cụ thể."
+        ],
+        "trai_nghia": [{ "tu": "phù hợp" }, { "tu": "thích hợp" }, { "tu": "sát thực tế" }]
+      }
+    ],
+    "lien_quan": ["gay-kho-khan"],
+    "da_duyet": false,
+    "cap_nhat": "2026-12-09"
+  },
+  {
+    "id": "kip-thoi",
+    "tu": "kịp thời",
+    "loai": "tu",
+    "tu_loai": "tính từ",
+    "linh_vuc": ["hành chính", "thông dụng"],
+    "nghia": [
+      {
+        "dinh_nghia": "Đúng lúc cần thiết, không để chậm trễ.",
+        "nhom": [
+          {
+            "ten": "Nhóm trung tính",
+            "muc_do": "trung_tinh",
+            "muc": [
+              { "tu": "đúng lúc", "sac_thai": "Thông dụng, nhấn vào thời điểm thích hợp." },
+              { "tu": "đúng hạn", "sac_thai": "Nhấn vào việc không vượt quá thời hạn quy định." }
+            ]
+          },
+          {
+            "ten": "Nhóm mạnh hơn, khẩn",
+            "muc_do": "manh",
+            "muc": [
+              { "tu": "ngay lập tức", "sac_thai": "Không có khoảng chờ nào." },
+              { "tu": "khẩn trương", "sac_thai": "Nhanh vì gấp; thường đứng trong lời chỉ đạo." },
+              { "tu": "không chậm trễ", "sac_thai": "Văn bản hành chính; nhấn mạnh bằng cách phủ định." }
+            ]
+          },
+          {
+            "ten": "Nhóm nhẹ hơn",
+            "muc_do": "nhe",
+            "muc": [{ "tu": "sớm", "sac_thai": "Nhẹ hơn: mong làm trước, không đặt mốc chặt chẽ." }]
+          }
+        ],
+        "luu_y": [
+          "\"Kịp thời\" nhấn vào thời điểm thích hợp; \"nhanh chóng\" nhấn vào tốc độ.",
+          "\"Đúng hạn\" gắn với thời hạn cụ thể đã được quy định."
+        ],
+        "trai_nghia": [{ "tu": "chậm trễ" }, { "tu": "muộn" }, { "tu": "quá hạn", "ghi_chu": "Đã vượt thời hạn quy định." }]
+      }
+    ],
+    "lien_quan": ["nhanh-chong"],
+    "da_duyet": false,
+    "cap_nhat": "2026-12-09"
+  },
+  {
+    "id": "dong-bo",
+    "tu": "đồng bộ",
+    "loai": "tu",
+    "tu_loai": "tính từ",
+    "linh_vuc": ["hành chính"],
+    "nghia": [
+      {
+        "dinh_nghia": "Các phần, các khâu ăn khớp, phối hợp nhịp nhàng với nhau.",
+        "nhom": [
+          {
+            "ten": "Nhóm trung tính",
+            "muc": [
+              { "tu": "thống nhất", "sac_thai": "Cùng một cách, không mâu thuẫn." },
+              { "tu": "nhất quán", "sac_thai": "Thống nhất từ đầu đến cuối, trước sau như một." },
+              { "tu": "ăn khớp", "sac_thai": "Các phần khớp với nhau; thông dụng hơn." },
+              { "tu": "nhịp nhàng", "sac_thai": "Phối hợp hài hòa, đều đặn." }
+            ]
+          },
+          {
+            "ten": "Nhóm kỹ thuật, dữ liệu",
+            "muc": [
+              { "tu": "liên thông", "sac_thai": "Kết nối, trao đổi được với nhau.", "vi_du": "dữ liệu liên thông" },
+              { "tu": "tương thích", "sac_thai": "Thiết bị, phần mềm dùng được với nhau." }
+            ]
+          }
+        ],
+        "luu_y": [
+          "\"Toàn diện\" nghĩa là đủ mọi mặt, còn \"đồng bộ\" là các mặt khớp với nhau; văn bản thường dùng cả hai: \"đồng bộ, toàn diện\".",
+          "\"Chồng chéo\" là trái nghĩa hay gặp khi góp ý văn bản pháp luật."
+        ],
+        "trai_nghia": [
+          { "tu": "rời rạc" },
+          { "tu": "manh mún", "ghi_chu": "Nhỏ lẻ, phân tán, thiếu liên kết." },
+          { "tu": "chồng chéo", "ghi_chu": "Các quy định đè lên nhau, mâu thuẫn nhau." }
+        ]
+      }
+    ],
+    "lien_quan": ["phoi-hop"],
+    "da_duyet": false,
+    "cap_nhat": "2026-12-09"
+  },
+  {
+    "id": "thuc-chat",
+    "tu": "thực chất",
+    "loai": "tu",
+    "tu_loai": "tính từ, danh từ",
+    "linh_vuc": ["hành chính", "chính luận"],
+    "nghia": [
+      {
+        "dinh_nghia": "(Tính từ) Có nội dung thật, mang lại kết quả thật, không hình thức.",
+        "nhom": [
+          {
+            "ten": "Nhóm trung tính",
+            "muc_do": "trung_tinh",
+            "muc": [
+              { "tu": "thiết thực", "sac_thai": "Sát với nhu cầu, có ích thật." },
+              { "tu": "thực sự", "sac_thai": "Nhấn vào tính có thật, không giả." },
+              { "tu": "hiệu quả", "sac_thai": "Nhấn vào kết quả đạt được so với chi phí bỏ ra." }
+            ]
+          },
+          {
+            "ten": "Nhóm mạnh hơn",
+            "muc_do": "manh",
+            "muc": [
+              { "tu": "căn cơ", "sac_thai": "Làm từ gốc, lâu dài, bài bản.", "vi_du": "giải pháp căn cơ" },
+              { "tu": "đi vào chiều sâu", "sac_thai": "Cụm hành chính; nhấn vào chất lượng thay vì số lượng." }
+            ]
+          }
+        ],
+        "luu_y": ["Cặp \"thực chất, hiệu quả\" và lời phê bình \"còn hình thức\" thường đi đôi trong báo cáo."],
+        "trai_nghia": [{ "tu": "hình thức", "ghi_chu": "Chỉ có vỏ ngoài, làm cho có." }, { "tu": "đối phó" }, { "tu": "phô trương" }]
+      },
+      {
+        "dinh_nghia": "(Danh từ) Cái bên trong, bản chất thật của sự việc.",
+        "nhom": [
+          {
+            "ten": "Nhóm trung tính",
+            "muc": [
+              { "tu": "bản chất", "sac_thai": "Tính chất cố hữu, bên trong; nghiêng về triết học." },
+              { "tu": "cốt lõi", "sac_thai": "Phần quan trọng nhất, trung tâm." },
+              { "tu": "thực tế", "sac_thai": "Dùng trong cấu trúc \"thực tế là...\" để nói rõ sự thật." }
+            ]
+          }
+        ],
+        "trai_nghia": [{ "tu": "bề ngoài" }, { "tu": "hình thức" }]
+      }
+    ],
+    "lien_quan": ["hieu-qua"],
+    "da_duyet": false,
+    "cap_nhat": "2026-12-09"
+  },
+  {
+    "id": "nang-cao",
+    "tu": "nâng cao",
+    "loai": "tu",
+    "tu_loai": "động từ",
+    "linh_vuc": ["hành chính", "thông dụng"],
+    "nghia": [
+      {
+        "dinh_nghia": "Làm cho cao hơn về chất lượng, trình độ, mức sống.",
+        "nhom": [
+          {
+            "ten": "Nhóm trung tính",
+            "muc_do": "trung_tinh",
+            "muc": [
+              { "tu": "cải thiện", "sac_thai": "Làm cho tốt hơn; ngụ ý hiện trạng còn chưa tốt.", "vi_du": "cải thiện đời sống" },
+              { "tu": "nâng", "sac_thai": "Khẩu ngữ, ngắn gọn.", "vi_du": "nâng lương" },
+              { "tu": "tăng cường", "sac_thai": "Dùng với năng lực, hiệu lực, hiệu quả." }
+            ]
+          },
+          {
+            "ten": "Nhóm mạnh hơn",
+            "muc_do": "manh",
+            "muc": [
+              { "tu": "nâng tầm", "sac_thai": "Đưa lên một mức cao hơn hẳn.", "vi_du": "nâng tầm thương hiệu" },
+              { "tu": "cải thiện rõ rệt", "sac_thai": "Nhấn vào kết quả thấy được." }
+            ]
+          },
+          {
+            "ten": "Nhóm nhẹ hơn",
+            "muc_do": "nhe",
+            "muc": [{ "tu": "từng bước nâng cao", "sac_thai": "Thận trọng, cho thấy quá trình dần dần." }]
+          }
+        ],
+        "luu_y": [
+          "\"Cải thiện\" ngụ ý hiện trạng chưa tốt; \"nâng cao\" trung tính hơn.",
+          "Cụm \"nâng cao chất lượng, hiệu quả\" rất dày trong văn bản; nên kèm chỉ tiêu cụ thể."
+        ],
+        "trai_nghia": [{ "tu": "hạ thấp" }, { "tu": "làm giảm" }, { "tu": "suy giảm", "ghi_chu": "Chỉ sự tự giảm sút, không do tác động chủ động." }]
+      }
+    ],
+    "lien_quan": ["tang-cuong", "phat-trien"],
+    "da_duyet": false,
+    "cap_nhat": "2026-12-09"
+  },
+  {
+    "id": "day-manh",
+    "tu": "đẩy mạnh",
+    "loai": "tu",
+    "tu_loai": "động từ",
+    "linh_vuc": ["hành chính"],
+    "nghia": [
+      {
+        "dinh_nghia": "Làm cho một hoạt động diễn ra mạnh hơn, nhanh hơn, rộng hơn.",
+        "nhom": [
+          {
+            "ten": "Nhóm trung tính",
+            "muc_do": "trung_tinh",
+            "muc": [
+              { "tu": "tăng cường", "sac_thai": "Gần tương đương, dùng rộng trong văn bản." },
+              { "tu": "thúc đẩy", "sac_thai": "Tác động để một quá trình diễn ra nhanh hơn." },
+              { "tu": "xúc tiến", "sac_thai": "Tiến hành tích cực; thường đi với thương mại, đầu tư, du lịch.", "vi_du": "xúc tiến đầu tư" }
+            ]
+          },
+          {
+            "ten": "Nhóm mạnh hơn",
+            "muc_do": "manh",
+            "muc": [
+              { "tu": "tăng tốc", "sac_thai": "Báo chí; nhấn vào việc làm nhanh hơn hẳn." },
+              { "tu": "dồn sức", "sac_thai": "Tập trung toàn bộ nguồn lực cho một việc." }
+            ]
+          },
+          {
+            "ten": "Nhóm nhẹ hơn",
+            "muc_do": "nhe",
+            "muc": [{ "tu": "khuyến khích", "sac_thai": "Động viên để làm nhiều hơn, không có tính bắt buộc." }]
+          }
+        ],
+        "luu_y": [
+          "\"Xúc tiến\" thường đi với thương mại, đầu tư, du lịch; ít dùng cho hoạt động nội bộ.",
+          "\"Khuyến khích\" không có tính bắt buộc, khác với \"đẩy mạnh\" trong lời chỉ đạo."
+        ],
+        "trai_nghia": [{ "tu": "kìm hãm" }, { "tu": "làm chậm lại" }]
+      }
+    ],
+    "lien_quan": ["tang-cuong", "trien-khai"],
+    "da_duyet": false,
+    "cap_nhat": "2026-12-09"
+  },
+  {
+    "id": "kien-nghi",
+    "tu": "kiến nghị",
+    "loai": "tu",
+    "tu_loai": "động từ, danh từ",
+    "linh_vuc": ["hành chính"],
+    "nghia": [
+      {
+        "dinh_nghia": "Nêu ý kiến với cơ quan, người có thẩm quyền để xem xét, giải quyết.",
+        "nhom": [
+          {
+            "ten": "Nhóm trung tính",
+            "muc_do": "trung_tinh",
+            "muc": [
+              { "tu": "đề nghị", "sac_thai": "Dùng rộng, đề ra việc mong được làm." },
+              { "tu": "đề xuất", "sac_thai": "Đưa ra phương án cụ thể để xem xét." },
+              { "tu": "phản ánh", "sac_thai": "Nêu lên tình trạng, vấn đề để cơ quan biết và xử lý." }
+            ]
+          },
+          {
+            "ten": "Nhóm nhẹ hơn",
+            "muc_do": "nhe",
+            "muc": [
+              { "tu": "góp ý", "sac_thai": "Đóng góp ý kiến, không đòi hỏi phải giải quyết." },
+              { "tu": "kính đề nghị", "sac_thai": "Lễ phép; dùng trong văn bản gửi cấp trên." }
+            ]
+          },
+          {
+            "ten": "Nhóm mạnh hơn",
+            "muc_do": "manh",
+            "muc": [
+              { "tu": "yêu cầu", "sac_thai": "Đòi hỏi phải làm, giọng dứt khoát." },
+              { "tu": "khiếu nại", "sac_thai": "Thủ tục pháp lý: đề nghị xem xét lại quyết định, hành vi gây thiệt hại cho mình." }
+            ]
+          }
+        ],
+        "luu_y": [
+          "\"Khiếu nại\", \"tố cáo\", \"kiến nghị, phản ánh\" là các thủ tục khác nhau theo pháp luật; không dùng thay nhau trong đơn từ.",
+          "\"Đề xuất\" thường kèm phương án cụ thể; \"kiến nghị\" có thể chỉ nêu vấn đề."
+        ]
+      }
+    ],
+    "lien_quan": ["de-xuat"],
+    "da_duyet": false,
+    "cap_nhat": "2026-12-09"
+  },
+  {
+    "id": "de-xuat",
+    "tu": "đề xuất",
+    "loai": "tu",
+    "tu_loai": "động từ, danh từ",
+    "linh_vuc": ["hành chính"],
+    "nghia": [
+      {
+        "dinh_nghia": "Đưa ra ý kiến, phương án để xem xét, quyết định.",
+        "nhom": [
+          {
+            "ten": "Nhóm trung tính",
+            "muc": [
+              { "tu": "đề nghị", "sac_thai": "Dùng rộng; có thể không kèm phương án cụ thể." },
+              { "tu": "kiến nghị", "sac_thai": "Gửi tới cơ quan, người có thẩm quyền." },
+              { "tu": "nêu ý kiến", "sac_thai": "Trung tính, không nhất thiết là phương án." }
+            ]
+          },
+          {
+            "ten": "Nhóm trang trọng",
+            "muc": [
+              { "tu": "tham mưu", "sac_thai": "Cơ quan chuyên môn đưa phương án giúp lãnh đạo quyết định." },
+              { "tu": "trình", "sac_thai": "Đưa lên cấp trên xem xét, phê duyệt.", "vi_du": "trình Chính phủ phê duyệt" },
+              { "tu": "đệ trình", "sac_thai": "Rất trang trọng; dùng trong ngoại giao, tổ chức quốc tế." }
+            ]
+          },
+          { "ten": "Nhóm thân mật", "muc": [{ "tu": "gợi ý", "sac_thai": "Nhẹ, không chính thức; để người khác tự cân nhắc." }] }
+        ],
+        "luu_y": ["\"Tham mưu\" gắn với chức năng của cơ quan chuyên môn đối với lãnh đạo; không dùng cho người dân góp ý."]
+      }
+    ],
+    "lien_quan": ["kien-nghi"],
+    "da_duyet": false,
+    "cap_nhat": "2026-12-09"
+  },
+  {
+    "id": "ra-soat",
+    "tu": "rà soát",
+    "loai": "tu",
+    "tu_loai": "động từ",
+    "linh_vuc": ["hành chính"],
+    "nghia": [
+      {
+        "dinh_nghia": "Xem xét lại kỹ lưỡng từng phần để phát hiện sai sót, bất cập.",
+        "nhom": [
+          {
+            "ten": "Nhóm trung tính",
+            "muc_do": "trung_tinh",
+            "muc": [
+              { "tu": "kiểm tra", "sac_thai": "Xem xét để đánh giá đúng sai; dùng rộng." },
+              { "tu": "xem xét lại", "sac_thai": "Trung tính, nhấn vào việc đánh giá lần nữa." },
+              { "tu": "soát xét", "sac_thai": "Văn viết; xem xét cẩn thận từng chi tiết." }
+            ]
+          },
+          {
+            "ten": "Nhóm nhẹ hơn",
+            "muc_do": "nhe",
+            "muc": [{ "tu": "xem lại", "sac_thai": "Khẩu ngữ, nhẹ nhàng." }, { "tu": "điểm lại", "sac_thai": "Liệt kê, nhìn lại những gì đã có." }]
+          },
+          {
+            "ten": "Nhóm mạnh hơn",
+            "muc_do": "manh",
+            "muc": [
+              { "tu": "tổng rà soát", "sac_thai": "Rà soát toàn bộ, trên diện rộng." },
+              { "tu": "thanh tra", "sac_thai": "Hoạt động có thẩm quyền theo luật, có thể dẫn tới xử lý vi phạm." }
+            ]
+          }
+        ],
+        "luu_y": ["\"Thanh tra\", \"kiểm toán\" là hoạt động có thẩm quyền theo luật; không dùng thay cho việc rà soát nội bộ."]
+      }
+    ],
+    "da_duyet": false,
+    "cap_nhat": "2026-12-09"
+  },
+  {
+    "id": "han-che",
+    "tu": "hạn chế",
+    "loai": "tu",
+    "tu_loai": "động từ, danh từ",
+    "linh_vuc": ["hành chính", "thông dụng"],
+    "nghia": [
+      {
+        "dinh_nghia": "(Động từ) Giữ trong một giới hạn, không để vượt quá.",
+        "nhom": [
+          {
+            "ten": "Nhóm trung tính",
+            "muc_do": "trung_tinh",
+            "muc": [
+              { "tu": "giới hạn", "sac_thai": "Đặt ra mức tối đa." },
+              { "tu": "kiểm soát", "sac_thai": "Theo dõi và điều chỉnh để không vượt mức." },
+              { "tu": "giảm bớt", "sac_thai": "Làm cho ít đi so với hiện tại." }
+            ]
+          },
+          {
+            "ten": "Nhóm nhẹ hơn",
+            "muc_do": "nhe",
+            "muc": [{ "tu": "giảm thiểu", "sac_thai": "Giảm đến mức thấp nhất có thể; hay đi với rủi ro, tác hại.", "vi_du": "giảm thiểu rủi ro" }]
+          },
+          {
+            "ten": "Nhóm mạnh hơn",
+            "muc_do": "manh",
+            "muc": [
+              { "tu": "cấm", "sac_thai": "Không cho làm, tuyệt đối." },
+              { "tu": "ngăn chặn", "sac_thai": "Không để xảy ra hoặc lan rộng." },
+              { "tu": "khống chế", "sac_thai": "Giữ dưới một mức nhất định bằng biện pháp mạnh.", "vi_du": "khống chế dịch bệnh" },
+              { "tu": "kìm hãm", "sac_thai": "Làm chậm sự phát triển; sắc thái tiêu cực." }
+            ]
+          }
+        ],
+        "trai_nghia": [{ "tu": "khuyến khích" }, { "tu": "mở rộng" }, { "tu": "nới lỏng" }]
+      },
+      {
+        "dinh_nghia": "(Danh từ) Mặt còn yếu kém, chưa làm được.",
+        "nhom": [
+          {
+            "ten": "Nhóm nhẹ hơn, tế nhị",
+            "muc_do": "nhe",
+            "muc": [
+              { "tu": "điểm cần cải thiện", "sac_thai": "Rất nhẹ, mang tính xây dựng." },
+              { "tu": "tồn tại", "sac_thai": "Danh từ hành chính, thường đi cặp \"tồn tại, hạn chế\"." }
+            ]
+          },
+          {
+            "ten": "Nhóm trung tính",
+            "muc_do": "trung_tinh",
+            "muc": [
+              { "tu": "nhược điểm", "sac_thai": "Điểm yếu so với yêu cầu, trung tính." },
+              { "tu": "thiếu sót", "sac_thai": "Chưa đầy đủ, còn bỏ sót." },
+              { "tu": "bất cập", "sac_thai": "Chỗ chưa đáp ứng yêu cầu thực tế; dùng cho quy định, cơ chế." }
+            ]
+          },
+          {
+            "ten": "Nhóm mạnh hơn",
+            "muc_do": "manh",
+            "muc": [
+              { "tu": "yếu kém", "sac_thai": "Phê bình mạnh, ngụ ý kéo dài." },
+              { "tu": "khuyết điểm", "sac_thai": "Lỗi gắn với trách nhiệm cá nhân; thường dùng trong kiểm điểm." }
+            ]
+          }
+        ],
+        "luu_y": ["Báo cáo thường dùng cụm \"tồn tại, hạn chế\"; \"khuyết điểm\" gắn với trách nhiệm cá nhân trong kiểm điểm, nặng hơn \"hạn chế\"."],
+        "trai_nghia": [
+          { "tu": "ưu điểm" },
+          { "tu": "điểm mạnh" },
+          { "tu": "kết quả đạt được", "ghi_chu": "Cặp đối lập thường gặp trong báo cáo tổng kết." }
+        ]
+      }
+    ],
+    "lien_quan": ["khac-phuc"],
+    "da_duyet": false,
+    "cap_nhat": "2026-12-09"
+  },
+  {
+    "id": "xu-ly",
+    "tu": "xử lý",
+    "loai": "tu",
+    "tu_loai": "động từ",
+    "linh_vuc": ["hành chính", "thông dụng"],
+    "nghia": [
+      {
+        "dinh_nghia": "Dùng biện pháp để giải quyết một việc, một vấn đề.",
+        "nhom": [
+          {
+            "ten": "Nhóm trung tính",
+            "muc": [
+              { "tu": "giải quyết", "sac_thai": "Dùng rộng, trung tính." },
+              { "tu": "xem xét giải quyết", "sac_thai": "Văn bản hành chính; dùng khi trả lời đơn thư." },
+              { "tu": "ứng phó", "sac_thai": "Đối phó với tình huống bất ngờ, khẩn cấp." }
+            ]
+          },
+          {
+            "ten": "Nhóm khẩu ngữ",
+            "muc": [
+              { "tu": "lo", "sac_thai": "Khẩu ngữ, nhận phần việc về mình.", "vi_du": "Việc này để tôi lo." },
+              { "tu": "xoay xở", "sac_thai": "Khẩu ngữ; tìm mọi cách giải quyết trong hoàn cảnh khó." }
+            ]
+          }
+        ]
+      },
+      {
+        "dinh_nghia": "Áp dụng hình thức kỷ luật, chế tài đối với người vi phạm.",
+        "nhom": [
+          {
+            "ten": "Nhóm nhẹ hơn",
+            "muc_do": "nhe",
+            "muc": [
+              { "tu": "nhắc nhở", "sac_thai": "Hình thức nhẹ nhất, chưa phải kỷ luật." },
+              { "tu": "phê bình", "sac_thai": "Chỉ ra sai sót trước tập thể." }
+            ]
+          },
+          {
+            "ten": "Nhóm trung tính",
+            "muc_do": "trung_tinh",
+            "muc": [
+              { "tu": "xử lý kỷ luật", "sac_thai": "Áp dụng hình thức kỷ luật theo quy định nội bộ." },
+              { "tu": "xử phạt", "sac_thai": "Phạt vi phạm hành chính theo luật." }
+            ]
+          },
+          {
+            "ten": "Nhóm mạnh hơn",
+            "muc_do": "manh",
+            "muc": [
+              { "tu": "xử lý nghiêm", "sac_thai": "Cụm cố định trong chỉ đạo, nhấn vào sự cứng rắn." },
+              { "tu": "truy cứu trách nhiệm", "sac_thai": "Rất nặng; thường là trách nhiệm hình sự." }
+            ]
+          }
+        ],
+        "luu_y": ["\"Xử lý nghiêm\" là cụm cố định; muốn cụ thể nên nêu rõ hình thức (phạt tiền, đình chỉ, buộc thôi việc...)."]
+      },
+      {
+        "dinh_nghia": "(Kỹ thuật) Tác động để biến đổi vật chất hoặc dữ liệu theo yêu cầu.",
+        "nhom": [
+          {
+            "ten": "Nhóm kỹ thuật",
+            "muc": [
+              { "tu": "làm sạch", "sac_thai": "Dùng cho nước, chất thải, dữ liệu." },
+              { "tu": "tái chế", "sac_thai": "Dùng cho rác thải, vật liệu đã qua sử dụng." },
+              { "tu": "phân tích", "sac_thai": "Dùng cho dữ liệu, mẫu xét nghiệm." }
+            ]
+          }
+        ]
+      }
+    ],
+    "lien_quan": ["khac-phuc", "chan-chinh"],
+    "da_duyet": false,
+    "cap_nhat": "2026-12-09"
+  },
+  {
+    "id": "phoi-hop",
+    "tu": "phối hợp",
+    "loai": "tu",
+    "tu_loai": "động từ",
+    "linh_vuc": ["hành chính"],
+    "nghia": [
+      {
+        "dinh_nghia": "Cùng hành động, hỗ trợ nhau để đạt một mục đích chung.",
+        "nhom": [
+          {
+            "ten": "Nhóm trung tính",
+            "muc": [
+              { "tu": "hợp tác", "sac_thai": "Cùng làm giữa các bên ngang nhau; hay dùng trong quan hệ quốc tế, doanh nghiệp." },
+              { "tu": "cộng tác", "sac_thai": "Cùng tham gia một việc, thường giữa cá nhân." },
+              { "tu": "kết hợp", "sac_thai": "Gộp lại để cùng sử dụng, cùng làm." }
+            ]
+          },
+          {
+            "ten": "Nhóm chặt chẽ, lâu dài",
+            "muc": [
+              { "tu": "liên kết", "sac_thai": "Gắn kết lâu dài giữa các đơn vị.", "vi_du": "liên kết vùng" },
+              { "tu": "hiệp đồng", "sac_thai": "Quân sự; các lực lượng phối hợp tác chiến." }
+            ]
+          },
+          {
+            "ten": "Nhóm báo chí, khẩu ngữ",
+            "muc": [
+              { "tu": "chung tay", "sac_thai": "Báo chí; cùng góp sức vì việc chung." },
+              { "tu": "bắt tay", "sac_thai": "Khẩu ngữ, báo chí; bắt đầu cùng làm với nhau." }
+            ]
+          }
+        ],
+        "luu_y": ["\"Phối hợp\" thường có cơ quan chủ trì và cơ quan phối hợp; \"hợp tác\" là giữa các bên bình đẳng."],
+        "trai_nghia": [
+          { "tu": "đơn phương", "ghi_chu": "Một bên tự làm, không có sự tham gia của bên kia." },
+          { "tu": "đùn đẩy", "ghi_chu": "Đẩy trách nhiệm cho nhau; trái với tinh thần phối hợp." }
+        ]
+      }
+    ],
+    "lien_quan": ["dong-bo"],
+    "da_duyet": false,
+    "cap_nhat": "2026-12-09"
+  },
+  {
+    "id": "chan-chinh",
+    "tu": "chấn chỉnh",
+    "loai": "tu",
+    "tu_loai": "động từ",
+    "linh_vuc": ["hành chính"],
+    "nghia": [
+      {
+        "dinh_nghia": "Sắp xếp, sửa đổi lại cho nghiêm túc, đúng quy định sau khi có sai sót.",
+        "nhom": [
+          {
+            "ten": "Nhóm nhẹ hơn",
+            "muc_do": "nhe",
+            "muc": [
+              { "tu": "rút kinh nghiệm", "sac_thai": "Hình thức nhẹ nhất: nhìn lại để lần sau làm tốt hơn." },
+              { "tu": "uốn nắn", "sac_thai": "Sửa dần cho đúng; thường với nhận thức, hành vi." }
+            ]
+          },
+          {
+            "ten": "Nhóm trung tính",
+            "muc_do": "trung_tinh",
+            "muc": [
+              { "tu": "khắc phục", "sac_thai": "Làm mất đi sai sót, hậu quả." },
+              { "tu": "sửa đổi", "sac_thai": "Sửa lại cách làm, quy định." }
+            ]
+          },
+          {
+            "ten": "Nhóm mạnh hơn",
+            "muc_do": "manh",
+            "muc": [
+              {
+                "tu": "chỉnh đốn",
+                "sac_thai": "Sửa sai một cách nghiêm khắc; mang sắc thái văn kiện chính trị.",
+                "vi_du": "xây dựng, chỉnh đốn Đảng"
+              },
+              { "tu": "siết chặt kỷ cương", "sac_thai": "Nhấn vào việc lập lại kỷ luật." },
+              { "tu": "lập lại trật tự", "sac_thai": "Dùng khi tình trạng đã lộn xộn rõ rệt." }
+            ]
+          }
+        ],
+        "luu_y": ["\"Chỉnh đốn\" mang sắc thái văn kiện chính trị; trong văn bản thông thường nên dùng \"chấn chỉnh\"."]
+      }
+    ],
+    "lien_quan": ["khac-phuc", "xu-ly"],
+    "da_duyet": false,
+    "cap_nhat": "2026-12-09"
+  },
+  {
+    "id": "khac-phuc",
+    "tu": "khắc phục",
+    "loai": "tu",
+    "tu_loai": "động từ",
+    "linh_vuc": ["hành chính", "thông dụng"],
+    "nghia": [
+      {
+        "dinh_nghia": "Vượt qua, làm mất đi những khó khăn, khuyết điểm, hậu quả.",
+        "nhom": [
+          {
+            "ten": "Nhóm trung tính",
+            "muc_do": "trung_tinh",
+            "muc": [
+              { "tu": "sửa chữa", "sac_thai": "Sửa cái sai, cái hỏng." },
+              { "tu": "vượt qua", "sac_thai": "Dùng cho khó khăn, thử thách." },
+              { "tu": "bù đắp", "sac_thai": "Lấp chỗ thiếu hụt, thiệt hại." }
+            ]
+          },
+          {
+            "ten": "Nhóm mạnh hơn",
+            "muc_do": "manh",
+            "muc": [
+              { "tu": "giải quyết dứt điểm", "sac_thai": "Triệt để, không để tái diễn." },
+              { "tu": "khắc phục triệt để", "sac_thai": "Cụm nhấn mạnh trong văn bản chỉ đạo." }
+            ]
+          },
+          {
+            "ten": "Nhóm nhẹ hơn",
+            "muc_do": "nhe",
+            "muc": [{ "tu": "từng bước khắc phục", "sac_thai": "Thận trọng; thừa nhận cần thời gian." }]
+          },
+          {
+            "ten": "Nhóm sau thiên tai, sự cố",
+            "muc": [
+              { "tu": "phục hồi", "sac_thai": "Đưa trở lại trạng thái như cũ." },
+              { "tu": "tái thiết", "sac_thai": "Xây dựng lại sau chiến tranh, thiên tai." }
+            ]
+          }
+        ],
+        "luu_y": ["\"Khắc phục\" đi với khó khăn, hạn chế, hậu quả; không dùng với cơ hội, thành tích."],
+        "trai_nghia": [{ "tu": "để tồn đọng" }, { "tu": "làm trầm trọng thêm" }]
+      }
+    ],
+    "lien_quan": ["thao-go-vuong-mac", "chan-chinh", "han-che"],
+    "da_duyet": false,
+    "cap_nhat": "2026-12-09"
+  },
+  {
+    "id": "huong-dan",
+    "tu": "hướng dẫn",
+    "loai": "tu",
+    "tu_loai": "động từ",
+    "linh_vuc": ["hành chính", "thông dụng"],
+    "nghia": [
+      {
+        "dinh_nghia": "Chỉ bảo, giải thích cách làm để người khác thực hiện đúng.",
+        "nhom": [
+          {
+            "ten": "Nhóm trung tính",
+            "muc": [
+              { "tu": "chỉ dẫn", "sac_thai": "Chỉ cho biết cách làm hoặc đường đi." },
+              { "tu": "chỉ bảo", "sac_thai": "Thân mật; người trên với người dưới." },
+              { "tu": "giải thích", "sac_thai": "Làm cho hiểu rõ, không nhất thiết kèm cách làm." }
+            ]
+          },
+          {
+            "ten": "Nhóm theo thời gian, quan hệ",
+            "muc": [
+              { "tu": "kèm cặp", "sac_thai": "Theo sát một người để dạy việc." },
+              { "tu": "dìu dắt", "sac_thai": "Giúp người mới trưởng thành dần; sắc thái tình cảm." },
+              { "tu": "tập huấn", "sac_thai": "Tổ chức lớp hướng dẫn nghiệp vụ cho nhiều người." }
+            ]
+          },
+          {
+            "ten": "Nhóm khẩu ngữ",
+            "muc": [
+              { "tu": "chỉ", "sac_thai": "Khẩu ngữ, ngắn gọn.", "vi_du": "Chỉ cho tôi cách làm với." },
+              { "tu": "bày", "sac_thai": "Khẩu ngữ; mách cách làm.", "vi_du": "bày cách" }
+            ]
+          }
+        ],
+        "luu_y": [
+          "\"Chỉ đạo\" mang tính mệnh lệnh của cấp trên, \"hướng dẫn\" là giúp hiểu cách làm. Văn bản hướng dẫn (thông tư, công văn hướng dẫn) khác văn bản chỉ đạo (chỉ thị)."
+        ]
+      }
+    ],
+    "lien_quan": ["chi-dao"],
+    "da_duyet": false,
+    "cap_nhat": "2026-12-09"
+  },
+  {
+    "id": "ban-hanh",
+    "tu": "ban hành",
+    "loai": "tu",
+    "tu_loai": "động từ",
+    "linh_vuc": ["hành chính"],
+    "nghia": [
+      {
+        "dinh_nghia": "Chính thức đưa ra một văn bản để có hiệu lực thi hành.",
+        "nhom": [
+          {
+            "ten": "Nhóm trung tính",
+            "muc": [
+              { "tu": "công bố", "sac_thai": "Đưa ra cho mọi người biết một cách chính thức." },
+              { "tu": "ra", "sac_thai": "Khẩu ngữ, ngắn gọn.", "vi_du": "ra quyết định" }
+            ]
+          },
+          {
+            "ten": "Nhóm theo bước trong quy trình",
+            "muc": [
+              { "tu": "thông qua", "sac_thai": "Bước biểu quyết chấp nhận của Quốc hội, hội đồng." },
+              { "tu": "phê duyệt", "sac_thai": "Cấp có thẩm quyền đồng ý một đề án, kế hoạch.", "vi_du": "phê duyệt đề án" },
+              { "tu": "ký ban hành", "sac_thai": "Nhấn vào bước người có thẩm quyền ký văn bản." }
+            ]
+          }
+        ],
+        "luu_y": [
+          "\"Thông qua\" là bước biểu quyết, \"công bố\" là bước đưa ra công khai, còn \"ban hành\" chỉ chung việc chính thức đưa văn bản ra để có hiệu lực.",
+          "\"Phát hành\" dùng cho ấn phẩm, tiền, chứng khoán; không dùng cho luật, nghị định."
+        ],
+        "trai_nghia": [{ "tu": "bãi bỏ", "ghi_chu": "Làm mất hiệu lực của văn bản." }, { "tu": "thu hồi" }, { "tu": "hủy bỏ" }]
+      }
+    ],
+    "da_duyet": false,
+    "cap_nhat": "2026-12-09"
+  },
+  {
+    "id": "tao-dieu-kien",
+    "tu": "tạo điều kiện",
+    "loai": "cum_tu",
+    "tu_loai": "cụm động từ",
+    "linh_vuc": ["hành chính", "thông dụng"],
+    "nghia": [
+      {
+        "dinh_nghia": "Làm cho có hoàn cảnh thuận lợi để người khác thực hiện được việc gì.",
+        "nhom": [
+          {
+            "ten": "Nhóm trung tính",
+            "muc_do": "trung_tinh",
+            "muc": [
+              { "tu": "tạo thuận lợi", "sac_thai": "Gần tương đương, hơi trang trọng hơn." },
+              { "tu": "hỗ trợ", "sac_thai": "Nhấn vào việc trực tiếp giúp, cung cấp nguồn lực." },
+              { "tu": "mở đường", "sac_thai": "Tạo tiền đề cho một việc mới.", "vi_du": "mở đường cho đầu tư tư nhân" }
+            ]
+          },
+          {
+            "ten": "Nhóm mạnh hơn",
+            "muc_do": "manh",
+            "muc": [
+              { "tu": "ưu tiên", "sac_thai": "Dành phần trước, phần hơn cho một đối tượng." },
+              { "tu": "ưu đãi", "sac_thai": "Dành quyền lợi hơn mức thông thường.", "vi_du": "ưu đãi thuế" },
+              { "tu": "trải thảm đỏ", "sac_thai": "Báo chí, hình ảnh: đón chào, ưu đãi đặc biệt cho nhà đầu tư, nhân tài." }
+            ]
+          },
+          {
+            "ten": "Nhóm khẩu ngữ",
+            "muc": [
+              { "tu": "bật đèn xanh", "sac_thai": "Khẩu ngữ, báo chí: cho phép, ủng hộ làm việc gì." },
+              { "tu": "châm chước", "sac_thai": "Bỏ qua một phần yêu cầu cho người khác; thường dùng khi xin." }
+            ]
+          }
+        ],
+        "luu_y": [
+          "Trong khẩu ngữ, \"tạo điều kiện\" đôi khi là cách nói tránh của việc xin bỏ qua quy định; trong văn bản chính thức nên dùng đúng nghĩa gốc.",
+          "Thường đi kèm \"cho\": tạo điều kiện cho người dân, cho doanh nghiệp."
+        ],
+        "trai_nghia": [{ "tu": "gây khó khăn" }, { "tu": "cản trở" }, { "tu": "làm khó", "ghi_chu": "Khẩu ngữ, ngụ ý cố tình." }]
+      }
+    ],
+    "lien_quan": ["gay-kho-khan", "giup-do"],
+    "da_duyet": false,
+    "cap_nhat": "2026-12-09"
+  },
+  {
+    "id": "thuc-hien",
+    "tu": "thực hiện",
+    "loai": "tu",
+    "tu_loai": "động từ",
+    "linh_vuc": ["hành chính", "thông dụng"],
+    "nghia": [
+      {
+        "dinh_nghia": "Làm cho thành sự thật điều đã định: kế hoạch, nhiệm vụ, lời hứa.",
+        "nhom": [
+          {
+            "ten": "Nhóm trung tính",
+            "muc": [
+              { "tu": "tiến hành", "sac_thai": "Bắt đầu và làm theo một trình tự." },
+              { "tu": "triển khai", "sac_thai": "Đưa vào thực hiện trên phạm vi rộng." },
+              { "tu": "làm", "sac_thai": "Khẩu ngữ, ngắn gọn nhất." }
+            ]
+          },
+          {
+            "ten": "Nhóm pháp lý, kỷ luật",
+            "muc": [
+              { "tu": "thi hành", "sac_thai": "Thực hiện văn bản pháp luật, bản án.", "vi_du": "thi hành án" },
+              { "tu": "chấp hành", "sac_thai": "Thực hiện đúng mệnh lệnh, quy định; nhấn vào sự tuân thủ.", "vi_du": "chấp hành kỷ luật" },
+              { "tu": "thực thi", "sac_thai": "Văn viết; cơ quan nhà nước thực hiện pháp luật, chính sách." }
+            ]
+          },
+          {
+            "ten": "Nhóm nhấn vào kết quả",
+            "muc": [
+              { "tu": "hoàn thành", "sac_thai": "Làm xong trọn vẹn." },
+              { "tu": "hiện thực hóa", "sac_thai": "Biến ý tưởng, mục tiêu thành hiện thực." }
+            ]
+          }
+        ],
+        "luu_y": [
+          "\"Thi hành\" gắn với pháp luật, bản án; \"chấp hành\" nhấn vào sự tuân thủ; \"thực thi\" thường nói về cơ quan nhà nước thực hiện pháp luật."
+        ],
+        "trai_nghia": [{ "tu": "trì hoãn" }, { "tu": "bỏ dở" }, { "tu": "không chấp hành", "ghi_chu": "Trái nghĩa khi nói về mệnh lệnh, quy định." }]
+      }
+    ],
+    "lien_quan": ["trien-khai"],
+    "da_duyet": false,
+    "cap_nhat": "2026-12-09"
+  },
+  {
+    "id": "chi-dao",
+    "tu": "chỉ đạo",
+    "loai": "tu",
+    "tu_loai": "động từ",
+    "linh_vuc": ["hành chính"],
+    "nghia": [
+      {
+        "dinh_nghia": "(Cấp trên) Định hướng và yêu cầu cấp dưới thực hiện một việc.",
+        "nhom": [
+          {
+            "ten": "Nhóm theo cấp độ quản lý",
+            "muc": [
+              { "tu": "lãnh đạo", "sac_thai": "Định hướng chung ở tầm cao, mang tính chính trị." },
+              { "tu": "điều hành", "sac_thai": "Quản lý, điều khiển hoạt động hằng ngày." },
+              { "tu": "chỉ huy", "sac_thai": "Quân sự, cứu hộ; ra mệnh lệnh trực tiếp tại chỗ." }
+            ]
+          },
+          {
+            "ten": "Nhóm nhẹ hơn",
+            "muc_do": "nhe",
+            "muc": [
+              { "tu": "định hướng", "sac_thai": "Vạch ra hướng chung, chưa cụ thể." },
+              { "tu": "giao", "sac_thai": "Văn phong hành chính, ngắn gọn.", "vi_du": "giao Sở Tài chính chủ trì" }
+            ]
+          },
+          {
+            "ten": "Nhóm mạnh hơn",
+            "muc_do": "manh",
+            "muc": [
+              { "tu": "yêu cầu", "sac_thai": "Đòi hỏi phải thực hiện." },
+              { "tu": "chỉ thị", "sac_thai": "Ra văn bản chỉ đạo chính thức; cũng là tên một loại văn bản." },
+              { "tu": "ra lệnh", "sac_thai": "Mệnh lệnh trực tiếp, bắt buộc." }
+            ]
+          }
+        ],
+        "luu_y": [
+          "\"Lãnh đạo\", \"chỉ đạo\", \"điều hành\" là ba cấp độ khác nhau, thường dùng cùng nhau: \"lãnh đạo, chỉ đạo, điều hành\".",
+          "\"Hướng dẫn\" là giúp hiểu cách làm, không mang tính mệnh lệnh như \"chỉ đạo\"."
+        ]
+      }
+    ],
+    "lien_quan": ["huong-dan", "trien-khai"],
+    "da_duyet": false,
+    "cap_nhat": "2026-12-09"
+  }
+]

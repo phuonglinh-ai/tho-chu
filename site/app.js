@@ -263,15 +263,15 @@ function renderWelcome() {
 /* ---------- Trang chi tiết ---------- */
 function renderGroup(g, entryId) {
   const level = g.muc_do ? `<span class="level level-${g.muc_do}">${MUC_DO[g.muc_do]}</span>` : '';
-  const rows = g.muc.map((m) => `<tr>
-      <th scope="row"><div class="word"><span class="word-text">${wordHtml(m.tu, entryId)}</span>${copyBtn(m.tu)}</div></th>
-      <td>${esc(m.sac_thai)}${m.vi_du ? `<span class="example">${esc(m.vi_du)}</span>` : ''}</td>
+  const rows = g.muc.map((m) => `<tr role="row">
+      <th scope="row" role="rowheader"><div class="word"><span class="word-text">${wordHtml(m.tu, entryId)}</span>${copyBtn(m.tu)}</div></th>
+      <td role="cell">${esc(m.sac_thai)}${m.vi_du ? `<span class="example">${esc(m.vi_du)}</span>` : ''}</td>
     </tr>`).join('');
   return `<section class="group">
     <div class="group-head"><h3 class="eyebrow">${esc(g.ten)}</h3>${level}</div>
-    <div class="table-wrap"><table class="shades">
-      <thead><tr><th scope="col" class="col-word">Từ</th><th scope="col">Sắc thái / Cách dùng</th></tr></thead>
-      <tbody>${rows}</tbody>
+    <div class="table-wrap"><table class="shades" role="table">
+      <thead role="rowgroup"><tr role="row"><th scope="col" role="columnheader" class="col-word">Từ</th><th scope="col" role="columnheader">Sắc thái / Cách dùng</th></tr></thead>
+      <tbody role="rowgroup">${rows}</tbody>
     </table></div>
   </section>`;
 }
@@ -286,9 +286,9 @@ function renderSense(n, i, total, entryId) {
   if (n.goi_y?.length) {
     html += `<section class="block">
       <h3 class="eyebrow">Gợi ý chọn từ theo mục đích</h3>
-      <div class="table-wrap"><table class="shades">
-        <thead><tr><th scope="col" class="col-word">Mục đích</th><th scope="col">Nên dùng</th></tr></thead>
-        <tbody>${n.goi_y.map((gy) => `<tr><th scope="row">${esc(gy.muc_dich)}</th><td><div class="pills">${gy.nen_dung.map((t) =>
+      <div class="table-wrap"><table class="shades shades-purpose" role="table">
+        <thead role="rowgroup"><tr role="row"><th scope="col" role="columnheader" class="col-word">Mục đích</th><th scope="col" role="columnheader">Nên dùng</th></tr></thead>
+        <tbody role="rowgroup">${n.goi_y.map((gy) => `<tr role="row"><th scope="row" role="rowheader">${esc(gy.muc_dich)}</th><td role="cell"><div class="pills">${gy.nen_dung.map((t) =>
           `<span class="pill">${wordHtml(t, entryId)}${copyBtn(t)}</span>`).join('')}</div></td></tr>`).join('')}</tbody>
       </table></div>
     </section>`;

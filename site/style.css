@@ -327,6 +327,26 @@ table.shades { width: 100%; min-width: 340px; border-collapse: collapse; }
 .word-text a:hover { color: var(--accent); text-decoration-color: currentColor; }
 .example { display: block; font-style: italic; color: var(--ink-soft); margin-top: 4px; }
 
+/* Màn hẹp: mỗi dòng của bảng xếp thành hai tầng (từ ở trên, mô tả bên dưới, rộng hết khung),
+   để cụm từ dài như "làm tăng chi phí tuân thủ" không bị ép vào một cột hẹp.
+   Ngữ nghĩa bảng được giữ bằng role="table/row/rowheader/cell" trong HTML. */
+@media (max-width: 599px) {
+  table.shades { min-width: 0; }
+  .shades thead {
+    position: absolute; width: 1px; height: 1px; overflow: hidden;
+    clip: rect(0 0 0 0); white-space: nowrap;
+  }
+  .shades, .shades tbody, .shades tr, .shades tbody th, .shades tbody td { display: block; }
+  .shades .col-word { width: auto; }
+  .shades tbody tr + tr td, .shades tbody tr + tr th { border-top: 0; }
+  .shades tbody tr + tr { border-top: 1px solid var(--rule); }
+  .shades tbody th { padding: 8px 12px 0; }
+  .shades tbody td { padding: 2px 12px 12px; }
+  .shades .word { justify-content: flex-start; gap: 4px; }
+  .shades-purpose tbody th { font-weight: 600; padding-top: 12px; }
+  .shades-purpose tbody td { padding-top: 6px; }
+}
+
 .copy {
   display: inline-grid; place-items: center; flex: none;
   width: 32px; height: 32px; padding: 0;

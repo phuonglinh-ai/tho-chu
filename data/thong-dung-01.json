@@ -1,0 +1,1660 @@
+[
+  {
+    "id": "kho-khan",
+    "tu": "khó khăn",
+    "loai": "tu",
+    "tu_loai": "tính từ, danh từ",
+    "linh_vuc": ["thông dụng"],
+    "nghia": [
+      {
+        "dinh_nghia": "(Tính từ) Có nhiều trở ngại, đòi hỏi nhiều công sức mới làm được.",
+        "nhom": [
+          {
+            "ten": "Nhóm trung tính",
+            "muc_do": "trung_tinh",
+            "muc": [
+              {
+                "tu": "khó",
+                "sac_thai": "Ngắn gọn, dùng rộng, thiên về khẩu ngữ; đứng một mình thì nhẹ hơn \"khó khăn\" một chút.",
+                "vi_du": "Việc này khó lắm."
+              },
+              { "tu": "vất vả", "sac_thai": "Nhấn vào sức lực, công sức phải bỏ ra hơn là mức độ trở ngại." }
+            ]
+          },
+          {
+            "ten": "Nhóm giảm nhẹ, tế nhị",
+            "muc_do": "nhe",
+            "muc": [
+              { "tu": "không dễ dàng", "sac_thai": "Nói giảm, lịch sự; hay dùng khi không muốn nhấn mạnh trở ngại." },
+              { "tu": "chưa thuận lợi", "sac_thai": "Nhẹ, ngụ ý tình hình có thể cải thiện; hợp văn bản báo cáo." },
+              { "tu": "chưa suôn sẻ", "sac_thai": "Nhẹ, nhấn vào quá trình gặp trục trặc chứ không phải bản chất công việc." }
+            ]
+          },
+          {
+            "ten": "Nhóm mạnh hơn",
+            "muc_do": "manh",
+            "muc": [
+              {
+                "tu": "gian nan",
+                "sac_thai": "Văn viết; nhấn vào thử thách lớn, kéo dài, phải bền bỉ mới vượt qua.",
+                "vi_du": "Con đường khởi nghiệp gian nan."
+              },
+              { "tu": "gian khổ", "sac_thai": "Vừa khó vừa cực nhọc về thể chất, tinh thần; hay dùng cho chặng đường, cuộc sống, thời kỳ." },
+              {
+                "tu": "chật vật",
+                "sac_thai": "Nhấn vào sự xoay xở vất vả mới đạt được, kết quả thường không trọn vẹn.",
+                "vi_du": "Đội nhà chật vật mới giành được một điểm."
+              },
+              { "tu": "trắc trở", "sac_thai": "Gặp trở ngại bất ngờ, gián đoạn; hay dùng cho đường đi, công việc, tình duyên." }
+            ]
+          },
+          {
+            "ten": "Nhóm khẩu ngữ",
+            "muc": [
+              { "tu": "gay go", "sac_thai": "Khẩu ngữ hoặc báo chí; nhấn vào tình thế căng thẳng, khó vượt qua." },
+              { "tu": "khó nhằn", "sac_thai": "Khẩu ngữ, hơi đùa; dùng cho bài tập, đối thủ, việc khó giải quyết." }
+            ]
+          }
+        ],
+        "goi_y": [
+          { "muc_dich": "Văn bản báo cáo, giữ giọng khách quan", "nen_dung": ["chưa thuận lợi", "không dễ dàng"] },
+          { "muc_dich": "Kể chuyện, nhấn vào sự vượt khó", "nen_dung": ["gian nan", "gian khổ", "chật vật"] }
+        ],
+        "luu_y": [
+          "\"Gian khổ\" có nét cực khổ về đời sống; không dùng cho một bài toán hay một thủ tục khó.",
+          "\"Trắc trở\" ngụ ý bị gián đoạn, không chỉ đơn thuần là khó."
+        ],
+        "trai_nghia": [{ "tu": "dễ dàng" }, { "tu": "thuận lợi" }, { "tu": "suôn sẻ", "ghi_chu": "Dùng cho quá trình, công việc đang diễn ra." }]
+      },
+      {
+        "dinh_nghia": "(Danh từ) Điều gây trở ngại, làm cho việc thực hiện bị chậm hoặc không thành.",
+        "nhom": [
+          {
+            "ten": "Nhóm trung tính",
+            "muc_do": "trung_tinh",
+            "muc": [
+              { "tu": "trở ngại", "sac_thai": "Gần tương đương, hơi trang trọng hơn; nhấn vào cái cản đường đi tới." },
+              {
+                "tu": "vướng mắc",
+                "sac_thai": "Văn phong hành chính; thường gắn với thủ tục, cơ chế, quy định.",
+                "vi_du": "tháo gỡ vướng mắc cho doanh nghiệp"
+              }
+            ]
+          },
+          {
+            "ten": "Nhóm nhấn vào tính lâu dài, hệ thống",
+            "muc_do": "manh",
+            "muc": [
+              {
+                "tu": "rào cản",
+                "sac_thai": "Trở ngại mang tính cơ chế, kéo dài, ngăn cả một nhóm người hay một hoạt động.",
+                "vi_du": "rào cản pháp lý, rào cản ngôn ngữ"
+              },
+              { "tu": "thách thức", "sac_thai": "Quy mô lớn, nghiêm trọng; hay dùng trong chính luận, đi cặp với \"cơ hội\"." }
+            ]
+          },
+          {
+            "ten": "Nhóm tích cực",
+            "muc": [{ "tu": "thử thách", "sac_thai": "Nhìn trở ngại như dịp rèn luyện, ngụ ý có thể vượt qua; giọng khích lệ." }]
+          },
+          {
+            "ten": "Nhóm khẩu ngữ",
+            "muc_do": "nhe",
+            "muc": [{ "tu": "trục trặc", "sac_thai": "Khẩu ngữ; sự cố nhỏ, thường tạm thời, hay dùng cho máy móc, kế hoạch." }]
+          }
+        ],
+        "luu_y": [
+          "\"Thách thức\" và \"thử thách\" dễ nhầm: \"thách thức\" nghiêng về mối đe dọa khách quan, \"thử thách\" nghiêng về sự rèn luyện của người trong cuộc."
+        ],
+        "trai_nghia": [{ "tu": "thuận lợi", "ghi_chu": "Dùng như danh từ: những thuận lợi, khó khăn." }]
+      },
+      {
+        "dinh_nghia": "(Tính từ) Thiếu thốn về vật chất, đời sống không đủ đầy.",
+        "nhom": [
+          {
+            "ten": "Nhóm giảm nhẹ, tế nhị",
+            "muc_do": "nhe",
+            "muc": [
+              { "tu": "eo hẹp", "sac_thai": "Nhẹ, chỉ nói về tài chính, ngân sách có hạn; lịch sự.", "vi_du": "kinh phí eo hẹp" },
+              { "tu": "không dư dả", "sac_thai": "Nói giảm, nhã nhặn; dùng khi nói về hoàn cảnh người khác." }
+            ]
+          },
+          {
+            "ten": "Nhóm trung tính",
+            "muc_do": "trung_tinh",
+            "muc": [
+              { "tu": "thiếu thốn", "sac_thai": "Thiếu nhiều thứ cần thiết cho cuộc sống; trung tính, dùng rộng." },
+              { "tu": "túng thiếu", "sac_thai": "Thường xuyên thiếu tiền chi tiêu; nặng hơn \"thiếu thốn\" một chút." }
+            ]
+          },
+          {
+            "ten": "Nhóm mạnh hơn",
+            "muc_do": "manh",
+            "muc": [
+              { "tu": "nghèo khó", "sac_thai": "Mạnh hơn, chỉ tình trạng nghèo kéo dài." },
+              { "tu": "túng quẫn", "sac_thai": "Rất mạnh: thiếu thốn đến mức bế tắc, không còn lối thoát." },
+              { "tu": "cơ cực", "sac_thai": "Văn chương; nhấn vào nỗi cực khổ, vất vả của cuộc sống nghèo." }
+            ]
+          }
+        ],
+        "goi_y": [
+          { "muc_dich": "Nói về hoàn cảnh của người khác một cách tế nhị", "nen_dung": ["không dư dả", "có hoàn cảnh khó khăn"] },
+          { "muc_dich": "Nói về ngân sách, kinh phí", "nen_dung": ["eo hẹp"] }
+        ],
+        "luu_y": [
+          "\"Hộ nghèo\", \"hộ cận nghèo\" là thuật ngữ chính sách có tiêu chí cụ thể, không dùng thay cho \"khó khăn\" một cách tùy tiện.",
+          "Trong văn bản hành chính, cụm \"có hoàn cảnh khó khăn\" là cách nói chuẩn và tế nhị nhất."
+        ],
+        "trai_nghia": [{ "tu": "khá giả" }, { "tu": "sung túc" }, { "tu": "dư dả", "ghi_chu": "Khẩu ngữ hơn, nhấn vào việc có của để dành." }]
+      }
+    ],
+    "lien_quan": ["gay-kho-khan", "phuc-tap"],
+    "da_duyet": false,
+    "cap_nhat": "2026-12-09"
+  },
+  {
+    "id": "phuc-tap",
+    "tu": "phức tạp",
+    "loai": "tu",
+    "tu_loai": "tính từ",
+    "linh_vuc": ["thông dụng", "hành chính"],
+    "nghia": [
+      {
+        "dinh_nghia": "Gồm nhiều thành phần, nhiều mối quan hệ đan xen, không đơn giản.",
+        "nhom": [
+          {
+            "ten": "Nhóm trung tính",
+            "muc_do": "trung_tinh",
+            "muc": [
+              {
+                "tu": "phức hợp",
+                "sac_thai": "Học thuật; chỉ sự kết hợp nhiều thành phần, không hàm ý khó hay xấu.",
+                "vi_du": "hợp chất phức hợp"
+              },
+              { "tu": "nhiều tầng lớp", "sac_thai": "Nhấn vào cấu trúc có nhiều lớp, nhiều mặt; trung tính đến hơi khen." }
+            ]
+          },
+          {
+            "ten": "Nhóm chê, tiêu cực",
+            "muc_do": "manh",
+            "muc": [
+              { "tu": "rắc rối", "sac_thai": "Có ý phiền, gây khó theo dõi hoặc khó làm; thông dụng." },
+              { "tu": "rối rắm", "sac_thai": "Chê: lộn xộn, khó hiểu; hay dùng cho câu văn, cách trình bày." },
+              { "tu": "cầu kỳ", "sac_thai": "Phức tạp quá mức cần thiết, thường về hình thức, trang trí." }
+            ]
+          },
+          { "ten": "Nhóm khẩu ngữ", "muc": [{ "tu": "lằng nhằng", "sac_thai": "Khẩu ngữ, chê; dây dưa, không dứt khoát, khó gỡ." }] }
+        ],
+        "luu_y": ["\"Phức hợp\" không mang ý khó khăn; đừng dùng thay \"phức tạp\" khi muốn chê."],
+        "trai_nghia": [{ "tu": "đơn giản" }, { "tu": "giản đơn", "ghi_chu": "Văn viết hơn \"đơn giản\"." }]
+      },
+      {
+        "dinh_nghia": "(Tình hình, vấn đề) Có nhiều yếu tố khó lường, khó kiểm soát, khó giải quyết.",
+        "nhom": [
+          {
+            "ten": "Nhóm trung tính, hành chính",
+            "muc_do": "trung_tinh",
+            "muc": [
+              {
+                "tu": "khó lường",
+                "sac_thai": "Nhấn vào việc khó dự báo diễn biến; hay đi với \"diễn biến\".",
+                "vi_du": "Thời tiết diễn biến phức tạp, khó lường."
+              },
+              { "tu": "nhạy cảm", "sac_thai": "Vấn đề dễ gây phản ứng, cần thận trọng khi xử lý; không nói về mức độ khó." }
+            ]
+          },
+          {
+            "ten": "Nhóm mạnh hơn",
+            "muc_do": "manh",
+            "muc": [
+              { "tu": "nan giải", "sac_thai": "Chỉ vấn đề rất khó tìm ra cách giải quyết; văn viết." },
+              { "tu": "căng thẳng", "sac_thai": "Nhấn vào mâu thuẫn, xung đột đang lên cao." },
+              { "tu": "rối ren", "sac_thai": "Rất mạnh: hỗn loạn, mất trật tự; thường cho tình hình chính trị, xã hội." }
+            ]
+          },
+          {
+            "ten": "Nhóm báo chí",
+            "muc": [{ "tu": "gai góc", "sac_thai": "Báo chí; vấn đề nhiều mặt khó, dễ va chạm, ít người muốn đụng tới." }]
+          }
+        ],
+        "goi_y": [
+          { "muc_dich": "Báo cáo tình hình, giữ giọng khách quan", "nen_dung": ["diễn biến phức tạp, khó lường", "nhạy cảm"] },
+          { "muc_dich": "Bài bình luận, nhấn mạnh độ khó của vấn đề", "nen_dung": ["nan giải", "gai góc"] }
+        ],
+        "luu_y": [
+          "\"Diễn biến phức tạp\" là cụm cố định trong văn bản báo cáo, thường dùng cho dịch bệnh, thời tiết, tình hình an ninh trật tự.",
+          "\"Rối ren\" rất nặng; tránh dùng trong văn bản chính thức để mô tả tình hình một địa phương."
+        ],
+        "trai_nghia": [{ "tu": "ổn định", "ghi_chu": "Dùng cho tình hình: tình hình ổn định." }]
+      }
+    ],
+    "lien_quan": ["kho-khan", "gay-kho-khan"],
+    "da_duyet": false,
+    "cap_nhat": "2026-12-09"
+  },
+  {
+    "id": "quan-trong",
+    "tu": "quan trọng",
+    "loai": "tu",
+    "tu_loai": "tính từ",
+    "linh_vuc": ["thông dụng"],
+    "nghia": [
+      {
+        "dinh_nghia": "Có ý nghĩa, tác dụng lớn, ảnh hưởng nhiều đến kết quả chung.",
+        "nhom": [
+          {
+            "ten": "Nhóm trung tính, trang trọng",
+            "muc_do": "trung_tinh",
+            "muc": [
+              {
+                "tu": "hệ trọng",
+                "sac_thai": "Trang trọng; thường dùng cho việc lớn, có hậu quả nghiêm trọng nếu sai.",
+                "vi_du": "Đây là quyết định hệ trọng của cả gia đình."
+              },
+              {
+                "tu": "trọng yếu",
+                "sac_thai": "Văn viết; nhấn vào vị trí, vai trò giữ phần chính trong một tổng thể.",
+                "vi_du": "vị trí trọng yếu, ngành trọng yếu"
+              }
+            ]
+          },
+          {
+            "ten": "Nhóm mạnh hơn",
+            "muc_do": "manh",
+            "muc": [
+              {
+                "tu": "then chốt",
+                "sac_thai": "Quyết định sự vận hành của cả hệ thống; dùng cho khâu, yếu tố, vị trí.",
+                "vi_du": "Nhân lực là khâu then chốt."
+              },
+              { "tu": "cốt yếu", "sac_thai": "Văn viết; thuộc phần cốt lõi, thiếu thì không thành." },
+              {
+                "tu": "trọng đại",
+                "sac_thai": "Rất lớn lao, có ý nghĩa đặc biệt; dùng cho sự kiện, ngày, quyết định.",
+                "vi_du": "ngày trọng đại"
+              },
+              { "tu": "sống còn", "sac_thai": "Rất mạnh: quyết định việc tồn tại hay không.", "vi_du": "vấn đề sống còn của doanh nghiệp" },
+              { "tu": "tối quan trọng", "sac_thai": "Nhấn mạnh mức cao nhất; dùng ít để giữ sức nặng." }
+            ]
+          },
+          {
+            "ten": "Nhóm nhẹ hơn",
+            "muc_do": "nhe",
+            "muc": [
+              { "tu": "đáng chú ý", "sac_thai": "Nhẹ: đáng để tâm tới, chưa khẳng định tầm ảnh hưởng lớn." },
+              {
+                "tu": "đáng kể",
+                "sac_thai": "Nhấn vào mức độ không nhỏ, thường dùng cho số lượng, thay đổi.",
+                "vi_du": "một đóng góp đáng kể"
+              }
+            ]
+          },
+          {
+            "ten": "Nhóm khẩu ngữ",
+            "muc": [
+              {
+                "tu": "to tát",
+                "sac_thai": "Khẩu ngữ; thường dùng trong câu phủ định để giảm nhẹ.",
+                "vi_du": "Chuyện này có gì to tát đâu."
+              }
+            ]
+          }
+        ],
+        "goi_y": [
+          { "muc_dich": "Văn bản hành chính, báo cáo", "nen_dung": ["trọng yếu", "then chốt"] },
+          { "muc_dich": "Nhấn mạnh tối đa", "nen_dung": ["sống còn", "tối quan trọng"] },
+          { "muc_dich": "Sự kiện trong đời sống", "nen_dung": ["trọng đại", "hệ trọng"] }
+        ],
+        "luu_y": [
+          "\"Trọng đại\" dùng cho sự kiện, dịp, quyết định; không nói \"tài liệu trọng đại\".",
+          "\"Then chốt\" dùng cho một khâu, một yếu tố trong hệ thống; không dùng cho cả hệ thống."
+        ],
+        "trai_nghia": [{ "tu": "thứ yếu" }, { "tu": "không đáng kể" }, { "tu": "vặt vãnh", "ghi_chu": "Khẩu ngữ, có ý coi thường: chuyện vặt vãnh." }]
+      }
+    ],
+    "lien_quan": ["can-thiet"],
+    "da_duyet": false,
+    "cap_nhat": "2026-12-09"
+  },
+  {
+    "id": "phat-trien",
+    "tu": "phát triển",
+    "loai": "tu",
+    "tu_loai": "động từ",
+    "linh_vuc": ["thông dụng", "chính luận"],
+    "nghia": [
+      {
+        "dinh_nghia": "(Tự biến đổi) Thay đổi theo hướng tăng tiến, từ ít đến nhiều, từ thấp đến cao.",
+        "nhom": [
+          {
+            "ten": "Nhóm trung tính",
+            "muc_do": "trung_tinh",
+            "muc": [
+              {
+                "tu": "tiến triển",
+                "sac_thai": "Nhấn vào quá trình diễn biến; thường đi với \"tốt\", \"xấu\".",
+                "vi_du": "Bệnh tình tiến triển tốt."
+              },
+              { "tu": "lớn mạnh", "sac_thai": "Tăng cả quy mô lẫn sức mạnh; dùng cho tổ chức, lực lượng, phong trào." },
+              { "tu": "tăng trưởng", "sac_thai": "Thuật ngữ kinh tế; chỉ sự tăng về lượng, đo đếm được.", "vi_du": "GDP tăng trưởng 6%." },
+              { "tu": "đi lên", "sac_thai": "Khẩu ngữ hơn; dùng cho kinh tế, đời sống, phong độ." }
+            ]
+          },
+          {
+            "ten": "Nhóm nhẹ hơn",
+            "muc_do": "nhe",
+            "muc": [
+              {
+                "tu": "khởi sắc",
+                "sac_thai": "Mới bắt đầu có dấu hiệu tốt lên sau thời gian khó khăn.",
+                "vi_du": "Thị trường bất động sản đã khởi sắc."
+              },
+              { "tu": "có bước tiến", "sac_thai": "Thận trọng, chỉ một tiến bộ nhất định, chưa toàn diện." }
+            ]
+          },
+          {
+            "ten": "Nhóm mạnh hơn",
+            "muc_do": "manh",
+            "muc": [
+              {
+                "tu": "bùng nổ",
+                "sac_thai": "Tăng đột ngột và rất nhanh, thường trong thời gian ngắn.",
+                "vi_du": "Thương mại điện tử bùng nổ."
+              },
+              { "tu": "cất cánh", "sac_thai": "Hình ảnh ẩn dụ, chỉ bước nhảy vọt của một nền kinh tế, ngành nghề." },
+              { "tu": "phát triển vượt bậc", "sac_thai": "Cụm nhấn mạnh, hay dùng trong báo chí, báo cáo tổng kết." }
+            ]
+          },
+          {
+            "ten": "Nhóm văn chương",
+            "muc": [
+              { "tu": "đơm hoa kết trái", "sac_thai": "Hình ảnh: kết quả tốt đẹp sau thời gian dài vun đắp." },
+              { "tu": "thăng hoa", "sac_thai": "Đạt tới đỉnh cao; thường dùng cho nghệ thuật, cảm xúc, phong độ." }
+            ]
+          }
+        ],
+        "luu_y": [
+          "\"Tăng trưởng\" chỉ sự tăng về lượng; \"phát triển\" bao gồm cả chất. Trong văn bản kinh tế không thay cho nhau.",
+          "\"Tiến triển\" có thể theo chiều xấu (bệnh tiến triển xấu), còn \"phát triển\" thường hiểu là theo chiều tốt."
+        ],
+        "trai_nghia": [
+          { "tu": "suy thoái", "ghi_chu": "Thường dùng cho kinh tế, môi trường, đạo đức." },
+          { "tu": "thụt lùi" },
+          { "tu": "trì trệ", "ghi_chu": "Ngừng phát triển, không tiến lên được." },
+          { "tu": "đi xuống" }
+        ]
+      },
+      {
+        "dinh_nghia": "(Tác động vào đối tượng) Làm cho mở rộng, lớn mạnh thêm; xây dựng một sản phẩm, một đội ngũ từ đầu.",
+        "nhom": [
+          {
+            "ten": "Nhóm trung tính",
+            "muc": [
+              { "tu": "mở rộng", "sac_thai": "Nhấn vào tăng quy mô, phạm vi.", "vi_du": "mở rộng thị trường" },
+              {
+                "tu": "xây dựng",
+                "sac_thai": "Tạo ra từ đầu; dùng cho sản phẩm, đội ngũ, phong trào.",
+                "vi_du": "xây dựng ứng dụng, xây dựng đội ngũ"
+              },
+              { "tu": "nâng cao", "sac_thai": "Nhấn vào chất lượng, trình độ.", "vi_du": "nâng cao năng lực" },
+              {
+                "tu": "phát huy",
+                "sac_thai": "Làm cho cái tốt sẵn có phát triển và có tác dụng hơn.",
+                "vi_du": "phát huy thế mạnh của địa phương"
+              }
+            ]
+          },
+          {
+            "ten": "Nhóm hành chính",
+            "muc": [
+              { "tu": "đẩy mạnh", "sac_thai": "Văn bản hành chính; tăng cường độ, tốc độ của một hoạt động." },
+              { "tu": "thúc đẩy", "sac_thai": "Tác động để một quá trình diễn ra nhanh hơn." }
+            ]
+          }
+        ],
+        "luu_y": [
+          "\"Phát huy\" chỉ dùng với cái tốt có sẵn (truyền thống, lợi thế, sáng kiến); không nói \"phát huy một dự án mới\".",
+          "Trong công nghệ, \"phát triển phần mềm\" bao gồm thiết kế, lập trình, kiểm thử; \"lập trình\" chỉ là một phần."
+        ]
+      }
+    ],
+    "lien_quan": ["nang-cao", "day-manh", "tang-cuong"],
+    "da_duyet": false,
+    "cap_nhat": "2026-12-09"
+  },
+  {
+    "id": "hieu-qua",
+    "tu": "hiệu quả",
+    "loai": "tu",
+    "tu_loai": "tính từ, danh từ",
+    "linh_vuc": ["thông dụng", "hành chính"],
+    "nghia": [
+      {
+        "dinh_nghia": "(Tính từ) Đạt kết quả tốt so với công sức, chi phí bỏ ra.",
+        "nhom": [
+          {
+            "ten": "Nhóm trung tính",
+            "muc_do": "trung_tinh",
+            "muc": [
+              { "tu": "hữu hiệu", "sac_thai": "Văn viết; nhấn vào việc có tác dụng thực tế.", "vi_du": "một biện pháp hữu hiệu" },
+              { "tu": "có tác dụng", "sac_thai": "Thông dụng, mức độ nhẹ hơn; chỉ cần có kết quả." },
+              { "tu": "hiệu nghiệm", "sac_thai": "Dùng chủ yếu cho thuốc, bài thuốc, cách chữa trị." }
+            ]
+          },
+          {
+            "ten": "Nhóm mạnh hơn",
+            "muc_do": "manh",
+            "muc": [
+              { "tu": "đắc lực", "sac_thai": "Giúp ích rất nhiều; dùng cho người trợ giúp, công cụ.", "vi_du": "trợ thủ đắc lực" },
+              { "tu": "hiệu quả cao", "sac_thai": "Cụm nhấn mạnh, hay dùng trong báo cáo, đánh giá." }
+            ]
+          },
+          {
+            "ten": "Nhóm khẩu ngữ",
+            "muc": [
+              {
+                "tu": "ăn thua",
+                "sac_thai": "Khẩu ngữ; thường dùng trong câu phủ định hoặc câu hỏi.",
+                "vi_du": "Làm thế chẳng ăn thua gì."
+              }
+            ]
+          }
+        ],
+        "luu_y": [
+          "\"Hiệu nghiệm\" chủ yếu nói về thuốc, phương pháp chữa; nói \"chính sách hiệu nghiệm\" nghe không tự nhiên.",
+          "Phân biệt với \"hiệu lực\": hiệu lực là giá trị thi hành (văn bản có hiệu lực từ ngày...), không phải kết quả tốt."
+        ],
+        "trai_nghia": [
+          { "tu": "kém hiệu quả" },
+          { "tu": "vô hiệu" },
+          { "tu": "lãng phí", "ghi_chu": "Khi nói về nguồn lực được dùng không xứng với kết quả." }
+        ]
+      },
+      {
+        "dinh_nghia": "(Danh từ) Kết quả thực tế đạt được của một việc làm.",
+        "nhom": [
+          {
+            "ten": "Nhóm trung tính",
+            "muc": [
+              { "tu": "kết quả", "sac_thai": "Trung tính, không hàm ý tốt hay xấu." },
+              { "tu": "tác dụng", "sac_thai": "Nhấn vào ảnh hưởng thực tế lên đối tượng.", "vi_du": "tác dụng của thuốc" },
+              { "tu": "hiệu ứng", "sac_thai": "Phản ứng lan tỏa do một việc gây ra.", "vi_du": "hiệu ứng truyền thông" }
+            ]
+          },
+          { "ten": "Nhóm tích cực", "muc": [{ "tu": "thành quả", "sac_thai": "Kết quả tốt có được nhờ công sức; sắc thái trân trọng." }] }
+        ],
+        "luu_y": ["\"Thành quả\" chỉ dùng cho kết quả tốt; không nói \"thành quả của sai lầm\"."]
+      }
+    ],
+    "lien_quan": ["thuc-chat"],
+    "da_duyet": false,
+    "cap_nhat": "2026-12-09"
+  },
+  {
+    "id": "ghi-nho",
+    "tu": "ghi nhớ",
+    "loai": "tu",
+    "tu_loai": "động từ",
+    "linh_vuc": ["thông dụng"],
+    "nghia": [
+      {
+        "dinh_nghia": "Giữ lại trong trí nhớ, không để quên.",
+        "nhom": [
+          {
+            "ten": "Nhóm trung tính",
+            "muc_do": "trung_tinh",
+            "muc": [
+              { "tu": "nhớ", "sac_thai": "Ngắn gọn, thông dụng nhất, dùng trong mọi ngữ cảnh." },
+              { "tu": "nhớ kỹ", "sac_thai": "Nhấn vào sự cẩn thận để không quên chi tiết nào." }
+            ]
+          },
+          {
+            "ten": "Nhóm học tập",
+            "muc": [
+              { "tu": "thuộc", "sac_thai": "Nhớ đến mức nhắc lại được nguyên văn.", "vi_du": "thuộc bài, thuộc lòng" },
+              {
+                "tu": "nằm lòng",
+                "sac_thai": "Nhớ kỹ đến mức không cần suy nghĩ; thường đi sau \"thuộc\".",
+                "vi_du": "thuộc nằm lòng quy trình"
+              }
+            ]
+          },
+          {
+            "ten": "Nhóm trang trọng, sâu nặng",
+            "muc_do": "manh",
+            "muc": [
+              { "tu": "khắc ghi", "sac_thai": "Trang trọng; dùng cho công ơn, lời dạy, kỷ niệm sâu sắc." },
+              { "tu": "khắc cốt ghi tâm", "sac_thai": "Thành ngữ, rất trang trọng; dùng cho ân nghĩa, bài học lớn." },
+              { "tu": "ghi lòng tạc dạ", "sac_thai": "Thành ngữ, văn chương; thường nói về công ơn cha mẹ, thầy cô." }
+            ]
+          },
+          {
+            "ten": "Nhóm khẩu ngữ",
+            "muc": [
+              { "tu": "nhớ như in", "sac_thai": "Nhớ rõ từng chi tiết như vừa mới xảy ra." },
+              { "tu": "nhớ đời", "sac_thai": "Khẩu ngữ; nhớ mãi vì đó là bài học đắt giá.", "vi_du": "một bài học nhớ đời" }
+            ]
+          }
+        ],
+        "goi_y": [
+          { "muc_dich": "Bày tỏ lòng biết ơn trang trọng", "nen_dung": ["khắc ghi", "ghi lòng tạc dạ"] },
+          { "muc_dich": "Nhắc học thuộc, nắm quy trình", "nen_dung": ["thuộc", "nằm lòng"] }
+        ],
+        "luu_y": [
+          "\"Ghi nhận\" (công nhận, đánh giá: ghi nhận đóng góp) không đồng nghĩa với \"ghi nhớ\".",
+          "\"Khắc cốt ghi tâm\" chỉ dùng cho điều sâu nặng; không dùng cho số điện thoại hay mật khẩu."
+        ],
+        "trai_nghia": [{ "tu": "quên" }, { "tu": "lãng quên", "ghi_chu": "Văn viết; quên dần theo thời gian." }]
+      }
+    ],
+    "da_duyet": false,
+    "cap_nhat": "2026-12-09"
+  },
+  {
+    "id": "vui-mung",
+    "tu": "vui mừng",
+    "loai": "tu",
+    "tu_loai": "tính từ",
+    "linh_vuc": ["thông dụng"],
+    "nghia": [
+      {
+        "dinh_nghia": "Có cảm giác thích thú, phấn khởi trước một điều tốt đẹp vừa xảy ra.",
+        "nhom": [
+          {
+            "ten": "Nhóm trung tính",
+            "muc_do": "trung_tinh",
+            "muc": [
+              { "tu": "vui", "sac_thai": "Ngắn gọn, thông dụng, không gắn với sự việc cụ thể." },
+              { "tu": "mừng", "sac_thai": "Nhấn vào việc điều mong đợi đã đến.", "vi_du": "Mẹ mừng vì con thi đỗ." },
+              { "tu": "phấn khởi", "sac_thai": "Vui và có thêm hứng khởi để làm tiếp; hay dùng cho tập thể." }
+            ]
+          },
+          {
+            "ten": "Nhóm mạnh hơn",
+            "muc_do": "manh",
+            "muc": [
+              {
+                "tu": "hân hoan",
+                "sac_thai": "Văn viết; niềm vui tràn đầy, lan tỏa, thường của đông người.",
+                "vi_du": "hân hoan chào đón năm mới"
+              },
+              { "tu": "mừng rỡ", "sac_thai": "Vui đột ngột và lộ rõ ra ngoài." },
+              { "tu": "sung sướng", "sac_thai": "Vui ở mức cao, có cảm giác thỏa mãn." },
+              { "tu": "hớn hở", "sac_thai": "Niềm vui hiện rõ trên nét mặt." },
+              { "tu": "vui mừng khôn xiết", "sac_thai": "Rất mạnh, trang trọng; niềm vui không kể xiết." }
+            ]
+          },
+          {
+            "ten": "Nhóm trang trọng",
+            "muc": [{ "tu": "hoan hỉ", "sac_thai": "Hán Việt, trang trọng; hay gặp trong lời chúc, văn cảnh tôn giáo." }]
+          },
+          {
+            "ten": "Nhóm khẩu ngữ",
+            "muc": [
+              { "tu": "mừng húm", "sac_thai": "Khẩu ngữ; vui ra mặt, có chút hài hước." },
+              { "tu": "sướng rơn", "sac_thai": "Khẩu ngữ; vui đến mức rạo rực trong lòng." }
+            ]
+          }
+        ],
+        "goi_y": [
+          { "muc_dich": "Văn bản trang trọng, lời chúc", "nen_dung": ["hân hoan", "vui mừng khôn xiết"] },
+          { "muc_dich": "Miêu tả niềm vui lộ ra ngoài", "nen_dung": ["hớn hở", "mừng rỡ"] }
+        ],
+        "trai_nghia": [{ "tu": "buồn bã" }, { "tu": "buồn rầu" }, { "tu": "đau buồn", "ghi_chu": "Trái nghĩa với niềm vui trước sự kiện lớn, mất mát." }]
+      }
+    ],
+    "lien_quan": ["buon"],
+    "da_duyet": false,
+    "cap_nhat": "2026-12-09"
+  },
+  {
+    "id": "nhanh-chong",
+    "tu": "nhanh chóng",
+    "loai": "tu",
+    "tu_loai": "tính từ",
+    "linh_vuc": ["thông dụng"],
+    "nghia": [
+      {
+        "dinh_nghia": "Diễn ra trong thời gian ngắn, không chậm trễ.",
+        "nhom": [
+          {
+            "ten": "Nhóm trung tính",
+            "muc_do": "trung_tinh",
+            "muc": [
+              { "tu": "nhanh", "sac_thai": "Ngắn gọn, thông dụng; dùng cho cả tốc độ lẫn thời gian." },
+              { "tu": "mau", "sac_thai": "Khẩu ngữ, phổ biến ở miền Nam; hay dùng trong lời giục.", "vi_du": "Mau lên kẻo trễ." }
+            ]
+          },
+          {
+            "ten": "Nhóm mạnh hơn",
+            "muc_do": "manh",
+            "muc": [
+              { "tu": "tức thì", "sac_thai": "Ngay lập tức, không có khoảng chờ." },
+              { "tu": "chớp nhoáng", "sac_thai": "Rất nhanh; đôi khi ngụ ý vội vàng, sơ sài.", "vi_du": "một cuộc họp chớp nhoáng" },
+              { "tu": "thần tốc", "sac_thai": "Cực nhanh; gốc quân sự, nay dùng rộng trong báo chí." },
+              { "tu": "cấp tốc", "sac_thai": "Làm thật nhanh vì có việc gấp.", "vi_du": "khóa học cấp tốc" }
+            ]
+          },
+          {
+            "ten": "Nhóm hành chính",
+            "muc": [
+              {
+                "tu": "khẩn trương",
+                "sac_thai": "Yêu cầu làm nhanh vì gấp; thường đứng trong lời chỉ đạo.",
+                "vi_du": "Đề nghị các đơn vị khẩn trương triển khai."
+              },
+              { "tu": "kịp thời", "sac_thai": "Nhấn vào đúng lúc cần, không chỉ là nhanh." }
+            ]
+          },
+          {
+            "ten": "Nhóm văn chương, miêu tả",
+            "muc": [
+              { "tu": "vùn vụt", "sac_thai": "Lao đi hoặc tăng lên rất nhanh, liên tục.", "vi_du": "Xe chạy vùn vụt." },
+              { "tu": "thoăn thoắt", "sac_thai": "Chỉ động tác tay chân nhanh và nhịp nhàng." }
+            ]
+          }
+        ],
+        "luu_y": [
+          "\"Kịp thời\" nhấn vào thời điểm thích hợp, \"nhanh chóng\" nhấn vào tốc độ; một việc làm nhanh vẫn có thể không kịp thời.",
+          "\"Chớp nhoáng\" có thể mang ý chê là vội vàng; cân nhắc khi viết báo cáo."
+        ],
+        "trai_nghia": [{ "tu": "chậm chạp" }, { "tu": "chậm trễ", "ghi_chu": "Muộn so với yêu cầu hoặc thời hạn." }, { "tu": "từ từ" }]
+      }
+    ],
+    "lien_quan": ["kip-thoi"],
+    "da_duyet": false,
+    "cap_nhat": "2026-12-09"
+  },
+  {
+    "id": "co-gang",
+    "tu": "cố gắng",
+    "loai": "tu",
+    "tu_loai": "động từ",
+    "linh_vuc": ["thông dụng"],
+    "nghia": [
+      {
+        "dinh_nghia": "Đem hết sức lực, tinh thần để làm một việc.",
+        "nhom": [
+          {
+            "ten": "Nhóm trung tính",
+            "muc_do": "trung_tinh",
+            "muc": [
+              { "tu": "nỗ lực", "sac_thai": "Trang trọng hơn; hay dùng trong văn viết, báo chí." },
+              { "tu": "gắng sức", "sac_thai": "Nhấn vào sức lực thể chất phải bỏ ra." },
+              { "tu": "ráng", "sac_thai": "Khẩu ngữ, phổ biến ở Nam Bộ.", "vi_du": "Ráng lên con!" }
+            ]
+          },
+          {
+            "ten": "Nhóm mạnh hơn",
+            "muc_do": "manh",
+            "muc": [
+              { "tu": "dốc sức", "sac_thai": "Dồn toàn bộ sức lực vào một việc." },
+              { "tu": "phấn đấu", "sac_thai": "Cố gắng bền bỉ, lâu dài để đạt mục tiêu cao.", "vi_du": "phấn đấu trở thành bác sĩ" },
+              { "tu": "cật lực", "sac_thai": "Làm việc với cường độ rất cao; thường đi sau \"làm\".", "vi_du": "làm việc cật lực" },
+              { "tu": "nỗ lực hết mình", "sac_thai": "Cụm nhấn mạnh, không giữ lại chút sức nào." }
+            ]
+          },
+          {
+            "ten": "Nhóm trong hoàn cảnh khó",
+            "muc": [
+              {
+                "tu": "gồng mình",
+                "sac_thai": "Cố chịu đựng để trụ vững trước khó khăn; hay dùng trong báo chí.",
+                "vi_du": "doanh nghiệp gồng mình vượt bão giá"
+              }
+            ]
+          }
+        ],
+        "luu_y": [
+          "\"Phấn đấu\" hướng tới mục tiêu dài hạn; không dùng cho một việc nhỏ trước mắt.",
+          "\"Kiên trì\" nhấn vào sự bền bỉ theo thời gian, không đồng nghĩa hoàn toàn với \"cố gắng\"."
+        ],
+        "trai_nghia": [
+          { "tu": "buông xuôi" },
+          { "tu": "bỏ cuộc" },
+          { "tu": "nản lòng", "ghi_chu": "Chỉ trạng thái mất ý chí, dẫn tới không cố gắng nữa." }
+        ]
+      }
+    ],
+    "da_duyet": false,
+    "cap_nhat": "2026-12-09"
+  },
+  {
+    "id": "the-hien",
+    "tu": "thể hiện",
+    "loai": "tu",
+    "tu_loai": "động từ",
+    "linh_vuc": ["thông dụng"],
+    "nghia": [
+      {
+        "dinh_nghia": "Làm cho thấy rõ ra bên ngoài một tình cảm, thái độ, ý nghĩa.",
+        "nhom": [
+          {
+            "ten": "Nhóm trung tính",
+            "muc": [
+              { "tu": "bày tỏ", "sac_thai": "Chủ động nói ra cảm xúc, quan điểm.", "vi_du": "bày tỏ lòng biết ơn" },
+              { "tu": "biểu lộ", "sac_thai": "Để lộ ra bên ngoài, thường là cảm xúc." },
+              { "tu": "biểu hiện", "sac_thai": "Dấu hiệu tự bộc lộ ra, có thể không chủ ý." },
+              { "tu": "cho thấy", "sac_thai": "Khách quan, hay dùng trong nghiên cứu, báo cáo.", "vi_du": "Số liệu cho thấy..." }
+            ]
+          },
+          {
+            "ten": "Nhóm văn viết",
+            "muc": [
+              { "tu": "phản ánh", "sac_thai": "Cho thấy hiện thực qua một hình thức (số liệu, tác phẩm)." },
+              {
+                "tu": "biểu thị",
+                "sac_thai": "Văn viết; dùng cho ký hiệu, con số mang một ý nghĩa.",
+                "vi_du": "Dấu cộng biểu thị phép cộng."
+              },
+              { "tu": "bộc lộ", "sac_thai": "Để lộ ra điều vốn ẩn bên trong, có thể vô tình." }
+            ]
+          },
+          { "ten": "Nhóm có ý chê", "muc": [{ "tu": "phô bày", "sac_thai": "Cố ý bày ra cho người khác thấy, thường có ý chê." }] }
+        ],
+        "luu_y": ["\"Biểu thị\" dùng cho ký hiệu, con số; \"phản ánh\" dùng cho hiện thực khách quan. Không dùng hai từ này cho cảm xúc."],
+        "trai_nghia": [{ "tu": "che giấu" }, { "tu": "giấu kín" }]
+      },
+      {
+        "dinh_nghia": "Trình bày, diễn đạt bằng hình thức nghệ thuật (diễn một vai, hát một bài).",
+        "nhom": [
+          {
+            "ten": "Nhóm trung tính",
+            "muc": [
+              { "tu": "trình bày", "sac_thai": "Dùng cho bài hát, tiết mục.", "vi_du": "Ca sĩ trình bày ca khúc mới." },
+              { "tu": "trình diễn", "sac_thai": "Biểu diễn trước khán giả, nhấn vào màn diễn." },
+              { "tu": "diễn", "sac_thai": "Ngắn gọn; dùng cho vai diễn, vở kịch." }
+            ]
+          },
+          {
+            "ten": "Nhóm khen",
+            "muc": [{ "tu": "hóa thân", "sac_thai": "Nhập vai trọn vẹn đến mức như trở thành nhân vật; sắc thái khen." }]
+          }
+        ]
+      },
+      {
+        "dinh_nghia": "(Khẩu ngữ, thường có ý chê) Cố tỏ ra mình giỏi, nổi bật để gây chú ý.",
+        "nhom": [
+          {
+            "ten": "Nhóm khẩu ngữ",
+            "muc": [
+              { "tu": "khoe mẽ", "sac_thai": "Khẩu ngữ; khoe vẻ bề ngoài, có ý chê." },
+              { "tu": "ra vẻ", "sac_thai": "Giả vờ có phẩm chất mà mình không thật sự có.", "vi_du": "ra vẻ ta đây" },
+              { "tu": "chơi trội", "sac_thai": "Khẩu ngữ; cố làm khác người để nổi bật." },
+              { "tu": "làm màu", "sac_thai": "Từ lóng mới; làm ra vẻ để gây ấn tượng, thiếu thực chất." }
+            ]
+          }
+        ],
+        "luu_y": ["Các từ trong nghĩa này đều là khẩu ngữ, có ý chê; không dùng trong văn bản trang trọng."]
+      }
+    ],
+    "da_duyet": false,
+    "cap_nhat": "2026-12-09"
+  },
+  {
+    "id": "anh-huong",
+    "tu": "ảnh hưởng",
+    "loai": "tu",
+    "tu_loai": "động từ, danh từ",
+    "linh_vuc": ["thông dụng"],
+    "nghia": [
+      {
+        "dinh_nghia": "(Động từ) Có tác động làm cho người hoặc sự vật khác thay đổi.",
+        "nhom": [
+          {
+            "ten": "Nhóm trung tính",
+            "muc_do": "trung_tinh",
+            "muc": [
+              { "tu": "tác động", "sac_thai": "Khách quan, không hàm ý tốt xấu; dùng nhiều trong khoa học, chính sách." },
+              { "tu": "tác động đến", "sac_thai": "Cấu trúc thay thế trực tiếp cho \"ảnh hưởng đến\"." }
+            ]
+          },
+          {
+            "ten": "Nhóm mạnh hơn",
+            "muc_do": "manh",
+            "muc": [
+              { "tu": "chi phối", "sac_thai": "Mạnh: điều khiển, quyết định phần lớn diễn biến của đối tượng." },
+              { "tu": "làm tổn hại", "sac_thai": "Tiêu cực rõ; nhấn vào thiệt hại gây ra." },
+              {
+                "tu": "làm phương hại",
+                "sac_thai": "Văn viết, hành chính; gây thiệt hại cho lợi ích chung.",
+                "vi_du": "làm phương hại đến an ninh quốc gia"
+              }
+            ]
+          },
+          {
+            "ten": "Nhóm tích cực",
+            "muc": [
+              { "tu": "thúc đẩy", "sac_thai": "Tác động theo hướng tốt, làm cho nhanh hơn, mạnh hơn." },
+              { "tu": "truyền cảm hứng", "sac_thai": "Tác động tích cực đến tinh thần, động lực của người khác." }
+            ]
+          }
+        ],
+        "luu_y": [
+          "Đứng một mình, \"ảnh hưởng\" thường bị hiểu theo nghĩa xấu (ảnh hưởng đến giấc ngủ). Trong văn bản trang trọng nên nói rõ: \"ảnh hưởng tích cực\" hay \"ảnh hưởng tiêu cực\".",
+          "\"Chi phối\" mạnh hơn nhiều: ngụ ý đối tượng gần như bị điều khiển."
+        ]
+      },
+      {
+        "dinh_nghia": "(Danh từ) Sự tác động của người hoặc sự vật này đối với người, sự vật khác; uy thế đối với người khác.",
+        "nhom": [
+          {
+            "ten": "Nhóm trung tính",
+            "muc": [
+              { "tu": "tác động", "sac_thai": "Danh từ, khách quan; dùng cho sự việc nhiều hơn cho con người." },
+              {
+                "tu": "sức ảnh hưởng",
+                "sac_thai": "Nhấn vào mức độ, phạm vi tác động.",
+                "vi_du": "người có sức ảnh hưởng trên mạng xã hội"
+              }
+            ]
+          },
+          {
+            "ten": "Nhóm uy thế, dấu ấn",
+            "muc": [
+              { "tu": "tầm ảnh hưởng", "sac_thai": "Phạm vi tác động rộng của một người, một tổ chức." },
+              { "tu": "uy tín", "sac_thai": "Sự tin cậy, nể trọng mà người khác dành cho; không hoàn toàn đồng nghĩa." },
+              { "tu": "dấu ấn", "sac_thai": "Tác động để lại lâu dài, dễ nhận ra.", "vi_du": "để lại dấu ấn cá nhân" }
+            ]
+          }
+        ],
+        "luu_y": ["\"Uy tín\" chỉ sự tin cậy, nể trọng; một người có ảnh hưởng chưa chắc có uy tín."]
+      }
+    ],
+    "da_duyet": false,
+    "cap_nhat": "2026-12-09"
+  },
+  {
+    "id": "don-gian",
+    "tu": "đơn giản",
+    "loai": "tu",
+    "tu_loai": "tính từ",
+    "linh_vuc": ["thông dụng"],
+    "nghia": [
+      {
+        "dinh_nghia": "Không phức tạp, gồm ít thành phần, dễ hiểu, dễ làm.",
+        "nhom": [
+          {
+            "ten": "Nhóm trung tính",
+            "muc": [
+              { "tu": "giản đơn", "sac_thai": "Văn viết hơn \"đơn giản\", nghĩa tương đương." },
+              { "tu": "dễ dàng", "sac_thai": "Nhấn vào việc làm không tốn nhiều công sức." },
+              { "tu": "đơn sơ", "sac_thai": "Ít đồ đạc, ít trang trí; dùng cho nhà cửa, vật dụng.", "vi_du": "căn phòng đơn sơ" }
+            ]
+          },
+          {
+            "ten": "Nhóm khen",
+            "muc": [
+              { "tu": "giản dị", "sac_thai": "Khen; dùng cho con người, lối sống, cách ăn mặc." },
+              { "tu": "mộc mạc", "sac_thai": "Chất phác, tự nhiên, không tô vẽ." },
+              { "tu": "tinh gọn", "sac_thai": "Đã bỏ phần thừa; hay dùng cho bộ máy, quy trình.", "vi_du": "bộ máy tinh gọn" },
+              { "tu": "dung dị", "sac_thai": "Văn chương; giản dị và gần gũi." }
+            ]
+          },
+          {
+            "ten": "Nhóm chê",
+            "muc": [
+              { "tu": "sơ sài", "sac_thai": "Chê: làm qua loa, thiếu đầu tư." },
+              { "tu": "đơn điệu", "sac_thai": "Chê: ít thay đổi, gây nhàm chán." },
+              { "tu": "thô sơ", "sac_thai": "Còn ở mức đơn giản, chưa tinh vi; dùng cho công cụ, kỹ thuật." }
+            ]
+          },
+          {
+            "ten": "Nhóm khẩu ngữ",
+            "muc": [
+              { "tu": "dễ ợt", "sac_thai": "Khẩu ngữ: rất dễ, coi như không đáng kể." },
+              { "tu": "ngon ơ", "sac_thai": "Khẩu ngữ: làm được một cách dễ dàng, nhẹ nhàng." }
+            ]
+          }
+        ],
+        "luu_y": [
+          "\"Giản dị\" dùng cho con người, lối sống; \"đơn sơ\" dùng cho đồ vật, không gian; \"tinh gọn\" dùng cho bộ máy, quy trình. Không thay lẫn."
+        ],
+        "trai_nghia": [{ "tu": "phức tạp" }, { "tu": "rắc rối" }, { "tu": "cầu kỳ", "ghi_chu": "Trái nghĩa khi nói về hình thức, trang trí." }]
+      }
+    ],
+    "lien_quan": ["phuc-tap"],
+    "da_duyet": false,
+    "cap_nhat": "2026-12-09"
+  },
+  {
+    "id": "ro-rang",
+    "tu": "rõ ràng",
+    "loai": "tu",
+    "tu_loai": "tính từ",
+    "linh_vuc": ["thông dụng"],
+    "nghia": [
+      {
+        "dinh_nghia": "Dễ thấy, dễ hiểu, không mơ hồ.",
+        "nhom": [
+          {
+            "ten": "Nhóm trung tính",
+            "muc_do": "trung_tinh",
+            "muc": [
+              { "tu": "rõ", "sac_thai": "Ngắn gọn, thông dụng." },
+              { "tu": "mạch lạc", "sac_thai": "Có trình tự, dễ theo dõi; dùng cho lời nói, bài viết, suy nghĩ." },
+              { "tu": "cụ thể", "sac_thai": "Chi tiết, xác định; đối lập với \"chung chung\"." },
+              { "tu": "sáng sủa", "sac_thai": "Dễ hiểu, trong sáng; dùng cho câu văn, cách trình bày." }
+            ]
+          },
+          {
+            "ten": "Nhóm mạnh hơn",
+            "muc_do": "manh",
+            "muc": [
+              { "tu": "rành mạch", "sac_thai": "Rõ đến từng phần, tách bạch, không lẫn lộn." },
+              { "tu": "hiển nhiên", "sac_thai": "Rõ đến mức không cần chứng minh." },
+              { "tu": "tường minh", "sac_thai": "Văn viết, học thuật; được nêu ra một cách rõ ràng, đầy đủ." }
+            ]
+          },
+          {
+            "ten": "Nhóm công khai, minh bạch",
+            "muc": [{ "tu": "minh bạch", "sac_thai": "Công khai, không có gì khuất tất; dùng cho tài chính, thông tin, quy trình." }]
+          },
+          {
+            "ten": "Nhóm khẩu ngữ",
+            "muc": [
+              { "tu": "rõ mồn một", "sac_thai": "Nhìn hoặc nghe rất rõ." },
+              { "tu": "rành rành", "sac_thai": "Rõ quá, không thể chối cãi.", "vi_du": "Sự thật rành rành ra đó." }
+            ]
+          }
+        ],
+        "luu_y": ["\"Minh bạch\" ngụ ý công khai trước người khác; \"mạch lạc\" nói về trình tự lời văn. Không thay lẫn hai từ này."],
+        "trai_nghia": [
+          { "tu": "mơ hồ" },
+          { "tu": "mập mờ", "ghi_chu": "Có ý chê, đôi khi ngụ ý cố tình che giấu." },
+          { "tu": "chung chung", "ghi_chu": "Trái nghĩa với \"cụ thể\"." }
+        ]
+      }
+    ],
+    "da_duyet": false,
+    "cap_nhat": "2026-12-09"
+  },
+  {
+    "id": "giup-do",
+    "tu": "giúp đỡ",
+    "loai": "tu",
+    "tu_loai": "động từ",
+    "linh_vuc": ["thông dụng"],
+    "nghia": [
+      {
+        "dinh_nghia": "Góp sức, góp của để người khác bớt khó khăn hoặc làm được việc.",
+        "nhom": [
+          {
+            "ten": "Nhóm trung tính",
+            "muc_do": "trung_tinh",
+            "muc": [
+              { "tu": "giúp", "sac_thai": "Ngắn gọn, thông dụng nhất." },
+              {
+                "tu": "hỗ trợ",
+                "sac_thai": "Trang trọng hơn; hay dùng trong công việc, hành chính.",
+                "vi_du": "hỗ trợ kỹ thuật, hỗ trợ người dân"
+              },
+              { "tu": "trợ giúp", "sac_thai": "Văn viết; thường cho cơ quan, dịch vụ.", "vi_du": "trợ giúp pháp lý" },
+              { "tu": "phụ giúp", "sac_thai": "Làm phần việc phụ cùng người khác.", "vi_du": "phụ giúp gia đình" }
+            ]
+          },
+          {
+            "ten": "Nhóm sâu nặng, lâu dài",
+            "muc_do": "manh",
+            "muc": [
+              { "tu": "cưu mang", "sac_thai": "Nuôi nấng, che chở lúc khó khăn; nặng tình cảm." },
+              { "tu": "dìu dắt", "sac_thai": "Giúp người đi sau trưởng thành dần." },
+              { "tu": "nâng đỡ", "sac_thai": "Giúp người yếu thế vươn lên." }
+            ]
+          },
+          {
+            "ten": "Nhóm theo hình thức",
+            "muc": [
+              { "tu": "cứu trợ", "sac_thai": "Giúp khẩn cấp khi thiên tai, hoạn nạn." },
+              { "tu": "tương trợ", "sac_thai": "Giúp đỡ lẫn nhau giữa các thành viên." },
+              { "tu": "trợ cấp", "sac_thai": "Cấp tiền, hiện vật theo chế độ, chính sách." }
+            ]
+          },
+          {
+            "ten": "Nhóm khẩu ngữ",
+            "muc": [
+              { "tu": "đỡ đần", "sac_thai": "Khẩu ngữ; thường trong gia đình, chia bớt việc nặng." },
+              { "tu": "giúp một tay", "sac_thai": "Khẩu ngữ, thân mật; giúp một phần việc." }
+            ]
+          }
+        ],
+        "luu_y": ["\"Trợ cấp\" là khoản hỗ trợ theo chế độ, không dùng cho sự giúp đỡ tự nguyện giữa người với người."],
+        "trai_nghia": [{ "tu": "cản trở" }, { "tu": "bỏ mặc", "ghi_chu": "Không giúp khi người khác đang cần." }]
+      }
+    ],
+    "lien_quan": ["tao-dieu-kien"],
+    "da_duyet": false,
+    "cap_nhat": "2026-12-09"
+  },
+  {
+    "id": "lo-lang",
+    "tu": "lo lắng",
+    "loai": "tu",
+    "tu_loai": "tính từ, động từ",
+    "linh_vuc": ["thông dụng"],
+    "nghia": [
+      {
+        "dinh_nghia": "Không yên lòng vì sợ điều không hay có thể xảy ra.",
+        "nhom": [
+          {
+            "ten": "Nhóm nhẹ hơn",
+            "muc_do": "nhe",
+            "muc": [
+              { "tu": "băn khoăn", "sac_thai": "Nhẹ: chưa yên lòng vì còn phân vân." },
+              { "tu": "bận tâm", "sac_thai": "Còn để ý, nghĩ ngợi về một việc." },
+              { "tu": "e ngại", "sac_thai": "Lo và ngại, thường trước khi làm việc gì." }
+            ]
+          },
+          {
+            "ten": "Nhóm trung tính",
+            "muc_do": "trung_tinh",
+            "muc": [
+              { "tu": "lo", "sac_thai": "Ngắn gọn, thông dụng." },
+              { "tu": "bồn chồn", "sac_thai": "Không yên, khó ngồi yên một chỗ." },
+              { "tu": "thấp thỏm", "sac_thai": "Vừa lo vừa mong, không yên lòng." }
+            ]
+          },
+          {
+            "ten": "Nhóm mạnh hơn",
+            "muc_do": "manh",
+            "muc": [
+              { "tu": "lo âu", "sac_thai": "Lo sâu và kéo dài; nghe nặng, gần với trạng thái tâm lý." },
+              { "tu": "lo sợ", "sac_thai": "Lo kèm nỗi sợ hãi." },
+              { "tu": "nơm nớp", "sac_thai": "Lo sợ thường trực, lúc nào cũng phập phồng." },
+              { "tu": "đứng ngồi không yên", "sac_thai": "Thành ngữ: lo đến mức không làm được việc gì." }
+            ]
+          },
+          {
+            "ten": "Nhóm văn chương",
+            "muc": [
+              { "tu": "canh cánh", "sac_thai": "Lo mãi không nguôi.", "vi_du": "canh cánh bên lòng" },
+              { "tu": "âu lo", "sac_thai": "Văn chương; nỗi lo mang sắc thái trầm buồn." }
+            ]
+          },
+          { "ten": "Nhóm khẩu ngữ", "muc": [{ "tu": "lo sốt vó", "sac_thai": "Khẩu ngữ: rất lo, cuống cuồng." }] }
+        ],
+        "luu_y": [
+          "\"Trăn trở\" chỉ sự suy nghĩ day dứt về việc lớn, thường mang sắc thái tích cực (trăn trở với nghề); không đồng nghĩa hoàn toàn với \"lo lắng\"."
+        ],
+        "trai_nghia": [{ "tu": "yên tâm" }, { "tu": "an tâm" }, { "tu": "thanh thản", "ghi_chu": "Văn viết; lòng nhẹ nhõm, không vướng bận." }]
+      }
+    ],
+    "da_duyet": false,
+    "cap_nhat": "2026-12-09"
+  },
+  {
+    "id": "buon",
+    "tu": "buồn",
+    "loai": "tu",
+    "tu_loai": "tính từ",
+    "linh_vuc": ["thông dụng", "văn chương"],
+    "nghia": [
+      {
+        "dinh_nghia": "Có tâm trạng không vui trước điều không như ý.",
+        "nhom": [
+          {
+            "ten": "Nhóm nhẹ hơn",
+            "muc_do": "nhe",
+            "muc": [
+              { "tu": "không vui", "sac_thai": "Nói giảm, nhẹ nhàng." },
+              { "tu": "chạnh lòng", "sac_thai": "Buồn thoáng qua vì thấy tủi hoặc bị động chạm." },
+              { "tu": "tủi thân", "sac_thai": "Buồn vì thấy mình bị thiệt thòi, lẻ loi." }
+            ]
+          },
+          {
+            "ten": "Nhóm trung tính",
+            "muc_do": "trung_tinh",
+            "muc": [{ "tu": "buồn bã", "sac_thai": "Nỗi buồn lộ ra vẻ ngoài." }, { "tu": "buồn rầu", "sac_thai": "Buồn kéo dài, có vẻ nặng nề." }]
+          },
+          {
+            "ten": "Nhóm mạnh hơn",
+            "muc_do": "manh",
+            "muc": [
+              { "tu": "đau buồn", "sac_thai": "Buồn sâu sắc vì mất mát lớn." },
+              { "tu": "đau khổ", "sac_thai": "Rất mạnh; cả thể xác lẫn tinh thần bị dày vò." },
+              { "tu": "suy sụp", "sac_thai": "Buồn đến mức mất tinh thần, mất sức sống." }
+            ]
+          },
+          {
+            "ten": "Nhóm văn chương",
+            "muc": [
+              { "tu": "u sầu", "sac_thai": "Văn chương; nỗi buồn âm thầm, kéo dài." },
+              { "tu": "sầu muộn", "sac_thai": "Văn chương; buồn và nặng trĩu." },
+              { "tu": "não nề", "sac_thai": "Văn chương; buồn thê lương, kéo dài." }
+            ]
+          },
+          {
+            "ten": "Nhóm khẩu ngữ",
+            "muc": [
+              { "tu": "buồn thiu", "sac_thai": "Khẩu ngữ: buồn và ỉu xìu, mất hứng." },
+              { "tu": "chán", "sac_thai": "Khẩu ngữ: buồn kèm cảm giác mất hứng thú." }
+            ]
+          }
+        ],
+        "trai_nghia": [{ "tu": "vui" }, { "tu": "vui vẻ" }, { "tu": "phấn khởi" }]
+      },
+      {
+        "dinh_nghia": "(Cảnh vật, không khí) Gợi cảm giác tẻ nhạt, vắng vẻ, thiếu sinh khí.",
+        "nhom": [
+          {
+            "ten": "Nhóm miêu tả",
+            "muc": [
+              { "tu": "buồn tẻ", "sac_thai": "Nhàm chán, thiếu sinh khí." },
+              { "tu": "tẻ nhạt", "sac_thai": "Không có gì hấp dẫn, nhạt nhẽo." },
+              { "tu": "hiu quạnh", "sac_thai": "Vắng vẻ, gợi cảm giác cô đơn." },
+              { "tu": "ảm đạm", "sac_thai": "U tối, nặng nề.", "vi_du": "bầu trời ảm đạm, thị trường ảm đạm" },
+              { "tu": "hiu hắt", "sac_thai": "Văn chương; yếu ớt, gợi buồn.", "vi_du": "ngọn đèn hiu hắt" }
+            ]
+          }
+        ],
+        "trai_nghia": [{ "tu": "náo nhiệt" }, { "tu": "sôi động" }]
+      }
+    ],
+    "lien_quan": ["vui-mung"],
+    "da_duyet": false,
+    "cap_nhat": "2026-12-09"
+  },
+  {
+    "id": "dep",
+    "tu": "đẹp",
+    "loai": "tu",
+    "tu_loai": "tính từ",
+    "linh_vuc": ["thông dụng", "văn chương"],
+    "nghia": [
+      {
+        "dinh_nghia": "Có hình thức gây cảm giác thích thú khi nhìn hoặc nghe.",
+        "nhom": [
+          {
+            "ten": "Nhóm nhẹ hơn",
+            "muc_do": "nhe",
+            "muc": [
+              { "tu": "ưa nhìn", "sac_thai": "Dễ chịu khi nhìn, chưa đến mức nổi bật." },
+              { "tu": "dễ thương", "sac_thai": "Gây thiện cảm, đáng yêu; thường dùng cho trẻ em, con gái." }
+            ]
+          },
+          {
+            "ten": "Nhóm trung tính",
+            "muc_do": "trung_tinh",
+            "muc": [
+              { "tu": "xinh", "sac_thai": "Nhỏ nhắn, dễ thương; thường dùng cho phụ nữ, trẻ em." },
+              { "tu": "đẹp đẽ", "sac_thai": "Văn viết; dùng cho cả vẻ ngoài lẫn điều tốt đẹp." }
+            ]
+          },
+          {
+            "ten": "Nhóm mạnh hơn",
+            "muc_do": "manh",
+            "muc": [
+              { "tu": "tuyệt đẹp", "sac_thai": "Đẹp ở mức cao nhất." },
+              { "tu": "lộng lẫy", "sac_thai": "Rực rỡ, sang trọng; dùng cho trang phục, cung điện, buổi lễ." },
+              { "tu": "tráng lệ", "sac_thai": "To lớn và lộng lẫy; chỉ dùng cho công trình kiến trúc." },
+              { "tu": "hùng vĩ", "sac_thai": "Lớn lao, kỳ vĩ; chỉ dùng cho cảnh thiên nhiên." }
+            ]
+          },
+          {
+            "ten": "Nhóm theo đối tượng",
+            "muc": [
+              { "tu": "điển trai", "sac_thai": "Dùng cho nam giới, khuôn mặt cân đối, sáng sủa." },
+              { "tu": "khôi ngô", "sac_thai": "Nét mặt sáng sủa, thông minh; thường cho bé trai, thanh niên." },
+              { "tu": "duyên dáng", "sac_thai": "Có nét hấp dẫn nhẹ nhàng, tự nhiên trong dáng vẻ, cử chỉ." },
+              { "tu": "thơ mộng", "sac_thai": "Dùng cho cảnh vật gợi cảm xúc như trong thơ." }
+            ]
+          },
+          {
+            "ten": "Nhóm văn chương",
+            "muc": [
+              { "tu": "kiều diễm", "sac_thai": "Văn chương; dùng cho vẻ đẹp phụ nữ, có nét sang trọng." },
+              { "tu": "mỹ lệ", "sac_thai": "Hán Việt, văn chương; nay ít dùng trong lời nói." }
+            ]
+          },
+          {
+            "ten": "Nhóm khẩu ngữ",
+            "muc": [
+              { "tu": "xinh xắn", "sac_thai": "Khẩu ngữ, thân mật; nhỏ nhắn và đẹp." },
+              { "tu": "bảnh", "sac_thai": "Khẩu ngữ; dùng cho nam giới ăn mặc đẹp, chỉn chu." }
+            ]
+          }
+        ],
+        "luu_y": ["\"Hùng vĩ\" chỉ dùng cho cảnh thiên nhiên, \"tráng lệ\" chỉ dùng cho công trình; không dùng hai từ này để khen người."],
+        "trai_nghia": [{ "tu": "xấu" }, { "tu": "xấu xí" }]
+      },
+      {
+        "dinh_nghia": "Tốt về phẩm chất, đạo đức, đáng được khen ngợi.",
+        "nhom": [
+          {
+            "ten": "Nhóm trang trọng",
+            "muc": [
+              { "tu": "cao đẹp", "sac_thai": "Trang trọng; dùng cho lý tưởng, mục đích, tình cảm.", "vi_du": "lý tưởng cao đẹp" },
+              { "tu": "tốt đẹp", "sac_thai": "Thông dụng; dùng cho mối quan hệ, phẩm chất, tương lai." },
+              { "tu": "cao thượng", "sac_thai": "Vượt lên lợi ích riêng, rộng lượng." },
+              { "tu": "nhân văn", "sac_thai": "Thể hiện tình người, sự tôn trọng con người.", "vi_du": "một việc làm nhân văn" }
+            ]
+          }
+        ],
+        "trai_nghia": [{ "tu": "xấu xa" }, { "tu": "đê tiện", "ghi_chu": "Rất nặng, chê phẩm chất thấp hèn." }]
+      }
+    ],
+    "da_duyet": false,
+    "cap_nhat": "2026-12-09"
+  },
+  {
+    "id": "noi",
+    "tu": "nói",
+    "loai": "tu",
+    "tu_loai": "động từ",
+    "linh_vuc": ["thông dụng"],
+    "nghia": [
+      {
+        "dinh_nghia": "Phát ra thành lời để diễn đạt ý nghĩ, tình cảm.",
+        "nhom": [
+          {
+            "ten": "Nhóm trung tính",
+            "muc": [
+              { "tu": "bảo", "sac_thai": "Khẩu ngữ; thường dùng với người ngang hàng hoặc người dưới.", "vi_du": "Mẹ bảo con đi ngủ." },
+              { "tu": "kể", "sac_thai": "Thuật lại một sự việc, câu chuyện." },
+              { "tu": "nói chuyện", "sac_thai": "Trao đổi qua lại giữa hai hay nhiều người." },
+              { "tu": "trình bày", "sac_thai": "Nói có hệ thống trước người khác." }
+            ]
+          },
+          {
+            "ten": "Nhóm trang trọng",
+            "muc": [
+              { "tu": "phát biểu", "sac_thai": "Nói chính thức trước một tập thể, hội nghị." },
+              { "tu": "phát ngôn", "sac_thai": "Nói chính thức, thường thay mặt một tổ chức." },
+              { "tu": "thưa", "sac_thai": "Nói lễ phép với người trên.", "vi_du": "Thưa thầy, em đã làm xong." },
+              { "tu": "bày tỏ", "sac_thai": "Nói ra quan điểm, tình cảm của mình." }
+            ]
+          },
+          {
+            "ten": "Nhóm báo chí",
+            "muc": [
+              { "tu": "cho biết", "sac_thai": "Dùng khi dẫn lời để đưa tin, khách quan." },
+              { "tu": "khẳng định", "sac_thai": "Nói chắc chắn, nhấn vào thái độ quả quyết." },
+              { "tu": "chia sẻ", "sac_thai": "Nói ra điều riêng tư, tâm sự; báo chí hay dùng thay \"cho biết\"." }
+            ]
+          },
+          {
+            "ten": "Nhóm khẩu ngữ, có ý chê",
+            "muc": [
+              { "tu": "ba hoa", "sac_thai": "Nói nhiều, khoác lác, thiếu căn cứ." },
+              { "tu": "lải nhải", "sac_thai": "Nói đi nói lại một điều gây khó chịu." },
+              { "tu": "càm ràm", "sac_thai": "Khẩu ngữ; nói lẩm bẩm để phàn nàn." },
+              { "tu": "buôn chuyện", "sac_thai": "Khẩu ngữ; nói chuyện phiếm, chuyện người khác." }
+            ]
+          }
+        ],
+        "goi_y": [
+          { "muc_dich": "Viết tin, dẫn lời trung lập", "nen_dung": ["cho biết"] },
+          { "muc_dich": "Lời nói tại hội nghị, sự kiện", "nen_dung": ["phát biểu"] }
+        ],
+        "luu_y": [
+          "\"Chia sẻ\" đang bị lạm dụng trong báo chí để thay cho \"nói\", \"cho biết\"; nên dùng đúng khi người nói bộc bạch điều riêng tư.",
+          "\"Phát ngôn\" thường dành cho người có vị trí chính thức (người phát ngôn của bộ, của công ty)."
+        ],
+        "trai_nghia": [{ "tu": "im lặng", "ghi_chu": "Trái nghĩa về hành vi: không nói ra." }]
+      }
+    ],
+    "da_duyet": false,
+    "cap_nhat": "2026-12-09"
+  },
+  {
+    "id": "thay-doi",
+    "tu": "thay đổi",
+    "loai": "tu",
+    "tu_loai": "động từ",
+    "linh_vuc": ["thông dụng"],
+    "nghia": [
+      {
+        "dinh_nghia": "Làm cho khác đi hoặc trở nên khác so với trước.",
+        "nhom": [
+          {
+            "ten": "Nhóm nhẹ hơn",
+            "muc_do": "nhe",
+            "muc": [
+              { "tu": "điều chỉnh", "sac_thai": "Thay đổi một phần cho phù hợp." },
+              { "tu": "sửa đổi", "sac_thai": "Sửa một phần, thường cho văn bản, quy định.", "vi_du": "Luật sửa đổi, bổ sung" },
+              { "tu": "cải tiến", "sac_thai": "Thay đổi để tốt hơn; dùng cho kỹ thuật, phương pháp." }
+            ]
+          },
+          {
+            "ten": "Nhóm trung tính",
+            "muc_do": "trung_tinh",
+            "muc": [
+              { "tu": "đổi", "sac_thai": "Khẩu ngữ, ngắn gọn." },
+              { "tu": "biến đổi", "sac_thai": "Thay đổi dần về tính chất, trạng thái.", "vi_du": "biến đổi khí hậu" },
+              { "tu": "chuyển đổi", "sac_thai": "Đổi từ dạng này sang dạng khác.", "vi_du": "chuyển đổi số" }
+            ]
+          },
+          {
+            "ten": "Nhóm mạnh hơn",
+            "muc_do": "manh",
+            "muc": [
+              { "tu": "đổi mới", "sac_thai": "Thay đổi căn bản theo hướng tiến bộ; mang dấu ấn chủ trương, chính sách." },
+              { "tu": "cải cách", "sac_thai": "Thay đổi lớn về thể chế, tổ chức.", "vi_du": "cải cách hành chính" },
+              { "tu": "biến chuyển", "sac_thai": "Thay đổi rõ rệt của tình hình." },
+              { "tu": "lột xác", "sac_thai": "Báo chí, khẩu ngữ; thay đổi hoàn toàn diện mạo." }
+            ]
+          },
+          {
+            "ten": "Nhóm tiêu cực",
+            "muc": [
+              { "tu": "đảo lộn", "sac_thai": "Thay đổi đến mức xáo trộn, mất trật tự cũ." },
+              { "tu": "biến chất", "sac_thai": "Thay đổi tính chất theo hướng xấu, thường về đạo đức." }
+            ]
+          }
+        ],
+        "luu_y": ["\"Đổi mới\" và \"cải cách\" dùng cho thay đổi có chủ trương, quy mô lớn; \"điều chỉnh\" chỉ là thay đổi một phần."],
+        "trai_nghia": [{ "tu": "giữ nguyên" }, { "tu": "duy trì" }, { "tu": "bất biến", "ghi_chu": "Tính từ, văn viết: không bao giờ thay đổi." }]
+      }
+    ],
+    "da_duyet": false,
+    "cap_nhat": "2026-12-09"
+  },
+  {
+    "id": "chu-y",
+    "tu": "chú ý",
+    "loai": "tu",
+    "tu_loai": "động từ",
+    "linh_vuc": ["thông dụng"],
+    "nghia": [
+      {
+        "dinh_nghia": "Để tâm trí vào một việc, một đối tượng.",
+        "nhom": [
+          {
+            "ten": "Nhóm trung tính",
+            "muc_do": "trung_tinh",
+            "muc": [
+              { "tu": "để ý", "sac_thai": "Khẩu ngữ hơn; dùng rộng trong đời sống." },
+              { "tu": "lưu ý", "sac_thai": "Hay dùng khi nhắc người khác, trong văn bản.", "vi_du": "Lưu ý: hồ sơ nộp trước ngày 15." },
+              { "tu": "tập trung", "sac_thai": "Dồn tâm trí vào một việc duy nhất." }
+            ]
+          },
+          {
+            "ten": "Nhóm mạnh hơn",
+            "muc_do": "manh",
+            "muc": [
+              { "tu": "chăm chú", "sac_thai": "Tập trung cao độ khi nhìn, nghe." },
+              { "tu": "chú tâm", "sac_thai": "Dồn hết tâm trí, văn viết hơn." },
+              { "tu": "đặc biệt lưu ý", "sac_thai": "Cụm nhấn mạnh trong văn bản, chỉ đạo." }
+            ]
+          },
+          {
+            "ten": "Nhóm có thêm tình cảm",
+            "muc": [
+              { "tu": "quan tâm", "sac_thai": "Để tâm vì có liên quan, kèm sự lo lắng, chăm sóc." },
+              { "tu": "lưu tâm", "sac_thai": "Văn viết; giữ trong suy nghĩ để xem xét." }
+            ]
+          },
+          {
+            "ten": "Nhóm khẩu ngữ",
+            "muc": [{ "tu": "để mắt", "sac_thai": "Khẩu ngữ; theo dõi, trông chừng.", "vi_du": "Để mắt đến bọn trẻ giúp tôi." }]
+          }
+        ],
+        "luu_y": ["\"Lưu ý\" thường dùng khi nhắc người khác; \"quan tâm\" có thêm sắc thái tình cảm, lo cho đối tượng."],
+        "trai_nghia": [{ "tu": "lơ là" }, { "tu": "xao nhãng" }, { "tu": "phớt lờ", "ghi_chu": "Cố ý làm như không thấy." }]
+      }
+    ],
+    "da_duyet": false,
+    "cap_nhat": "2026-12-09"
+  },
+  {
+    "id": "can-thiet",
+    "tu": "cần thiết",
+    "loai": "tu",
+    "tu_loai": "tính từ",
+    "linh_vuc": ["thông dụng"],
+    "nghia": [
+      {
+        "dinh_nghia": "Không thể thiếu, phải có hoặc phải làm.",
+        "nhom": [
+          {
+            "ten": "Nhóm trung tính",
+            "muc_do": "trung_tinh",
+            "muc": [
+              { "tu": "cần", "sac_thai": "Ngắn gọn, thông dụng." },
+              { "tu": "thiết yếu", "sac_thai": "Cơ bản cho đời sống, sản xuất.", "vi_du": "hàng hóa thiết yếu" }
+            ]
+          },
+          {
+            "ten": "Nhóm mạnh hơn",
+            "muc_do": "manh",
+            "muc": [
+              { "tu": "không thể thiếu", "sac_thai": "Nhấn mạnh: thiếu thì không được." },
+              { "tu": "bắt buộc", "sac_thai": "Phải làm theo quy định, không có lựa chọn." },
+              { "tu": "cấp thiết", "sac_thai": "Vừa cần vừa gấp." },
+              { "tu": "cấp bách", "sac_thai": "Rất gấp, không thể chậm trễ." }
+            ]
+          },
+          {
+            "ten": "Nhóm nhẹ hơn",
+            "muc_do": "nhe",
+            "muc": [
+              { "tu": "nên có", "sac_thai": "Nhẹ: có thì tốt hơn, thiếu cũng chưa sao." },
+              { "tu": "hữu ích", "sac_thai": "Có ích; không hàm ý bắt buộc phải có." }
+            ]
+          }
+        ],
+        "luu_y": [
+          "\"Tất yếu\" nghĩa là chắc chắn xảy ra theo quy luật, khác \"cần thiết\".",
+          "\"Thiết thực\" là sát với thực tế, có ích thật; không đồng nghĩa với \"cần thiết\"."
+        ],
+        "trai_nghia": [{ "tu": "không cần thiết" }, { "tu": "thừa" }, { "tu": "vô ích" }]
+      }
+    ],
+    "lien_quan": ["quan-trong"],
+    "da_duyet": false,
+    "cap_nhat": "2026-12-09"
+  },
+  {
+    "id": "manh-me",
+    "tu": "mạnh mẽ",
+    "loai": "tu",
+    "tu_loai": "tính từ",
+    "linh_vuc": ["thông dụng"],
+    "nghia": [
+      {
+        "dinh_nghia": "Có sức mạnh lớn, biểu hiện dứt khoát, có sức tác động.",
+        "nhom": [
+          {
+            "ten": "Nhóm trung tính",
+            "muc_do": "trung_tinh",
+            "muc": [
+              { "tu": "mạnh", "sac_thai": "Ngắn gọn, thông dụng." },
+              { "tu": "vững vàng", "sac_thai": "Bền vững, không dao động; dùng cho tinh thần, bước đi." },
+              { "tu": "rắn rỏi", "sac_thai": "Khỏe, gọn, cứng cỏi; dùng cho dáng người, giọng nói." }
+            ]
+          },
+          {
+            "ten": "Nhóm ý chí",
+            "muc": [
+              { "tu": "kiên cường", "sac_thai": "Không chịu khuất phục trước khó khăn, thử thách." },
+              { "tu": "quyết liệt", "sac_thai": "Dứt khoát đến cùng; hay dùng trong chỉ đạo hành chính.", "vi_du": "chỉ đạo quyết liệt" }
+            ]
+          },
+          {
+            "ten": "Nhóm mạnh hơn",
+            "muc_do": "manh",
+            "muc": [
+              { "tu": "mãnh liệt", "sac_thai": "Rất mạnh; dùng cho tình cảm, khát vọng." },
+              { "tu": "dữ dội", "sac_thai": "Cường độ rất lớn; dùng cho thiên tai, xung đột, cơn đau." },
+              { "tu": "hùng mạnh", "sac_thai": "Dùng cho quốc gia, quân đội, tập thể lớn." },
+              { "tu": "vũ bão", "sac_thai": "Tốc độ, sức mạnh như bão; thường đi với \"phát triển\"." }
+            ]
+          },
+          {
+            "ten": "Nhóm khẩu ngữ",
+            "muc": [
+              { "tu": "chắc nịch", "sac_thai": "Dùng cho giọng nói, lời khẳng định đầy tự tin." },
+              { "tu": "cứng", "sac_thai": "Khẩu ngữ; giỏi, vững về chuyên môn.", "vi_du": "tay nghề cứng" }
+            ]
+          }
+        ],
+        "luu_y": [
+          "\"Mãnh liệt\" dùng cho tình cảm, khát vọng; \"dữ dội\" dùng cho hiện tượng, xung đột; \"hùng mạnh\" dùng cho tập thể lớn. Không thay lẫn."
+        ],
+        "trai_nghia": [{ "tu": "yếu ớt" }, { "tu": "yếu đuối" }, { "tu": "nhu nhược", "ghi_chu": "Thiếu ý chí, dễ khuất phục; có ý chê." }]
+      }
+    ],
+    "da_duyet": false,
+    "cap_nhat": "2026-12-09"
+  },
+  {
+    "id": "bat-dau",
+    "tu": "bắt đầu",
+    "loai": "tu",
+    "tu_loai": "động từ",
+    "linh_vuc": ["thông dụng"],
+    "nghia": [
+      {
+        "dinh_nghia": "Làm bước đầu tiên của một việc, một quá trình.",
+        "nhom": [
+          {
+            "ten": "Nhóm trung tính",
+            "muc": [
+              { "tu": "mở đầu", "sac_thai": "Phần đầu của một bài viết, sự kiện, câu chuyện." },
+              { "tu": "khởi đầu", "sac_thai": "Văn viết hơn \"bắt đầu\"." },
+              { "tu": "bắt tay vào", "sac_thai": "Bắt đầu làm một việc cụ thể, có hành động ngay." }
+            ]
+          },
+          {
+            "ten": "Nhóm trang trọng, gắn với sự kiện",
+            "muc": [
+              { "tu": "khởi động", "sac_thai": "Bắt đầu một chương trình, dự án, chiến dịch." },
+              { "tu": "khai mạc", "sac_thai": "Chính thức mở đầu hội nghị, lễ hội, giải đấu." },
+              { "tu": "khai giảng", "sac_thai": "Bắt đầu năm học, khóa học." },
+              { "tu": "khai trương", "sac_thai": "Mở cửa hàng, cơ sở kinh doanh lần đầu." },
+              { "tu": "khởi công", "sac_thai": "Bắt đầu xây dựng một công trình." },
+              { "tu": "phát động", "sac_thai": "Kêu gọi mọi người cùng bắt đầu một phong trào." }
+            ]
+          },
+          {
+            "ten": "Nhóm văn chương",
+            "muc": [
+              { "tu": "manh nha", "sac_thai": "Mới bắt đầu nhen nhóm, chưa rõ hình hài." },
+              { "tu": "chớm", "sac_thai": "Vừa mới bắt đầu.", "vi_du": "chớm thu, chớm nở" }
+            ]
+          }
+        ],
+        "luu_y": [
+          "Các từ trang trọng gắn với đối tượng cố định: khai mạc (hội nghị), khai giảng (năm học), khai trương (cửa hàng), khởi công (công trình). Không đổi chéo."
+        ],
+        "trai_nghia": [{ "tu": "kết thúc" }, { "tu": "chấm dứt" }]
+      }
+    ],
+    "lien_quan": ["ket-thuc"],
+    "da_duyet": false,
+    "cap_nhat": "2026-12-09"
+  },
+  {
+    "id": "ket-thuc",
+    "tu": "kết thúc",
+    "loai": "tu",
+    "tu_loai": "động từ",
+    "linh_vuc": ["thông dụng"],
+    "nghia": [
+      {
+        "dinh_nghia": "Đi đến chỗ cuối cùng, không tiếp tục nữa.",
+        "nhom": [
+          {
+            "ten": "Nhóm trung tính",
+            "muc": [
+              { "tu": "hết", "sac_thai": "Khẩu ngữ, ngắn gọn." },
+              { "tu": "xong", "sac_thai": "Nhấn vào việc đã làm xong." },
+              {
+                "tu": "chấm dứt",
+                "sac_thai": "Dừng hẳn, thường do chủ động; dùng cho quan hệ, hợp đồng, tình trạng.",
+                "vi_du": "chấm dứt hợp đồng"
+              },
+              { "tu": "hoàn thành", "sac_thai": "Làm xong trọn vẹn, nhấn vào kết quả." }
+            ]
+          },
+          {
+            "ten": "Nhóm trang trọng",
+            "muc": [
+              { "tu": "bế mạc", "sac_thai": "Chính thức kết thúc hội nghị, lễ hội, giải đấu." },
+              { "tu": "khép lại", "sac_thai": "Văn viết, báo chí; kết thúc một giai đoạn, một sự kiện." },
+              { "tu": "tổng kết", "sac_thai": "Kết thúc kèm đánh giá lại toàn bộ." }
+            ]
+          },
+          {
+            "ten": "Nhóm theo quyết định",
+            "muc": [{ "tu": "đình chỉ", "sac_thai": "Buộc dừng theo quyết định của cơ quan có thẩm quyền, thường là tạm thời." }]
+          },
+          {
+            "ten": "Nhóm văn chương",
+            "muc": [
+              { "tu": "hạ màn", "sac_thai": "Hình ảnh sân khấu; kết thúc một sự kiện, một thời kỳ." },
+              { "tu": "cáo chung", "sac_thai": "Văn viết; sự chấm dứt của một chế độ, một thời kỳ." }
+            ]
+          }
+        ],
+        "luu_y": [
+          "\"Hoàn thành\" nhấn vào việc đã làm xong trọn vẹn; \"kết thúc\" chỉ thời điểm dừng. Một dự án có thể kết thúc mà chưa hoàn thành.",
+          "\"Bế mạc\" chỉ dùng cho sự kiện có \"khai mạc\"."
+        ],
+        "trai_nghia": [{ "tu": "bắt đầu" }, { "tu": "khởi đầu" }, { "tu": "tiếp tục", "ghi_chu": "Trái nghĩa theo nghĩa \"không dừng lại\"." }]
+      }
+    ],
+    "lien_quan": ["bat-dau"],
+    "da_duyet": false,
+    "cap_nhat": "2026-12-09"
+  },
+  {
+    "id": "nhieu",
+    "tu": "nhiều",
+    "loai": "tu",
+    "tu_loai": "tính từ",
+    "linh_vuc": ["thông dụng"],
+    "nghia": [
+      {
+        "dinh_nghia": "Có số lượng lớn hoặc mức độ cao.",
+        "nhom": [
+          {
+            "ten": "Nhóm nhẹ hơn",
+            "muc_do": "nhe",
+            "muc": [
+              { "tu": "kha khá", "sac_thai": "Khẩu ngữ: khá nhiều, chưa đến mức rất nhiều." },
+              { "tu": "không ít", "sac_thai": "Nói giảm; thường ngụ ý thật ra là nhiều.", "vi_du": "Không ít người đã phản đối." }
+            ]
+          },
+          {
+            "ten": "Nhóm trung tính",
+            "muc_do": "trung_tinh",
+            "muc": [
+              { "tu": "lắm", "sac_thai": "Khẩu ngữ; thường đứng sau từ được bổ nghĩa.", "vi_du": "đông lắm" },
+              { "tu": "đông", "sac_thai": "Chỉ dùng cho người và động vật." },
+              { "tu": "hàng loạt", "sac_thai": "Nhiều cái cùng loại, xảy ra cùng lúc." }
+            ]
+          },
+          {
+            "ten": "Nhóm mạnh hơn",
+            "muc_do": "manh",
+            "muc": [
+              { "tu": "vô số", "sac_thai": "Nhiều không đếm xuể." },
+              { "tu": "vô vàn", "sac_thai": "Văn viết; nhiều không kể hết." },
+              { "tu": "dồi dào", "sac_thai": "Nhiều và không cạn; dùng cho nguồn lực, sức khỏe." },
+              { "tu": "phong phú", "sac_thai": "Nhiều và đa dạng; sắc thái khen." }
+            ]
+          },
+          {
+            "ten": "Nhóm chê",
+            "muc": [
+              { "tu": "đầy rẫy", "sac_thai": "Nhiều đến mức tràn lan; có ý chê.", "vi_du": "đầy rẫy sai sót" },
+              { "tu": "nhan nhản", "sac_thai": "Khẩu ngữ; xuất hiện khắp nơi, có ý chê." }
+            ]
+          },
+          {
+            "ten": "Nhóm khẩu ngữ",
+            "muc": [
+              { "tu": "cả đống", "sac_thai": "Khẩu ngữ, phóng đại: rất nhiều." },
+              { "tu": "khối", "sac_thai": "Khẩu ngữ; đứng trước danh từ.", "vi_du": "khối việc phải làm" }
+            ]
+          }
+        ],
+        "luu_y": ["\"Phong phú\" ngụ ý đa dạng, khen; \"đầy rẫy\", \"nhan nhản\" mang ý chê. \"Đông\" chỉ dùng cho người và vật sống."],
+        "trai_nghia": [{ "tu": "ít" }, { "tu": "hiếm" }, { "tu": "khan hiếm", "ghi_chu": "Dùng cho hàng hóa, nguồn cung." }]
+      }
+    ],
+    "da_duyet": false,
+    "cap_nhat": "2026-12-09"
+  }
+]
