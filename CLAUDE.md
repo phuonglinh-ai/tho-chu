@@ -348,7 +348,8 @@ Một prompt mẫu để chủ repo dán vào Claude (hoặc dùng cùng skill t
 2. Chủ repo duyệt đợt 1; sửa dữ liệu theo góp ý (văn phong, độ dài `sac_thai`, tên nhóm). Các điểm Claude chưa chắc, cần chủ repo xác nhận: từ "mỹ lệ" (mục *đẹp*), từ lóng "làm màu" (mục *thể hiện*), lưu ý "bảo đảm"/"đảm bảo" (mục *bảo đảm*).
 3. Soạn 6 file còn lại (`thong-dung-02..04`, `hanh-chinh-02..04`), không trùng `id` với các mục đã có, chạy `npm run check` sau mỗi file.
    - **Đã xong `thong-dung-02`** (25 mục, soạn trong lúc chờ duyệt đợt 1, theo yêu cầu của chủ repo): giải thích, tìm hiểu, suy nghĩ, hiểu, sợ, tức giận, ngạc nhiên, hạnh phúc, mệt mỏi, chậm, thông minh, cẩn thận, tốt, xấu, lớn, nhỏ, ít, bao gồm, nhấn mạnh, đạt được, tăng, giảm, tiếp tục, cơ hội, vấn đề. `npm run check` 0 lỗi, 0 cảnh báo (tổng 75 mục). Khi có góp ý duyệt đợt 1 về văn phong, độ dài `sac_thai`, tên nhóm, áp dụng cả cho file này.
-   - Còn lại: `thong-dung-03..04`, `hanh-chinh-02..04`.
+   - **Đã xong `hanh-chinh-02`** (25 mục): kiểm tra, giám sát, đánh giá, tổng kết, báo cáo, đề nghị, yêu cầu, quy định, quản lý, cải cách, đổi mới, hoàn thiện, tuyên truyền, vận động, ưu tiên, trọng tâm, minh bạch, trách nhiệm, vi phạm, lãng phí, phản ánh, tiếp thu, thống nhất, quyết liệt, bức xúc. `npm run check` 0 lỗi, 0 cảnh báo (tổng 100 mục). Cũng soạn trước khi có góp ý đợt 1.
+   - Còn lại: `thong-dung-03..04`, `hanh-chinh-03..04`.
 4. Viết `docs/prompt-tao-du-lieu.md` (README đang trỏ tới file này nhưng file chưa có).
 5. Chức năng phụ mục 6.2: xem trước file JSON trên máy, PWA offline, chế độ tối.
 6. (Bổ sung 2026-12-09, chưa làm) Danh mục từ hay nhầm lẫn, từ láy, từ Hán Việt hay đọc sai, viết sai: xem mục 13.
