@@ -1,0 +1,80 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <title>Thợ Chữ · Gọt giũa từng con chữ</title>
+  <meta name="description" content="Thợ Chữ · Gọt giũa từng con chữ. Tra cứu từ đồng nghĩa, gần nghĩa tiếng Việt theo sắc thái, kèm gợi ý chọn từ theo mục đích.">
+  <meta name="theme-color" content="#f4efe5">
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='12' fill='%23f4efe5'/%3E%3Ctext x='32' y='46' font-family='Georgia,serif' font-style='italic' font-size='40' text-anchor='middle' fill='%232f2a25'%3ET%3C/text%3E%3C/svg%3E">
+  <link rel="preload" href="fonts/inter-latin.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body class="view-list">
+  <a class="skip-link" href="#noi-dung" data-skip>Bỏ qua, tới nội dung</a>
+
+  <!-- Bộ biểu tượng SVG, dùng lại bằng <use href="#i-..."> -->
+  <svg width="0" height="0" style="position:absolute" aria-hidden="true" focusable="false">
+    <symbol id="i-search" viewBox="0 0 24 24"><circle cx="11" cy="11" r="6.5" fill="none" stroke="currentColor" stroke-width="1.8"/><path d="M16 16l4.5 4.5" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"/></symbol>
+    <symbol id="i-copy" viewBox="0 0 24 24"><rect x="8.5" y="8.5" width="11" height="11" rx="2" fill="none" stroke="currentColor" stroke-width="1.7"/><path d="M15.5 8.5V6a1.5 1.5 0 0 0-1.5-1.5H6A1.5 1.5 0 0 0 4.5 6v8A1.5 1.5 0 0 0 6 15.5h2.5" fill="none" stroke="currentColor" stroke-width="1.7"/></symbol>
+    <symbol id="i-check" viewBox="0 0 24 24"><path d="M5 12.5l4.5 4.5L19 7.5" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></symbol>
+    <symbol id="i-shuffle" viewBox="0 0 24 24"><path d="M4 7h3.5c2 0 3.2 1 4.3 2.6l2.4 3.8c1.1 1.6 2.3 2.6 4.3 2.6H20M4 17h3.5c1.4 0 2.4-.5 3.2-1.3M13.3 8.3C14.1 7.5 15.1 7 16.5 7H20M17.5 4.5L20 7l-2.5 2.5M17.5 14.5L20 17l-2.5 2.5" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"/></symbol>
+    <symbol id="i-back" viewBox="0 0 24 24"><path d="M19 12H5.5M11 6l-6 6 6 6" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></symbol>
+    <symbol id="i-prev" viewBox="0 0 24 24"><path d="M14.5 6l-6 6 6 6" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></symbol>
+    <symbol id="i-next" viewBox="0 0 24 24"><path d="M9.5 6l6 6-6 6" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></symbol>
+    <symbol id="i-close" viewBox="0 0 24 24"><path d="M6.5 6.5l11 11M17.5 6.5l-11 11" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"/></symbol>
+    <symbol id="i-link" viewBox="0 0 24 24"><path d="M10 14a4 4 0 0 0 5.7 0l3-3a4 4 0 0 0-5.7-5.7l-1 1M14 10a4 4 0 0 0-5.7 0l-3 3a4 4 0 0 0 5.7 5.7l1-1" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round"/></symbol>
+  </svg>
+
+  <header class="topbar">
+    <a class="brand" href="#/" aria-label="Thợ Chữ, về trang đầu">
+      <span class="brand-name">Thợ Chữ</span>
+      <span class="brand-slogan">Gọt giũa từng con chữ</span>
+    </a>
+    <button type="button" class="btn-ghost" id="nut-ngau-nhien" title="Mở một mục ngẫu nhiên">
+      <svg class="icon" aria-hidden="true"><use href="#i-shuffle"/></svg>
+      <span>Ngẫu nhiên</span>
+    </button>
+  </header>
+
+  <div class="layout">
+    <aside class="pane-list" id="danh-muc" aria-label="Danh mục và tìm kiếm">
+      <p class="intro-narrow only-narrow" id="loi-chao">Tra từ đồng nghĩa, gần nghĩa tiếng Việt theo sắc thái: nhẹ hơn, tương đương hay mạnh hơn, trang trọng hay khẩu ngữ.</p>
+      <form class="search" role="search" id="form-tim" autocomplete="off">
+        <label for="o-tim" class="eyebrow">Tìm từ hoặc cụm từ</label>
+        <div class="search-box">
+          <svg class="icon" aria-hidden="true"><use href="#i-search"/></svg>
+          <input id="o-tim" type="search" inputmode="search" enterkeyhint="search"
+                 placeholder="khó khăn, kho khan…" spellcheck="false" autocapitalize="off"
+                 aria-describedby="goi-y-tim" aria-controls="ds">
+          <button type="button" class="btn-icon" id="nut-xoa" aria-label="Xóa ô tìm kiếm" hidden>
+            <svg class="icon" aria-hidden="true"><use href="#i-close"/></svg>
+          </button>
+        </div>
+        <p id="goi-y-tim" class="hint">Gõ có dấu hay không dấu đều được.</p>
+        <label class="toggle">
+          <input type="checkbox" id="tim-noi-dung" checked>
+          <span>Tìm cả trong nội dung <span class="hint">(từ nằm trong các nhóm đồng nghĩa)</span></span>
+        </label>
+      </form>
+
+      <div class="filters" id="loc-linh-vuc" role="group" aria-label="Lọc theo lĩnh vực"></div>
+      <nav class="alphabet" id="bang-chu-cai" aria-label="Nhảy tới chữ cái"></nav>
+
+      <p class="list-meta" id="trang-thai-ds" role="status" aria-live="polite"></p>
+      <div id="ds" class="entry-list"></div>
+
+      <footer class="colophon">
+        <p><span class="colophon-name">Thợ Chữ</span> · Gọt giũa từng con chữ</p>
+        <p>Dữ liệu tự soạn, mục có nhãn “Chưa duyệt” chưa được rà soát.</p>
+      </footer>
+    </aside>
+
+    <main class="pane-detail" id="noi-dung" tabindex="-1" aria-live="off"></main>
+  </div>
+
+  <div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+  <script type="module" src="app.js"></script>
+</body>
+</html>

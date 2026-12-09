@@ -1,0 +1,296 @@
+# CLAUDE.md: Thợ Chữ, website tra cứu từ đồng nghĩa tiếng Việt
+
+## 0. Tên dự án (đã chốt)
+
+**Thợ Chữ.** Tên giữ đúng như vậy, không thêm bớt chữ (không "Thợ Cả Chữ", "Nghệ Nhân Chữ"...): tinh thần khiêm tốn, nhã nhặn của người thợ làm nghề chữ.
+
+- Dùng tên này cho `<title>`, tiêu đề trang, README, `manifest.webmanifest` (PWA).
+- Mô tả "tra cứu từ đồng nghĩa theo sắc thái" chỉ là dòng giải thích phụ, không thay cho tên.
+- **Repo:** https://github.com/phuonglinh-ai/tho-chu.git (nhánh `main`). Địa chỉ GitHub Pages dự kiến: https://phuonglinh-ai.github.io/tho-chu/ (website phải chạy được dưới đường dẫn con `/tho-chu/`, nên mọi đường dẫn tài nguyên đều là đường dẫn tương đối).
+
+### Slogan (đã chốt): *Gọt giũa từng con chữ*
+
+Cách bố trí trên giao diện:
+
+- **Đầu trang (header):** tên "Thợ Chữ" bằng Playfair Display in nghiêng; slogan nằm ngay dưới tên, cỡ nhỏ, chữ Inter màu xám nhạt. Trên điện thoại, khi đang xem trang chi tiết thì ẩn slogan để dành chỗ cho nội dung; ở danh mục và trên màn rộng thì luôn hiện.
+- **Màn chào (chưa chọn mục nào, cột phải trên màn rộng hoặc khi mới mở trang):** tên lớn, slogan in nghiêng cỡ vừa bên dưới, một đường kẻ mảnh ngăn cách, rồi một câu giới thiệu ngắn ("Tra từ đồng nghĩa, gần nghĩa tiếng Việt theo sắc thái…") và số mục đang có.
+- **Tiêu đề tab:** trang chủ là `Thợ Chữ · Gọt giũa từng con chữ`; trang chi tiết là `<từ> · Thợ Chữ`.
+- **Chân trang, meta description, `manifest.webmanifest`, README:** dùng slogan làm dòng mô tả ngắn.
+
+## 1. Mục tiêu
+
+Xây dựng một website tĩnh để tra cứu từ đồng nghĩa, gần nghĩa tiếng Việt, **phân nhóm theo sắc thái**, dùng được ở bất kỳ đâu (máy tính, điện thoại) mà không cần đến Claude.
+
+Website là phiên bản "đóng gói sẵn" của một skill Claude đã có: với mỗi từ hoặc cụm từ, skill liệt kê các từ thay thế theo nhóm sắc thái, kèm gợi ý chọn từ theo mục đích và phần lưu ý. Website hiển thị lại đúng cấu trúc đó từ dữ liệu JSON soạn sẵn.
+
+## 2. Ràng buộc bắt buộc
+
+- **Deploy bằng GitHub Pages (miễn phí).** Website hoàn toàn tĩnh: không máy chủ, không cơ sở dữ liệu, không API ghi dữ liệu.
+- **Website chỉ đọc JSON.** Không có chức năng ghi dữ liệu từ giao diện web.
+- **Cách bổ sung dữ liệu duy nhất:** chủ repo thêm hoặc sửa file JSON trong thư mục `data/` (qua GitHub web, kể cả trên điện thoại, hoặc qua git). Sau khi push, GitHub Actions tự kiểm tra, gộp dữ liệu và deploy lại.
+- **Công nghệ đơn giản:** HTML, CSS, JavaScript thuần. Không dùng framework, không bundler. Script build chạy bằng Node.js, ưu tiên không có dependency (nếu cần kiểm tra schema thì chỉ dùng một thư viện nhẹ như `ajv`).
+- **Giao diện tiếng Việt**, ưu tiên hiển thị tốt trên điện thoại (mobile-first).
+- **Repo công khai.** GitHub Pages trên gói miễn phí chỉ chạy với repo public, nên mọi file trong repo (kể cả `data/`) đều công khai. Chỉ đưa vào dữ liệu tự soạn (qua skill rồi chủ repo rà soát). **Không chép nội dung từ sách, từ điển hay website khác**, kể cả từ hai ứng dụng cũ của chủ repo (nangcapvontu, tu-dien-tu-te: nội dung nangcapvontu lấy từ sách đã xuất bản).
+
+## 3. Cấu trúc repo đề xuất
+
+```
+/
+├── CLAUDE.md
+├── README.md                  # Hướng dẫn thêm dữ liệu cho chủ repo (tiếng Việt)
+├── data/                      # Dữ liệu nguồn, mỗi file là một mảng các mục
+│   ├── thong-dung-01.json
+│   ├── hanh-chinh-01.json
+│   └── ...
+├── schema/
+│   └── entry.schema.json      # JSON Schema cho một mục từ
+├── scripts/
+│   └── build.mjs              # Kiểm tra + gộp dữ liệu + tạo chỉ mục tìm kiếm
+├── site/                      # Mã nguồn website
+│   ├── index.html
+│   ├── style.css
+│   ├── app.js
+│   └── fonts/                 # Playfair Display, Inter (woff2, latin + vietnamese) và giấy phép OFL
+├── docs/
+│   └── prompt-tao-du-lieu.md  # Prompt mẫu để nhờ Claude soạn file JSON mới đúng schema
+└── .github/workflows/
+    └── deploy.yml             # Build và deploy lên GitHub Pages
+```
+
+Thư mục output khi build: `dist/` (không commit, chỉ dùng trong Actions). `dist/` gồm toàn bộ nội dung `site/` cộng với `dist/data/words.json` và `dist/data/search-index.json`.
+
+## 4. Định dạng dữ liệu (JSON)
+
+Mỗi file trong `data/` là **một mảng** các mục. Tên file tùy ý, miễn có đuôi `.json`.
+
+### 4.1. Cấu trúc một mục
+
+```json
+{
+  "id": "gay-kho-khan",
+  "tu": "gây khó khăn",
+  "loai": "cum_tu",
+  "tu_loai": "cụm động từ",
+  "linh_vuc": ["hành chính", "chính luận"],
+  "nghia": [
+    {
+      "dinh_nghia": "Làm cho việc thực hiện trở nên vất vả, trở ngại đối với người khác.",
+      "nhom": [
+        {
+          "ten": "Nhóm trung tính",
+          "muc_do": "trung_tinh",
+          "muc": [
+            { "tu": "gây trở ngại", "sac_thai": "Gần tương đương, trang trọng hơn một chút." },
+            { "tu": "gây vướng mắc", "sac_thai": "Nhấn vào việc bị tắc ở một khâu cụ thể." }
+          ]
+        },
+        {
+          "ten": "Nhóm giảm nhẹ, tế nhị",
+          "muc_do": "nhe",
+          "muc": [
+            {
+              "tu": "có thể gây lúng túng",
+              "sac_thai": "Nhẹ, thận trọng; nhấn vào việc không biết phải làm thế nào.",
+              "vi_du": "Cách làm này có thể gây khó khăn, lúng túng cho người dân trong quá trình thực hiện."
+            }
+          ]
+        },
+        {
+          "ten": "Nhóm mạnh hơn, phê phán",
+          "muc_do": "manh",
+          "muc": [
+            { "tu": "gây phiền hà", "sac_thai": "Tiêu cực, thường ngụ ý lỗi ở người thi hành." }
+          ]
+        }
+      ],
+      "goi_y": [
+        { "muc_dich": "Góp ý nhẹ nhàng, mang tính xây dựng", "nen_dung": ["chưa thật sự thuận tiện", "có thể gây lúng túng"] },
+        { "muc_dich": "Lập luận theo tiêu chí chính sách", "nen_dung": ["làm tăng chi phí tuân thủ"] }
+      ],
+      "luu_y": [
+        "Không dùng \"nhũng nhiễu\" thay thế: từ này quy lỗi cho hành vi của cán bộ."
+      ],
+      "trai_nghia": [
+        { "tu": "tạo thuận lợi" },
+        { "tu": "tạo điều kiện", "ghi_chu": "Thường đi kèm \"cho\": tạo điều kiện cho người dân." }
+      ]
+    }
+  ],
+  "lien_quan": ["kho-khan", "phuc-tap"],
+  "da_duyet": false,
+  "cap_nhat": "2026-12-09"
+}
+```
+
+### 4.2. Quy định trường
+
+| Trường | Bắt buộc | Mô tả |
+|---|---|---|
+| `id` | có | Slug không dấu, chữ thường, nối bằng `-`. Duy nhất trong toàn bộ dữ liệu. |
+| `tu` | có | Từ hoặc cụm từ gốc, viết đúng chính tả, có dấu. |
+| `loai` | có | `"tu"` hoặc `"cum_tu"`. |
+| `tu_loai` | không | Động từ, danh từ, tính từ, cụm động từ... |
+| `linh_vuc` | không | Mảng nhãn, ví dụ: `"thông dụng"`, `"hành chính"`, `"chính luận"`, `"văn chương"`, `"học thuật"`, `"khẩu ngữ"`. |
+| `nghia` | có | Mảng, **ít nhất 1 phần tử**. Từ đa nghĩa phải tách mỗi nghĩa thành một phần tử riêng. |
+| `nghia[].dinh_nghia` | có | Một câu giải nghĩa ngắn. |
+| `nghia[].nhom` | có | Mảng nhóm sắc thái. Tên nhóm linh hoạt theo từ, không áp khuôn cứng. Bỏ nhóm trống. |
+| `nhom[].muc_do` | không | Mức độ của cả nhóm so với từ gốc: `"nhe"` (nhẹ hơn, giảm nhẹ, tế nhị), `"trung_tinh"` (tương đương), `"manh"` (mạnh hơn, nhấn mạnh, phê phán). Website hiển thị thành nhãn màu cạnh tên nhóm. Bỏ trống nếu nhóm không xếp được theo mức độ (ví dụ nhóm khẩu ngữ, nhóm văn chương). |
+| `nhom[].muc[].tu` | có | Từ hoặc cụm từ thay thế. |
+| `nhom[].muc[].sac_thai` | có | Mô tả sắc thái, mức độ, cách dùng. **Không được để trống hoặc ghi chung chung.** |
+| `nhom[].muc[].vi_du` | không | Câu hoặc cụm ví dụ. |
+| `nghia[].goi_y` | không | Gợi ý chọn từ theo mục đích. |
+| `nghia[].luu_y` | không | Từ dễ nhầm, giới hạn khi thay thế, văn phong đặc thù. |
+| `nghia[].trai_nghia` | không | Mảng từ trái nghĩa **của riêng nghĩa này**. Mỗi phần tử: `tu` (bắt buộc), `ghi_chu` (không bắt buộc, nêu giới hạn hoặc cách dùng). |
+| `lien_quan` | không | Mảng `id` của các mục liên quan, để hiển thị liên kết chéo. |
+| `da_duyet` | có | `true` nếu chủ repo đã rà soát; dữ liệu do AI soạn mặc định là `false`. |
+| `cap_nhat` | không | Ngày cập nhật, dạng `YYYY-MM-DD`. |
+
+Viết schema này thành `schema/entry.schema.json` (JSON Schema draft 2020-12).
+
+## 5. Script build (`scripts/build.mjs`)
+
+Chạy bằng `node scripts/build.mjs`. Các bước:
+
+1. Đọc tất cả file `data/*.json`. Mỗi file phải là một mảng hợp lệ.
+2. Kiểm tra từng mục theo schema. Báo lỗi rõ ràng, có **tên file, vị trí mục, `id`, trường bị lỗi**, bằng tiếng Việt.
+3. Kiểm tra trùng `id` giữa các file. Trùng là lỗi, build thất bại, báo cả hai vị trí.
+4. Cảnh báo (không làm thất bại build): `lien_quan` trỏ tới `id` không tồn tại; `sac_thai` quá ngắn (dưới khoảng 10 ký tự); một từ vừa nằm trong `nhom` vừa nằm trong `trai_nghia` của cùng một nghĩa.
+5. Gộp toàn bộ thành `dist/data/words.json`.
+6. Tạo `dist/data/search-index.json` gồm các khóa tìm kiếm đã chuẩn hóa:
+   - khóa từ `tu` của mục (trỏ tới chính mục đó, loại "mục chính");
+   - khóa từ mọi `nhom[].muc[].tu` (trỏ ngược về mục chứa nó, loại "xuất hiện trong").
+   - Không đưa `trai_nghia` vào chỉ mục: gõ "thuận lợi" không được ra mục "gây khó khăn" như một kết quả đồng nghĩa.
+7. Sao chép `site/` vào `dist/`.
+8. In tóm tắt: số file, số mục, số mục đã duyệt, số cảnh báo.
+
+Thêm `npm run build`, và `npm run check` (chỉ kiểm tra, không xuất file) để chủ repo có thể kiểm tra trên máy.
+
+### Chuẩn hóa chuỗi tìm kiếm
+
+Dùng chung một hàm cho cả build và website:
+- chuyển chữ thường;
+- `normalize('NFD')`, bỏ dấu thanh và dấu phụ;
+- thay `đ` thành `d`;
+- gộp khoảng trắng thừa, cắt hai đầu.
+
+Ví dụ: `"Khó khăn"` thành `"kho khan"`; `"đơn giản"` thành `"don gian"`.
+
+## 6. Website (`site/`)
+
+### 6.1. Chức năng bắt buộc
+
+- **Ô tìm kiếm** ở đầu trang, gõ đến đâu gợi ý đến đó (debounce khoảng 150 ms).
+- **Tìm có dấu và không dấu** đều được.
+- **Thứ tự kết quả:** khớp đúng mục chính, rồi mục chính bắt đầu bằng chuỗi tìm, rồi mục chính chứa chuỗi tìm, rồi các mục mà từ cần tìm "xuất hiện trong" (tra ngược: gõ "trở ngại" vẫn ra mục "gây khó khăn", có ghi chú nhỏ "xuất hiện trong nhóm ...").
+- **Trang chi tiết một mục**, hiển thị đúng cấu trúc của skill:
+  - tiêu đề: Từ đồng nghĩa với "<từ>", kèm từ loại và nhãn lĩnh vực;
+  - với từ đa nghĩa: mỗi nghĩa một khối (hoặc tab), có dòng định nghĩa;
+  - mỗi nhóm là một bảng hai cột: **Từ** (in đậm) và **Sắc thái / Cách dùng**, ví dụ in nghiêng bên dưới nếu có; nếu nhóm có `muc_do` thì hiện nhãn màu nhỏ cạnh tên nhóm ("Nhẹ hơn", "Tương đương", "Mạnh hơn"), màu không phải là cách duy nhất để phân biệt (luôn kèm chữ);
+  - bảng "Gợi ý chọn từ theo mục đích";
+  - danh sách "Lưu ý";
+  - khối "Trái nghĩa" (nếu có), tách biệt rõ với các nhóm đồng nghĩa, có nút sao chép như từ thay thế;
+  - liên kết tới các mục liên quan;
+  - nhãn "Chưa duyệt" kín đáo nếu `da_duyet` là `false`.
+- **Nút sao chép** cạnh mỗi từ thay thế (chép đúng chữ, không kèm mô tả). Hiện thông báo ngắn "Đã sao chép".
+- **Bấm vào một từ thay thế** mà từ đó cũng là mục chính thì mở mục đó.
+- **URL có thể chia sẻ, đánh dấu**: dùng hash, ví dụ `#/tu/gay-kho-khan` và `#/tim/kho khan`. Nút Back của trình duyệt hoạt động đúng.
+- **Lọc theo lĩnh vực** (thông dụng, hành chính, chính luận...) ở trang kết quả.
+- **Trạng thái rỗng:** khi không tìm thấy, hiện thông báo thân thiện kèm vài gợi ý mục gần giống (theo khoảng cách chuỗi đơn giản).
+
+### 6.2. Chức năng phụ (làm sau khi phần bắt buộc chạy ổn)
+
+- **Xem trước file JSON trên máy:** chọn một file `.json` từ máy, website kiểm tra theo schema và hiển thị thử như trang chi tiết. **Chỉ xem trên trình duyệt, không lưu, không gửi đi đâu.** Mục đích: kiểm tra file trước khi đưa lên repo.
+- **Dùng offline (PWA):** service worker lưu `words.json` và giao diện để tra cứu khi mất mạng.
+- **Chế độ tối** theo cài đặt hệ thống.
+
+### 6.3. Yêu cầu giao diện
+
+- Mobile-first, chữ dễ đọc (thân bài 16px trở lên), bảng cuộn ngang được trên màn hình hẹp.
+- Font hỗ trợ tiếng Việt đầy đủ: dùng font đặt trong repo theo mục 6.4, có font hệ thống dự phòng.
+- Không dùng tài nguyên từ CDN bắt buộc; website phải chạy được chỉ với file trong repo.
+- Khả năng truy cập: điều hướng được bằng bàn phím, ô tìm kiếm có nhãn, độ tương phản đủ.
+
+### 6.4. Hướng giao diện (đã chốt)
+
+Kết hợp hai ứng dụng cũ của chủ repo: **chức năng của nangcapvontu, giao diện của tu-dien-tu-te**. Chỉ học cách làm, không chép nội dung (xem mục 2).
+
+- **nangcapvontu** (https://nangcapvontu.vercel.app), lấy phần chức năng:
+  - trên điện thoại, danh sách và chi tiết là hai màn riêng, có nút "← Danh mục" để quay lại; trên màn rộng thì hai cột;
+  - URL theo hash, dùng `history.pushState` để nút Back hoạt động;
+  - bảng chữ cái A, Ă, Â… Y để nhảy nhanh trong danh mục;
+  - nút "Ngẫu nhiên", nút "Mục trước / Mục sau" ở cuối trang chi tiết;
+  - tùy chọn "Tìm cả trong nội dung" (tương ứng tra ngược "xuất hiện trong").
+- **tu-dien-tu-te** (https://tu-dien-tu-te.vercel.app), lấy phần giao diện:
+  - cảm giác như trang sách: nền sáng màu be, chữ xám đậm, nhiều khoảng trống, ít màu;
+  - tiêu đề dùng chữ có chân (Playfair Display, có thể in nghiêng); thân bài và bảng sắc thái dùng chữ không chân (Inter) để dễ đọc trên màn nhỏ;
+  - nhãn mục nhỏ viết hoa giãn chữ (kiểu "CHƯƠNG 1 · TÌNH HUỐNG 01") cho tên nhóm, tên nghĩa.
+- **Không lặp lại các điểm yếu của hai ứng dụng cũ:** tìm kiếm phải bỏ dấu (tu-dien-tu-te không làm được); URL phải đổi theo mục đang xem; không tải font hay biểu tượng từ CDN.
+- **Font đặt trong repo:** tải file `woff2` của Playfair Display và Inter (giấy phép SIL OFL, có bộ ký tự tiếng Việt), chỉ giữ bộ latin và vietnamese, đặt ở `site/fonts/` kèm file giấy phép. Khai báo `@font-face` với `font-display: swap` và font hệ thống dự phòng.
+- **Biểu tượng:** SVG viết thẳng trong HTML (sao chép, quay lại, ngẫu nhiên...), không dùng thư viện biểu tượng.
+- **Chế độ tối** (mục 6.2) giữ tinh thần trầm: nền xám than ấm, không dùng đen tuyền.
+
+## 7. Deploy (`.github/workflows/deploy.yml`)
+
+- Kích hoạt khi push lên nhánh `main` và khi chạy thủ công (`workflow_dispatch`).
+- Các bước: checkout, cài Node LTS, `npm ci` (nếu có dependency), `npm run build`, upload `dist/` bằng `actions/upload-pages-artifact`, deploy bằng `actions/deploy-pages`.
+- Nếu build thất bại vì dữ liệu lỗi thì **không deploy**, giữ nguyên bản đang chạy. Lỗi phải đọc được trong tab Actions.
+- Ghi trong README cách bật GitHub Pages với nguồn là "GitHub Actions".
+
+## 8. Bộ dữ liệu khởi đầu
+
+Soạn khoảng **200 mục** ban đầu, chia file theo mảng:
+
+- `thong-dung-*.json`: từ thông dụng, hay gặp trong viết lách (ví dụ: quan trọng, khó khăn, phát triển, hiệu quả, ghi nhớ, vui mừng, nhanh chóng, cố gắng, thể hiện, ảnh hưởng...).
+- `hanh-chinh-*.json`: từ và cụm từ văn phong hành chính, chính luận, góp ý chính sách (ví dụ: gây khó khăn cho người dân, triển khai, tăng cường, bảo đảm, quán triệt, tháo gỡ vướng mắc, chưa phù hợp, kịp thời, đồng bộ, thực chất...).
+
+Mỗi file khoảng 25 mục. Soạn từng đợt, chạy `npm run check` sau mỗi đợt.
+
+### Quy tắc chất lượng dữ liệu (bắt buộc)
+
+- Chỉ đưa từ thực sự đồng nghĩa hoặc gần nghĩa. **Không bịa từ**, không nhồi từ xa nghĩa cho dài. Từ gần nghĩa nhưng không thay thế được hoàn toàn thì ghi rõ giới hạn trong `sac_thai` hoặc `luu_y`.
+- Mọi từ thay thế đều có `sac_thai` cụ thể (mạnh hơn, nhẹ hơn, trang trọng, khẩu ngữ, văn chương, tiêu cực...).
+- Từ đa nghĩa phải tách nghĩa.
+- Tiếng Việt chuẩn, đúng chính tả, đúng dấu.
+- Từ mang văn phong đặc thù (văn kiện Đảng, nghị quyết, tuyên truyền) phải ghi chú rõ ngữ cảnh dùng.
+- Phân biệt cặp từ dễ nhầm trong `luu_y`.
+- `trai_nghia` chỉ ghi từ trái nghĩa thật với **đúng nghĩa đang xét**; từ đa nghĩa thì mỗi nghĩa có danh sách trái nghĩa riêng. Không có từ trái nghĩa rõ ràng thì bỏ trường này.
+- `muc_do` chỉ gán khi so sánh được độ mạnh nhẹ với từ gốc; không gán bừa.
+- Toàn bộ dữ liệu do AI soạn đặt `da_duyet: false`.
+
+## 9. Tài liệu cho chủ repo
+
+### `README.md` (tiếng Việt), gồm:
+- Website dùng để làm gì, địa chỉ GitHub Pages.
+- **Cách thêm dữ liệu từ GitHub web** (từng bước, kể cả trên điện thoại): vào thư mục `data/`, Add file, Upload files hoặc Create new file, commit; xem kết quả ở tab Actions; khoảng 1–2 phút sau trang được cập nhật.
+- Cách sửa một mục có sẵn, cách đánh dấu `da_duyet: true`.
+- Cách chạy thử trên máy: `npm run build` rồi `npx serve dist` (hoặc `python3 -m http.server -d dist`).
+- Cách đọc lỗi khi build thất bại.
+
+### `docs/prompt-tao-du-lieu.md`
+Một prompt mẫu để chủ repo dán vào Claude (hoặc dùng cùng skill từ đồng nghĩa hiện có) nhằm nhận về **một mảng JSON đúng schema ở mục 4**, cho một danh sách từ bất kỳ. Prompt phải nhắc đủ các quy tắc chất lượng ở mục 8 và yêu cầu chỉ trả về JSON hợp lệ, không kèm lời giải thích.
+
+## 10. Thứ tự thực hiện
+
+1. Tạo cấu trúc repo, `package.json`, `schema/entry.schema.json`.
+2. Viết `scripts/build.mjs`, kèm 2–3 mục mẫu (trong đó có mục "gây khó khăn" ở trên) để kiểm tra.
+3. Dựng website với các chức năng bắt buộc ở mục 6.1; kiểm tra trên màn hình điện thoại.
+4. Viết workflow deploy và README.
+5. Soạn bộ dữ liệu khởi đầu theo mục 8, từng đợt, chạy kiểm tra sau mỗi đợt.
+6. Viết `docs/prompt-tao-du-lieu.md`.
+7. Làm các chức năng phụ ở mục 6.2.
+
+### Quyết định đã chốt khi duyệt kế hoạch (2026-12-09)
+
+- **Chưa bắt đầu làm cho tới khi chủ repo cung cấp link repo git.** Sau khi có link: dùng repo đó làm remote, làm việc trên nhánh `main`.
+- **Kiểm tra schema tự viết, không dùng `ajv`:** bộ kiểm tra đặt trong `site/shared.js` (cùng hàm `normalize()`), dùng chung cho `scripts/build.mjs` và tính năng xem trước JSON trên trình duyệt; thông báo lỗi tiếng Việt. `schema/entry.schema.json` vẫn viết để làm tài liệu và hỗ trợ trình soạn thảo.
+- **Font:** tải woff2 Playfair Display và Inter từ Google Fonts (SIL OFL), chỉ giữ bộ latin và vietnamese, kèm file giấy phép trong `site/fonts/`.
+- **Dữ liệu khởi đầu:** 8 file (`thong-dung-01..04`, `hanh-chinh-01..04`), mỗi file khoảng 25 mục. **Dừng lại cho chủ repo duyệt** sau khi xong `thong-dung-01` và `hanh-chinh-01`, rồi mới soạn tiếp.
+- Commit trên máy sau mỗi giai đoạn.
+
+## 11. Tiêu chí hoàn thành
+
+- `npm run build` chạy sạch, không lỗi, với toàn bộ dữ liệu khởi đầu.
+- Thêm một file JSON hợp lệ mới vào `data/` qua GitHub web thì sau khi Actions chạy xong, các mục mới tra cứu được trên website.
+- Thêm một file JSON lỗi thì build thất bại với thông báo tiếng Việt chỉ đúng chỗ lỗi, và website đang chạy không bị ảnh hưởng.
+- Tìm "kho khan", "khó khăn", "trở ngại" đều ra mục liên quan đúng thứ tự ưu tiên.
+- Trang hiển thị tốt trên điện thoại, nút sao chép và liên kết chia sẻ hoạt động.

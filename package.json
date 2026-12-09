@@ -1,0 +1,13 @@
+{
+  "name": "tho-chu",
+  "version": "1.0.0",
+  "description": "Thợ Chữ · Gọt giũa từng con chữ. Tra cứu từ đồng nghĩa, gần nghĩa tiếng Việt theo sắc thái.",
+  "private": true,
+  "type": "module",
+  "engines": { "node": ">=20" },
+  "scripts": {
+    "build": "node scripts/build.mjs",
+    "check": "node scripts/build.mjs --check"
+  },
+  "license": "UNLICENSED"
+}
