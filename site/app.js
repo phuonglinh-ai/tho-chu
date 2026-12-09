@@ -1,5 +1,5 @@
 // Thợ Chữ · website tra cứu (JavaScript thuần, chỉ đọc JSON).
-import { normalize, levenshtein, MUC_DO, LOAI, collator, firstLetter, ALPHABET } from './shared.js';
+import { normalize, levenshtein, MUC_DO, LOAI, DANG, exactKey, collator, firstLetter, ALPHABET } from './shared.js';
 
 const SITE = 'Thợ Chữ';
 const SLOGAN = 'Gọt giũa từng con chữ';
@@ -10,8 +10,13 @@ const LS_DUYET_KQ = 'thochu.duyet.ketQua';
 const $ = (sel) => document.querySelector(sel);
 const els = {
   body: document.body,
+  sections: $('#cac-muc'),
+  intro: $('#loi-chao'),
+  searchLabel: $('#nhan-tim'),
+  searchHint: $('#goi-y-tim'),
   input: $('#o-tim'),
   clear: $('#nut-xoa'),
+  contentToggle: $('#khung-noi-dung'),
   inContent: $('#tim-noi-dung'),
   filters: $('#loc-linh-vuc'),
   alphabet: $('#bang-chu-cai'),
@@ -25,18 +30,58 @@ const els = {
   reviewLink: $('#nut-duyet'),
 };
 
+/* ---------- Các mục lớn của website (thêm mục mới: thêm một phần tử ở đây) ---------- */
+const SEC = {
+  dn: {
+    key: 'dn',
+    label: 'Đồng nghĩa',
+    home: '#/',
+    entryPrefix: '#/tu/',
+    searchPrefix: '#/tim/',
+    intro: 'Tra từ đồng nghĩa, gần nghĩa tiếng Việt theo sắc thái: nhẹ hơn, tương đương hay mạnh hơn, trang trọng hay khẩu ngữ.',
+    searchLabel: 'Tìm từ hoặc cụm từ',
+    placeholder: 'khó khăn, kho khan…',
+    hint: 'Gõ có dấu hay không dấu đều được.',
+    contentToggle: true,
+    filterLabel: 'Lọc theo lĩnh vực',
+    facetName: 'lĩnh vực',
+    tries: ['khó khăn', 'trở ngại', 'phức tạp'],
+    items: [], fields: [], field: '',
+  },
+  ct: {
+    key: 'ct',
+    label: 'Chính tả & dễ nhầm',
+    home: '#/ct',
+    entryPrefix: '#/ct/',
+    searchPrefix: '#/ct/tim/',
+    intro: 'Từ hay viết sai chính tả, từ Hán Việt dễ viết nhầm và những cặp từ dễ dùng lẫn: cách viết đúng, vì sao, mẹo nhớ.',
+    searchLabel: 'Tìm từ, kể cả cách viết sai',
+    placeholder: 'khơi dạy, bàng quang…',
+    hint: 'Gõ cả cách viết sai cũng tìm được; có dấu hay không dấu đều được.',
+    contentToggle: false,
+    filterLabel: 'Lọc theo loại lỗi',
+    facetName: 'loại',
+    tries: ['khơi dạy', 'bàng quang', 'tiếp thu'],
+    items: [], fields: [], field: '',
+  },
+};
+const SEC_ORDER = ['dn', 'ct'];
+
 const state = {
-  words: [],          // các mục, đã sắp theo thứ tự chữ cái
-  byId: new Map(),
-  mainKey: new Map(), // khóa chuẩn hóa của mục chính → id
-  index: [],          // chỉ mục tìm kiếm
-  fields: [],         // [lĩnh vực, số mục]
+  sec: 'dn',          // mục lớn đang xem
+  byId: new Map(),    // id → mục (cả hai phần; id duy nhất trên toàn bộ dữ liệu)
+  mainKey: new Map(), // khóa chuẩn hóa của mục đồng nghĩa → id
+  index: [],          // chỉ mục tìm kiếm của phần đồng nghĩa
+  ctByDn: new Map(),  // id mục đồng nghĩa → các mục chính tả liên quan
+  wrong: new Map(),   // khóa giữ dấu của cách viết sai → [{ w, s }]
+  rightExact: new Set(), // khóa giữ dấu của mọi cách viết đúng
   query: '',          // chuỗi đang tìm
-  field: '',          // lĩnh vực đang lọc ('' = tất cả)
   rendered: null,     // hash đã hiển thị gần nhất
   cameFromList: false,
   listScroll: 0,
 };
+const cur = () => SEC[state.sec];
+const allItems = () => SEC_ORDER.flatMap((k) => SEC[k].items);
 
 /* ---------- Chế độ duyệt (chỉ lưu trong localStorage, không gửi đi đâu) ---------- */
 const review = {
@@ -75,20 +120,20 @@ function reviewStatus(w) {
   const tt = review.results[w.id]?.tt;
   return tt === 'on' || tt === 'sua' ? tt : 'chua';
 }
-function reviewCounts() {
+function reviewCounts(items) {
   const n = { chua: 0, on: 0, sua: 0, duyet: 0 };
-  for (const w of state.words) n[reviewStatus(w)]++;
-  return { ...n, total: state.words.length, seen: state.words.length - n.chua };
+  for (const w of items) n[reviewStatus(w)]++;
+  return { ...n, total: items.length, seen: items.length - n.chua };
 }
 const matchesReview = (w) => !review.on || !review.filter || reviewStatus(w) === review.filter;
 const rvBadge = (st) => `<span class="rv rv-${st}">${RV_LABEL[st]}</span>`;
 
-/** Mục chưa xem kế tiếp sau mục đang xem (vòng lại từ đầu). */
-function nextUnseen(w) {
-  const n = state.words.length;
-  const start = w ? w._i + 1 : 0;
+/** Mục chưa xem kế tiếp sau mục đang xem (vòng lại từ đầu), trong cùng danh sách. */
+function nextUnseen(w, items = SEC[w ? w._sec : state.sec].items) {
+  const n = items.length;
+  const start = w && items.includes(w) ? items.indexOf(w) + 1 : 0;
   for (let k = 0; k < n; k++) {
-    const x = state.words[(start + k) % n];
+    const x = items[(start + k) % n];
     if (x !== w && reviewStatus(x) === 'chua') return x;
   }
   return null;
@@ -98,7 +143,7 @@ function nextUnseen(w) {
 function exportText() {
   const ok = [];
   const fix = [];
-  for (const w of state.words) {
+  for (const w of allItems()) {
     const st = reviewStatus(w);
     if (st === 'on') ok.push(w.id);
     else if (st === 'sua') fix.push(`- ${w.id}: ${String(review.results[w.id].ghi_chu || '').replace(/\s*\n\s*/g, ' / ').trim()}`);
@@ -119,15 +164,16 @@ function renderReviewPanel() {
   els.reviewPanel.hidden = !review.on;
   els.reviewLink.hidden = !review.on;
   if (!review.on) return;
-  const c = reviewCounts();
+  const all = reviewCounts(allItems());
+  els.reviewLink.querySelector('span').textContent = `${all.seen}/${all.total}`;
+  els.reviewLink.setAttribute('aria-label', `Chế độ duyệt: đã xem ${all.seen} trên ${all.total} mục. Mở màn xuất kết quả`);
+  const c = reviewCounts(cur().items);
   const pct = c.total ? Math.round((c.seen / c.total) * 100) : 0;
-  els.reviewLink.querySelector('span').textContent = `${c.seen}/${c.total}`;
-  els.reviewLink.setAttribute('aria-label', `Chế độ duyệt: đã xem ${c.seen} trên ${c.total} mục. Mở màn xuất kết quả`);
   const chip = (f, label, n) =>
     `<button type="button" class="chip" data-review-filter="${f}" aria-pressed="${review.filter === f}">${label}${n === undefined ? '' : `<span class="count">${n}</span>`}</button>`;
   els.reviewPanel.innerHTML = `
     <div class="review-panel-head">
-      <h2 class="eyebrow">Chế độ duyệt</h2>
+      <h2 class="eyebrow">Chế độ duyệt · ${esc(cur().label)}</h2>
       <a href="#/duyet">Xuất kết quả</a>
     </div>
     <p class="review-progress">Đã xem <b>${c.seen}</b>/${c.total}${c.sua ? ` · <span class="rv-inline">${c.sua} cần sửa</span>` : ''}</p>
@@ -146,7 +192,7 @@ function reviewBarHtml(w) {
   if (st === 'duyet') {
     body = `<p class="review-msg">Mục này đã có <code>da_duyet: true</code> trong dữ liệu, không cần xem lại.</p>`;
   } else {
-    body = `<div class="review-actions" role="group" aria-label="Kết quả duyệt mục “${esc(w.tu)}”">
+    body = `<div class="review-actions" role="group" aria-label="Kết quả duyệt mục “${esc(w._title)}”">
         <button type="button" class="rv-btn rv-btn-on" data-rv="on" aria-pressed="${st === 'on'}">${icon('check')} Ổn</button>
         <button type="button" class="rv-btn rv-btn-sua" data-rv="sua" aria-pressed="${st === 'sua' || review.editing === w.id}">Cần sửa</button>
       </div>
@@ -165,7 +211,7 @@ function reviewBarHtml(w) {
     ${body}
     <p class="review-foot">
       ${st === 'on' || st === 'sua' ? '<button type="button" class="link-btn" data-rv-clear>Xóa trạng thái</button>' : ''}
-      ${next ? `<a href="${hrefEntry(next.id)}">Mục chưa xem tiếp theo: <i>${esc(next.tu)}</i> ${icon('next')}</a>` : '<span>Đã xem hết các mục.</span>'}
+      ${next ? `<a href="${hrefItem(next)}">Mục chưa xem tiếp theo: <i>${esc(next._title)}</i> ${icon('next')}</a>` : '<span>Đã xem hết các mục.</span>'}
     </p>
     <p class="hint review-local">Kết quả chỉ lưu trên trình duyệt này, không gửi đi đâu. <a href="#/duyet">Xuất kết quả</a></p>
   </section>`;
@@ -184,13 +230,18 @@ function refreshReview(w, { focus } = {}) {
 const rvJumpTag = (w) => `<button type="button" class="rv rv-${reviewStatus(w)} rv-jump" data-rv-jump title="Tới thanh duyệt cuối trang">Duyệt: ${RV_LABEL[reviewStatus(w)]}</button>`;
 
 function renderReviewHub() {
-  const c = reviewCounts();
+  const items = allItems();
+  const c = reviewCounts(items);
   const text = exportText();
-  const first = nextUnseen(null);
-  const fixes = state.words.filter((w) => reviewStatus(w) === 'sua');
+  const first = nextUnseen(null, cur().items) || nextUnseen(null, items);
+  const fixes = items.filter((w) => reviewStatus(w) === 'sua');
   const stale = Object.keys(review.results).filter((id) => !state.byId.has(id)).length;
+  const perSec = SEC_ORDER.map((k) => {
+    const s = reviewCounts(SEC[k].items);
+    return `<li><a href="${SEC[k].home}">${esc(SEC[k].label)}</a>: đã xem ${s.seen}/${s.total}${s.sua ? `, ${s.sua} cần sửa` : ''}</li>`;
+  }).join('');
   els.detail.innerHTML = `<article class="entry review-hub">
-    <a class="back-link only-narrow" href="#/" data-back>${icon('back')} Danh mục</a>
+    <a class="back-link only-narrow" href="${cur().home}" data-back>${icon('back')} Danh mục</a>
     <header class="entry-head">
       <p class="eyebrow">Chế độ duyệt</p>
       <h1 class="entry-title" tabindex="-1">Duyệt dữ liệu</h1>
@@ -207,12 +258,13 @@ function renderReviewHub() {
         <li>${rvBadge('chua')} ${c.chua}</li>
         <li>${rvBadge('duyet')} ${c.duyet} <span class="hint">(trong dữ liệu)</span></li>
       </ul>
-      ${first ? `<p><a class="btn-solid" href="${hrefEntry(first.id)}">Mở mục chưa xem đầu tiên: <i>${esc(first.tu)}</i></a></p>` : '<p>Đã xem hết các mục.</p>'}
+      <ul class="notes review-per-sec">${perSec}</ul>
+      ${first ? `<p><a class="btn-solid" href="${hrefItem(first)}">Mở mục chưa xem: <i>${esc(first._title)}</i></a></p>` : '<p>Đã xem hết các mục.</p>'}
     </section>
 
     ${fixes.length ? `<section class="block">
       <h2 class="eyebrow">Các mục cần sửa</h2>
-      <ul class="notes review-fixes">${fixes.map((w) => `<li><a href="${hrefEntry(w.id)}">${esc(w.tu)}</a>: ${esc(review.results[w.id].ghi_chu || '')}</li>`).join('')}</ul>
+      <ul class="notes review-fixes">${fixes.map((w) => `<li><a href="${hrefItem(w)}">${esc(w._title)}</a>: ${esc(review.results[w.id].ghi_chu || '')}</li>`).join('')}</ul>
     </section>` : ''}
 
     <section class="block">
@@ -241,8 +293,8 @@ function renderReviewHub() {
 const esc = (s) => String(s ?? '').replace(/[&<>"']/g, (c) => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' }[c]));
 const icon = (name, cls = 'icon') => `<svg class="${cls}" aria-hidden="true"><use href="#i-${name}"/></svg>`;
 const isWide = () => window.matchMedia('(min-width: 900px)').matches;
-const hrefEntry = (id) => `#/tu/${encodeURIComponent(id)}`;
-const hrefSearch = (q) => `#/tim/${encodeURIComponent(q)}`;
+const hrefItem = (w) => SEC[w._sec].entryPrefix + encodeURIComponent(w.id);
+const hrefSearchIn = (sec, q) => SEC[sec].searchPrefix + encodeURIComponent(q);
 
 function debounce(fn, ms) {
   let t;
@@ -280,66 +332,146 @@ async function copyText(text) {
 const copyBtn = (text) =>
   `<button type="button" class="copy" data-copy="${esc(text)}" aria-label="Sao chép “${esc(text)}”" title="Sao chép">${icon('copy')}</button>`;
 
-/** Từ thay thế: nếu cũng là một mục chính thì thành liên kết. */
+/** Từ thay thế: nếu cũng là một mục đồng nghĩa thì thành liên kết. */
 function wordHtml(tu, currentId) {
   const id = state.mainKey.get(normalize(tu));
-  if (id && id !== currentId) return `<a href="${hrefEntry(id)}">${esc(tu)}</a>`;
+  if (id && id !== currentId) return `<a href="${hrefItem(state.byId.get(id))}">${esc(tu)}</a>`;
   return esc(tu);
 }
 
 /* ---------- Tải dữ liệu ---------- */
+const getJson = (url) => fetch(url).then((r) => { if (!r.ok) throw new Error(`${url}: ${r.status}`); return r.json(); });
+
+function addFacets(s, items) {
+  const counts = new Map();
+  for (const w of items) for (const f of w._facets) counts.set(f, (counts.get(f) || 0) + 1);
+  s.fields = [...counts].sort((a, b) => b[1] - a[1] || collator.compare(a[0], b[0]));
+}
+
 async function loadData() {
-  const [words, index] = await Promise.all([
-    fetch('data/words.json').then((r) => { if (!r.ok) throw new Error(r.status); return r.json(); }),
-    fetch('data/search-index.json').then((r) => { if (!r.ok) throw new Error(r.status); return r.json(); }),
+  const [words, index, ct] = await Promise.all([
+    getJson('data/words.json'),
+    getJson('data/search-index.json'),
+    // Bản build cũ chưa có phần chính tả thì coi như rỗng
+    getJson('data/chinh-ta.json').catch(() => []),
   ]);
-  state.words = words;
   state.index = index;
+
   words.forEach((w, i) => {
-    w._i = i;
-    w._k = normalize(w.tu);
+    Object.assign(w, { _sec: 'dn', _i: i, _title: w.tu, _k: normalize(w.tu), _facets: w.linh_vuc || [] });
     state.byId.set(w.id, w);
+    state.rightExact.add(exactKey(w.tu));
     if (!state.mainKey.has(w._k)) state.mainKey.set(w._k, w.id);
   });
-  const counts = new Map();
-  for (const w of words) for (const lv of w.linh_vuc || []) counts.set(lv, (counts.get(lv) || 0) + 1);
-  state.fields = [...counts].sort((a, b) => b[1] - a[1] || collator.compare(a[0], b[0]));
+  SEC.dn.items = words;
+  addFacets(SEC.dn, words);
+
+  ct.forEach((w, i) => {
+    Object.assign(w, {
+      _sec: 'ct', _i: i, _title: w.tieu_de, _k: normalize(w.tieu_de),
+      _keys: [...new Set([w.tieu_de, ...w.dung.map((d) => d.tu)].map(normalize))],
+      _sai: (w.sai || []).map((s) => ({ s, k: normalize(s.tu) })),
+      _facets: [...new Set([DANG[w.dang], ...(w.nhan || [])])],
+    });
+    state.byId.set(w.id, w);
+    for (const d of w.dung) state.rightExact.add(exactKey(d.tu));
+    for (const s of w.sai || []) {
+      const k = exactKey(s.tu);
+      if (!state.wrong.has(k)) state.wrong.set(k, []);
+      state.wrong.get(k).push({ w, s });
+    }
+  });
+  SEC.ct.items = ct;
+  addFacets(SEC.ct, ct);
+
+  // Liên kết chéo: mục đồng nghĩa → mục chính tả (theo lien_quan, hoặc cùng một cách viết đúng)
+  for (const w of ct) {
+    const targets = new Set((w.lien_quan || []).filter((id) => state.byId.get(id)?._sec === 'dn'));
+    for (const d of w.dung) {
+      const id = state.mainKey.get(normalize(d.tu));
+      if (id && exactKey(state.byId.get(id).tu) === exactKey(d.tu)) targets.add(id);
+    }
+    for (const id of targets) {
+      if (!state.ctByDn.has(id)) state.ctByDn.set(id, []);
+      state.ctByDn.get(id).push(w);
+    }
+  }
 }
 
 /* ---------- Tìm kiếm ---------- */
+const tierOf = (k, q) => (k === q ? 0 : k.startsWith(q) ? 1 : k.includes(q) ? 2 : -1);
+
 /**
- * Thứ tự: 0 khớp đúng mục chính, 1 mục chính bắt đầu bằng chuỗi tìm,
+ * Phần đồng nghĩa. Thứ tự: 0 khớp đúng mục chính, 1 mục chính bắt đầu bằng chuỗi tìm,
  * 2 mục chính chứa chuỗi tìm, 3 từ cần tìm "xuất hiện trong" một mục.
  */
-function search(raw, { inContent }) {
+function searchDn(raw, { inContent }) {
   const q = normalize(raw);
   if (!q) return [];
   const found = new Map();
-  for (const w of state.words) {
-    const k = w._k;
-    let tier = -1;
-    if (k === q) tier = 0;
-    else if (k.startsWith(q)) tier = 1;
-    else if (k.includes(q)) tier = 2;
+  for (const w of SEC.dn.items) {
+    const tier = tierOf(w._k, q);
     if (tier >= 0) found.set(w.id, { w, tier, sub: 0 });
   }
   if (inContent) {
     for (const it of state.index) {
       if (it.t !== 'trong' || found.has(it.id) && found.get(it.id).tier < 3) continue;
-      const k = it.k;
-      let sub = -1;
-      if (k === q) sub = 0;
-      else if (k.startsWith(q)) sub = 1;
-      else if (k.includes(q)) sub = 2;
+      const sub = tierOf(it.k, q);
       if (sub < 0) continue;
       const prev = found.get(it.id);
       if (!prev || sub < prev.sub) {
         const w = state.byId.get(it.id);
-        if (w) found.set(it.id, { w, tier: 3, sub, hit: it });
+        if (w) found.set(it.id, {
+          w, tier: 3, sub,
+          note: `“<b>${esc(it.tu)}</b>” xuất hiện trong nhóm “${esc(it.nhom)}”`,
+        });
       }
     }
   }
   return [...found.values()].sort((a, b) => a.tier - b.tier || a.sub - b.sub || collator.compare(a.w.tu, b.w.tu));
+}
+
+/** Phần chính tả: so với tiêu đề, các cách viết đúng và cả các cách viết sai. */
+function searchCt(raw) {
+  const q = normalize(raw);
+  if (!q) return [];
+  const qx = exactKey(raw);
+  const out = [];
+  for (const w of SEC.ct.items) {
+    let best = { tier: 9 };
+    for (const k of w._keys) {
+      const t = tierOf(k, q);
+      if (t >= 0 && t < best.tier) best = { tier: t };
+    }
+    for (const { s, k } of w._sai) {
+      let t = tierOf(k, q);
+      if (exactKey(s.tu) === qx) t = 0; // gõ đúng cách viết sai: đưa lên đầu
+      if (t >= 0 && (t < best.tier || (t === best.tier && exactKey(s.tu) === qx))) {
+        best = { tier: t, note: `“<b>${esc(s.tu)}</b>” là cách viết sai hay gặp` };
+      }
+    }
+    if (best.tier < 9) out.push({ w, tier: best.tier, sub: 0, note: best.note });
+  }
+  return out.sort((a, b) => a.tier - b.tier || collator.compare(a.w._title, b.w._title));
+}
+
+const searchIn = (sec, raw, opts = {}) => (sec === 'ct' ? searchCt(raw) : searchDn(raw, opts));
+
+/** Gõ đúng một cách viết sai (có dấu) mà không trùng cách viết đúng nào: trả về các mục cần nhắc. */
+function wrongHits(raw) {
+  const qx = exactKey(raw);
+  if (!qx || state.rightExact.has(qx)) return [];
+  return state.wrong.get(qx) || [];
+}
+
+function wrongNoteHtml(raw) {
+  const hits = wrongHits(raw);
+  if (!hits.length) return '';
+  return hits.map(({ w, s }) => `<div class="wrong-note" role="note">
+      <p><span class="mark mark-bad">${icon('close')} Sai</span> “<s>${esc(s.tu)}</s>” hay bị viết nhầm cho <strong>“${esc(w.dung[0].tu)}”</strong>.</p>
+      ${s.ghi_chu ? `<p class="hint">${esc(s.ghi_chu)}</p>` : ''}
+      <p><a href="${hrefItem(w)}">Xem cách viết đúng và vì sao ${icon('next')}</a></p>
+    </div>`).join('');
 }
 
 /** Gợi ý mục gần giống khi không tìm thấy (khoảng cách chuỗi). */
@@ -353,70 +485,114 @@ function suggestions(raw) {
     const d = Math.min(levenshtein(q, key), key.length > q.length ? levenshtein(q, key.slice(0, q.length)) + 1 : Infinity);
     if (d <= limit && (!best.has(id) || d < best.get(id))) best.set(id, d);
   };
-  for (const w of state.words) consider(w._k, w.id);
-  for (const it of state.index) if (it.t === 'trong') consider(it.k, it.id);
+  if (state.sec === 'ct') {
+    for (const w of SEC.ct.items) {
+      for (const k of w._keys) consider(k, w.id);
+      for (const { k } of w._sai) consider(k, w.id);
+    }
+  } else {
+    for (const w of SEC.dn.items) consider(w._k, w.id);
+    for (const it of state.index) if (it.t === 'trong') consider(it.k, it.id);
+  }
   return [...best].sort((a, b) => a[1] - b[1]).slice(0, 5).map(([id]) => state.byId.get(id)).filter(Boolean);
 }
 
-const matchesField = (w) => !state.field || (w.linh_vuc || []).includes(state.field);
+const matchesField = (w) => !cur().field || w._facets.includes(cur().field);
+
+/* ---------- Thanh chọn mục lớn ---------- */
+function renderSections() {
+  els.sections.innerHTML = SEC_ORDER.map((k) =>
+    `<a href="${SEC[k].home}" data-sec="${k}">${esc(SEC[k].label)}</a>`).join('');
+}
+
+function applySection() {
+  const s = cur();
+  els.body.dataset.sec = s.key;
+  for (const a of els.sections.querySelectorAll('a')) {
+    if (a.dataset.sec === s.key) a.setAttribute('aria-current', 'page');
+    else a.removeAttribute('aria-current');
+  }
+  els.intro.textContent = s.intro;
+  els.searchLabel.textContent = s.searchLabel;
+  els.input.placeholder = s.placeholder;
+  els.searchHint.textContent = s.hint;
+  els.contentToggle.hidden = !s.contentToggle;
+  els.filters.setAttribute('aria-label', s.filterLabel);
+}
 
 /* ---------- Danh mục / kết quả ---------- */
 function renderFilters(pool) {
+  const s = cur();
   const counts = new Map();
-  for (const w of pool) for (const lv of w.linh_vuc || []) counts.set(lv, (counts.get(lv) || 0) + 1);
-  const chips = [`<button type="button" class="chip" data-field="" aria-pressed="${!state.field}">Tất cả<span class="count">${pool.length}</span></button>`];
-  for (const [lv] of state.fields) {
-    const n = counts.get(lv) || 0;
-    if (!n && state.field !== lv) continue;
-    chips.push(`<button type="button" class="chip" data-field="${esc(lv)}" aria-pressed="${state.field === lv}">${esc(lv)}<span class="count">${n}</span></button>`);
+  for (const w of pool) for (const f of w._facets) counts.set(f, (counts.get(f) || 0) + 1);
+  const chips = [`<button type="button" class="chip" data-field="" aria-pressed="${!s.field}">Tất cả<span class="count">${pool.length}</span></button>`];
+  for (const [f] of s.fields) {
+    const n = counts.get(f) || 0;
+    if (!n && s.field !== f) continue;
+    chips.push(`<button type="button" class="chip" data-field="${esc(f)}" aria-pressed="${s.field === f}">${esc(f)}<span class="count">${n}</span></button>`);
   }
   els.filters.innerHTML = chips.join('');
 }
 
 function renderAlphabet(pool) {
-  const have = new Set(pool.map((w) => firstLetter(w.tu)));
+  const have = new Set(pool.map((w) => firstLetter(w._title)));
   els.alphabet.innerHTML = ALPHABET.map((L) =>
     `<button type="button" data-letter="${L}" ${have.has(L) ? '' : 'disabled'} aria-label="Chữ ${L}">${L}</button>`
   ).join('');
 }
 
 function entryLink(w, extra = '', currentId) {
-  const pos = w.tu_loai ? `<span class="pos">${esc(w.tu_loai)}</span>` : '';
+  const posText = w._sec === 'ct' ? DANG[w.dang] : w.tu_loai;
+  const pos = posText ? `<span class="pos">${esc(posText)}</span>` : '';
   const cur = w.id === currentId ? ' aria-current="page"' : '';
   const badge = review.on ? rvBadge(reviewStatus(w)) : '';
-  return `<li><a class="entry-link" href="${hrefEntry(w.id)}"${cur}>${badge}<span class="w">${esc(w.tu)}</span>${pos}${extra}</a></li>`;
+  return `<li><a class="entry-link" href="${hrefItem(w)}"${cur}>${badge}<span class="w">${esc(w._title)}</span>${pos}${extra}</a></li>`;
+}
+const noteSpan = (html) => (html ? `<span class="note">${html}</span>` : '');
+
+/** Nhóm nhỏ "Trong mục khác": kết quả của chuỗi tìm ở các mục lớn còn lại. */
+function crossHtml(q, currentId) {
+  return SEC_ORDER.filter((k) => k !== state.sec).map((k) => {
+    const hits = searchIn(k, q, { inContent: false }).filter((r) => r.tier < 3).slice(0, 5);
+    if (!hits.length) return '';
+    return `<h2 class="eyebrow tier-head">Trong mục “${esc(SEC[k].label)}”</h2><ol class="cross">${hits.map((r) =>
+      entryLink(r.w, noteSpan(r.note), currentId)).join('')}</ol>`;
+  }).join('');
 }
 
 function renderList(currentId) {
+  const s = cur();
   const q = state.query.trim();
   els.alphabet.hidden = !!q;
-  $('#loi-chao').hidden = !!q;
+  els.intro.hidden = !!q;
   renderReviewPanel();
 
-  if (!state.words.length) {
+  if (!s.items.length) {
     els.meta.textContent = 'Chưa có mục nào.';
-    els.list.innerHTML = '';
+    els.filters.innerHTML = '';
+    els.alphabet.innerHTML = '';
+    els.list.innerHTML = q ? wrongNoteHtml(q) + crossHtml(q, currentId) : '';
     return;
   }
 
   if (!q) {
     // Danh mục đầy đủ, nhóm theo chữ cái
-    const base = state.words.filter(matchesReview);
+    const base = s.items.filter(matchesReview);
     renderFilters(base);
     const pool = base.filter(matchesField);
     renderAlphabet(pool);
     const rvNote = review.on && review.filter ? ` · đang lọc “${RV_LABEL[review.filter]}”` : '';
-    els.meta.textContent = (state.field
-      ? `${pool.length} mục thuộc lĩnh vực “${state.field}”`
+    els.meta.textContent = (s.field
+      ? `${pool.length} mục thuộc ${s.facetName} “${s.field}”`
       : `${pool.length} mục, xếp theo bảng chữ cái`) + rvNote;
     if (!pool.length && review.on && review.filter) {
-      els.list.innerHTML = `<div class="empty"><p>Không còn mục nào “${RV_LABEL[review.filter]}”${state.field ? ` trong lĩnh vực “${esc(state.field)}”` : ''}.</p>
+      els.list.innerHTML = `<div class="empty"><p>Không còn mục nào “${RV_LABEL[review.filter]}”${s.field ? ` trong ${s.facetName} “${esc(s.field)}”` : ''}.</p>
         <p><button type="button" class="link-btn" data-review-filter="">Xem tất cả</button></p></div>`;
       return;
     }
     const groups = new Map();
     for (const w of pool) {
-      const L = firstLetter(w.tu);
+      const L = firstLetter(w._title);
       if (!groups.has(L)) groups.set(L, []);
       groups.get(L).push(w);
     }
@@ -427,52 +603,59 @@ function renderList(currentId) {
   }
 
   // Kết quả tìm kiếm
-  const all = search(q, { inContent: els.inContent.checked }).filter((r) => matchesReview(r.w));
+  const wrong = wrongNoteHtml(q);
+  const cross = crossHtml(q, currentId);
+  const all = searchIn(s.key, q, { inContent: els.inContent.checked }).filter((r) => matchesReview(r.w));
   renderFilters(all.map((r) => r.w));
   const results = all.filter((r) => matchesField(r.w));
 
   if (!results.length) {
     const hidden = all.length;
-    const sug = suggestions(q).filter(matchesField);
+    // Đã có lời nhắc cách viết đúng thì không cần gợi ý gần giống
+    const sug = wrong ? [] : suggestions(q).filter(matchesField);
     els.meta.textContent = 'Không tìm thấy kết quả.';
-    els.list.innerHTML = `<div class="empty">
-      <p>Chưa có mục nào khớp với “<strong>${esc(q)}</strong>”${state.field ? ` trong lĩnh vực “${esc(state.field)}”` : ''}.</p>
-      ${hidden ? `<p>Có ${hidden} kết quả ở lĩnh vực khác. <button type="button" class="link-btn" data-field="">Bỏ lọc lĩnh vực</button></p>` : ''}
-      ${!els.inContent.checked ? `<p>Thử bật <button type="button" class="link-btn" data-enable-content>Tìm cả trong nội dung</button> để tìm trong các nhóm đồng nghĩa.</p>` : ''}
-      ${sug.length ? `<p>Có thể bạn muốn tìm:</p><ul>${sug.map((w) => `<li><a href="${hrefEntry(w.id)}">${esc(w.tu)}</a></li>`).join('')}</ul>` : '<p>Thử gõ ngắn hơn, hoặc kiểm tra lại chính tả.</p>'}
-    </div>`;
+    els.list.innerHTML = `${wrong}<div class="empty">
+      <p>Chưa có mục nào khớp với “<strong>${esc(q)}</strong>”${s.field ? ` trong ${s.facetName} “${esc(s.field)}”` : ''}.</p>
+      ${hidden ? `<p>Có ${hidden} kết quả ở ${s.facetName} khác. <button type="button" class="link-btn" data-field="">Bỏ lọc</button></p>` : ''}
+      ${s.contentToggle && !els.inContent.checked ? `<p>Thử bật <button type="button" class="link-btn" data-enable-content>Tìm cả trong nội dung</button> để tìm trong các nhóm đồng nghĩa.</p>` : ''}
+      ${sug.length ? `<p>Có thể bạn muốn tìm:</p><ul>${sug.map((w) => `<li><a href="${hrefItem(w)}">${esc(w._title)}</a></li>`).join('')}</ul>` : (cross || wrong ? '' : '<p>Thử gõ ngắn hơn, hoặc kiểm tra lại chính tả.</p>')}
+    </div>${cross}`;
     return;
   }
 
   els.meta.textContent = `${results.length} kết quả cho “${q}”`;
   const main = results.filter((r) => r.tier < 3);
   const inside = results.filter((r) => r.tier === 3);
-  let html = '';
-  if (main.length) html += `<ol>${main.map((r) => entryLink(r.w, '', currentId)).join('')}</ol>`;
+  let html = wrong;
+  if (main.length) html += `<ol>${main.map((r) => entryLink(r.w, noteSpan(r.note), currentId)).join('')}</ol>`;
   if (inside.length) {
     html += `<h2 class="eyebrow tier-head">Xuất hiện trong mục khác</h2><ol>${inside.map((r) =>
-      entryLink(r.w, `<span class="note">“<b>${esc(r.hit.tu)}</b>” xuất hiện trong nhóm “${esc(r.hit.nhom)}”</span>`, currentId)
-    ).join('')}</ol>`;
+      entryLink(r.w, noteSpan(r.note), currentId)).join('')}</ol>`;
   }
-  els.list.innerHTML = html;
+  els.list.innerHTML = html + cross;
 }
 
 /* ---------- Màn chào ---------- */
 function renderWelcome() {
-  const total = state.words.length;
-  const approved = state.words.filter((w) => w.da_duyet).length;
-  const samples = ['khó khăn', 'trở ngại', 'phức tạp'].filter((s) => search(s, { inContent: true }).length);
+  const s = cur();
+  const total = s.items.length;
+  const approved = s.items.filter((w) => w.da_duyet).length;
+  const samples = s.tries.filter((t) => searchIn(s.key, t, { inContent: true }).length);
+  const intro = s.key === 'ct'
+    ? 'Những từ hay viết sai chính tả, từ Hán Việt dễ viết nhầm và các cặp từ dễ dùng lẫn. Mỗi mục cho biết cách viết đúng, vì sao, và một mẹo nhỏ để nhớ.'
+    : 'Tra từ đồng nghĩa, gần nghĩa tiếng Việt theo sắc thái: nhẹ hơn, tương đương hay mạnh hơn, trang trọng hay khẩu ngữ. Mỗi từ kèm cách dùng, gợi ý chọn từ theo mục đích và những điều cần lưu ý.';
   els.detail.innerHTML = `<section class="welcome only-wide" aria-labelledby="chao">
     <h1 class="welcome-name" id="chao">${SITE}</h1>
     <p class="welcome-slogan">${SLOGAN}</p>
     <hr class="welcome-rule">
-    <p class="welcome-intro">Tra từ đồng nghĩa, gần nghĩa tiếng Việt theo sắc thái: nhẹ hơn, tương đương hay mạnh hơn, trang trọng hay khẩu ngữ. Mỗi từ kèm cách dùng, gợi ý chọn từ theo mục đích và những điều cần lưu ý.</p>
+    ${s.key === 'dn' ? '' : `<p class="eyebrow welcome-sec">${esc(s.label)}</p>`}
+    <p class="welcome-intro">${intro}</p>
     <p class="welcome-stats">${total} mục · ${approved} mục đã duyệt</p>
-    ${samples.length ? `<p class="welcome-try">Thử tra: ${samples.map((s) => `<a href="${hrefSearch(s)}">${esc(s)}</a>`).join(' · ')}</p>` : ''}
+    ${samples.length ? `<p class="welcome-try">Thử tra: ${samples.map((t) => `<a href="${hrefSearchIn(s.key, t)}">${esc(t)}</a>`).join(' · ')}</p>` : ''}
   </section>`;
 }
 
-/* ---------- Trang chi tiết ---------- */
+/* ---------- Trang chi tiết: đồng nghĩa ---------- */
 function renderGroup(g, entryId) {
   const level = g.muc_do ? `<span class="level level-${g.muc_do}">${MUC_DO[g.muc_do]}</span>` : '';
   const rows = g.muc.map((m) => `<tr role="row">
@@ -518,24 +701,46 @@ function renderSense(n, i, total, entryId) {
 }
 
 function backHref() {
-  return state.query.trim() ? hrefSearch(state.query.trim()) : '#/';
+  const q = state.query.trim();
+  return q ? hrefSearchIn(state.sec, q) : cur().home;
 }
+
+const relatedHtml = (w) => {
+  const related = (w.lien_quan || []).map((id) => state.byId.get(id)).filter(Boolean);
+  if (!related.length) return '';
+  return `<section class="related"><h2 class="eyebrow">Mục liên quan</h2><ul>${related.map((r) =>
+    `<li><a href="${hrefItem(r)}">${esc(r._title)}</a>${r._sec !== w._sec ? ` <span class="related-sec">${esc(SEC[r._sec].label)}</span>` : ''}</li>`).join('')}</ul></section>`;
+};
+
+function pagerHtml(w) {
+  const items = SEC[w._sec].items;
+  const prev = items[w._i - 1];
+  const next = items[w._i + 1];
+  return `<nav class="pager" aria-label="Mục trước và mục sau">
+      ${prev ? `<a class="prev" href="${hrefItem(prev)}" rel="prev"><span class="eyebrow">${icon('prev')} Mục trước</span><span class="w">${esc(prev._title)}</span></a>` : ''}
+      ${next ? `<a class="next" href="${hrefItem(next)}" rel="next"><span class="eyebrow">Mục sau ${icon('next')}</span><span class="w">${esc(next._title)}</span></a>` : ''}
+    </nav>
+    <p class="entry-foot">
+      ${w.cap_nhat ? `<span>Cập nhật ${esc(w.cap_nhat.split('-').reverse().join('/'))}</span>` : ''}
+      <button type="button" class="link-btn" data-share>${icon('link')} Sao chép liên kết</button>
+    </p>`;
+}
+
+const pendingTag = (w) => (w.da_duyet ? '' : `<span class="tag tag-pending" title="Mục này do AI soạn, chủ repo chưa rà soát">Chưa duyệt</span>`);
 
 function renderEntry(w) {
   const total = w.nghia.length;
   const tags = [
     w.tu_loai ? `<span class="tag">${esc(w.tu_loai)}</span>` : `<span class="tag">${LOAI[w.loai]}</span>`,
     ...(w.linh_vuc || []).map((lv) => `<span class="tag">${esc(lv)}</span>`),
-    w.da_duyet ? '' : `<span class="tag tag-pending" title="Mục này do AI soạn, chủ repo chưa rà soát">Chưa duyệt</span>`,
+    pendingTag(w),
     review.on ? rvJumpTag(w) : '',
   ].join('');
   const senseNav = total > 1
     ? `<div class="sense-nav" role="group" aria-label="Chuyển tới nghĩa">${w.nghia.map((n, i) =>
         `<button type="button" class="chip" data-sense="${i + 1}">Nghĩa ${i + 1}</button>`).join('')}</div>`
     : '';
-  const related = (w.lien_quan || []).map((id) => state.byId.get(id)).filter(Boolean);
-  const prev = state.words[w._i - 1];
-  const next = state.words[w._i + 1];
+  const ctItems = state.ctByDn.get(w.id) || [];
 
   els.detail.innerHTML = `<article class="entry">
     <a class="back-link only-narrow" href="${backHref()}" data-back>${icon('back')} Danh mục</a>
@@ -546,16 +751,86 @@ function renderEntry(w) {
       ${senseNav}
     </header>
     ${w.nghia.map((n, i) => renderSense(n, i, total, w.id)).join('')}
-    ${related.length ? `<section class="related"><h2 class="eyebrow">Mục liên quan</h2><ul>${related.map((r) => `<li><a href="${hrefEntry(r.id)}">${esc(r.tu)}</a></li>`).join('')}</ul></section>` : ''}
+    ${ctItems.length ? `<section class="ct-links" aria-labelledby="de-nham-nhan">
+      <h2 class="eyebrow" id="de-nham-nhan">Dễ nhầm, dễ viết sai</h2>
+      <ul>${ctItems.map((c) => `<li><a href="${hrefItem(c)}">${esc(c._title)}</a><span class="gc">${esc(c.tom_tat)}</span></li>`).join('')}</ul>
+    </section>` : ''}
+    ${relatedHtml(w)}
     ${review.on ? reviewBarHtml(w) : ''}
-    <nav class="pager" aria-label="Mục trước và mục sau">
-      ${prev ? `<a class="prev" href="${hrefEntry(prev.id)}" rel="prev"><span class="eyebrow">${icon('prev')} Mục trước</span><span class="w">${esc(prev.tu)}</span></a>` : ''}
-      ${next ? `<a class="next" href="${hrefEntry(next.id)}" rel="next"><span class="eyebrow">Mục sau ${icon('next')}</span><span class="w">${esc(next.tu)}</span></a>` : ''}
-    </nav>
-    <p class="entry-foot">
-      ${w.cap_nhat ? `<span>Cập nhật ${esc(w.cap_nhat.split('-').reverse().join('/'))}</span>` : ''}
-      <button type="button" class="link-btn" data-share>${icon('link')} Sao chép liên kết</button>
-    </p>
+    ${pagerHtml(w)}
+  </article>`;
+}
+
+/* ---------- Trang chi tiết: chính tả & dễ nhầm ---------- */
+const hanSpan = (han) => (han ? ` <span class="han" lang="zh-Hant">${esc(han)}</span>` : '');
+
+function yeuToHtml(list) {
+  if (!list?.length) return '';
+  return `<dl class="yeu-to" aria-label="Nghĩa từng tiếng Hán Việt">${list.map((y) =>
+    `<div><dt>${esc(y.chu)}${hanSpan(y.han)}</dt><dd>${esc(y.nghia)}</dd></div>`).join('')}</dl>`;
+}
+
+function rightFormHtml(d) {
+  return `<li>
+    <div class="form-word"><span class="mark mark-ok">${icon('check')} Đúng</span><strong class="word-text">${esc(d.tu)}</strong>${hanSpan(d.han)}${copyBtn(d.tu)}</div>
+    ${d.giai_nghia ? `<p class="form-def">${esc(d.giai_nghia)}</p>` : ''}
+    ${d.vi_du ? `<p class="example">${esc(d.vi_du)}</p>` : ''}
+    ${yeuToHtml(d.yeu_to)}
+  </li>`;
+}
+
+function wrongFormHtml(s) {
+  return `<li>
+    <div class="form-word"><span class="mark mark-bad">${icon('close')} Sai</span><s class="word-wrong">${esc(s.tu)}</s></div>
+    ${s.ghi_chu ? `<p class="form-def">${esc(s.ghi_chu)}</p>` : ''}
+  </li>`;
+}
+
+function renderCt(w) {
+  const nham = w.dang === 'nham_nghia';
+  const tags = [
+    `<span class="tag">${esc(DANG[w.dang])}</span>`,
+    ...(w.nhan || []).filter((n) => n !== DANG[w.dang]).map((n) => `<span class="tag">${esc(n)}</span>`),
+    pendingTag(w),
+    review.on ? rvJumpTag(w) : '',
+  ].join('');
+
+  let body;
+  if (nham) {
+    const rows = w.dung.map((d) => `<tr role="row">
+        <th scope="row" role="rowheader"><div class="word"><span class="word-text">${wordHtml(d.tu)}${hanSpan(d.han)}</span>${copyBtn(d.tu)}</div></th>
+        <td role="cell">${esc(d.giai_nghia)}${d.vi_du ? `<span class="example">${esc(d.vi_du)}</span>` : ''}${yeuToHtml(d.yeu_to)}</td>
+      </tr>`).join('');
+    body = `<section class="group">
+      <div class="group-head"><h2 class="eyebrow">Phân biệt</h2></div>
+      <div class="table-wrap"><table class="shades" role="table">
+        <thead role="rowgroup"><tr role="row"><th scope="col" role="columnheader" class="col-word">Từ</th><th scope="col" role="columnheader">Nghĩa / Cách dùng</th></tr></thead>
+        <tbody role="rowgroup">${rows}</tbody>
+      </table></div>
+    </section>
+    ${w.sai?.length ? `<section class="forms forms-wrong"><h2 class="eyebrow">Dùng sai hay gặp</h2><ul>${w.sai.map(wrongFormHtml).join('')}</ul></section>` : ''}`;
+  } else {
+    body = `<div class="forms-grid">
+      <section class="forms forms-right"><h2 class="eyebrow">Viết đúng</h2><ul>${w.dung.map(rightFormHtml).join('')}</ul></section>
+      <section class="forms forms-wrong"><h2 class="eyebrow">Viết sai hay gặp</h2><ul>${(w.sai || []).map(wrongFormHtml).join('')}</ul></section>
+    </div>`;
+  }
+
+  els.detail.innerHTML = `<article class="entry entry-ct">
+    <a class="back-link only-narrow" href="${backHref()}" data-back>${icon('back')} Danh mục</a>
+    <header class="entry-head">
+      <p class="eyebrow">Chính tả &amp; dễ nhầm · ${esc(DANG[w.dang])}</p>
+      <h1 class="entry-title" tabindex="-1"><em>${esc(w.tieu_de)}</em></h1>
+      <div class="tags">${tags}</div>
+    </header>
+    <p class="sense-def ct-rule">${esc(w.tom_tat)}</p>
+    ${body}
+    ${w.giai_thich?.length ? `<section class="block"><h2 class="eyebrow">${nham ? 'Cách phân biệt' : 'Vì sao'}</h2><ul class="notes">${w.giai_thich.map((g) => `<li>${esc(g)}</li>`).join('')}</ul></section>` : ''}
+    ${w.meo_nho ? `<aside class="tip" aria-label="Mẹo nhớ"><h2 class="eyebrow">Mẹo nhớ</h2><p>${esc(w.meo_nho)}</p></aside>` : ''}
+    ${w.chuan ? `<section class="block"><h2 class="eyebrow">Về chuẩn chính tả</h2><p class="chuan">${esc(w.chuan)}</p></section>` : ''}
+    ${relatedHtml(w)}
+    ${review.on ? reviewBarHtml(w) : ''}
+    ${pagerHtml(w)}
   </article>`;
 }
 
@@ -564,7 +839,7 @@ function renderNotFound(id) {
     <a class="back-link only-narrow" href="${backHref()}" data-back>${icon('back')} Danh mục</a>
     <h1>Không có mục này</h1>
     <p>Không tìm thấy mục có mã “${esc(id)}”. Có thể mục đã được đổi tên hoặc xóa.</p>
-    <p><a href="#/">Về danh mục</a></p>
+    <p><a href="${cur().home}">Về danh mục</a></p>
   </div>`;
 }
 
@@ -572,11 +847,16 @@ function renderNotFound(id) {
 function parseRoute() {
   const h = location.hash.replace(/^#/, '');
   let m = /^\/tu\/(.+)$/.exec(h);
-  if (m) return { name: 'tu', id: safeDecode(m[1]) };
+  if (m) return { name: 'tu', sec: 'dn', id: safeDecode(m[1]) };
   m = /^\/tim\/(.*)$/.exec(h);
-  if (m) return { name: 'tim', q: safeDecode(m[1]) };
-  if (/^\/duyet\/?$/.test(h)) return { name: 'duyet' };
-  return { name: 'home' };
+  if (m) return { name: 'tim', sec: 'dn', q: safeDecode(m[1]) };
+  if (/^\/ct\/?$/.test(h)) return { name: 'home', sec: 'ct' };
+  m = /^\/ct\/tim\/(.*)$/.exec(h);
+  if (m) return { name: 'tim', sec: 'ct', q: safeDecode(m[1]) };
+  m = /^\/ct\/(.+)$/.exec(h);
+  if (m) return { name: 'tu', sec: 'ct', id: safeDecode(m[1]) };
+  if (/^\/duyet\/?$/.test(h)) return { name: 'duyet', sec: state.sec };
+  return { name: 'home', sec: 'dn' };
 }
 function safeDecode(s) { try { return decodeURIComponent(s); } catch { return s; } }
 
@@ -588,6 +868,11 @@ function setView(v) {
 function render({ fromTyping = false } = {}) {
   const route = parseRoute();
   const wasDetail = els.body.classList.contains('view-detail');
+  const w = route.name === 'tu' ? state.byId.get(route.id) : null;
+
+  // Mục lớn: theo đường dẫn; trang chi tiết thì theo mục đang mở
+  state.sec = w ? w._sec : route.sec;
+  applySection();
 
   if (route.name === 'tim') state.query = route.q;
   else if (route.name === 'home') state.query = '';
@@ -608,13 +893,13 @@ function render({ fromTyping = false } = {}) {
       els.detail.querySelector('.entry-title')?.focus({ preventScroll: true });
     }
   } else if (route.name === 'tu') {
-    const w = state.byId.get(route.id);
     if (!wasDetail) state.listScroll = window.scrollY;
     setView('detail');
     renderList(w?.id);
     if (w) {
-      renderEntry(w);
-      document.title = `${w.tu} · ${SITE}`;
+      if (w._sec === 'ct') renderCt(w);
+      else renderEntry(w);
+      document.title = `${w._title} · ${SITE}`;
     } else {
       renderNotFound(route.id);
       document.title = `Không có mục này · ${SITE}`;
@@ -630,9 +915,10 @@ function render({ fromTyping = false } = {}) {
     setView('list');
     renderList();
     renderWelcome();
-    document.title = route.name === 'tim' && state.query.trim()
-      ? `Tìm “${state.query.trim()}” · ${SITE}`
-      : `${SITE} · ${SLOGAN}`;
+    const q = state.query.trim();
+    document.title = route.name === 'tim' && q
+      ? `Tìm “${q}” · ${SITE}`
+      : state.sec === 'dn' ? `${SITE} · ${SLOGAN}` : `${cur().label} · ${SITE}`;
     if (wasDetail && !isWide()) requestAnimationFrame(() => window.scrollTo(0, state.listScroll));
   }
   state.rendered = location.hash;
@@ -649,7 +935,7 @@ function handleReviewClick(e) {
   if (t.closest('[data-rv-off]')) {
     setReviewOn(false);
     toast('Đã tắt chế độ duyệt');
-    location.hash = '#/';
+    location.hash = cur().home;
     return true;
   }
   if (t.closest('[data-rv-reset]')) {
@@ -703,8 +989,8 @@ function bindEvents() {
   // Gõ đến đâu gợi ý đến đó
   const onType = debounce(() => {
     const q = els.input.value.trim();
-    const target = q ? hrefSearch(q) : '#/';
-    if (target === location.hash || (!q && !location.hash)) { render({ fromTyping: true }); return; }
+    const target = q ? hrefSearchIn(state.sec, q) : cur().home;
+    if (target === location.hash || (!q && !location.hash && state.sec === 'dn')) { render({ fromTyping: true }); return; }
     const route = parseRoute();
     // Đang ở trang tìm thì thay URL (không tạo thêm lịch sử); ở chỗ khác thì thêm một bước để Back quay lại được
     if (route.name === 'tim') history.replaceState(null, '', target);
@@ -715,7 +1001,7 @@ function bindEvents() {
 
   els.input.addEventListener('keydown', (e) => {
     if (e.key === 'ArrowDown' || e.key === 'Enter') {
-      const first = els.list.querySelector('a.entry-link, .empty a');
+      const first = els.list.querySelector('a.entry-link, .empty a, .wrong-note a');
       if (!first) return;
       e.preventDefault();
       if (e.key === 'Enter') first.click();
@@ -755,7 +1041,7 @@ function bindEvents() {
     renderList(parseRoute().id);
   });
 
-  // Lọc lĩnh vực (cả nút trong thông báo trống)
+  // Lọc (cả nút trong thông báo trống), bảng chữ cái
   els.listPane.addEventListener('click', (e) => {
     const rvChip = e.target.closest('[data-review-filter]');
     if (rvChip) {
@@ -766,8 +1052,9 @@ function bindEvents() {
     }
     const chip = e.target.closest('[data-field]');
     if (chip) {
+      const s = cur();
       const f = chip.dataset.field;
-      state.field = state.field === f ? '' : f;
+      s.field = s.field === f ? '' : f;
       renderList(parseRoute().id);
       return;
     }
@@ -782,7 +1069,7 @@ function bindEvents() {
         const head = document.getElementById(`chu-${encodeURIComponent(letter.dataset.letter)}`);
         head?.scrollIntoView({ block: 'start', behavior: 'smooth' });
       };
-      if (parseRoute().name === 'tu' && !isWide()) { location.hash = '#/'; requestAnimationFrame(go); }
+      if (parseRoute().name === 'tu' && !isWide()) { location.hash = cur().home; requestAnimationFrame(go); }
       else go();
     }
   });
@@ -828,8 +1115,10 @@ function bindEvents() {
       return;
     }
     // Ghi nhận việc mở mục từ danh mục, để nút "← Danh mục" dùng Back của trình duyệt
-    const link = e.target.closest('a[href^="#/tu/"]');
+    const link = e.target.closest('a[href^="#/tu/"], a[href^="#/ct/"]');
     if (link) state.cameFromList = !!link.closest('#danh-muc');
+    // Chuyển mục lớn: bắt đầu lại từ danh mục của mục đó
+    if (e.target.closest('#cac-muc a')) state.cameFromList = false;
   });
 
   // Lưu ghi chú "Cần sửa" (bắt buộc có nội dung)
@@ -854,18 +1143,20 @@ function bindEvents() {
   });
 
   els.random.addEventListener('click', () => {
-    if (!state.words.length) return;
-    const cur = parseRoute().id;
+    const items = cur().items;
+    if (!items.length) return;
+    const curId = parseRoute().id;
     let w;
-    do { w = state.words[Math.floor(Math.random() * state.words.length)]; } while (state.words.length > 1 && w.id === cur);
+    do { w = items[Math.floor(Math.random() * items.length)]; } while (items.length > 1 && w.id === curId);
     state.cameFromList = false;
-    location.hash = hrefEntry(w.id);
+    location.hash = hrefItem(w);
   });
 }
 
 /* ---------- Khởi động ---------- */
 async function start() {
   loadReview();
+  renderSections();
   bindEvents();
   els.meta.textContent = 'Đang tải dữ liệu…';
   try {

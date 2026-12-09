@@ -8,6 +8,7 @@ Website tra cứu từ đồng nghĩa, gần nghĩa tiếng Việt, **phân nhó
 - Địa chỉ chính trên Vercel: **https://thochu.vercel.app** (xem mục 5b)
 - Tìm được cả khi gõ có dấu lẫn không dấu ("khó khăn" hay "kho khan").
 - Tra ngược: gõ "trở ngại" cũng ra mục "gây khó khăn", vì "gây trở ngại" nằm trong một nhóm đồng nghĩa của mục đó.
+- Phần **Chính tả & dễ nhầm**: từ hay viết sai, từ Hán Việt dễ viết nhầm, cặp từ dễ dùng lẫn (xem mục 2c).
 - Website hoàn toàn tĩnh: chỉ đọc dữ liệu JSON trong thư mục `data/`, không có máy chủ, không lưu gì của người dùng.
 
 ---
@@ -105,8 +106,26 @@ Sau đó chọn một trong hai cách:
 ### Lệnh `npm run duyet`
 
 - Nhận `id` theo ba cách: ghi thẳng (`npm run duyet -- kho-khan phuc-tap`), đọc từ file (`--tep ket-qua.txt`), hoặc dán vào stdin (`pbpaste | npm run duyet` trên macOS). Với đoạn xuất từ website, lệnh chỉ lấy các `id` trên dòng **Duyệt:** và bỏ qua phần **Cần sửa**.
-- Đổi `"da_duyet"` thành `true` và `"cap_nhat"` thành ngày hôm nay (đổi ngày bằng `--ngay 2026-12-10`) cho đúng các mục đó trong `data/*.json`. Chỉ sửa đúng hai giá trị này, **giữ nguyên định dạng file**.
+- Đổi `"da_duyet"` thành `true` và `"cap_nhat"` thành ngày hôm nay (đổi ngày bằng `--ngay 2026-12-10`) cho đúng các mục đó trong `data/*.json` và `data/chinh-ta/*.json`. Chỉ sửa đúng hai giá trị này, **giữ nguyên định dạng file**.
 - Báo các `id` không tìm thấy và các mục đã duyệt sẵn, rồi tự chạy lại `npm run check`.
+
+---
+
+## 2c. Phần "Chính tả & dễ nhầm"
+
+Đầu trang có hai mục ngang nhau: **Đồng nghĩa** và **Chính tả & dễ nhầm** (địa chỉ `#/ct`). Phần thứ hai gồm ba loại:
+
+- **Dễ nhầm nghĩa** (`nham_nghia`): cặp, nhóm từ hay dùng lẫn, ví dụ "tiếp nhận / tiếp thu".
+- **Lỗi chính tả** (`chinh_ta`): cách viết sai hay gặp, ví dụ "khơi dậy" (không viết "khơi dạy").
+- **Hán Việt** (`han_viet`): từ Hán Việt hay viết sai, có giải nghĩa từng tiếng, ví dụ "bàng quan" (không viết "bàng quang").
+
+Từ láy không thành loại riêng: từ láy nào hay viết sai hay dễ nhầm thì gắn nhãn "từ láy".
+
+- **Dữ liệu** nằm ở `data/chinh-ta/*.json` (mỗi file là một mảng các mục), định dạng mô tả trong `schema/chinh-ta.schema.json`. Thêm, sửa file trong thư mục này y như với `data/` (mục 1, mục 2). `id` không được trùng với bất kỳ mục nào, kể cả mục đồng nghĩa; nên bắt đầu bằng `ct-`.
+- **Soạn dữ liệu:** dùng prompt riêng ở cuối [docs/prompt-tao-du-lieu.md](docs/prompt-tao-du-lieu.md).
+- **Tìm kiếm:** gõ đúng một cách viết sai có dấu (ví dụ "sơ xuất") thì website nhắc cách viết đúng, ở cả hai mục. Kết quả tìm ở mục này có thêm nhóm nhỏ dẫn sang mục kia.
+- **Liên kết chéo:** trang đồng nghĩa có khối "Dễ nhầm, dễ viết sai" khi một mục chính tả trỏ tới nó qua `lien_quan`, hoặc có cùng cách viết đúng.
+- **Duyệt:** chế độ duyệt và lệnh `npm run duyet` dùng chung cho cả hai phần.
 
 ---
 
@@ -217,7 +236,8 @@ Cùng một bản build chạy được ở cả hai nơi (website dùng đườ
 
 ```
 data/          Dữ liệu nguồn (mỗi file là một mảng các mục)
-schema/        JSON Schema của một mục (tài liệu, gợi ý khi soạn trong VS Code)
+data/chinh-ta/ Dữ liệu phần Chính tả & dễ nhầm
+schema/        JSON Schema của một mục: entry (đồng nghĩa), chinh-ta (tài liệu, gợi ý khi soạn trong VS Code)
 scripts/       build.mjs: kiểm tra, gộp dữ liệu, tạo chỉ mục tìm kiếm; duyet.mjs: đánh dấu đã duyệt
 site/          Mã nguồn website (HTML, CSS, JavaScript thuần, font)
 docs/          Prompt mẫu để nhờ Claude soạn dữ liệu

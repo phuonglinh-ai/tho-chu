@@ -6,10 +6,12 @@
 import { readdirSync, readFileSync, writeFileSync, mkdirSync, rmSync, cpSync, existsSync } from 'node:fs';
 import { join, dirname } from 'node:path';
 import { fileURLToPath } from 'node:url';
-import { validateEntry, entryWarnings, buildSearchIndex, collator, normalize } from '../site/shared.js';
+import { validateEntry, entryWarnings, buildSearchIndex, collator, normalize, validateChinhTa, chinhTaIssues } from '../site/shared.js';
 
 const ROOT = join(dirname(fileURLToPath(import.meta.url)), '..');
 const DATA_DIR = join(ROOT, 'data');
+const CT_SUB = 'chinh-ta';
+const CT_DIR = join(DATA_DIR, CT_SUB);
 const SITE_DIR = join(ROOT, 'site');
 const DIST_DIR = join(ROOT, 'dist');
 const CHECK_ONLY = process.argv.includes('--check');
@@ -24,7 +26,7 @@ const bold = (s) => c(1, s);
 const errors = [];
 const warnings = [];
 
-/** Vị trí mục để báo lỗi: "data/x.json, mục #3 (id "abc")". */
+/** Vị trí mục để báo lỗi: "data/x.json, mục #3 (id "abc")". file là đường dẫn trong data/, ví dụ "chinh-ta/a.json". */
 function where(file, i, entry) {
   const id = entry && typeof entry === 'object' && typeof entry.id === 'string' ? ` (id "${entry.id}")` : '';
   return `data/${file}, mục #${i + 1}${id}`;
@@ -61,38 +63,47 @@ if (!files.length) {
   process.exit(1);
 }
 
-const entries = []; // { entry, file, index }
-for (const file of files) {
-  let text = readFileSync(join(DATA_DIR, file), 'utf8');
-  if (text.charCodeAt(0) === 0xfeff) text = text.slice(1); // bỏ BOM
-  let data;
-  try {
-    data = JSON.parse(text);
-  } catch (e) {
-    errors.push(`data/${file}: ${parseJsonError(text, e)}`);
-    continue;
-  }
-  if (!Array.isArray(data)) {
-    errors.push(`data/${file}: file phải là một mảng [ ... ] chứa các mục, nhưng đang là ${data === null ? 'null' : typeof data}. Nếu chỉ có một mục, hãy bọc nó trong [ ].`);
-    continue;
-  }
-  if (!data.length) {
-    warnings.push(`data/${file}: file rỗng, không có mục nào.`);
-  }
-  // 2. Kiểm tra từng mục theo schema
-  data.forEach((entry, i) => {
-    const errs = validateEntry(entry);
-    if (errs.length) {
-      for (const e of errs) errors.push(`${where(file, i, entry)}: trường ${bold(e.truong)}: ${e.loi}`);
-      return;
+/** Đọc mọi file .json trong một thư mục, kiểm tra từng mục bằng validate; trả về các mục hợp lệ. */
+function readDir(dir, prefix, validate) {
+  const out = []; // { entry, file, index }
+  const names = existsSync(dir) ? readdirSync(dir).filter((f) => f.toLowerCase().endsWith('.json')).sort() : [];
+  for (const name of names) {
+    const file = prefix + name;
+    let text = readFileSync(join(dir, name), 'utf8');
+    if (text.charCodeAt(0) === 0xfeff) text = text.slice(1); // bỏ BOM
+    let data;
+    try {
+      data = JSON.parse(text);
+    } catch (e) {
+      errors.push(`data/${file}: ${parseJsonError(text, e)}`);
+      continue;
     }
-    entries.push({ entry, file, index: i });
-  });
+    if (!Array.isArray(data)) {
+      errors.push(`data/${file}: file phải là một mảng [ ... ] chứa các mục, nhưng đang là ${data === null ? 'null' : typeof data}. Nếu chỉ có một mục, hãy bọc nó trong [ ].`);
+      continue;
+    }
+    if (!data.length) warnings.push(`data/${file}: file rỗng, không có mục nào.`);
+    // 2. Kiểm tra từng mục theo schema
+    data.forEach((entry, i) => {
+      const errs = validate(entry);
+      if (errs.length) {
+        for (const e of errs) errors.push(`${where(file, i, entry)}: trường ${bold(e.truong)}: ${e.loi}`);
+        return;
+      }
+      out.push({ entry, file, index: i });
+    });
+  }
+  return { out, count: names.length };
 }
+
+const dn = readDir(DATA_DIR, '', validateEntry);
+const ct = readDir(CT_DIR, `${CT_SUB}/`, validateChinhTa);
+const entries = dn.out;
+const ctEntries = ct.out;
 
 // 3. Trùng id
 const byId = new Map();
-for (const item of entries) {
+for (const item of [...entries, ...ctEntries]) {
   const prev = byId.get(item.entry.id);
   if (prev) {
     errors.push(`Trùng id "${item.entry.id}": ${where(prev.file, prev.index, prev.entry)} và ${where(item.file, item.index, item.entry)}. Mỗi mục phải có id riêng.`);
@@ -120,6 +131,17 @@ for (const item of entries) {
   }
 }
 
+for (const item of ctEntries) {
+  const { entry, file, index } = item;
+  const { loi, canh_bao } = chinhTaIssues(entry);
+  for (const e of loi) errors.push(`${where(file, index, entry)}: trường ${bold(e.truong)}: ${e.loi}`);
+  for (const w of canh_bao) warnings.push(`${where(file, index, entry)}: trường ${w.truong}: ${w.loi}`);
+  (entry.lien_quan || []).forEach((id, j) => {
+    if (!byId.has(id)) warnings.push(`${where(file, index, entry)}: trường lien_quan[${j}]: không có mục nào có id "${id}".`);
+    if (id === entry.id) warnings.push(`${where(file, index, entry)}: trường lien_quan[${j}]: mục tự trỏ tới chính nó.`);
+  });
+}
+
 // Báo cáo
 if (warnings.length) {
   console.log(yellow(bold(`\n⚠ ${warnings.length} cảnh báo (không làm thất bại build):`)));
@@ -134,6 +156,8 @@ if (errors.length) {
 
 const list = entries.map((x) => x.entry).sort((a, b) => collator.compare(a.tu, b.tu) || a.id.localeCompare(b.id));
 const approved = list.filter((e) => e.da_duyet).length;
+const ctList = ctEntries.map((x) => x.entry).sort((a, b) => collator.compare(a.tieu_de, b.tieu_de) || a.id.localeCompare(b.id));
+const ctApproved = ctList.filter((e) => e.da_duyet).length;
 
 // 5–7. Xuất dist/
 if (!CHECK_ONLY) {
@@ -142,14 +166,14 @@ if (!CHECK_ONLY) {
   mkdirSync(join(DIST_DIR, 'data'), { recursive: true });
   writeFileSync(join(DIST_DIR, 'data', 'words.json'), JSON.stringify(list));
   writeFileSync(join(DIST_DIR, 'data', 'search-index.json'), JSON.stringify(buildSearchIndex(list)));
+  writeFileSync(join(DIST_DIR, 'data', 'chinh-ta.json'), JSON.stringify(ctList));
   writeFileSync(join(DIST_DIR, '.nojekyll'), '');
 }
 
 // 8. Tóm tắt
 console.log(green(bold(`\n✓ ${CHECK_ONLY ? 'Kiểm tra xong' : 'Build xong'}.`)));
-console.log(`  Số file:       ${files.length}`);
-console.log(`  Số mục:        ${list.length}`);
-console.log(`  Đã duyệt:      ${approved}/${list.length}`);
+console.log(`  Đồng nghĩa:    ${list.length} mục trong ${dn.count} file, đã duyệt ${approved}/${list.length}`);
+console.log(`  Chính tả:      ${ctList.length} mục trong ${ct.count} file, đã duyệt ${ctApproved}/${ctList.length}`);
 console.log(`  Cảnh báo:      ${warnings.length}`);
 if (!CHECK_ONLY) console.log(`  Đầu ra:        dist/`);
 console.log('');

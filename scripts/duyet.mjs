@@ -188,7 +188,9 @@ function scanTopLevel(text) {
 
 /* ---------- Tìm và sửa ---------- */
 if (!existsSync(DATA_DIR)) fail('Không tìm thấy thư mục data/.');
-const files = readdirSync(DATA_DIR).filter((f) => f.toLowerCase().endsWith('.json')).sort();
+const jsonIn = (dir) => (existsSync(dir) ? readdirSync(dir).filter((f) => f.toLowerCase().endsWith('.json')).sort() : []);
+// Dữ liệu đồng nghĩa (data/*.json) và chính tả (data/chinh-ta/*.json); đường dẫn tính từ data/.
+const files = [...jsonIn(DATA_DIR), ...jsonIn(join(DATA_DIR, 'chinh-ta')).map((f) => `chinh-ta/${f}`)];
 const wanted = new Set(ids);
 const found = new Map();       // id → file
 const already = [];
@@ -209,6 +211,7 @@ for (const f of files) {
   for (const it of items) {
     if (!it) continue;
     const id = it.props.id?.value;
+    const label = it.props.tu?.value ?? it.props.tieu_de?.value;
     if (typeof id !== 'string' || !wanted.has(id)) continue;
     if (found.has(id)) {
       console.error(yellow(`⚠ id "${id}" có ở cả data/${found.get(id)} và data/${f}; chỉ sửa ở file đầu. Chạy npm run check để xem lỗi trùng id.`));
@@ -248,7 +251,7 @@ for (const f of files) {
     }
     if (!fileEdits.has(f)) fileEdits.set(f, []);
     fileEdits.get(f).push(...edits);
-    changes.push({ file: f, id, tu: it.props.tu?.value, notes });
+    changes.push({ file: f, id, tu: label, notes });
   }
 }
 

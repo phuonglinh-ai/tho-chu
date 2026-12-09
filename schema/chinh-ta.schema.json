@@ -1,0 +1,112 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://phuonglinh-ai.github.io/tho-chu/schema/chinh-ta.schema.json",
+  "title": "Một mục Chính tả & dễ nhầm của Thợ Chữ",
+  "description": "Mỗi file trong data/chinh-ta/ là một mảng các mục theo schema này. Bộ kiểm tra thực tế khi build nằm ở site/shared.js (validateChinhTa, thông báo lỗi tiếng Việt); file này dùng làm tài liệu và để trình soạn thảo gợi ý.",
+  "type": "object",
+  "additionalProperties": false,
+  "required": ["id", "dang", "tieu_de", "tom_tat", "dung", "da_duyet"],
+  "properties": {
+    "id": {
+      "description": "Slug không dấu, chữ thường, nối bằng '-'. Duy nhất trên toàn bộ dữ liệu (cả data/*.json). Nên bắt đầu bằng 'ct-' để không trùng mục đồng nghĩa. Không được là 'tim'.",
+      "type": "string",
+      "pattern": "^[a-z0-9]+(-[a-z0-9]+)*$",
+      "not": { "const": "tim" }
+    },
+    "dang": {
+      "description": "Loại mục: nham_nghia (cặp/nhóm từ dễ nhầm nghĩa, cách dùng), chinh_ta (lỗi viết sai chính tả), han_viet (từ Hán Việt hay viết sai, đọc sai).",
+      "enum": ["nham_nghia", "chinh_ta", "han_viet"]
+    },
+    "tieu_de": {
+      "description": "Tên hiển thị của mục. Lỗi chính tả: cách viết đúng (\"khơi dậy\"). Dễ nhầm: các từ nối bằng ' / ' (\"tiếp nhận / tiếp thu\").",
+      "type": "string",
+      "minLength": 1
+    },
+    "nhan": {
+      "description": "Nhãn lỗi, dùng để lọc. Gợi ý: hỏi/ngã, s/x, ch/tr, d/gi/r, l/n, n/ng, c/t, i/y, vần, từ láy, Hán Việt, viết hoa.",
+      "type": "array",
+      "items": { "type": "string", "minLength": 1 },
+      "uniqueItems": true
+    },
+    "tom_tat": {
+      "description": "Một câu nêu quy tắc, ví dụ: Viết \"khơi dậy\", không viết \"khơi dạy\".",
+      "type": "string",
+      "minLength": 1
+    },
+    "dung": {
+      "description": "Cách viết, cách dùng đúng. Mục dễ nhầm (nham_nghia) cần ít nhất 2 từ, mỗi từ có giai_nghia.",
+      "type": "array",
+      "minItems": 1,
+      "items": {
+        "type": "object",
+        "additionalProperties": false,
+        "required": ["tu"],
+        "properties": {
+          "tu": { "type": "string", "minLength": 1, "description": "Từ viết đúng." },
+          "giai_nghia": { "type": "string", "minLength": 1, "description": "Nghĩa và cách dùng." },
+          "vi_du": { "type": "string", "minLength": 1, "description": "Câu ví dụ." },
+          "han": { "type": "string", "minLength": 1, "description": "Chữ Hán của cả từ (nếu là từ Hán Việt và chắc chắn)." },
+          "yeu_to": {
+            "description": "Giải nghĩa từng tiếng Hán Việt.",
+            "type": "array",
+            "minItems": 1,
+            "items": {
+              "type": "object",
+              "additionalProperties": false,
+              "required": ["chu", "nghia"],
+              "properties": {
+                "chu": { "type": "string", "minLength": 1, "description": "Tiếng (âm Hán Việt)." },
+                "han": { "type": "string", "minLength": 1, "description": "Chữ Hán." },
+                "nghia": { "type": "string", "minLength": 1, "description": "Nghĩa của tiếng trong từ này." }
+              }
+            }
+          }
+        }
+      }
+    },
+    "sai": {
+      "description": "Các cách viết sai hay gặp. Bắt buộc với chinh_ta và han_viet. Website nhận ra khi người dùng gõ đúng cách viết sai này (có dấu).",
+      "type": "array",
+      "minItems": 1,
+      "items": {
+        "type": "object",
+        "additionalProperties": false,
+        "required": ["tu"],
+        "properties": {
+          "tu": { "type": "string", "minLength": 1, "description": "Cách viết sai." },
+          "ghi_chu": { "type": "string", "minLength": 1, "description": "Vì sao hay viết sai, hoặc nghĩa khác của cách viết này." }
+        }
+      }
+    },
+    "giai_thich": {
+      "description": "Giải thích vì sao viết như vậy, cách phân biệt.",
+      "type": "array",
+      "items": { "type": "string", "minLength": 1 }
+    },
+    "meo_nho": { "description": "Mẹo nhớ ngắn.", "type": "string", "minLength": 1 },
+    "chuan": {
+      "description": "Ghi chú căn cứ chính tả khi các từ điển, quy định còn khác nhau (ví dụ bảo đảm/đảm bảo, i/y).",
+      "type": "string",
+      "minLength": 1
+    },
+    "lien_quan": {
+      "description": "id của các mục liên quan, ở phần Đồng nghĩa hoặc Chính tả.",
+      "type": "array",
+      "items": { "type": "string", "pattern": "^[a-z0-9]+(-[a-z0-9]+)*$" },
+      "uniqueItems": true
+    },
+    "da_duyet": { "description": "true nếu chủ repo đã rà soát; dữ liệu do AI soạn mặc định là false.", "type": "boolean" },
+    "cap_nhat": { "description": "Ngày cập nhật, dạng YYYY-MM-DD.", "type": "string", "pattern": "^\\d{4}-\\d{2}-\\d{2}$" }
+  },
+  "allOf": [
+    {
+      "if": { "properties": { "dang": { "const": "nham_nghia" } } },
+      "then": {
+        "properties": {
+          "dung": { "minItems": 2, "items": { "required": ["tu", "giai_nghia"] } }
+        }
+      },
+      "else": { "required": ["sai"] }
+    }
+  ]
+}

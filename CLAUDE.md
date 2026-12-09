@@ -43,9 +43,12 @@ Website là phiên bản "đóng gói sẵn" của một skill Claude đã có: 
 ├── data/                      # Dữ liệu nguồn, mỗi file là một mảng các mục
 │   ├── thong-dung-01.json
 │   ├── hanh-chinh-01.json
-│   └── ...
+│   ├── ...
+│   └── chinh-ta/              # Phần Chính tả & dễ nhầm (mục 13.1), schema riêng
+│       └── dot-01.json
 ├── schema/
-│   └── entry.schema.json      # JSON Schema cho một mục từ
+│   ├── entry.schema.json      # JSON Schema cho một mục từ
+│   └── chinh-ta.schema.json   # JSON Schema cho một mục chính tả
 ├── scripts/
 │   ├── build.mjs              # Kiểm tra + gộp dữ liệu + tạo chỉ mục tìm kiếm
 │   └── duyet.mjs              # npm run duyet: đánh dấu da_duyet cho danh sách id
@@ -61,7 +64,7 @@ Website là phiên bản "đóng gói sẵn" của một skill Claude đã có: 
 vercel.json                    # Cấu hình deploy Vercel (lệnh build, thư mục dist)
 ```
 
-Thư mục output khi build: `dist/` (không commit, chỉ dùng trong Actions). `dist/` gồm toàn bộ nội dung `site/` cộng với `dist/data/words.json` và `dist/data/search-index.json`.
+Thư mục output khi build: `dist/` (không commit, chỉ dùng trong Actions). `dist/` gồm toàn bộ nội dung `site/` cộng với `dist/data/words.json`, `dist/data/search-index.json` và `dist/data/chinh-ta.json`.
 
 ## 4. Định dạng dữ liệu (JSON)
 
@@ -355,8 +358,12 @@ Một prompt mẫu để chủ repo dán vào Claude (hoặc dùng cùng skill t
    - **Đã xong `hanh-chinh-04`** (25 mục): bền vững, toàn diện, khả thi, hợp lý, thiết thực, nghiêm túc, chặt chẽ, linh hoạt, sáng tạo, tích cực, hiệu lực, công khai, dân chủ, đoàn kết, phát huy, khơi dậy, tập trung, cụ thể hóa, thể chế hóa, lồng ghép, huy động, nguồn lực, tồn tại, yếu kém, tiêu cực.
    - Đủ 8 file, 200 mục; `npm run check` 0 lỗi, 0 cảnh báo. Toàn bộ dữ liệu khởi đầu (mục 8) đã soạn xong.
 4. ~~Viết `docs/prompt-tao-du-lieu.md`.~~ (xong: prompt mẫu, lệnh liệt kê id đã có, cách sửa một mục, bảng lỗi hay gặp; ví dụ trong prompt đã thử qua bộ kiểm tra.)
-5. Chức năng phụ mục 6.2: xem trước file JSON trên máy, PWA offline, chế độ tối.
-6. (Bổ sung 2026-12-09, chưa làm) Danh mục từ hay nhầm lẫn, từ láy, từ Hán Việt hay đọc sai, viết sai: xem mục 13.
+5. **Mục 13.1 (làm trước 6.2, theo quyết định 2026-12-09): phần khung đã xong.**
+   - Schema `schema/chinh-ta.schema.json`; `validateChinhTa()`, `chinhTaIssues()`, `exactKey()`, `DANG` trong `site/shared.js`; `build.mjs` đọc thêm `data/chinh-ta/`, kiểm tra trùng `id` trên cả hai phần, xuất `dist/data/chinh-ta.json`; `duyet.mjs` sửa được cả file trong `data/chinh-ta/`.
+   - Giao diện: hai thẻ "Đồng nghĩa" / "Chính tả & dễ nhầm" ở đầu trang (cấu hình `SEC` trong `app.js`, thêm mục mới bằng một phần tử); danh mục, bộ lọc theo loại và nhãn, bảng chữ cái, trang chi tiết (Viết đúng / Viết sai, bảng phân biệt cho `nham_nghia`, giải nghĩa từng tiếng Hán Việt, mẹo nhớ, chuẩn chính tả); lời nhắc khi gõ đúng một cách viết sai; nhóm kết quả "Trong mục ..." dẫn chéo; khối "Dễ nhầm, dễ viết sai" ở trang đồng nghĩa; chế độ duyệt dùng chung.
+   - Dữ liệu mẫu `data/chinh-ta/dot-01.json` (9 mục, `da_duyet: false`): nham_nghia (tiếp nhận / tiếp thu, yếu điểm / điểm yếu, đề bạt / đề đạt), chinh_ta (khơi dậy, lãng phí, chỉn chu), han_viet (bàng quan, xán lạn, sơ suất). Chờ chủ repo duyệt và cung cấp thêm từ đầu vào.
+   - README mục 2c và prompt riêng trong `docs/prompt-tao-du-lieu.md`.
+6. Chức năng phụ mục 6.2 (dời ra sau 13.1): xem trước file JSON trên máy, PWA offline, chế độ tối.
 
 **Ghi chú làm việc:**
 - Chạy thử trên máy: `npm run build`, rồi mở `dist/` qua máy chủ tĩnh (file `.claude/launch.json` cấu hình `python3 -m http.server 8765 -d dist`; thư mục `.claude/` không commit).
@@ -383,3 +390,13 @@ Cách làm (bắt buộc): **chưa tự quyết thiết kế.** Khi bắt đầu
 - Số lượng mục ban đầu và điểm dừng để duyệt.
 
 Ràng buộc ở mục 2 vẫn giữ: nội dung tự soạn, không chép từ sách, từ điển hay website khác; dữ liệu AI soạn để `da_duyet: false`.
+
+#### Quyết định đã chốt (2026-12-09)
+
+- **Làm 13.1 ngay**, trước các chức năng phụ ở mục 6.2 (6.2 dời ra sau).
+- **Phạm vi đợt đầu: 3 loại** (`dang`): `nham_nghia` (cặp/nhóm từ dễ nhầm nghĩa, cách dùng), `chinh_ta` (lỗi viết sai chính tả), `han_viet` (từ Hán Việt hay viết sai, đọc sai). Mỗi loại chỉ vài mục làm minh họa; chủ repo sẽ cung cấp thêm từ đầu vào sau.
+- **Từ láy không thành loại riêng.** Chỉ đưa từ láy nào hay nhầm hoặc hay viết sai, gắn nhãn `"từ láy"` trong trường `nhan` của mục `chinh_ta` hoặc `nham_nghia`. Bỏ qua từ láy không thuộc hai trường hợp này.
+- **Dữ liệu tách riêng:** thư mục `data/chinh-ta/*.json` (mỗi file là một mảng), schema riêng `schema/chinh-ta.schema.json`, bộ kiểm tra `validateChinhTa()` trong `site/shared.js`. `id` duy nhất trên **cả hai** loại dữ liệu; `lien_quan` trỏ được sang mục của phần kia. Build xuất thêm `dist/data/chinh-ta.json`.
+- **Giao diện:** hai mục ngang nhau ở đầu trang ("Đồng nghĩa", "Chính tả & dễ nhầm"); cấu trúc mã để sau này thêm mục khác dễ dàng. Đường dẫn: `#/ct` (danh mục), `#/ct/tim/<chuỗi>` (tìm), `#/ct/<id>` (chi tiết; vì vậy `id` không được là `tim`).
+- **Tìm kiếm:** gõ đúng một cách viết sai (có dấu) thì hiện lời nhắc cách viết đúng, ở cả hai mục. Kết quả tìm ở mục này có thêm nhóm nhỏ dẫn sang mục kia. Trang đồng nghĩa có khối "Dễ nhầm, dễ viết sai" dẫn sang các mục chính tả liên quan.
+- **Căn cứ chính tả:** chỗ nào các nguồn còn khác nhau thì ghi trong trường `chuan`, không tự chọn một cách là đúng duy nhất.

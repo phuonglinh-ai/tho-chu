@@ -2,13 +2,15 @@
 
 Tài liệu này giúp chủ repo nhờ Claude (hoặc skill từ đồng nghĩa tiếng Việt) soạn **một file JSON đúng định dạng** để đưa vào thư mục `data/`.
 
+Phần **Chính tả & dễ nhầm** (thư mục `data/chinh-ta/`) có prompt riêng ở cuối tài liệu: xem mục "Prompt cho phần Chính tả & dễ nhầm".
+
 ## Cách dùng
 
 1. **Chọn danh sách từ.** Khoảng 10–25 từ mỗi lần là vừa; nhiều hơn thì chất lượng dễ giảm và câu trả lời dễ bị cắt giữa chừng.
 2. **Kiểm tra từ đã có chưa.** Gõ thử từng từ trên website (https://thochu.vercel.app). Nếu muốn có danh sách `id` đầy đủ, chạy lệnh sau ở thư mục repo:
 
    ```bash
-   node -e 'const fs=require("fs");for(const f of fs.readdirSync("data"))for(const e of JSON.parse(fs.readFileSync("data/"+f)))console.log(e.id)'
+   node -e 'const fs=require("fs");for(const d of ["data","data/chinh-ta"])if(fs.existsSync(d))for(const f of fs.readdirSync(d).filter(f=>f.endsWith(".json")))for(const e of JSON.parse(fs.readFileSync(d+"/"+f)))console.log(e.id)'
    ```
 
    Dán danh sách này vào chỗ `[DANH SÁCH ID ĐÃ CÓ]` trong prompt để Claude không tạo trùng `id` và có thể dùng các `id` đó trong `lien_quan`.
@@ -148,3 +150,75 @@ Sau đó thay mục cũ trong file `data/...json` bằng mục vừa nhận, r�
 | Cảnh báo từ vừa ở nhóm vừa ở trái nghĩa | Bỏ từ đó khỏi một trong hai chỗ. |
 | JSON không hợp lệ (thiếu dấu phẩy, ngoặc) | Dán thông báo lỗi lại cho Claude: "Sửa cho JSON hợp lệ, giữ nguyên nội dung". |
 | Claude thêm lời giải thích trước hoặc sau JSON | Chỉ giữ phần từ `[` đầu tiên đến `]` cuối cùng. |
+
+## Prompt cho phần Chính tả & dễ nhầm
+
+Dùng cho thư mục `data/chinh-ta/` (schema ở `schema/chinh-ta.schema.json`). Cách dùng giống phần trên: liệt kê `id` đã có bằng lệnh ở bước 2, dán prompt, lưu kết quả thành file mới, ví dụ `data/chinh-ta/dot-02.json`, rồi chạy `npm run check`.
+
+Có ba loại mục (`dang`):
+
+- `nham_nghia`: cặp, nhóm từ dễ nhầm nghĩa hoặc cách dùng (tiếp nhận / tiếp thu). Cần ít nhất 2 từ trong `dung`, từ nào cũng có `giai_nghia`.
+- `chinh_ta`: lỗi viết sai chính tả (khơi dậy, không viết "khơi dạy"). Bắt buộc có `sai`.
+- `han_viet`: từ Hán Việt hay viết sai, đọc sai (bàng quan, không viết "bàng quang"). Bắt buộc có `sai`; nên có `yeu_to` giải nghĩa từng tiếng.
+
+Từ láy không phải loại riêng: chỉ đưa từ láy hay viết sai hoặc hay nhầm, gắn nhãn `"từ láy"` trong `nhan`.
+
+````text
+---
+Bạn là người biên soạn mục "Chính tả & dễ nhầm" cho website tiếng Việt "Thợ Chữ". Hãy soạn dữ liệu cho các trường hợp sau:
+
+[DANH SÁCH: mỗi dòng một từ, một cặp từ, hoặc một cách viết sai hay gặp]
+
+Các id đã có trong dữ liệu (không được tạo trùng; có thể dùng trong "lien_quan" để trỏ sang mục đồng nghĩa hoặc chính tả):
+[DANH SÁCH ID ĐÃ CÓ]
+
+YÊU CẦU ĐẦU RA
+- Chỉ trả về MỘT mảng JSON hợp lệ. Không kèm lời giải thích, không bọc trong khối ``` , không có chú thích trong JSON.
+- Dấu nháy kép thẳng ("); trong chuỗi cần nháy kép thì viết \" . Thụt lề 2 dấu cách.
+
+CẤU TRÚC MỘT MỤC
+{
+  "id": "ct-...",                 // bắt đầu bằng "ct-", chữ thường không dấu, nối bằng "-"; không trùng id đã có
+  "dang": "chinh_ta",             // "nham_nghia" | "chinh_ta" | "han_viet"
+  "tieu_de": "khơi dậy",          // chinh_ta, han_viet: cách viết đúng; nham_nghia: các từ nối bằng " / "
+  "nhan": ["vần"],                // không bắt buộc; gợi ý: hỏi/ngã, s/x, ch/tr, d/gi/r, l/n, n/ng, c/t, i/y, vần, từ láy, Hán Việt, viết hoa
+  "tom_tat": "Viết \"khơi dậy\", không viết \"khơi dạy\".",   // một câu nêu quy tắc
+  "dung": [                       // cách viết, cách dùng đúng; nham_nghia cần ít nhất 2 từ, mỗi từ có giai_nghia
+    {
+      "tu": "khơi dậy",
+      "giai_nghia": "...",        // nghĩa, cách dùng
+      "vi_du": "...",             // không bắt buộc
+      "han": "...",               // chữ Hán của cả từ, CHỈ ghi khi chắc chắn
+      "yeu_to": [ { "chu": "...", "han": "...", "nghia": "..." } ]   // Hán Việt: nghĩa từng tiếng; "han" chỉ ghi khi chắc chắn
+    }
+  ],
+  "sai": [ { "tu": "khơi dạy", "ghi_chu": "..." } ],   // bắt buộc với chinh_ta, han_viet; ghi_chu: vì sao hay sai, hoặc nghĩa khác của cách viết này
+  "giai_thich": ["..."],          // vì sao viết như vậy / cách phân biệt
+  "meo_nho": "...",               // không bắt buộc
+  "chuan": "...",                 // CHỈ ghi khi từ điển, quy định còn khác nhau; nêu cả hai cách, không tự chọn một cách là đúng duy nhất
+  "lien_quan": ["..."],           // id có trong danh sách ở trên
+  "da_duyet": false,
+  "cap_nhat": "[NGÀY HÔM NAY, YYYY-MM-DD]"
+}
+(Các dòng // ở trên chỉ để giải thích, KHÔNG được có trong JSON trả về.)
+
+QUY TẮC CHẤT LƯỢNG
+- Chỉ đưa lỗi, cặp dễ nhầm có thật và phổ biến. Không bịa cách viết sai, không bịa từ.
+- Nội dung tự soạn, không chép từ từ điển, sách hay website khác.
+- Giải nghĩa Hán Việt và chữ Hán phải chính xác; không chắc thì bỏ trường "han", và không đưa giải thích nguồn gốc mình không chắc.
+- Trường hợp các nguồn còn khác nhau (ví dụ "bảo đảm"/"đảm bảo", i/y) thì ghi rõ trong "chuan", không khẳng định một cách là sai.
+- Mẹo nhớ có ngoại lệ thì nói rõ là có ngoại lệ.
+- Tiếng Việt chuẩn, đúng chính tả, đúng dấu. Toàn bộ "da_duyet": false.
+
+Trước khi trả lời, hãy tự rà lại: JSON hợp lệ, id không trùng, mục chinh_ta/han_viet đều có "sai", mục nham_nghia có ít nhất 2 từ trong "dung". Sau đó chỉ trả về mảng JSON.
+---
+````
+
+Lỗi hay gặp riêng của phần này:
+
+| Hiện tượng | Cách xử lý |
+|---|---|
+| Thiếu trường `sai` | Mục `chinh_ta`, `han_viet` phải có cách viết sai. Nếu thực ra là hai từ dễ nhầm nghĩa thì đổi `dang` thành `nham_nghia`. |
+| `dung` phải có ít nhất 2 phần tử | Mục `nham_nghia` cần đủ các từ để phân biệt, từ nào cũng có `giai_nghia`. |
+| Một từ vừa ở `dung` vừa ở `sai` | Bỏ khỏi một trong hai chỗ. |
+| `id` là `tim` | `tim` dành cho đường dẫn tìm kiếm của website; đặt id khác (nên bắt đầu bằng `ct-`). |

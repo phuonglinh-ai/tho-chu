@@ -252,6 +252,163 @@ export function buildSearchIndex(entries) {
   return index;
 }
 
+/* ---------- Chính tả & dễ nhầm (data/chinh-ta/*.json) ---------- */
+
+/** Các loại mục chính tả. */
+export const DANG = {
+  nham_nghia: 'Dễ nhầm nghĩa',
+  chinh_ta: 'Lỗi chính tả',
+  han_viet: 'Hán Việt',
+};
+
+/** Các nhãn lỗi gợi ý (không bắt buộc dùng đúng danh sách này). */
+export const NHAN_GOI_Y = ['hỏi/ngã', 's/x', 'ch/tr', 'd/gi/r', 'l/n', 'n/ng', 'c/t', 'i/y', 'vần', 'từ láy', 'Hán Việt', 'viết hoa'];
+
+/** Khóa so khớp giữ nguyên dấu: chữ thường, NFC, gộp khoảng trắng. Dùng để nhận ra cách viết sai. */
+export function exactKey(str) {
+  return String(str ?? '').normalize('NFC').toLowerCase().replace(/\s+/g, ' ').trim();
+}
+
+/** id dành riêng cho đường dẫn #/ct/tim/..., không dùng làm id mục. */
+const RESERVED_IDS = ['tim'];
+
+/**
+ * Kiểm tra một mục chính tả theo schema/chinh-ta.schema.json.
+ * Trả về mảng lỗi dạng { truong, loi }; mảng rỗng nghĩa là hợp lệ.
+ */
+export function validateChinhTa(entry) {
+  const errors = [];
+  const err = (truong, loi) => errors.push({ truong, loi });
+  const isObj = (v) => v !== null && typeof v === 'object' && !Array.isArray(v);
+  const checkKeys = (obj, path, allowed) => {
+    for (const k of Object.keys(obj)) {
+      if (!allowed.includes(k)) err(path ? `${path}.${k}` : k, `trường lạ, không có trong schema (các trường hợp lệ: ${allowed.join(', ')}). Kiểm tra lỗi gõ tên trường.`);
+    }
+  };
+  const str = (obj, key, path, required) => {
+    const p = path ? `${path}.${key}` : key;
+    if (!(key in obj)) { if (required) err(p, 'thiếu trường bắt buộc.'); return false; }
+    const v = obj[key];
+    if (typeof v !== 'string') { err(p, `phải là chuỗi, đang là ${typeName(v)}.`); return false; }
+    if (!v.trim()) { err(p, 'không được để trống.'); return false; }
+    return true;
+  };
+  const arr = (obj, key, path, required, minItems = 0, why = '') => {
+    const p = path ? `${path}.${key}` : key;
+    if (!(key in obj)) { if (required) err(p, `thiếu trường bắt buộc${why}.`); return null; }
+    const v = obj[key];
+    if (!Array.isArray(v)) { err(p, `phải là mảng, đang là ${typeName(v)}.`); return null; }
+    if (v.length < minItems) { err(p, `phải có ít nhất ${minItems} phần tử${why}.`); return null; }
+    return v;
+  };
+  const strArray = (obj, key, path, { pattern, patternMsg } = {}) => {
+    const list = arr(obj, key, path, false);
+    if (!list) return;
+    const p = path ? `${path}.${key}` : key;
+    const seen = new Set();
+    list.forEach((v, i) => {
+      if (typeof v !== 'string') return err(`${p}[${i}]`, `phải là chuỗi, đang là ${typeName(v)}.`);
+      if (!v.trim()) return err(`${p}[${i}]`, 'không được để trống.');
+      if (pattern && !pattern.test(v)) err(`${p}[${i}]`, patternMsg);
+      if (seen.has(v)) err(`${p}[${i}]`, `giá trị "${v}" bị lặp.`);
+      seen.add(v);
+    });
+  };
+
+  if (!isObj(entry)) {
+    err('(cả mục)', `mỗi mục phải là một đối tượng { ... }, đang là ${typeName(entry)}.`);
+    return errors;
+  }
+
+  checkKeys(entry, '', ['id', 'dang', 'tieu_de', 'nhan', 'tom_tat', 'dung', 'sai', 'giai_thich', 'meo_nho', 'chuan', 'lien_quan', 'da_duyet', 'cap_nhat']);
+
+  if (str(entry, 'id', '', true)) {
+    if (!SLUG.test(entry.id)) err('id', `"${entry.id}" không hợp lệ: chỉ dùng chữ thường không dấu, số và dấu "-" (ví dụ "khoi-day").`);
+    else if (RESERVED_IDS.includes(entry.id)) err('id', `"${entry.id}" là từ dành riêng cho đường dẫn của website, hãy đặt id khác (ví dụ "${entry.id}-1").`);
+  }
+
+  const dangOk = 'dang' in entry && entry.dang in DANG;
+  if (!('dang' in entry)) err('dang', 'thiếu trường bắt buộc.');
+  else if (!dangOk) err('dang', `phải là ${Object.keys(DANG).map((k) => `"${k}"`).join(', ')}, đang là ${JSON.stringify(entry.dang)}.`);
+
+  str(entry, 'tieu_de', '', true);
+  strArray(entry, 'nhan', '');
+  str(entry, 'tom_tat', '', true);
+
+  const nham = entry.dang === 'nham_nghia';
+  const dung = arr(entry, 'dung', '', true, nham ? 2 : 1, nham ? ' (mục dễ nhầm cần ít nhất 2 từ để phân biệt)' : '');
+  if (dung) {
+    dung.forEach((d, i) => {
+      const p = `dung[${i}]`;
+      if (!isObj(d)) return err(p, `phải là đối tượng { "tu": ... }, đang là ${typeName(d)}.`);
+      checkKeys(d, p, ['tu', 'giai_nghia', 'vi_du', 'han', 'yeu_to']);
+      str(d, 'tu', p, true);
+      if (nham && !('giai_nghia' in d)) err(`${p}.giai_nghia`, 'thiếu trường bắt buộc (mục dễ nhầm phải giải nghĩa từng từ).');
+      else if ('giai_nghia' in d) str(d, 'giai_nghia', p, false);
+      if ('vi_du' in d) str(d, 'vi_du', p, false);
+      if ('han' in d) str(d, 'han', p, false);
+      const yt = arr(d, 'yeu_to', p, false, 1);
+      if (yt) {
+        yt.forEach((y, j) => {
+          const yp = `${p}.yeu_to[${j}]`;
+          if (!isObj(y)) return err(yp, `phải là đối tượng { "chu": ..., "nghia": ... }, đang là ${typeName(y)}.`);
+          checkKeys(y, yp, ['chu', 'han', 'nghia']);
+          str(y, 'chu', yp, true);
+          if ('han' in y) str(y, 'han', yp, false);
+          str(y, 'nghia', yp, true);
+        });
+      }
+    });
+  }
+
+  const sai = arr(entry, 'sai', '', dangOk && !nham, 1, dangOk && !nham ? ' (mục lỗi chính tả, Hán Việt phải ghi cách viết sai hay gặp)' : '');
+  if (sai) {
+    sai.forEach((s, i) => {
+      const p = `sai[${i}]`;
+      if (!isObj(s)) return err(p, `phải là đối tượng { "tu": ... }, đang là ${typeName(s)}.`);
+      checkKeys(s, p, ['tu', 'ghi_chu']);
+      str(s, 'tu', p, true);
+      if ('ghi_chu' in s) str(s, 'ghi_chu', p, false);
+    });
+  }
+
+  strArray(entry, 'giai_thich', '');
+  if ('meo_nho' in entry) str(entry, 'meo_nho', '', false);
+  if ('chuan' in entry) str(entry, 'chuan', '', false);
+
+  strArray(entry, 'lien_quan', '', {
+    pattern: SLUG,
+    patternMsg: 'phải là id của một mục (chữ thường không dấu, nối bằng "-").',
+  });
+
+  if (!('da_duyet' in entry)) err('da_duyet', 'thiếu trường bắt buộc (dữ liệu chưa rà soát thì ghi false).');
+  else if (typeof entry.da_duyet !== 'boolean') err('da_duyet', `phải là true hoặc false (không có ngoặc kép), đang là ${JSON.stringify(entry.da_duyet)}.`);
+
+  if ('cap_nhat' in entry && str(entry, 'cap_nhat', '', false)) {
+    const ok = DATE.test(entry.cap_nhat) && !Number.isNaN(Date.parse(entry.cap_nhat + 'T00:00:00Z'));
+    if (!ok) err('cap_nhat', `phải là ngày dạng YYYY-MM-DD (ví dụ "2026-12-09"), đang là "${entry.cap_nhat}".`);
+  }
+  return errors;
+}
+
+/** Kiểm tra chéo trong một mục chính tả đã hợp lệ. Trả về { loi: [...], canh_bao: [...] }. */
+export function chinhTaIssues(entry) {
+  const loi = [];
+  const canh_bao = [];
+  const right = new Map(entry.dung.map((d) => [exactKey(d.tu), d.tu]));
+  (entry.sai || []).forEach((s, i) => {
+    if (right.has(exactKey(s.tu))) loi.push({ truong: `sai[${i}]`, loi: `"${s.tu}" vừa nằm trong "dung" vừa nằm trong "sai".` });
+  });
+  entry.dung.forEach((d, i) => {
+    if (d.giai_nghia && d.giai_nghia.trim().length < 10) canh_bao.push({ truong: `dung[${i}].giai_nghia`, loi: `giải nghĩa của "${d.tu}" quá ngắn, nên ghi cụ thể hơn.` });
+  });
+  if (entry.tom_tat.trim().length < 10) canh_bao.push({ truong: 'tom_tat', loi: 'tóm tắt quá ngắn, nên ghi rõ quy tắc (ví dụ: Viết "khơi dậy", không viết "khơi dạy").' });
+  if (entry.dang === 'han_viet' && !entry.dung.some((d) => d.yeu_to?.length)) {
+    canh_bao.push({ truong: 'dung', loi: 'mục Hán Việt nên có "yeu_to" giải nghĩa từng tiếng.' });
+  }
+  return { loi, canh_bao };
+}
+
 /** Bộ so sánh theo thứ tự chữ cái tiếng Việt. */
 export const collator = new Intl.Collator('vi', { sensitivity: 'base' });
 

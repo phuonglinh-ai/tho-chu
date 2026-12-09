@@ -1,0 +1,244 @@
+[
+  {
+    "id": "ct-tiep-nhan-tiep-thu",
+    "dang": "nham_nghia",
+    "tieu_de": "tiếp nhận / tiếp thu",
+    "tom_tat": "\"Tiếp nhận\" là nhận vào; \"tiếp thu\" là nhận rồi chấp nhận để làm theo hoặc sửa đổi.",
+    "dung": [
+      {
+        "tu": "tiếp nhận",
+        "giai_nghia": "Nhận lấy cái được chuyển đến (hồ sơ, ý kiến, người, tài sản); chưa hàm ý đồng tình với nội dung.",
+        "vi_du": "Bộ phận một cửa đã tiếp nhận hồ sơ của ông A."
+      },
+      {
+        "tu": "tiếp thu",
+        "giai_nghia": "Nhận ý kiến, kiến thức và chấp nhận để vận dụng hoặc chỉnh sửa theo.",
+        "vi_du": "Ban soạn thảo đã tiếp thu ý kiến góp ý và sửa lại Điều 5 của dự thảo."
+      }
+    ],
+    "giai_thich": [
+      "Trong báo cáo tổng hợp góp ý dự thảo, ý kiến được \"tiếp thu\" là ý kiến đã được chấp nhận và sửa vào văn bản; ý kiến không chấp nhận thì \"giải trình\", không ghi là \"tiếp thu\".",
+      "Viết \"đã tiếp nhận ý kiến\" chỉ cho biết ý kiến đã đến nơi, chưa cho biết có được chấp nhận hay không."
+    ],
+    "meo_nho": "Tiếp nhận: nhận vào tay. Tiếp thu: nhận vào rồi làm theo.",
+    "lien_quan": ["tiep-nhan", "tiep-thu"],
+    "da_duyet": false,
+    "cap_nhat": "2026-12-09"
+  },
+  {
+    "id": "ct-yeu-diem-diem-yeu",
+    "dang": "nham_nghia",
+    "tieu_de": "yếu điểm / điểm yếu",
+    "nhan": ["Hán Việt"],
+    "tom_tat": "\"Yếu điểm\" là điểm quan trọng, cốt lõi; \"điểm yếu\" là chỗ kém. Hai từ gần như ngược nghĩa.",
+    "dung": [
+      {
+        "tu": "yếu điểm",
+        "han": "要點",
+        "giai_nghia": "Điểm quan trọng, chủ yếu, cốt lõi của một vấn đề.",
+        "vi_du": "Báo cáo đã nêu đúng các yếu điểm của chính sách mới.",
+        "yeu_to": [
+          { "chu": "yếu", "han": "要", "nghia": "quan trọng, cốt yếu" },
+          { "chu": "điểm", "han": "點", "nghia": "chỗ, điểm" }
+        ]
+      },
+      {
+        "tu": "điểm yếu",
+        "giai_nghia": "Chỗ còn kém, chưa tốt, dễ bị tổn thương hoặc dễ bị lợi dụng.",
+        "vi_du": "Điểm yếu của đề án là chưa tính đến nguồn vốn."
+      }
+    ],
+    "giai_thich": [
+      "\"Yếu\" trong \"yếu điểm\" là yếu tố Hán Việt nghĩa là quan trọng (như trong \"trọng yếu\", \"chủ yếu\", \"yếu tố\"), không phải \"yếu\" thuần Việt nghĩa là kém.",
+      "Viết \"khắc phục các yếu điểm\" với ý \"khắc phục các điểm yếu\" là dùng sai nghĩa."
+    ],
+    "meo_nho": "Nghĩ tới \"trọng yếu\", \"chủ yếu\": yếu điểm là điểm chủ yếu.",
+    "chuan": "Cách dùng \"yếu điểm\" theo nghĩa \"điểm yếu\" khá phổ biến trong lời nói hằng ngày. Mục này theo nghĩa gốc Hán Việt; trong văn bản trang trọng nên tránh dùng lẫn để khỏi hiểu ngược nghĩa.",
+    "lien_quan": ["yeu-kem"],
+    "da_duyet": false,
+    "cap_nhat": "2026-12-09"
+  },
+  {
+    "id": "ct-de-bat-de-dat",
+    "dang": "nham_nghia",
+    "tieu_de": "đề bạt / đề đạt",
+    "tom_tat": "\"Đề bạt\" là cất nhắc người lên chức vụ cao hơn; \"đề đạt\" là trình bày ý kiến, nguyện vọng lên cấp trên.",
+    "dung": [
+      {
+        "tu": "đề bạt",
+        "giai_nghia": "Cất nhắc một người lên giữ chức vụ cao hơn.",
+        "vi_du": "Chị ấy được đề bạt làm phó trưởng phòng."
+      },
+      {
+        "tu": "đề đạt",
+        "giai_nghia": "Trình bày ý kiến, nguyện vọng, kiến nghị lên người hoặc cơ quan cấp trên.",
+        "vi_du": "Cử tri đề đạt nguyện vọng sớm sửa con đường liên xã."
+      }
+    ],
+    "giai_thich": [
+      "Hai từ chỉ khác nhau một âm đầu nên dễ gõ nhầm. Viết \"đề đạt cán bộ\" hay \"đề bạt nguyện vọng\" đều sai.",
+      "Đối tượng của \"đề bạt\" là người; đối tượng của \"đề đạt\" là ý kiến, nguyện vọng."
+    ],
+    "meo_nho": "Đề bạt người, đề đạt ý.",
+    "lien_quan": ["de-nghi", "de-xuat"],
+    "da_duyet": false,
+    "cap_nhat": "2026-12-09"
+  },
+  {
+    "id": "ct-khoi-day",
+    "dang": "chinh_ta",
+    "tieu_de": "khơi dậy",
+    "nhan": ["vần"],
+    "tom_tat": "Viết \"khơi dậy\" (dậy: trỗi lên), không viết \"khơi dạy\".",
+    "dung": [
+      {
+        "tu": "khơi dậy",
+        "giai_nghia": "Làm cho trỗi lên, thức tỉnh một tình cảm, khát vọng hay tiềm năng vốn có.",
+        "vi_du": "Khơi dậy khát vọng phát triển đất nước."
+      }
+    ],
+    "sai": [
+      { "tu": "khơi dạy", "ghi_chu": "\"Dạy\" là dạy học, dạy bảo; không hợp nghĩa ở đây." }
+    ],
+    "giai_thich": [
+      "\"Dậy\" nghĩa là trỗi lên, đứng lên, thức (như trong \"thức dậy\", \"nổi dậy\", \"dậy sóng\"); \"khơi dậy\" là khơi cho trỗi lên.",
+      "Hai chữ chỉ khác nhau dấu mũ, và \"dạy\" là từ quen tay hơn nên hay bị gõ nhầm."
+    ],
+    "meo_nho": "Khơi dậy như thức dậy: làm cho đứng lên, trỗi dậy.",
+    "lien_quan": ["khoi-day"],
+    "da_duyet": false,
+    "cap_nhat": "2026-12-09"
+  },
+  {
+    "id": "ct-lang-phi",
+    "dang": "chinh_ta",
+    "tieu_de": "lãng phí",
+    "nhan": ["hỏi/ngã", "Hán Việt"],
+    "tom_tat": "Viết \"lãng phí\" (dấu ngã), không viết \"lảng phí\".",
+    "dung": [
+      {
+        "tu": "lãng phí",
+        "giai_nghia": "Tiêu dùng tiền của, thời gian, công sức quá mức cần thiết hoặc không đem lại hiệu quả.",
+        "vi_du": "Chống lãng phí trong đầu tư công."
+      }
+    ],
+    "sai": [
+      { "tu": "lảng phí", "ghi_chu": "\"Lảng\" (dấu hỏi) là từ thuần Việt nghĩa là tránh đi, như \"lảng tránh\", \"lảng vảng\"." }
+    ],
+    "giai_thich": [
+      "\"Lãng\" là yếu tố Hán Việt, mang dấu ngã như trong \"lãng mạn\", \"lãng du\", \"phóng lãng\"."
+    ],
+    "meo_nho": "Mẹo quen thuộc cho từ Hán Việt: tiếng bắt đầu bằng m, n, nh, v, l, d, ng phần lớn mang dấu ngã chứ không mang dấu hỏi (\"Mình Nên Nhớ Viết Lại Dấu Ngã\"). Mẹo có ngoại lệ; khi chưa chắc nên tra từ điển.",
+    "lien_quan": ["lang-phi"],
+    "da_duyet": false,
+    "cap_nhat": "2026-12-09"
+  },
+  {
+    "id": "ct-chin-chu",
+    "dang": "chinh_ta",
+    "tieu_de": "chỉn chu",
+    "nhan": ["từ láy", "n/nh"],
+    "tom_tat": "Viết \"chỉn chu\", không viết \"chỉnh chu\".",
+    "dung": [
+      {
+        "tu": "chỉn chu",
+        "giai_nghia": "Cẩn thận, chu đáo, gọn gàng đến từng chi tiết.",
+        "vi_du": "Hồ sơ dự thầu được chuẩn bị rất chỉn chu."
+      }
+    ],
+    "sai": [
+      { "tu": "chỉnh chu", "ghi_chu": "Do liên tưởng tới \"chỉnh tề\", \"chỉnh sửa\"." }
+    ],
+    "giai_thich": [
+      "\"Chỉn chu\" là từ láy âm đầu (ch, ch); tiếng \"chỉn\" ở đây không phải \"chỉnh\" (sửa cho ngay ngắn, đúng)."
+    ],
+    "meo_nho": "Chỉn chu là chu đáo, không phải chỉnh sửa: không có \"h\" ở cuối tiếng thứ nhất.",
+    "lien_quan": ["can-than"],
+    "da_duyet": false,
+    "cap_nhat": "2026-12-09"
+  },
+  {
+    "id": "ct-bang-quan",
+    "dang": "han_viet",
+    "tieu_de": "bàng quan",
+    "tom_tat": "Viết \"bàng quan\" (đứng ngoài mà nhìn), không viết \"bàng quang\" (bọng đái).",
+    "dung": [
+      {
+        "tu": "bàng quan",
+        "han": "旁觀",
+        "giai_nghia": "Đứng ngoài cuộc mà nhìn; thờ ơ, không quan tâm tới việc đáng lẽ phải quan tâm.",
+        "vi_du": "Không thể bàng quan trước khó khăn của bà con vùng lũ.",
+        "yeu_to": [
+          { "chu": "bàng", "han": "旁", "nghia": "bên cạnh" },
+          { "chu": "quan", "han": "觀", "nghia": "xem, nhìn" }
+        ]
+      }
+    ],
+    "sai": [
+      { "tu": "bàng quang", "ghi_chu": "\"Bàng quang\" là từ khác, chỉ bọng đái (cơ quan chứa nước tiểu)." }
+    ],
+    "giai_thich": [
+      "\"Quan\" ở đây là xem, nhìn, như trong \"quan sát\", \"tham quan\", \"khách quan\"."
+    ],
+    "meo_nho": "Bàng quan là đứng bên cạnh mà quan sát.",
+    "da_duyet": false,
+    "cap_nhat": "2026-12-09"
+  },
+  {
+    "id": "ct-xan-lan",
+    "dang": "han_viet",
+    "tieu_de": "xán lạn",
+    "nhan": ["s/x"],
+    "tom_tat": "Viết \"xán lạn\", không viết \"sáng lạn\".",
+    "dung": [
+      {
+        "tu": "xán lạn",
+        "han": "燦爛",
+        "giai_nghia": "Rực rỡ, tươi sáng; thường nói về tương lai, triển vọng.",
+        "vi_du": "Một tương lai xán lạn đang mở ra trước mắt các em.",
+        "yeu_to": [
+          { "chu": "xán", "han": "燦", "nghia": "sáng rực" },
+          { "chu": "lạn", "han": "爛", "nghia": "rực rỡ" }
+        ]
+      }
+    ],
+    "sai": [
+      { "tu": "sáng lạn", "ghi_chu": "Do \"xán\" có nghĩa là sáng nên dễ bị đọc, viết thành \"sáng\" thuần Việt." }
+    ],
+    "giai_thich": [
+      "\"Xán lạn\" là một từ Hán Việt gồm hai tiếng cùng nghĩa sáng, rực rỡ. Thay \"xán\" bằng \"sáng\" sẽ thành một từ ghép lai, nửa thuần Việt nửa Hán Việt."
+    ],
+    "meo_nho": "Xán lạn đi thành đôi Hán Việt, cả hai tiếng đều không phải tiếng thuần Việt.",
+    "da_duyet": false,
+    "cap_nhat": "2026-12-09"
+  },
+  {
+    "id": "ct-so-suat",
+    "dang": "han_viet",
+    "tieu_de": "sơ suất",
+    "nhan": ["s/x"],
+    "tom_tat": "Viết \"sơ suất\", không viết \"sơ xuất\".",
+    "dung": [
+      {
+        "tu": "sơ suất",
+        "han": "疏率",
+        "giai_nghia": "Thiếu cẩn thận, không chú ý đầy đủ nên để xảy ra sai sót.",
+        "vi_du": "Một chút sơ suất trong khâu kiểm tra cũng có thể gây hậu quả lớn.",
+        "yeu_to": [
+          { "chu": "sơ", "han": "疏", "nghia": "thưa, lơ là" },
+          { "chu": "suất", "han": "率", "nghia": "qua loa, thiếu thận trọng" }
+        ]
+      }
+    ],
+    "sai": [
+      { "tu": "sơ xuất", "ghi_chu": "Nhầm \"suất\" với \"xuất\" (ra, như trong \"xuất phát\", \"đề xuất\")." }
+    ],
+    "giai_thich": [
+      "\"Suất\" ở đây cùng nghĩa với \"suất\" trong \"khinh suất\" (coi nhẹ, thiếu thận trọng); \"xuất\" nghĩa là ra, không hợp nghĩa."
+    ],
+    "meo_nho": "Sơ suất cùng họ với khinh suất: đều là thiếu cẩn thận, đều viết s.",
+    "lien_quan": ["can-than"],
+    "da_duyet": false,
+    "cap_nhat": "2026-12-09"
+  }
+]
