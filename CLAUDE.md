@@ -341,7 +341,7 @@ Một prompt mẫu để chủ repo dán vào Claude (hoặc dùng cùng skill t
 - Dữ liệu đợt 1: `data/thong-dung-01.json` (25 mục) và `data/hanh-chinh-01.json` (25 mục), `npm run check` 0 lỗi, 0 cảnh báo, toàn bộ `da_duyet: false`. File mẫu `data/mau.json` đã bỏ (3 mục mẫu đã chuyển vào hai file trên).
 - Chế độ duyệt (mục 6.5), làm xong trên máy: mở `#/duyet` để bật (lưu `localStorage` khóa `thochu.duyet.bat`, kết quả ở `thochu.duyet.ketQua`); màn `#/duyet` vừa là tiến độ vừa là "Xuất kết quả"; thanh duyệt nằm cuối trang chi tiết (không cố định, không che nội dung); khung duyệt và bộ lọc ở danh mục; nút tiến độ ở thanh đầu trang. Lệnh `npm run duyet` (`scripts/duyet.mjs`): nhận id từ tham số, `--tep`, hoặc stdin; chỉ lấy dòng "Duyệt:"; `--thu` chạy thử; `--ngay`; sửa đúng giá trị `da_duyet`/`cap_nhat` (giữ BOM, CRLF, thụt lề), rồi chạy `npm run check`. README có mục 2b.
 
-**Đang chờ chủ repo:** push bản có chế độ duyệt, rồi duyệt 50 mục đợt 1 tại https://thochu.vercel.app/#/duyet.
+**Đang chờ chủ repo:** duyệt các mục tại https://thochu.vercel.app/#/duyet (chế độ duyệt đã push, đang chạy).
 
 **Việc tiếp theo, theo thứ tự:**
 1. ~~Làm chế độ duyệt (mục 6.5) và lệnh `npm run duyet`; cập nhật README.~~ (xong)
@@ -351,8 +351,30 @@ Một prompt mẫu để chủ repo dán vào Claude (hoặc dùng cùng skill t
    - Còn lại: `thong-dung-03..04`, `hanh-chinh-02..04`.
 4. Viết `docs/prompt-tao-du-lieu.md` (README đang trỏ tới file này nhưng file chưa có).
 5. Chức năng phụ mục 6.2: xem trước file JSON trên máy, PWA offline, chế độ tối.
+6. (Bổ sung 2026-12-09, chưa làm) Danh mục từ hay nhầm lẫn, từ láy, từ Hán Việt hay đọc sai, viết sai: xem mục 13.
 
 **Ghi chú làm việc:**
 - Chạy thử trên máy: `npm run build`, rồi mở `dist/` qua máy chủ tĩnh (file `.claude/launch.json` cấu hình `python3 -m http.server 8765 -d dist`; thư mục `.claude/` không commit).
 - Commit trên máy sau mỗi giai đoạn; chỉ push khi chủ repo đồng ý. Push lên `main` thì Vercel (và GitHub Pages) tự deploy.
 
+## 13. Việc cần bổ sung về sau (ghi 2026-12-09, chưa làm)
+
+### 13.1. Danh mục từ hay nhầm lẫn, từ láy, từ Hán Việt hay đọc sai, viết sai
+
+Chủ repo muốn bổ sung một mảng nội dung mới, ngoài từ đồng nghĩa, gồm (danh sách mở, có thể thêm):
+
+- các cặp, nhóm **từ hay nhầm lẫn** về nghĩa hoặc cách dùng;
+- **từ láy**;
+- **từ Hán Việt hay đọc sai, viết sai**;
+- các lỗi **viết sai** chính tả thường gặp khác.
+
+Cách làm (bắt buộc): **chưa tự quyết thiết kế.** Khi bắt đầu mục này, Claude **gợi ý thêm và hỏi chủ repo** để nắm rõ yêu cầu trước khi soạn hay sửa mã. Các điểm nên hỏi hoặc đề xuất phương án:
+
+- Phạm vi: những loại nào làm trước; có thêm loại khác không (ví dụ: dấu hỏi/ngã, s/x, ch/tr, d/gi/r, từ địa phương...).
+- Hình thức dữ liệu: dùng chung file `data/*.json` với schema mới (thêm trường loại mục) hay tách thư mục riêng; mỗi mục cần những trường gì (cách viết đúng, cách viết sai hay gặp, giải thích, ví dụ, nguồn gốc Hán Việt, mức độ phổ biến của lỗi...).
+- Giao diện: một mục riêng trên website, bộ lọc trong danh mục, hay liên kết chéo từ trang chi tiết từ đồng nghĩa (các `luu_y` dạng "dễ nhầm" đã có có thể dẫn sang).
+- Tìm kiếm: gõ cách viết sai có ra cách viết đúng không.
+- Chuẩn chính tả dùng làm căn cứ, và cách ghi khi các từ điển hoặc quy định còn khác nhau (ví dụ "bảo đảm"/"đảm bảo", i/y).
+- Số lượng mục ban đầu và điểm dừng để duyệt.
+
+Ràng buộc ở mục 2 vẫn giữ: nội dung tự soạn, không chép từ sách, từ điển hay website khác; dữ liệu AI soạn để `da_duyet: false`.
