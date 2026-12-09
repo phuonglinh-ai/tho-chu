@@ -354,7 +354,7 @@ Một prompt mẫu để chủ repo dán vào Claude (hoặc dùng cùng skill t
    - **Đã xong `hanh-chinh-03`** (25 mục): tham mưu, phê duyệt, phân công, phân cấp, ủy quyền, điều chỉnh, sửa đổi, bổ sung, bãi bỏ, tạm dừng, đình chỉ, kỷ luật, khen thưởng, xử phạt, thu hồi, tiếp nhận, giải quyết, khiếu nại, tố cáo, thẩm quyền, thủ tục, hồ sơ, văn bản, chủ trương, chính sách. Thêm nhãn lĩnh vực mới `"pháp lý"` cho các mục thuật ngữ luật.
    - **Đã xong `hanh-chinh-04`** (25 mục): bền vững, toàn diện, khả thi, hợp lý, thiết thực, nghiêm túc, chặt chẽ, linh hoạt, sáng tạo, tích cực, hiệu lực, công khai, dân chủ, đoàn kết, phát huy, khơi dậy, tập trung, cụ thể hóa, thể chế hóa, lồng ghép, huy động, nguồn lực, tồn tại, yếu kém, tiêu cực.
    - Đủ 8 file, 200 mục; `npm run check` 0 lỗi, 0 cảnh báo. Toàn bộ dữ liệu khởi đầu (mục 8) đã soạn xong.
-4. Viết `docs/prompt-tao-du-lieu.md` (README đang trỏ tới file này nhưng file chưa có).
+4. ~~Viết `docs/prompt-tao-du-lieu.md`.~~ (xong: prompt mẫu, lệnh liệt kê id đã có, cách sửa một mục, bảng lỗi hay gặp; ví dụ trong prompt đã thử qua bộ kiểm tra.)
 5. Chức năng phụ mục 6.2: xem trước file JSON trên máy, PWA offline, chế độ tối.
 6. (Bổ sung 2026-12-09, chưa làm) Danh mục từ hay nhầm lẫn, từ láy, từ Hán Việt hay đọc sai, viết sai: xem mục 13.
 
