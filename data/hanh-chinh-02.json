@@ -63,7 +63,7 @@
       }
     ],
     "lien_quan": ["giam-sat", "ra-soat", "danh-gia"],
-    "da_duyet": false,
+    "da_duyet": true,
     "cap_nhat": "2026-12-09"
   },
   {
@@ -120,7 +120,7 @@
       }
     ],
     "lien_quan": ["kiem-tra", "quan-ly"],
-    "da_duyet": false,
+    "da_duyet": true,
     "cap_nhat": "2026-12-09"
   },
   {
@@ -176,7 +176,7 @@
       }
     ],
     "lien_quan": ["kiem-tra", "tong-ket"],
-    "da_duyet": false,
+    "da_duyet": true,
     "cap_nhat": "2026-12-09"
   },
   {
@@ -223,7 +223,7 @@
       }
     ],
     "lien_quan": ["danh-gia", "bao-cao"],
-    "da_duyet": false,
+    "da_duyet": true,
     "cap_nhat": "2026-12-09"
   },
   {
@@ -280,7 +280,7 @@
       }
     ],
     "lien_quan": ["tong-ket", "phan-anh", "de-nghi"],
-    "da_duyet": false,
+    "da_duyet": true,
     "cap_nhat": "2026-12-09"
   },
   {
@@ -338,7 +338,7 @@
       }
     ],
     "lien_quan": ["kien-nghi", "de-xuat", "yeu-cau"],
-    "da_duyet": false,
+    "da_duyet": true,
     "cap_nhat": "2026-12-09"
   },
   {
@@ -419,7 +419,7 @@
       }
     ],
     "lien_quan": ["de-nghi", "chi-dao"],
-    "da_duyet": false,
+    "da_duyet": true,
     "cap_nhat": "2026-12-09"
   },
   {
@@ -485,7 +485,7 @@
       }
     ],
     "lien_quan": ["ban-hanh", "vi-pham"],
-    "da_duyet": false,
+    "da_duyet": true,
     "cap_nhat": "2026-12-09"
   },
   {
@@ -547,7 +547,7 @@
       }
     ],
     "lien_quan": ["giam-sat", "chi-dao"],
-    "da_duyet": false,
+    "da_duyet": true,
     "cap_nhat": "2026-12-09"
   },
   {
@@ -597,7 +597,7 @@
       }
     ],
     "lien_quan": ["doi-moi", "hoan-thien", "chan-chinh"],
-    "da_duyet": false,
+    "da_duyet": true,
     "cap_nhat": "2026-12-09"
   },
   {
@@ -654,7 +654,7 @@
       }
     ],
     "lien_quan": ["cai-cach", "phat-trien"],
-    "da_duyet": false,
+    "da_duyet": true,
     "cap_nhat": "2026-12-09"
   },
   {
@@ -704,7 +704,7 @@
       }
     ],
     "lien_quan": ["cai-cach", "ban-hanh"],
-    "da_duyet": false,
+    "da_duyet": true,
     "cap_nhat": "2026-12-09"
   },
   {
@@ -759,7 +759,7 @@
       }
     ],
     "lien_quan": ["van-dong", "quan-triet"],
-    "da_duyet": false,
+    "da_duyet": true,
     "cap_nhat": "2026-12-09"
   },
   {
@@ -827,7 +827,7 @@
       }
     ],
     "lien_quan": ["tuyen-truyen"],
-    "da_duyet": false,
+    "da_duyet": true,
     "cap_nhat": "2026-12-09"
   },
   {
@@ -876,7 +876,7 @@
       }
     ],
     "lien_quan": ["trong-tam", "quan-trong"],
-    "da_duyet": false,
+    "da_duyet": true,
     "cap_nhat": "2026-12-09"
   },
   {
@@ -924,7 +924,7 @@
       }
     ],
     "lien_quan": ["uu-tien", "quan-trong"],
-    "da_duyet": false,
+    "da_duyet": true,
     "cap_nhat": "2026-12-09"
   },
   {
@@ -972,7 +972,7 @@
       }
     ],
     "lien_quan": ["ro-rang", "trach-nhiem"],
-    "da_duyet": false,
+    "da_duyet": true,
     "cap_nhat": "2026-12-09"
   },
   {
@@ -1021,7 +1021,7 @@
       }
     ],
     "lien_quan": ["minh-bach", "chi-dao"],
-    "da_duyet": false,
+    "da_duyet": true,
     "cap_nhat": "2026-12-09"
   },
   {
@@ -1080,7 +1080,7 @@
       }
     ],
     "lien_quan": ["quy-dinh", "xu-ly", "chan-chinh"],
-    "da_duyet": false,
+    "da_duyet": true,
     "cap_nhat": "2026-12-09"
   },
   {
@@ -1131,7 +1131,7 @@
       }
     ],
     "lien_quan": ["hieu-qua", "thuc-chat"],
-    "da_duyet": false,
+    "da_duyet": true,
     "cap_nhat": "2026-12-09"
   },
   {
@@ -1202,7 +1202,7 @@
       }
     ],
     "lien_quan": ["kien-nghi", "bao-cao", "buc-xuc"],
-    "da_duyet": false,
+    "da_duyet": true,
     "cap_nhat": "2026-12-09"
   },
   {
@@ -1265,7 +1265,7 @@
       }
     ],
     "lien_quan": ["hieu", "kien-nghi", "phan-anh"],
-    "da_duyet": false,
+    "da_duyet": true,
     "cap_nhat": "2026-12-09"
   },
   {
@@ -1337,7 +1337,7 @@
       }
     ],
     "lien_quan": ["dong-bo", "phoi-hop"],
-    "da_duyet": false,
+    "da_duyet": true,
     "cap_nhat": "2026-12-09"
   },
   {
@@ -1388,7 +1388,7 @@
       }
     ],
     "lien_quan": ["day-manh", "manh-me", "chi-dao"],
-    "da_duyet": false,
+    "da_duyet": true,
     "cap_nhat": "2026-12-09"
   },
   {
@@ -1465,7 +1465,7 @@
       }
     ],
     "lien_quan": ["tuc-gian", "phan-anh"],
-    "da_duyet": false,
+    "da_duyet": true,
     "cap_nhat": "2026-12-09"
   }
 ]

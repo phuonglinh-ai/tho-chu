@@ -58,7 +58,7 @@
       }
     ],
     "lien_quan": ["lo-lang", "so", "kien-nhan"],
-    "da_duyet": false,
+    "da_duyet": true,
     "cap_nhat": "2026-12-09"
   },
   {
@@ -112,7 +112,7 @@
       }
     ],
     "lien_quan": ["co-gang", "luoi-bieng", "kien-nhan"],
-    "da_duyet": false,
+    "da_duyet": true,
     "cap_nhat": "2026-12-09"
   },
   {
@@ -174,7 +174,7 @@
       }
     ],
     "lien_quan": ["so", "manh-me"],
-    "da_duyet": false,
+    "da_duyet": true,
     "cap_nhat": "2026-12-09"
   },
   {
@@ -225,7 +225,7 @@
       }
     ],
     "lien_quan": ["co-gang", "binh-tinh", "cham-chi"],
-    "da_duyet": false,
+    "da_duyet": true,
     "cap_nhat": "2026-12-09"
   },
   {
@@ -308,7 +308,7 @@
       }
     ],
     "lien_quan": ["it", "nho"],
-    "da_duyet": false,
+    "da_duyet": true,
     "cap_nhat": "2026-12-09"
   },
   {
@@ -362,7 +362,7 @@
       }
     ],
     "lien_quan": ["minh-bach", "trach-nhiem"],
-    "da_duyet": false,
+    "da_duyet": true,
     "cap_nhat": "2026-12-09"
   },
   {
@@ -414,7 +414,7 @@
       }
     ],
     "lien_quan": ["dung-cam", "khiem-ton"],
-    "da_duyet": false,
+    "da_duyet": true,
     "cap_nhat": "2026-12-09"
   },
   {
@@ -468,7 +468,7 @@
       }
     ],
     "lien_quan": ["cham-chi", "co-gang"],
-    "da_duyet": false,
+    "da_duyet": true,
     "cap_nhat": "2026-12-09"
   },
   {
@@ -519,7 +519,7 @@
       }
     ],
     "lien_quan": [],
-    "da_duyet": false,
+    "da_duyet": true,
     "cap_nhat": "2026-12-09"
   },
   {
@@ -603,7 +603,7 @@
       }
     ],
     "lien_quan": ["giau", "kho-khan", "it"],
-    "da_duyet": false,
+    "da_duyet": true,
     "cap_nhat": "2026-12-09"
   },
   {
@@ -681,7 +681,7 @@
       }
     ],
     "lien_quan": ["ngheo", "nhieu"],
-    "da_duyet": false,
+    "da_duyet": true,
     "cap_nhat": "2026-12-09"
   },
   {
@@ -753,7 +753,7 @@
       }
     ],
     "lien_quan": ["cu", "doi-moi", "thay-doi"],
-    "da_duyet": false,
+    "da_duyet": true,
     "cap_nhat": "2026-12-09"
   },
   {
@@ -836,7 +836,7 @@
       }
     ],
     "lien_quan": ["moi"],
-    "da_duyet": false,
+    "da_duyet": true,
     "cap_nhat": "2026-12-09"
   },
   {
@@ -888,7 +888,7 @@
       }
     ],
     "lien_quan": ["sai", "ro-rang"],
-    "da_duyet": false,
+    "da_duyet": true,
     "cap_nhat": "2026-12-09"
   },
   {
@@ -975,7 +975,7 @@
       }
     ],
     "lien_quan": ["dung"],
-    "da_duyet": false,
+    "da_duyet": true,
     "cap_nhat": "2026-12-09"
   },
   {
@@ -1035,7 +1035,7 @@
       }
     ],
     "lien_quan": ["che"],
-    "da_duyet": false,
+    "da_duyet": true,
     "cap_nhat": "2026-12-09"
   },
   {
@@ -1096,7 +1096,7 @@
       }
     ],
     "lien_quan": ["khen"],
-    "da_duyet": false,
+    "da_duyet": true,
     "cap_nhat": "2026-12-09"
   },
   {
@@ -1173,7 +1173,7 @@
       }
     ],
     "lien_quan": ["ghet", "vui-mung"],
-    "da_duyet": false,
+    "da_duyet": true,
     "cap_nhat": "2026-12-09"
   },
   {
@@ -1231,7 +1231,7 @@
       }
     ],
     "lien_quan": ["yeu", "tuc-gian"],
-    "da_duyet": false,
+    "da_duyet": true,
     "cap_nhat": "2026-12-09"
   },
   {
@@ -1309,7 +1309,7 @@
       }
     ],
     "lien_quan": ["ghi-nho", "chu-y"],
-    "da_duyet": false,
+    "da_duyet": true,
     "cap_nhat": "2026-12-09"
   },
   {
@@ -1357,7 +1357,7 @@
       }
     ],
     "lien_quan": [],
-    "da_duyet": false,
+    "da_duyet": true,
     "cap_nhat": "2026-12-09"
   },
   {
@@ -1427,7 +1427,7 @@
       }
     ],
     "lien_quan": ["chu-y", "danh-gia"],
-    "da_duyet": false,
+    "da_duyet": true,
     "cap_nhat": "2026-12-09"
   },
   {
@@ -1482,7 +1482,7 @@
       }
     ],
     "lien_quan": ["hieu", "tim-hieu"],
-    "da_duyet": false,
+    "da_duyet": true,
     "cap_nhat": "2026-12-09"
   },
   {
@@ -1539,7 +1539,7 @@
       }
     ],
     "lien_quan": [],
-    "da_duyet": false,
+    "da_duyet": true,
     "cap_nhat": "2026-12-09"
   },
   {
@@ -1618,7 +1618,7 @@
       }
     ],
     "lien_quan": ["thuc-hien", "trien-khai"],
-    "da_duyet": false,
+    "da_duyet": true,
     "cap_nhat": "2026-12-09"
   }
 ]

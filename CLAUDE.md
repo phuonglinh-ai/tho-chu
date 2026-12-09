@@ -341,7 +341,7 @@ Một prompt mẫu để chủ repo dán vào Claude (hoặc dùng cùng skill t
 - Dữ liệu đợt 1: `data/thong-dung-01.json` (25 mục) và `data/hanh-chinh-01.json` (25 mục), `npm run check` 0 lỗi, 0 cảnh báo, toàn bộ `da_duyet: false`. File mẫu `data/mau.json` đã bỏ (3 mục mẫu đã chuyển vào hai file trên).
 - Chế độ duyệt (mục 6.5), làm xong trên máy: mở `#/duyet` để bật (lưu `localStorage` khóa `thochu.duyet.bat`, kết quả ở `thochu.duyet.ketQua`); màn `#/duyet` vừa là tiến độ vừa là "Xuất kết quả"; thanh duyệt nằm cuối trang chi tiết (không cố định, không che nội dung); khung duyệt và bộ lọc ở danh mục; nút tiến độ ở thanh đầu trang. Lệnh `npm run duyet` (`scripts/duyet.mjs`): nhận id từ tham số, `--tep`, hoặc stdin; chỉ lấy dòng "Duyệt:"; `--thu` chạy thử; `--ngay`; sửa đúng giá trị `da_duyet`/`cap_nhat` (giữ BOM, CRLF, thụt lề), rồi chạy `npm run check`. README có mục 2b.
 
-**Kết quả duyệt (2026-12-09):** chủ repo đã duyệt 75 mục (`thong-dung-01`, `hanh-chinh-01`, `thong-dung-02`), tất cả "Ổn", không có mục cần sửa; đã đổi `da_duyet: true` bằng `npm run duyet`. Đang chờ chủ repo duyệt 125 mục (`hanh-chinh-02`, `thong-dung-03..04`, `hanh-chinh-03..04`) tại https://thochu.vercel.app/#/duyet.
+**Kết quả duyệt (2026-12-09):** chủ repo đã duyệt 75 mục (`thong-dung-01`, `hanh-chinh-01`, `thong-dung-02`), tất cả "Ổn", không có mục cần sửa; đã đổi `da_duyet: true` bằng `npm run duyet`. Sau đó (2026-12-09) chủ repo duyệt nốt 125 mục còn lại (`hanh-chinh-02`, `thong-dung-03..04`, `hanh-chinh-03..04`), tất cả "Ổn"; đã đổi `da_duyet: true` bằng `npm run duyet`. **Toàn bộ 200 mục đã duyệt.**
 
 **Việc tiếp theo, theo thứ tự:**
 1. ~~Làm chế độ duyệt (mục 6.5) và lệnh `npm run duyet`; cập nhật README.~~ (xong)
