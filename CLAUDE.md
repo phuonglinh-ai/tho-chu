@@ -47,7 +47,8 @@ Website là phiên bản "đóng gói sẵn" của một skill Claude đã có: 
 ├── schema/
 │   └── entry.schema.json      # JSON Schema cho một mục từ
 ├── scripts/
-│   └── build.mjs              # Kiểm tra + gộp dữ liệu + tạo chỉ mục tìm kiếm
+│   ├── build.mjs              # Kiểm tra + gộp dữ liệu + tạo chỉ mục tìm kiếm
+│   └── duyet.mjs              # npm run duyet: đánh dấu da_duyet cho danh sách id
 ├── site/                      # Mã nguồn website
 │   ├── index.html
 │   ├── style.css
@@ -338,11 +339,12 @@ Một prompt mẫu để chủ repo dán vào Claude (hoặc dùng cùng skill t
 - Giai đoạn 1–4 của mục 10: schema, `site/shared.js` (chuẩn hóa, bộ kiểm tra tiếng Việt, chỉ mục), `scripts/build.mjs`, website (mục 6.1, 6.4), font trong repo, workflow GitHub Pages, `vercel.json`, README.
 - Bảng sắc thái trên màn hẹp (< 600px) xếp hai tầng (từ trên, mô tả dưới), giữ ngữ nghĩa bằng `role`.
 - Dữ liệu đợt 1: `data/thong-dung-01.json` (25 mục) và `data/hanh-chinh-01.json` (25 mục), `npm run check` 0 lỗi, 0 cảnh báo, toàn bộ `da_duyet: false`. File mẫu `data/mau.json` đã bỏ (3 mục mẫu đã chuyển vào hai file trên).
+- Chế độ duyệt (mục 6.5), làm xong trên máy: mở `#/duyet` để bật (lưu `localStorage` khóa `thochu.duyet.bat`, kết quả ở `thochu.duyet.ketQua`); màn `#/duyet` vừa là tiến độ vừa là "Xuất kết quả"; thanh duyệt nằm cuối trang chi tiết (không cố định, không che nội dung); khung duyệt và bộ lọc ở danh mục; nút tiến độ ở thanh đầu trang. Lệnh `npm run duyet` (`scripts/duyet.mjs`): nhận id từ tham số, `--tep`, hoặc stdin; chỉ lấy dòng "Duyệt:"; `--thu` chạy thử; `--ngay`; sửa đúng giá trị `da_duyet`/`cap_nhat` (giữ BOM, CRLF, thụt lề), rồi chạy `npm run check`. README có mục 2b.
 
-**Đang chờ chủ repo:** duyệt 50 mục đợt 1. Chủ repo đã chọn duyệt bằng chế độ duyệt (mục 6.5), nên làm 6.5 trước.
+**Đang chờ chủ repo:** push bản có chế độ duyệt, rồi duyệt 50 mục đợt 1 tại https://thochu.vercel.app/#/duyet.
 
 **Việc tiếp theo, theo thứ tự:**
-1. Làm chế độ duyệt (mục 6.5) và lệnh `npm run duyet`; cập nhật README.
+1. ~~Làm chế độ duyệt (mục 6.5) và lệnh `npm run duyet`; cập nhật README.~~ (xong)
 2. Chủ repo duyệt đợt 1; sửa dữ liệu theo góp ý (văn phong, độ dài `sac_thai`, tên nhóm). Các điểm Claude chưa chắc, cần chủ repo xác nhận: từ "mỹ lệ" (mục *đẹp*), từ lóng "làm màu" (mục *thể hiện*), lưu ý "bảo đảm"/"đảm bảo" (mục *bảo đảm*).
 3. Soạn 6 file còn lại (`thong-dung-02..04`, `hanh-chinh-02..04`), không trùng `id` với 50 mục đã có, chạy `npm run check` sau mỗi file.
 4. Viết `docs/prompt-tao-du-lieu.md` (README đang trỏ tới file này nhưng file chưa có).

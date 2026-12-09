@@ -54,6 +54,60 @@ Dữ liệu do AI soạn có `"da_duyet": false`, và website hiện nhãn **Ch�
 
 Đổi `false` thành `true` (không có dấu ngoặc kép), cập nhật ngày nếu muốn, rồi commit.
 
+Duyệt nhiều mục một lúc thì dùng chế độ duyệt (mục 2b) và lệnh `npm run duyet`, khỏi phải sửa tay từng mục.
+
+---
+
+## 2b. Duyệt dữ liệu ngay trên website (chế độ duyệt)
+
+Dùng được cả trên điện thoại. Người xem bình thường không thấy gì khác.
+
+### Bật và dùng
+
+1. Mở **https://thochu.vercel.app/#/duyet** (hoặc thêm `#/duyet` vào sau địa chỉ GitHub Pages). Chế độ duyệt được bật và **giữ trên trình duyệt đó** cho tới khi bấm **Tắt chế độ duyệt**.
+2. Ở danh mục có khung **Chế độ duyệt**: số mục đã xem (ví dụ "Đã xem 32/50"), nút lọc **Chưa xem** / **Cần sửa**, và cạnh mỗi mục một nhãn nhỏ: *Chưa xem*, *Ổn*, *Cần sửa* hoặc *Đã duyệt* (mục đã có `"da_duyet": true` trong dữ liệu, không cần xem lại).
+3. Mở một mục, đọc hết, cuối trang có khung **Duyệt mục này**:
+   - **Ổn**: mục dùng được.
+   - **Cần sửa**: ghi ngắn cần sửa gì (bắt buộc), ví dụ `bỏ từ "mỹ lệ"`, rồi bấm **Lưu "Cần sửa"**.
+   - Đổi ý thì bấm nút kia, hoặc **Xóa trạng thái**. Liên kết **Mục chưa xem tiếp theo** đưa sang mục kế tiếp.
+4. Bấm nút tiến độ ở góc trên (ví dụ ✓ 32/50) hoặc **Xuất kết quả** để mở màn tổng hợp.
+
+> Kết quả duyệt **chỉ nằm trên trình duyệt của thiết bị đang dùng** (localStorage): không gửi đi đâu, không ghi vào repo. Duyệt trên điện thoại thì xuất kết quả trên điện thoại. Xóa dữ liệu duyệt web hoặc dùng tab ẩn danh sẽ mất kết quả.
+
+### Xuất kết quả
+
+Màn **Xuất kết quả** (`#/duyet`) tạo một đoạn văn bản, bấm **Sao chép kết quả**:
+
+```
+Duyệt: quan-trong, phat-trien, kho-khan
+Cần sửa:
+- dep: bỏ từ "mỹ lệ"
+- the-hien: bỏ nghĩa 3
+```
+
+Sau đó chọn một trong hai cách:
+
+- **Dán cho Claude.** Claude sửa các mục "Cần sửa" theo ghi chú và đổi `da_duyet` thành `true` cho các mục "Duyệt".
+- **Tự chạy lệnh trên máy** (chỉ đổi cờ cho các mục "Duyệt"; các mục "Cần sửa" vẫn phải sửa nội dung):
+
+  ```bash
+  npm run duyet -- --tep ket-qua.txt --thu
+  ```
+
+  (`ket-qua.txt` là file chứa đoạn vừa sao chép; `--thu` là chạy thử, chỉ in ra sẽ sửa gì.) Thấy đúng thì bỏ `--thu`:
+
+  ```bash
+  npm run duyet -- --tep ket-qua.txt
+  ```
+
+  Rồi commit và push như thường lệ.
+
+### Lệnh `npm run duyet`
+
+- Nhận `id` theo ba cách: ghi thẳng (`npm run duyet -- kho-khan phuc-tap`), đọc từ file (`--tep ket-qua.txt`), hoặc dán vào stdin (`pbpaste | npm run duyet` trên macOS). Với đoạn xuất từ website, lệnh chỉ lấy các `id` trên dòng **Duyệt:** và bỏ qua phần **Cần sửa**.
+- Đổi `"da_duyet"` thành `true` và `"cap_nhat"` thành ngày hôm nay (đổi ngày bằng `--ngay 2026-12-10`) cho đúng các mục đó trong `data/*.json`. Chỉ sửa đúng hai giá trị này, **giữ nguyên định dạng file**.
+- Báo các `id` không tìm thấy và các mục đã duyệt sẵn, rồi tự chạy lại `npm run check`.
+
 ---
 
 ## 3. Khi build thất bại
@@ -164,7 +218,7 @@ Cùng một bản build chạy được ở cả hai nơi (website dùng đườ
 ```
 data/          Dữ liệu nguồn (mỗi file là một mảng các mục)
 schema/        JSON Schema của một mục (tài liệu, gợi ý khi soạn trong VS Code)
-scripts/       build.mjs: kiểm tra, gộp dữ liệu, tạo chỉ mục tìm kiếm
+scripts/       build.mjs: kiểm tra, gộp dữ liệu, tạo chỉ mục tìm kiếm; duyet.mjs: đánh dấu đã duyệt
 site/          Mã nguồn website (HTML, CSS, JavaScript thuần, font)
 docs/          Prompt mẫu để nhờ Claude soạn dữ liệu
 .github/       Workflow build và deploy

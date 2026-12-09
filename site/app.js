@@ -4,6 +4,8 @@ import { normalize, levenshtein, MUC_DO, LOAI, collator, firstLetter, ALPHABET }
 const SITE = 'Thợ Chữ';
 const SLOGAN = 'Gọt giũa từng con chữ';
 const LS_NOI_DUNG = 'thochu.timNoiDung';
+const LS_DUYET_BAT = 'thochu.duyet.bat';
+const LS_DUYET_KQ = 'thochu.duyet.ketQua';
 
 const $ = (sel) => document.querySelector(sel);
 const els = {
@@ -19,6 +21,8 @@ const els = {
   detail: $('#noi-dung'),
   random: $('#nut-ngau-nhien'),
   toast: $('#toast'),
+  reviewPanel: $('#duyet-ds'),
+  reviewLink: $('#nut-duyet'),
 };
 
 const state = {
@@ -33,6 +37,205 @@ const state = {
   cameFromList: false,
   listScroll: 0,
 };
+
+/* ---------- Chế độ duyệt (chỉ lưu trong localStorage, không gửi đi đâu) ---------- */
+const review = {
+  on: false,
+  results: {},   // id → { tt: 'on' | 'sua', ghi_chu?, luc }
+  filter: '',    // '' | 'chua' | 'sua': lọc danh mục theo trạng thái duyệt
+  editing: null, // id của mục đang mở ô ghi chú "Cần sửa"
+  persistent: true,
+};
+const RV_LABEL = { chua: 'Chưa xem', on: 'Ổn', sua: 'Cần sửa', duyet: 'Đã duyệt' };
+
+function loadReview() {
+  try {
+    review.on = localStorage.getItem(LS_DUYET_BAT) === '1';
+    const saved = JSON.parse(localStorage.getItem(LS_DUYET_KQ) || '{}');
+    review.results = saved && typeof saved === 'object' && !Array.isArray(saved) ? saved : {};
+  } catch {
+    review.persistent = false;
+  }
+  els.body.classList.toggle('review-on', review.on);
+}
+function saveReview() {
+  try { localStorage.setItem(LS_DUYET_KQ, JSON.stringify(review.results)); }
+  catch { review.persistent = false; }
+}
+function setReviewOn(on) {
+  review.on = on;
+  if (!on) { review.filter = ''; review.editing = null; }
+  try { on ? localStorage.setItem(LS_DUYET_BAT, '1') : localStorage.removeItem(LS_DUYET_BAT); }
+  catch { review.persistent = false; }
+  els.body.classList.toggle('review-on', on);
+}
+/** Trạng thái duyệt: 'duyet' (đã có da_duyet: true trong dữ liệu), 'on', 'sua' hoặc 'chua'. */
+function reviewStatus(w) {
+  if (w.da_duyet) return 'duyet';
+  const tt = review.results[w.id]?.tt;
+  return tt === 'on' || tt === 'sua' ? tt : 'chua';
+}
+function reviewCounts() {
+  const n = { chua: 0, on: 0, sua: 0, duyet: 0 };
+  for (const w of state.words) n[reviewStatus(w)]++;
+  return { ...n, total: state.words.length, seen: state.words.length - n.chua };
+}
+const matchesReview = (w) => !review.on || !review.filter || reviewStatus(w) === review.filter;
+const rvBadge = (st) => `<span class="rv rv-${st}">${RV_LABEL[st]}</span>`;
+
+/** Mục chưa xem kế tiếp sau mục đang xem (vòng lại từ đầu). */
+function nextUnseen(w) {
+  const n = state.words.length;
+  const start = w ? w._i + 1 : 0;
+  for (let k = 0; k < n; k++) {
+    const x = state.words[(start + k) % n];
+    if (x !== w && reviewStatus(x) === 'chua') return x;
+  }
+  return null;
+}
+
+/** Đoạn văn bản xuất kết quả, để dán cho Claude hoặc dùng với `npm run duyet`. */
+function exportText() {
+  const ok = [];
+  const fix = [];
+  for (const w of state.words) {
+    const st = reviewStatus(w);
+    if (st === 'on') ok.push(w.id);
+    else if (st === 'sua') fix.push(`- ${w.id}: ${String(review.results[w.id].ghi_chu || '').replace(/\s*\n\s*/g, ' / ').trim()}`);
+  }
+  const lines = [];
+  if (ok.length) lines.push(`Duyệt: ${ok.join(', ')}`);
+  if (fix.length) lines.push('Cần sửa:', ...fix);
+  return lines.join('\n');
+}
+
+function setResult(id, tt, ghi_chu) {
+  if (tt) review.results[id] = { tt, ...(ghi_chu ? { ghi_chu } : {}), luc: new Date().toISOString() };
+  else delete review.results[id];
+  saveReview();
+}
+
+function renderReviewPanel() {
+  els.reviewPanel.hidden = !review.on;
+  els.reviewLink.hidden = !review.on;
+  if (!review.on) return;
+  const c = reviewCounts();
+  const pct = c.total ? Math.round((c.seen / c.total) * 100) : 0;
+  els.reviewLink.querySelector('span').textContent = `${c.seen}/${c.total}`;
+  els.reviewLink.setAttribute('aria-label', `Chế độ duyệt: đã xem ${c.seen} trên ${c.total} mục. Mở màn xuất kết quả`);
+  const chip = (f, label, n) =>
+    `<button type="button" class="chip" data-review-filter="${f}" aria-pressed="${review.filter === f}">${label}${n === undefined ? '' : `<span class="count">${n}</span>`}</button>`;
+  els.reviewPanel.innerHTML = `
+    <div class="review-panel-head">
+      <h2 class="eyebrow">Chế độ duyệt</h2>
+      <a href="#/duyet">Xuất kết quả</a>
+    </div>
+    <p class="review-progress">Đã xem <b>${c.seen}</b>/${c.total}${c.sua ? ` · <span class="rv-inline">${c.sua} cần sửa</span>` : ''}</p>
+    <div class="progress" role="progressbar" aria-label="Tiến độ duyệt" aria-valuemin="0" aria-valuemax="${c.total}" aria-valuenow="${c.seen}"><span style="width:${pct}%"></span></div>
+    <div class="filters" role="group" aria-label="Lọc theo trạng thái duyệt">
+      ${chip('', 'Tất cả')}${chip('chua', 'Chưa xem', c.chua)}${chip('sua', 'Cần sửa', c.sua)}
+    </div>`;
+}
+
+function reviewBarHtml(w) {
+  const st = reviewStatus(w);
+  const r = review.results[w.id];
+  const editing = review.editing === w.id || st === 'sua';
+  const next = nextUnseen(w);
+  let body;
+  if (st === 'duyet') {
+    body = `<p class="review-msg">Mục này đã có <code>da_duyet: true</code> trong dữ liệu, không cần xem lại.</p>`;
+  } else {
+    body = `<div class="review-actions" role="group" aria-label="Kết quả duyệt mục “${esc(w.tu)}”">
+        <button type="button" class="rv-btn rv-btn-on" data-rv="on" aria-pressed="${st === 'on'}">${icon('check')} Ổn</button>
+        <button type="button" class="rv-btn rv-btn-sua" data-rv="sua" aria-pressed="${st === 'sua' || review.editing === w.id}">Cần sửa</button>
+      </div>
+      <form class="review-note" data-rv-form ${editing ? '' : 'hidden'}>
+        <label for="rv-ghi-chu">Cần sửa gì? <span class="hint">(bắt buộc)</span></label>
+        <textarea id="rv-ghi-chu" rows="2" placeholder="Ví dụ: bỏ từ “mỹ lệ”; tách nghĩa 2" aria-describedby="rv-loi">${esc(r?.ghi_chu || '')}</textarea>
+        <p class="rv-error" id="rv-loi" role="alert"></p>
+        <div class="review-note-actions">
+          <button type="submit" class="btn-solid">${st === 'sua' ? 'Lưu lại ghi chú' : 'Lưu “Cần sửa”'}</button>
+          ${st !== 'sua' ? '<button type="button" class="link-btn" data-rv-cancel>Thôi</button>' : ''}
+        </div>
+      </form>`;
+  }
+  return `<section class="review-bar" id="danh-gia" aria-labelledby="danh-gia-nhan">
+    <div class="review-bar-head"><h2 class="eyebrow" id="danh-gia-nhan">Duyệt mục này</h2>${rvBadge(st)}</div>
+    ${body}
+    <p class="review-foot">
+      ${st === 'on' || st === 'sua' ? '<button type="button" class="link-btn" data-rv-clear>Xóa trạng thái</button>' : ''}
+      ${next ? `<a href="${hrefEntry(next.id)}">Mục chưa xem tiếp theo: <i>${esc(next.tu)}</i> ${icon('next')}</a>` : '<span>Đã xem hết các mục.</span>'}
+    </p>
+    <p class="hint review-local">Kết quả chỉ lưu trên trình duyệt này, không gửi đi đâu. <a href="#/duyet">Xuất kết quả</a></p>
+  </section>`;
+}
+
+/** Vẽ lại riêng thanh duyệt và danh mục sau khi đổi trạng thái. */
+function refreshReview(w, { focus } = {}) {
+  const bar = document.getElementById('danh-gia');
+  if (bar) bar.outerHTML = reviewBarHtml(w);
+  const tag = els.detail.querySelector('[data-rv-jump]');
+  if (tag) tag.outerHTML = rvJumpTag(w);
+  renderList(w.id);
+  if (focus) document.querySelector(focus)?.focus();
+}
+
+const rvJumpTag = (w) => `<button type="button" class="rv rv-${reviewStatus(w)} rv-jump" data-rv-jump title="Tới thanh duyệt cuối trang">Duyệt: ${RV_LABEL[reviewStatus(w)]}</button>`;
+
+function renderReviewHub() {
+  const c = reviewCounts();
+  const text = exportText();
+  const first = nextUnseen(null);
+  const fixes = state.words.filter((w) => reviewStatus(w) === 'sua');
+  const stale = Object.keys(review.results).filter((id) => !state.byId.has(id)).length;
+  els.detail.innerHTML = `<article class="entry review-hub">
+    <a class="back-link only-narrow" href="#/" data-back>${icon('back')} Danh mục</a>
+    <header class="entry-head">
+      <p class="eyebrow">Chế độ duyệt</p>
+      <h1 class="entry-title" tabindex="-1">Duyệt dữ liệu</h1>
+      <p class="review-msg">Kết quả duyệt <strong>chỉ nằm trên trình duyệt của thiết bị này</strong> (localStorage): không gửi đi đâu, không ghi vào repo. Duyệt xong, sao chép đoạn “Xuất kết quả” bên dưới để dán cho Claude hoặc dùng với lệnh <code>npm run duyet</code>.${review.persistent ? '' : ' <strong>Trình duyệt đang chặn lưu trữ (chế độ riêng tư?), kết quả sẽ mất khi đóng trang.</strong>'}</p>
+    </header>
+
+    <section class="block">
+      <h2 class="eyebrow">Tiến độ</h2>
+      <p class="review-big">Đã xem <b>${c.seen}</b>/${c.total}</p>
+      <div class="progress" role="progressbar" aria-label="Tiến độ duyệt" aria-valuemin="0" aria-valuemax="${c.total}" aria-valuenow="${c.seen}"><span style="width:${c.total ? Math.round((c.seen / c.total) * 100) : 0}%"></span></div>
+      <ul class="review-stats">
+        <li>${rvBadge('on')} ${c.on}</li>
+        <li>${rvBadge('sua')} ${c.sua}</li>
+        <li>${rvBadge('chua')} ${c.chua}</li>
+        <li>${rvBadge('duyet')} ${c.duyet} <span class="hint">(trong dữ liệu)</span></li>
+      </ul>
+      ${first ? `<p><a class="btn-solid" href="${hrefEntry(first.id)}">Mở mục chưa xem đầu tiên: <i>${esc(first.tu)}</i></a></p>` : '<p>Đã xem hết các mục.</p>'}
+    </section>
+
+    ${fixes.length ? `<section class="block">
+      <h2 class="eyebrow">Các mục cần sửa</h2>
+      <ul class="notes review-fixes">${fixes.map((w) => `<li><a href="${hrefEntry(w.id)}">${esc(w.tu)}</a>: ${esc(review.results[w.id].ghi_chu || '')}</li>`).join('')}</ul>
+    </section>` : ''}
+
+    <section class="block">
+      <h2 class="eyebrow" id="xuat-nhan">Xuất kết quả</h2>
+      ${text ? `<textarea class="export" readonly rows="${Math.min(14, text.split('\n').length + 1)}" aria-labelledby="xuat-nhan">${esc(text)}</textarea>
+      <p><button type="button" class="btn-solid" data-copy="${esc(text)}">${icon('copy')} Sao chép kết quả</button></p>
+      <ul class="notes hint">
+        <li>Dán đoạn này cho Claude: Claude sửa các mục “Cần sửa” và đổi cờ <code>da_duyet</code> cho các mục “Duyệt”.</li>
+        <li>Hoặc lưu vào một file (ví dụ <code>ket-qua.txt</code>) rồi chạy <code>npm run duyet -- --tep ket-qua.txt</code> để đổi <code>da_duyet</code> thành <code>true</code> cho các mục “Duyệt”.</li>
+      </ul>` : '<p class="review-msg">Chưa có kết quả nào. Mở một mục, xem xong bấm “Ổn” hoặc “Cần sửa” ở cuối trang.</p>'}
+      ${stale ? `<p class="hint">Có ${stale} kết quả của mục không còn trong dữ liệu (đã đổi id hoặc xóa), không đưa vào đoạn xuất.</p>` : ''}
+    </section>
+
+    <section class="block review-danger">
+      <h2 class="eyebrow">Tắt hoặc làm lại</h2>
+      <p>
+        <button type="button" class="btn-ghost" data-rv-off>Tắt chế độ duyệt</button>
+        <button type="button" class="btn-ghost" data-rv-reset ${Object.keys(review.results).length ? '' : 'disabled'}>Xóa toàn bộ kết quả trên thiết bị này</button>
+      </p>
+      <p class="hint">Tắt chế độ duyệt chỉ ẩn các công cụ duyệt; kết quả vẫn được giữ. Mở lại bằng liên kết <code>#/duyet</code>.</p>
+    </section>
+  </article>`;
+}
 
 /* ---------- Tiện ích ---------- */
 const esc = (s) => String(s ?? '').replace(/[&<>"']/g, (c) => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' }[c]));
@@ -180,13 +383,15 @@ function renderAlphabet(pool) {
 function entryLink(w, extra = '', currentId) {
   const pos = w.tu_loai ? `<span class="pos">${esc(w.tu_loai)}</span>` : '';
   const cur = w.id === currentId ? ' aria-current="page"' : '';
-  return `<li><a class="entry-link" href="${hrefEntry(w.id)}"${cur}><span class="w">${esc(w.tu)}</span>${pos}${extra}</a></li>`;
+  const badge = review.on ? rvBadge(reviewStatus(w)) : '';
+  return `<li><a class="entry-link" href="${hrefEntry(w.id)}"${cur}>${badge}<span class="w">${esc(w.tu)}</span>${pos}${extra}</a></li>`;
 }
 
 function renderList(currentId) {
   const q = state.query.trim();
   els.alphabet.hidden = !!q;
   $('#loi-chao').hidden = !!q;
+  renderReviewPanel();
 
   if (!state.words.length) {
     els.meta.textContent = 'Chưa có mục nào.';
@@ -196,12 +401,19 @@ function renderList(currentId) {
 
   if (!q) {
     // Danh mục đầy đủ, nhóm theo chữ cái
-    renderFilters(state.words);
-    const pool = state.words.filter(matchesField);
+    const base = state.words.filter(matchesReview);
+    renderFilters(base);
+    const pool = base.filter(matchesField);
     renderAlphabet(pool);
-    els.meta.textContent = state.field
+    const rvNote = review.on && review.filter ? ` · đang lọc “${RV_LABEL[review.filter]}”` : '';
+    els.meta.textContent = (state.field
       ? `${pool.length} mục thuộc lĩnh vực “${state.field}”`
-      : `${pool.length} mục, xếp theo bảng chữ cái`;
+      : `${pool.length} mục, xếp theo bảng chữ cái`) + rvNote;
+    if (!pool.length && review.on && review.filter) {
+      els.list.innerHTML = `<div class="empty"><p>Không còn mục nào “${RV_LABEL[review.filter]}”${state.field ? ` trong lĩnh vực “${esc(state.field)}”` : ''}.</p>
+        <p><button type="button" class="link-btn" data-review-filter="">Xem tất cả</button></p></div>`;
+      return;
+    }
     const groups = new Map();
     for (const w of pool) {
       const L = firstLetter(w.tu);
@@ -215,7 +427,7 @@ function renderList(currentId) {
   }
 
   // Kết quả tìm kiếm
-  const all = search(q, { inContent: els.inContent.checked });
+  const all = search(q, { inContent: els.inContent.checked }).filter((r) => matchesReview(r.w));
   renderFilters(all.map((r) => r.w));
   const results = all.filter((r) => matchesField(r.w));
 
@@ -315,6 +527,7 @@ function renderEntry(w) {
     w.tu_loai ? `<span class="tag">${esc(w.tu_loai)}</span>` : `<span class="tag">${LOAI[w.loai]}</span>`,
     ...(w.linh_vuc || []).map((lv) => `<span class="tag">${esc(lv)}</span>`),
     w.da_duyet ? '' : `<span class="tag tag-pending" title="Mục này do AI soạn, chủ repo chưa rà soát">Chưa duyệt</span>`,
+    review.on ? rvJumpTag(w) : '',
   ].join('');
   const senseNav = total > 1
     ? `<div class="sense-nav" role="group" aria-label="Chuyển tới nghĩa">${w.nghia.map((n, i) =>
@@ -334,6 +547,7 @@ function renderEntry(w) {
     </header>
     ${w.nghia.map((n, i) => renderSense(n, i, total, w.id)).join('')}
     ${related.length ? `<section class="related"><h2 class="eyebrow">Mục liên quan</h2><ul>${related.map((r) => `<li><a href="${hrefEntry(r.id)}">${esc(r.tu)}</a></li>`).join('')}</ul></section>` : ''}
+    ${review.on ? reviewBarHtml(w) : ''}
     <nav class="pager" aria-label="Mục trước và mục sau">
       ${prev ? `<a class="prev" href="${hrefEntry(prev.id)}" rel="prev"><span class="eyebrow">${icon('prev')} Mục trước</span><span class="w">${esc(prev.tu)}</span></a>` : ''}
       ${next ? `<a class="next" href="${hrefEntry(next.id)}" rel="next"><span class="eyebrow">Mục sau ${icon('next')}</span><span class="w">${esc(next.tu)}</span></a>` : ''}
@@ -361,6 +575,7 @@ function parseRoute() {
   if (m) return { name: 'tu', id: safeDecode(m[1]) };
   m = /^\/tim\/(.*)$/.exec(h);
   if (m) return { name: 'tim', q: safeDecode(m[1]) };
+  if (/^\/duyet\/?$/.test(h)) return { name: 'duyet' };
   return { name: 'home' };
 }
 function safeDecode(s) { try { return decodeURIComponent(s); } catch { return s; } }
@@ -379,7 +594,20 @@ function render({ fromTyping = false } = {}) {
   if (!fromTyping && els.input.value !== state.query) els.input.value = state.query;
   els.clear.hidden = !els.input.value;
 
-  if (route.name === 'tu') {
+  if (route.id !== review.editing) review.editing = null;
+
+  if (route.name === 'duyet') {
+    if (!review.on) { setReviewOn(true); toast('Đã bật chế độ duyệt'); }
+    if (!wasDetail) state.listScroll = window.scrollY;
+    setView('detail');
+    renderList();
+    renderReviewHub();
+    document.title = `Duyệt dữ liệu · ${SITE}`;
+    if (!fromTyping) {
+      window.scrollTo(0, 0);
+      els.detail.querySelector('.entry-title')?.focus({ preventScroll: true });
+    }
+  } else if (route.name === 'tu') {
     const w = state.byId.get(route.id);
     if (!wasDetail) state.listScroll = window.scrollY;
     setView('detail');
@@ -413,6 +641,58 @@ function render({ fromTyping = false } = {}) {
 function onLocationChange() {
   if (location.hash === state.rendered) return;
   render();
+}
+
+/** Các nút của chế độ duyệt. Trả về true nếu đã xử lý cú bấm. */
+function handleReviewClick(e) {
+  const t = e.target;
+  if (t.closest('[data-rv-off]')) {
+    setReviewOn(false);
+    toast('Đã tắt chế độ duyệt');
+    location.hash = '#/';
+    return true;
+  }
+  if (t.closest('[data-rv-reset]')) {
+    if (!confirm('Xóa toàn bộ kết quả duyệt đang lưu trên trình duyệt này? Không khôi phục lại được.')) return true;
+    review.results = {};
+    saveReview();
+    renderList();
+    renderReviewHub();
+    toast('Đã xóa kết quả duyệt');
+    return true;
+  }
+  if (t.closest('[data-rv-jump]')) {
+    document.getElementById('danh-gia')?.scrollIntoView({ block: 'center', behavior: 'smooth' });
+    return true;
+  }
+  const w = state.byId.get(parseRoute().id);
+  if (!w) return false;
+  const btn = t.closest('[data-rv]');
+  if (btn) {
+    if (btn.dataset.rv === 'on') {
+      setResult(w.id, 'on');
+      review.editing = null;
+      refreshReview(w, { focus: '#danh-gia [data-rv="on"]' });
+      toast('Đã ghi: Ổn');
+    } else {
+      review.editing = w.id;
+      refreshReview(w, { focus: '#rv-ghi-chu' });
+    }
+    return true;
+  }
+  if (t.closest('[data-rv-cancel]')) {
+    review.editing = null;
+    refreshReview(w, { focus: '#danh-gia [data-rv="sua"]' });
+    return true;
+  }
+  if (t.closest('[data-rv-clear]')) {
+    setResult(w.id, null);
+    review.editing = null;
+    refreshReview(w, { focus: '#danh-gia [data-rv="on"]' });
+    toast('Đã xóa trạng thái');
+    return true;
+  }
+  return false;
 }
 
 /* ---------- Sự kiện ---------- */
@@ -477,6 +757,13 @@ function bindEvents() {
 
   // Lọc lĩnh vực (cả nút trong thông báo trống)
   els.listPane.addEventListener('click', (e) => {
+    const rvChip = e.target.closest('[data-review-filter]');
+    if (rvChip) {
+      const f = rvChip.dataset.reviewFilter;
+      review.filter = review.filter === f ? '' : f;
+      renderList(parseRoute().id);
+      return;
+    }
     const chip = e.target.closest('[data-field]');
     if (chip) {
       const f = chip.dataset.field;
@@ -526,6 +813,7 @@ function bindEvents() {
       history.back();
       return;
     }
+    if (handleReviewClick(e)) return;
     const sense = e.target.closest('[data-sense]');
     if (sense) {
       document.getElementById(`nghia-${sense.dataset.sense}`)?.scrollIntoView({ block: 'start', behavior: 'smooth' });
@@ -544,6 +832,27 @@ function bindEvents() {
     if (link) state.cameFromList = !!link.closest('#danh-muc');
   });
 
+  // Lưu ghi chú "Cần sửa" (bắt buộc có nội dung)
+  document.addEventListener('submit', (e) => {
+    const form = e.target.closest('[data-rv-form]');
+    if (!form) return;
+    e.preventDefault();
+    const w = state.byId.get(parseRoute().id);
+    if (!w) return;
+    const ta = form.querySelector('textarea');
+    const note = ta.value.trim();
+    if (!note) {
+      form.querySelector('.rv-error').textContent = 'Hãy ghi ngắn cần sửa gì, ví dụ: bỏ từ “mỹ lệ”.';
+      ta.setAttribute('aria-invalid', 'true');
+      ta.focus();
+      return;
+    }
+    setResult(w.id, 'sua', note);
+    review.editing = null;
+    refreshReview(w);
+    toast('Đã ghi: Cần sửa');
+  });
+
   els.random.addEventListener('click', () => {
     if (!state.words.length) return;
     const cur = parseRoute().id;
@@ -556,6 +865,7 @@ function bindEvents() {
 
 /* ---------- Khởi động ---------- */
 async function start() {
+  loadReview();
   bindEvents();
   els.meta.textContent = 'Đang tải dữ liệu…';
   try {
