@@ -7,6 +7,7 @@
 - Dùng tên này cho `<title>`, tiêu đề trang, README, `manifest.webmanifest` (PWA).
 - Mô tả "tra cứu từ đồng nghĩa theo sắc thái" chỉ là dòng giải thích phụ, không thay cho tên.
 - **Repo:** https://github.com/phuonglinh-ai/tho-chu.git (nhánh `main`). Địa chỉ GitHub Pages dự kiến: https://phuonglinh-ai.github.io/tho-chu/ (website phải chạy được dưới đường dẫn con `/tho-chu/`, nên mọi đường dẫn tài nguyên đều là đường dẫn tương đối).
+- **Deploy chính: Vercel** (chốt 2026-12-09, xem mục 7b). Địa chỉ Vercel do Vercel cấp khi import repo (thường là https://tho-chu.vercel.app nếu tên còn trống); ghi lại địa chỉ chính xác vào đây và README sau khi import. GitHub Pages (mục 7) vẫn giữ làm phương án dự phòng.
 
 ### Slogan (đã chốt): *Gọt giũa từng con chữ*
 
@@ -26,6 +27,7 @@ Website là phiên bản "đóng gói sẵn" của một skill Claude đã có: 
 ## 2. Ràng buộc bắt buộc
 
 - **Deploy bằng GitHub Pages (miễn phí).** Website hoàn toàn tĩnh: không máy chủ, không cơ sở dữ liệu, không API ghi dữ liệu.
+- **Bổ sung (2026-12-09): deploy chính bằng Vercel (gói Hobby, miễn phí, phi thương mại)**, kết nối thẳng với repo GitHub. Vercel tự chạy `npm run build` và phục vụ `dist/` sau mỗi commit lên `main`, nên không cần GitHub Actions. Mọi ràng buộc khác giữ nguyên: website tĩnh, chỉ đọc JSON, không dùng tính năng máy chủ của Vercel (Functions, Edge, KV...), để website vẫn deploy được bằng GitHub Pages bất cứ lúc nào.
 - **Website chỉ đọc JSON.** Không có chức năng ghi dữ liệu từ giao diện web.
 - **Cách bổ sung dữ liệu duy nhất:** chủ repo thêm hoặc sửa file JSON trong thư mục `data/` (qua GitHub web, kể cả trên điện thoại, hoặc qua git). Sau khi push, GitHub Actions tự kiểm tra, gộp dữ liệu và deploy lại.
 - **Công nghệ đơn giản:** HTML, CSS, JavaScript thuần. Không dùng framework, không bundler. Script build chạy bằng Node.js, ưu tiên không có dependency (nếu cần kiểm tra schema thì chỉ dùng một thư viện nhẹ như `ajv`).
@@ -55,6 +57,7 @@ Website là phiên bản "đóng gói sẵn" của một skill Claude đã có: 
 │   └── prompt-tao-du-lieu.md  # Prompt mẫu để nhờ Claude soạn file JSON mới đúng schema
 └── .github/workflows/
     └── deploy.yml             # Build và deploy lên GitHub Pages
+vercel.json                    # Cấu hình deploy Vercel (lệnh build, thư mục dist)
 ```
 
 Thư mục output khi build: `dist/` (không commit, chỉ dùng trong Actions). `dist/` gồm toàn bộ nội dung `site/` cộng với `dist/data/words.json` và `dist/data/search-index.json`.
@@ -236,6 +239,16 @@ Kết hợp hai ứng dụng cũ của chủ repo: **chức năng của nangcapv
 - Nếu build thất bại vì dữ liệu lỗi thì **không deploy**, giữ nguyên bản đang chạy. Lỗi phải đọc được trong tab Actions.
 - Ghi trong README cách bật GitHub Pages với nguồn là "GitHub Actions".
 
+## 7b. Deploy bằng Vercel (bổ sung 2026-12-09, là cách deploy chính)
+
+- Chủ repo import repo `phuonglinh-ai/tho-chu` trên Vercel (Add New → Project → Import). Vercel tự build lại khi có commit lên `main`; nhánh khác và pull request được bản xem trước (Preview) với link riêng.
+- Cấu hình đặt trong `vercel.json` ở gốc repo, không phụ thuộc cài đặt trên giao diện Vercel: `framework: null` (Other), `buildCommand: "npm run build"`, `outputDirectory: "dist"`. Không có dependency nên bước cài đặt của Vercel chỉ chạy `npm install` rỗng.
+- Node.js lấy theo `engines.node` trong `package.json` (>= 20).
+- Dữ liệu lỗi: `npm run build` thoát với mã lỗi, Vercel đánh dấu bản deploy là **Error** và **không đưa lên Production**; bản đang chạy giữ nguyên. Lỗi tiếng Việt đọc trong trang Deployments của Vercel (Build Logs); commit trên GitHub cũng hiện dấu ✗ dẫn tới log.
+- Website chạy ở gốc tên miền trên Vercel và dưới `/tho-chu/` trên GitHub Pages; vì mọi đường dẫn là tương đối nên cùng một bản build chạy được ở cả hai nơi. Giữ nguyên quy tắc này khi sửa giao diện.
+- Workflow GitHub Actions (mục 7) giữ nguyên trong repo. Khi dùng Vercel, chủ repo chọn một trong hai: để GitHub Pages chạy song song làm bản dự phòng, hoặc tắt Pages và tắt workflow bằng nút **Disable workflow** trong tab Actions (không cần xóa file).
+- README có phần hướng dẫn Vercel, đặt cạnh phần GitHub Pages cũ (giữ nguyên phần cũ).
+
 ## 8. Bộ dữ liệu khởi đầu
 
 Soạn khoảng **200 mục** ban đầu, chia file theo mảng:
@@ -265,6 +278,7 @@ Mỗi file khoảng 25 mục. Soạn từng đợt, chạy `npm run check` sau m
 - Cách sửa một mục có sẵn, cách đánh dấu `da_duyet: true`.
 - Cách chạy thử trên máy: `npm run build` rồi `npx serve dist` (hoặc `python3 -m http.server -d dist`).
 - Cách đọc lỗi khi build thất bại.
+- (Bổ sung) Cách kết nối repo với Vercel, địa chỉ Vercel, cách xem kết quả và lỗi build trên Vercel; cách giữ hoặc tắt GitHub Pages song song.
 
 ### `docs/prompt-tao-du-lieu.md`
 Một prompt mẫu để chủ repo dán vào Claude (hoặc dùng cùng skill từ đồng nghĩa hiện có) nhằm nhận về **một mảng JSON đúng schema ở mục 4**, cho một danh sách từ bất kỳ. Prompt phải nhắc đủ các quy tắc chất lượng ở mục 8 và yêu cầu chỉ trả về JSON hợp lệ, không kèm lời giải thích.
@@ -286,11 +300,13 @@ Một prompt mẫu để chủ repo dán vào Claude (hoặc dùng cùng skill t
 - **Font:** tải woff2 Playfair Display và Inter từ Google Fonts (SIL OFL), chỉ giữ bộ latin và vietnamese, kèm file giấy phép trong `site/fonts/`.
 - **Dữ liệu khởi đầu:** 8 file (`thong-dung-01..04`, `hanh-chinh-01..04`), mỗi file khoảng 25 mục. **Dừng lại cho chủ repo duyệt** sau khi xong `thong-dung-01` và `hanh-chinh-01`, rồi mới soạn tiếp.
 - Commit trên máy sau mỗi giai đoạn.
+- **Deploy chuyển sang Vercel** (chốt sau khi GitHub Pages đã chạy được): thêm `vercel.json` và hướng dẫn Vercel; tài liệu và workflow GitHub Pages giữ nguyên làm phương án dự phòng.
 
 ## 11. Tiêu chí hoàn thành
 
 - `npm run build` chạy sạch, không lỗi, với toàn bộ dữ liệu khởi đầu.
 - Thêm một file JSON hợp lệ mới vào `data/` qua GitHub web thì sau khi Actions chạy xong, các mục mới tra cứu được trên website.
 - Thêm một file JSON lỗi thì build thất bại với thông báo tiếng Việt chỉ đúng chỗ lỗi, và website đang chạy không bị ảnh hưởng.
+- (Bổ sung) Hai tiêu chí trên cũng đúng với Vercel: commit lên `main` thì Vercel tự build và cập nhật website; dữ liệu lỗi thì bản deploy báo Error, Production giữ nguyên.
 - Tìm "kho khan", "khó khăn", "trở ngại" đều ra mục liên quan đúng thứ tự ưu tiên.
 - Trang hiển thị tốt trên điện thoại, nút sao chép và liên kết chia sẻ hoạt động.

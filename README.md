@@ -5,6 +5,7 @@
 Website tra cứu từ đồng nghĩa, gần nghĩa tiếng Việt, **phân nhóm theo sắc thái**: nhẹ hơn, tương đương hay mạnh hơn, trang trọng hay khẩu ngữ. Với mỗi từ, website cho biết cách dùng từng từ thay thế, gợi ý nên chọn từ nào cho mục đích nào, những điều cần lưu ý và các từ trái nghĩa.
 
 - Địa chỉ: **https://phuonglinh-ai.github.io/tho-chu/**
+- Địa chỉ chính trên Vercel: *(điền sau khi kết nối repo với Vercel, xem mục 5b)*
 - Tìm được cả khi gõ có dấu lẫn không dấu ("khó khăn" hay "kho khan").
 - Tra ngược: gõ "trở ngại" cũng ra mục "gây khó khăn", vì "gây trở ngại" nằm trong một nhóm đồng nghĩa của mục đó.
 - Website hoàn toàn tĩnh: chỉ đọc dữ liệu JSON trong thư mục `data/`, không có máy chủ, không lưu gì của người dùng.
@@ -23,6 +24,8 @@ Mỗi file trong `data/` là **một mảng** các mục từ, viết theo đún
    - **Create new file** để gõ (dán) nội dung trực tiếp. Đặt tên file có đuôi `.json`, ví dụ `thong-dung-05.json`.
 3. Kéo xuống cuối trang, ghi một dòng mô tả ngắn (ví dụ "Thêm 25 từ thông dụng"), chọn **Commit directly to the `main` branch**, bấm **Commit changes**.
 4. Mở tab **Actions** của repo để theo dõi. Dấu ✓ xanh là xong; khoảng **1–2 phút** sau website được cập nhật.
+
+> **Nếu deploy bằng Vercel** (mục 5b): các bước 1–3 giữ nguyên. Ở bước 4, theo dõi trên trang **Deployments** của dự án trong Vercel (hoặc ứng dụng Vercel trên điện thoại). Trên GitHub, cạnh commit vừa tạo có dấu chấm vàng (đang build), ✓ xanh (xong) hoặc ✗ đỏ (lỗi); bấm vào dấu đó để mở trang Vercel tương ứng.
 
 ### Trên điện thoại
 
@@ -70,6 +73,12 @@ Nếu file mới có lỗi, bước build trong tab **Actions** có dấu ✗ đ
 
 Sửa file theo thông báo rồi commit lại; Actions tự chạy lần nữa.
 
+### Xem lỗi trên Vercel
+
+Khi dùng Vercel, dữ liệu lỗi cũng làm build dừng lại và **website đang chạy được giữ nguyên**: bản deploy lỗi có trạng thái **Error** và không được đưa lên Production.
+
+Để xem lỗi: vào dự án trên Vercel, tab **Deployments**, bấm bản có trạng thái **Error**, mở phần **Build Logs**. Các dòng lỗi giống hệt ví dụ ở trên (cùng định dạng, cùng tiếng Việt). Cũng có thể bấm dấu ✗ đỏ cạnh commit trên GitHub, chọn **Details** để tới thẳng trang này.
+
 Dòng bắt đầu bằng **⚠** chỉ là **cảnh báo** (ví dụ mô tả sắc thái quá ngắn, `lien_quan` trỏ tới mục chưa có), không làm hỏng build, nhưng nên xem lại.
 
 ---
@@ -114,6 +123,42 @@ Repo phải để **Public** thì GitHub Pages mới chạy với gói miễn ph
 
 ---
 
+## 5b. Deploy bằng Vercel (cách deploy chính)
+
+Vercel tự lấy code từ GitHub, chạy lệnh build và đưa website lên sau mỗi commit lên `main`, giống những gì GitHub Actions làm ở mục 5. Cấu hình build đã ghi sẵn trong file `vercel.json`, nên không cần chỉnh gì trên giao diện Vercel.
+
+### Kết nối lần đầu (làm một lần)
+
+1. Đăng nhập https://vercel.com bằng tài khoản GitHub.
+2. Bấm **Add New… → Project**.
+3. Ở danh sách repo, tìm **tho-chu**, bấm **Import**. (Không thấy repo thì bấm **Adjust GitHub App Permissions** để cấp quyền cho Vercel đọc repo này.)
+4. Ở màn cấu hình:
+   - **Project Name:** `tho-chu` (tên này quyết định địa chỉ, ví dụ `tho-chu.vercel.app`).
+   - **Framework Preset:** để **Other**.
+   - **Root Directory:** để nguyên `./`.
+   - **Build and Output Settings:** không cần sửa; `vercel.json` đã quy định lệnh build là `npm run build` và thư mục kết quả là `dist`.
+5. Bấm **Deploy**. Khoảng 1 phút sau, Vercel hiện ảnh chụp website và địa chỉ. Ghi địa chỉ đó vào đầu README này.
+
+### Sau đó
+
+- **Thêm hoặc sửa dữ liệu:** làm như mục 1 và 2, không có gì khác. Mỗi commit lên `main` là Vercel tự build và cập nhật website.
+- **Bản xem trước:** commit lên một nhánh khác `main` (hoặc mở pull request) thì Vercel tạo một link xem thử riêng, không ảnh hưởng website chính. Tiện khi muốn xem một đợt dữ liệu mới trước khi đưa vào `main`.
+- **Quay lại bản cũ:** trên trang Deployments, chọn một bản Ready trước đó, bấm **⋯ → Promote to Production** (hoặc **Instant Rollback**).
+- **Gói miễn phí (Hobby)** đủ dùng cho Thợ Chữ, với điều kiện website dùng cho mục đích phi thương mại.
+
+### GitHub Pages chạy song song thì sao?
+
+Workflow GitHub Actions và GitHub Pages (mục 5) vẫn còn nguyên trong repo. Chọn một trong hai:
+
+- **Giữ cả hai (không phải làm gì):** mỗi commit cập nhật cả hai địa chỉ. GitHub Pages thành bản dự phòng nếu Vercel gặp sự cố.
+- **Chỉ dùng Vercel:**
+  1. **Settings → Pages**, phần Source chọn **None** (hoặc bấm **Unpublish site**) để gỡ website trên GitHub Pages.
+  2. Tab **Actions**, chọn workflow **Build và deploy**, bấm **⋯ → Disable workflow**. Workflow tạm ngưng, không báo lỗi đỏ mỗi lần commit; file vẫn giữ trong repo, muốn dùng lại thì bấm **Enable workflow**.
+
+Cùng một bản build chạy được ở cả hai nơi (website dùng đường dẫn tương đối), nên chuyển qua lại lúc nào cũng được.
+
+---
+
 ## 6. Cấu trúc repo
 
 ```
@@ -123,6 +168,7 @@ scripts/       build.mjs: kiểm tra, gộp dữ liệu, tạo chỉ mục tìm 
 site/          Mã nguồn website (HTML, CSS, JavaScript thuần, font)
 docs/          Prompt mẫu để nhờ Claude soạn dữ liệu
 .github/       Workflow build và deploy
+vercel.json    Cấu hình deploy trên Vercel
 ```
 
 Font Playfair Display và Inter dùng theo giấy phép SIL Open Font License (xem `site/fonts/OFL-*.txt`).
