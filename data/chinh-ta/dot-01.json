@@ -22,7 +22,7 @@
     ],
     "meo_nho": "Tiếp nhận: nhận vào tay. Tiếp thu: nhận vào rồi làm theo.",
     "lien_quan": ["tiep-nhan", "tiep-thu"],
-    "da_duyet": false,
+    "da_duyet": true,
     "cap_nhat": "2026-12-09"
   },
   {
@@ -55,7 +55,7 @@
     "meo_nho": "Nghĩ tới \"trọng yếu\", \"chủ yếu\": yếu điểm là điểm chủ yếu.",
     "chuan": "Cách dùng \"yếu điểm\" theo nghĩa \"điểm yếu\" khá phổ biến trong lời nói hằng ngày. Mục này theo nghĩa gốc Hán Việt; trong văn bản trang trọng nên tránh dùng lẫn để khỏi hiểu ngược nghĩa.",
     "lien_quan": ["yeu-kem"],
-    "da_duyet": false,
+    "da_duyet": true,
     "cap_nhat": "2026-12-09"
   },
   {
@@ -81,7 +81,7 @@
     ],
     "meo_nho": "Đề bạt người, đề đạt ý.",
     "lien_quan": ["de-nghi", "de-xuat"],
-    "da_duyet": false,
+    "da_duyet": true,
     "cap_nhat": "2026-12-09"
   },
   {
@@ -106,7 +106,7 @@
     ],
     "meo_nho": "Khơi dậy như thức dậy: làm cho đứng lên, trỗi dậy.",
     "lien_quan": ["khoi-day"],
-    "da_duyet": false,
+    "da_duyet": true,
     "cap_nhat": "2026-12-09"
   },
   {
@@ -130,7 +130,7 @@
     ],
     "meo_nho": "Mẹo quen thuộc cho từ Hán Việt: tiếng bắt đầu bằng m, n, nh, v, l, d, ng phần lớn mang dấu ngã chứ không mang dấu hỏi (\"Mình Nên Nhớ Viết Lại Dấu Ngã\"). Mẹo có ngoại lệ; khi chưa chắc nên tra từ điển.",
     "lien_quan": ["lang-phi"],
-    "da_duyet": false,
+    "da_duyet": true,
     "cap_nhat": "2026-12-09"
   },
   {
@@ -154,7 +154,7 @@
     ],
     "meo_nho": "Chỉn chu là chu đáo, không phải chỉnh sửa: không có \"h\" ở cuối tiếng thứ nhất.",
     "lien_quan": ["can-than"],
-    "da_duyet": false,
+    "da_duyet": true,
     "cap_nhat": "2026-12-09"
   },
   {
@@ -181,7 +181,7 @@
       "\"Quan\" ở đây là xem, nhìn, như trong \"quan sát\", \"tham quan\", \"khách quan\"."
     ],
     "meo_nho": "Bàng quan là đứng bên cạnh mà quan sát.",
-    "da_duyet": false,
+    "da_duyet": true,
     "cap_nhat": "2026-12-09"
   },
   {
@@ -209,7 +209,7 @@
       "\"Xán lạn\" là một từ Hán Việt gồm hai tiếng cùng nghĩa sáng, rực rỡ. Thay \"xán\" bằng \"sáng\" sẽ thành một từ ghép lai, nửa thuần Việt nửa Hán Việt."
     ],
     "meo_nho": "Xán lạn đi thành đôi Hán Việt, cả hai tiếng đều không phải tiếng thuần Việt.",
-    "da_duyet": false,
+    "da_duyet": true,
     "cap_nhat": "2026-12-09"
   },
   {
@@ -238,7 +238,7 @@
     ],
     "meo_nho": "Sơ suất cùng họ với khinh suất: đều là thiếu cẩn thận, đều viết s.",
     "lien_quan": ["can-than"],
-    "da_duyet": false,
+    "da_duyet": true,
     "cap_nhat": "2026-12-09"
   }
 ]

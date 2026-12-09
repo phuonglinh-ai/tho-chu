@@ -341,27 +341,31 @@ Một prompt mẫu để chủ repo dán vào Claude (hoặc dùng cùng skill t
 **Đã xong (đã push lên `main`, đang chạy trên https://thochu.vercel.app):**
 - Giai đoạn 1–4 của mục 10: schema, `site/shared.js` (chuẩn hóa, bộ kiểm tra tiếng Việt, chỉ mục), `scripts/build.mjs`, website (mục 6.1, 6.4), font trong repo, workflow GitHub Pages, `vercel.json`, README.
 - Bảng sắc thái trên màn hẹp (< 600px) xếp hai tầng (từ trên, mô tả dưới), giữ ngữ nghĩa bằng `role`.
-- Dữ liệu đợt 1: `data/thong-dung-01.json` (25 mục) và `data/hanh-chinh-01.json` (25 mục), `npm run check` 0 lỗi, 0 cảnh báo, toàn bộ `da_duyet: false`. File mẫu `data/mau.json` đã bỏ (3 mục mẫu đã chuyển vào hai file trên).
+- Dữ liệu đợt 1: `data/thong-dung-01.json` (25 mục) và `data/hanh-chinh-01.json` (25 mục), `npm run check` 0 lỗi, 0 cảnh báo (nay đã duyệt hết, `da_duyet: true`). File mẫu `data/mau.json` đã bỏ (3 mục mẫu đã chuyển vào hai file trên).
 - Chế độ duyệt (mục 6.5), làm xong trên máy: mở `#/duyet` để bật (lưu `localStorage` khóa `thochu.duyet.bat`, kết quả ở `thochu.duyet.ketQua`); màn `#/duyet` vừa là tiến độ vừa là "Xuất kết quả"; thanh duyệt nằm cuối trang chi tiết (không cố định, không che nội dung); khung duyệt và bộ lọc ở danh mục; nút tiến độ ở thanh đầu trang. Lệnh `npm run duyet` (`scripts/duyet.mjs`): nhận id từ tham số, `--tep`, hoặc stdin; chỉ lấy dòng "Duyệt:"; `--thu` chạy thử; `--ngay`; sửa đúng giá trị `da_duyet`/`cap_nhat` (giữ BOM, CRLF, thụt lề), rồi chạy `npm run check`. README có mục 2b.
 
 **Kết quả duyệt (2026-12-09):** chủ repo đã duyệt 75 mục (`thong-dung-01`, `hanh-chinh-01`, `thong-dung-02`), tất cả "Ổn", không có mục cần sửa; đã đổi `da_duyet: true` bằng `npm run duyet`. Sau đó (2026-12-09) chủ repo duyệt nốt 125 mục còn lại (`hanh-chinh-02`, `thong-dung-03..04`, `hanh-chinh-03..04`), tất cả "Ổn"; đã đổi `da_duyet: true` bằng `npm run duyet`. **Toàn bộ 200 mục đã duyệt.**
 
+**Kết quả duyệt phần Chính tả & dễ nhầm, đợt 1 (2026-12-09):** chủ repo đã duyệt xong cả 9 mục của `data/chinh-ta/dot-01.json`, không có góp ý sửa; đã đổi `da_duyet: true` bằng `npm run duyet`. Các điểm Claude từng lưu ý cần soát (chữ Hán và nghĩa từng tiếng của bàng quan, xán lạn, sơ suất, yếu điểm; giải thích "lãng" là yếu tố Hán Việt; ghi chú `chuan` của "yếu điểm") được giữ nguyên. Cấu trúc mục, văn phong `tom_tat`, `giai_thich`, `meo_nho` của đợt này dùng làm mẫu cho các đợt sau. `npm run check`: 209 mục, đã duyệt 209/209, 0 cảnh báo.
+
 **Việc tiếp theo, theo thứ tự:**
 1. ~~Làm chế độ duyệt (mục 6.5) và lệnh `npm run duyet`; cập nhật README.~~ (xong)
 2. ~~Chủ repo duyệt đợt 1.~~ (xong: không có góp ý sửa; các điểm Claude từng chưa chắc như "mỹ lệ", "làm màu", "bảo đảm"/"đảm bảo" được giữ nguyên. Văn phong, độ dài `sac_thai`, cách đặt tên nhóm của đợt 1 coi như đã được chấp nhận, dùng làm mẫu cho các file sau.)
-3. Soạn 6 file còn lại (`thong-dung-02..04`, `hanh-chinh-02..04`), không trùng `id` với các mục đã có, chạy `npm run check` sau mỗi file.
+3. ~~Soạn 6 file còn lại (`thong-dung-02..04`, `hanh-chinh-02..04`), không trùng `id` với các mục đã có, chạy `npm run check` sau mỗi file.~~ (xong, đã duyệt hết)
    - **Đã xong `thong-dung-02`** (25 mục, soạn trong lúc chờ duyệt đợt 1, theo yêu cầu của chủ repo): giải thích, tìm hiểu, suy nghĩ, hiểu, sợ, tức giận, ngạc nhiên, hạnh phúc, mệt mỏi, chậm, thông minh, cẩn thận, tốt, xấu, lớn, nhỏ, ít, bao gồm, nhấn mạnh, đạt được, tăng, giảm, tiếp tục, cơ hội, vấn đề. `npm run check` 0 lỗi, 0 cảnh báo. Đã được chủ repo duyệt (`da_duyet: true`).
-   - **Đã xong `hanh-chinh-02`** (25 mục): kiểm tra, giám sát, đánh giá, tổng kết, báo cáo, đề nghị, yêu cầu, quy định, quản lý, cải cách, đổi mới, hoàn thiện, tuyên truyền, vận động, ưu tiên, trọng tâm, minh bạch, trách nhiệm, vi phạm, lãng phí, phản ánh, tiếp thu, thống nhất, quyết liệt, bức xúc. `npm run check` 0 lỗi, 0 cảnh báo (tổng 100 mục). Đang chờ duyệt.
+   - **Đã xong `hanh-chinh-02`** (25 mục): kiểm tra, giám sát, đánh giá, tổng kết, báo cáo, đề nghị, yêu cầu, quy định, quản lý, cải cách, đổi mới, hoàn thiện, tuyên truyền, vận động, ưu tiên, trọng tâm, minh bạch, trách nhiệm, vi phạm, lãng phí, phản ánh, tiếp thu, thống nhất, quyết liệt, bức xúc. `npm run check` 0 lỗi, 0 cảnh báo (tổng 100 mục). Đã được chủ repo duyệt (`da_duyet: true`).
    - **Đã xong `thong-dung-03`** (25 mục): bình tĩnh, chăm chỉ, dũng cảm, kiên nhẫn, khiêm tốn, trung thực, tự tin, lười biếng, ích kỷ, nghèo, giàu, mới, cũ, đúng, sai, khen, chê, yêu, ghét, quên, chọn, nhìn, biết, muốn, làm.
    - **Đã xong `thong-dung-04`** (25 mục): ý kiến, mục tiêu, kết quả, nguyên nhân, kinh nghiệm, kiến thức, khả năng, thành công, thất bại, nguy hiểm, an toàn, chính xác, đầy đủ, nổi tiếng, kỳ lạ, bình thường, thường xuyên, đột ngột, chuẩn bị, so sánh, tránh, đồng ý, từ chối, cảm ơn, xin lỗi.
    - **Đã xong `hanh-chinh-03`** (25 mục): tham mưu, phê duyệt, phân công, phân cấp, ủy quyền, điều chỉnh, sửa đổi, bổ sung, bãi bỏ, tạm dừng, đình chỉ, kỷ luật, khen thưởng, xử phạt, thu hồi, tiếp nhận, giải quyết, khiếu nại, tố cáo, thẩm quyền, thủ tục, hồ sơ, văn bản, chủ trương, chính sách. Thêm nhãn lĩnh vực mới `"pháp lý"` cho các mục thuật ngữ luật.
    - **Đã xong `hanh-chinh-04`** (25 mục): bền vững, toàn diện, khả thi, hợp lý, thiết thực, nghiêm túc, chặt chẽ, linh hoạt, sáng tạo, tích cực, hiệu lực, công khai, dân chủ, đoàn kết, phát huy, khơi dậy, tập trung, cụ thể hóa, thể chế hóa, lồng ghép, huy động, nguồn lực, tồn tại, yếu kém, tiêu cực.
    - Đủ 8 file, 200 mục; `npm run check` 0 lỗi, 0 cảnh báo. Toàn bộ dữ liệu khởi đầu (mục 8) đã soạn xong.
 4. ~~Viết `docs/prompt-tao-du-lieu.md`.~~ (xong: prompt mẫu, lệnh liệt kê id đã có, cách sửa một mục, bảng lỗi hay gặp; ví dụ trong prompt đã thử qua bộ kiểm tra.)
-5. **Mục 13.1 (làm trước 6.2, theo quyết định 2026-12-09): phần khung đã xong.**
+5. **Mục 13.1 (làm trước 6.2, theo quyết định 2026-12-09): phần khung và đợt 1 đã xong, đã push lên `main` (commit `d40d561`).**
    - Schema `schema/chinh-ta.schema.json`; `validateChinhTa()`, `chinhTaIssues()`, `exactKey()`, `DANG` trong `site/shared.js`; `build.mjs` đọc thêm `data/chinh-ta/`, kiểm tra trùng `id` trên cả hai phần, xuất `dist/data/chinh-ta.json`; `duyet.mjs` sửa được cả file trong `data/chinh-ta/`.
    - Giao diện: hai thẻ "Đồng nghĩa" / "Chính tả & dễ nhầm" ở đầu trang (cấu hình `SEC` trong `app.js`, thêm mục mới bằng một phần tử); danh mục, bộ lọc theo loại và nhãn, bảng chữ cái, trang chi tiết (Viết đúng / Viết sai, bảng phân biệt cho `nham_nghia`, giải nghĩa từng tiếng Hán Việt, mẹo nhớ, chuẩn chính tả); lời nhắc khi gõ đúng một cách viết sai; nhóm kết quả "Trong mục ..." dẫn chéo; khối "Dễ nhầm, dễ viết sai" ở trang đồng nghĩa; chế độ duyệt dùng chung.
-   - Dữ liệu mẫu `data/chinh-ta/dot-01.json` (9 mục, `da_duyet: false`): nham_nghia (tiếp nhận / tiếp thu, yếu điểm / điểm yếu, đề bạt / đề đạt), chinh_ta (khơi dậy, lãng phí, chỉn chu), han_viet (bàng quan, xán lạn, sơ suất). Chờ chủ repo duyệt và cung cấp thêm từ đầu vào.
+   - Dữ liệu đợt 1 `data/chinh-ta/dot-01.json` (9 mục): nham_nghia (tiếp nhận / tiếp thu, yếu điểm / điểm yếu, đề bạt / đề đạt), chinh_ta (khơi dậy, lãng phí, chỉn chu), han_viet (bàng quan, xán lạn, sơ suất).
+   - ~~Chủ repo duyệt đợt 1 phần Chính tả & dễ nhầm.~~ (xong: 9/9 "Ổn", đã đổi `da_duyet: true`.)
+   - Việc còn lại: chờ chủ repo cung cấp thêm từ đầu vào để soạn đợt 2 (`data/chinh-ta/dot-02.json`, dùng prompt riêng trong `docs/prompt-tao-du-lieu.md`), rồi dừng cho duyệt như đợt 1.
    - README mục 2c và prompt riêng trong `docs/prompt-tao-du-lieu.md`.
 6. Chức năng phụ mục 6.2 (dời ra sau 13.1): xem trước file JSON trên máy, PWA offline, chế độ tối.
 
@@ -369,7 +373,7 @@ Một prompt mẫu để chủ repo dán vào Claude (hoặc dùng cùng skill t
 - Chạy thử trên máy: `npm run build`, rồi mở `dist/` qua máy chủ tĩnh (file `.claude/launch.json` cấu hình `python3 -m http.server 8765 -d dist`; thư mục `.claude/` không commit).
 - Commit trên máy sau mỗi giai đoạn; chỉ push khi chủ repo đồng ý. Push lên `main` thì Vercel (và GitHub Pages) tự deploy.
 
-## 13. Việc cần bổ sung về sau (ghi 2026-12-09, chưa làm)
+## 13. Việc cần bổ sung về sau (ghi 2026-12-09; 13.1 đã làm phần khung và đợt 1, xem mục 12)
 
 ### 13.1. Danh mục từ hay nhầm lẫn, từ láy, từ Hán Việt hay đọc sai, viết sai
 
