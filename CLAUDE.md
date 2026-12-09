@@ -232,6 +232,26 @@ Kết hợp hai ứng dụng cũ của chủ repo: **chức năng của nangcapv
 - **Biểu tượng:** SVG viết thẳng trong HTML (sao chép, quay lại, ngẫu nhiên...), không dùng thư viện biểu tượng.
 - **Chế độ tối** (mục 6.2) giữ tinh thần trầm: nền xám than ấm, không dùng đen tuyền.
 
+### 6.5. Chế độ duyệt dữ liệu (bổ sung 2026-12-09, làm trước khi soạn tiếp dữ liệu)
+
+Mục đích: chủ repo duyệt nhiều mục ngay trên website (kể cả trên điện thoại), không phải ghi ra giấy hay tự sửa JSON.
+
+- **Bật bằng link riêng:** chỉ hoạt động khi mở `#/duyet` (hoặc tham số tương đương); bật một lần thì giữ trong `localStorage` của trình duyệt đó cho tới khi tắt. Người dùng bình thường không thấy gì khác.
+- **Trên trang chi tiết** (khi đang bật): thanh duyệt kín đáo với hai nút **"Ổn"** và **"Cần sửa"**, kèm ô ghi chú ngắn (bắt buộc khi chọn "Cần sửa"). Có thể đổi lựa chọn hoặc xóa trạng thái.
+- **Trong danh mục:** nhãn nhỏ cạnh mỗi mục (chưa xem / ổn / cần sửa), bộ lọc "Chưa xem", "Cần sửa", và bộ đếm tiến độ (ví dụ "Đã xem 32/50"). Mục đã có `da_duyet: true` trong dữ liệu hiển thị là đã duyệt, không cần xem lại.
+- **Lưu trữ:** chỉ trong `localStorage` của trình duyệt, theo `id` mục; **không gửi đi đâu, không ghi vào repo**, đúng nguyên tắc "website chỉ đọc JSON". Ghi rõ trên giao diện rằng kết quả chỉ nằm trên thiết bị này.
+- **Xuất kết quả:** màn "Xuất kết quả" tạo một đoạn văn bản dễ đọc, có nút sao chép, dạng:
+  ```
+  Duyệt: quan-trong, phat-trien, ...
+  Cần sửa:
+  - dep: bỏ từ "mỹ lệ"
+  - the-hien: bỏ nghĩa 3
+  ```
+  Chủ repo dán đoạn này cho Claude (Claude sửa nội dung và đổi cờ), hoặc dùng lệnh dưới đây.
+- **Lệnh `npm run duyet`** (script Node, không dependency, ví dụ `scripts/duyet.mjs`): nhận danh sách `id` (tham số dòng lệnh hoặc đọc đoạn "Duyệt: ..." từ file hay stdin), đổi `da_duyet` thành `true` và cập nhật `cap_nhat` cho đúng các mục đó trong `data/*.json`, **giữ nguyên định dạng file** (sửa đúng dòng, không định dạng lại cả file), báo `id` nào không tìm thấy, chạy lại kiểm tra sau khi sửa. Có chế độ chạy thử (`--thu`) chỉ in ra sẽ sửa gì.
+- Ghi hướng dẫn dùng chế độ duyệt và lệnh `npm run duyet` vào README.
+- Kiểm tra trên điện thoại: thanh duyệt không che nội dung, nút đủ lớn để bấm.
+
 ## 7. Deploy (`.github/workflows/deploy.yml`)
 
 - Kích hoạt khi push lên nhánh `main` và khi chạy thủ công (`workflow_dispatch`).
@@ -292,6 +312,7 @@ Một prompt mẫu để chủ repo dán vào Claude (hoặc dùng cùng skill t
 5. Soạn bộ dữ liệu khởi đầu theo mục 8, từng đợt, chạy kiểm tra sau mỗi đợt.
 6. Viết `docs/prompt-tao-du-lieu.md`.
 7. Làm các chức năng phụ ở mục 6.2.
+8. (Bổ sung) Làm chế độ duyệt ở mục 6.5 **trước khi** soạn tiếp dữ liệu đợt 2 (6 file còn lại).
 
 ### Quyết định đã chốt khi duyệt kế hoạch (2026-12-09)
 
@@ -310,3 +331,24 @@ Một prompt mẫu để chủ repo dán vào Claude (hoặc dùng cùng skill t
 - (Bổ sung) Hai tiêu chí trên cũng đúng với Vercel: commit lên `main` thì Vercel tự build và cập nhật website; dữ liệu lỗi thì bản deploy báo Error, Production giữ nguyên.
 - Tìm "kho khan", "khó khăn", "trở ngại" đều ra mục liên quan đúng thứ tự ưu tiên.
 - Trang hiển thị tốt trên điện thoại, nút sao chép và liên kết chia sẻ hoạt động.
+
+## 12. Tiến độ (cập nhật 2026-12-09, để hội thoại sau làm tiếp)
+
+**Đã xong (đã push lên `main`, đang chạy trên https://thochu.vercel.app):**
+- Giai đoạn 1–4 của mục 10: schema, `site/shared.js` (chuẩn hóa, bộ kiểm tra tiếng Việt, chỉ mục), `scripts/build.mjs`, website (mục 6.1, 6.4), font trong repo, workflow GitHub Pages, `vercel.json`, README.
+- Bảng sắc thái trên màn hẹp (< 600px) xếp hai tầng (từ trên, mô tả dưới), giữ ngữ nghĩa bằng `role`.
+- Dữ liệu đợt 1: `data/thong-dung-01.json` (25 mục) và `data/hanh-chinh-01.json` (25 mục), `npm run check` 0 lỗi, 0 cảnh báo, toàn bộ `da_duyet: false`. File mẫu `data/mau.json` đã bỏ (3 mục mẫu đã chuyển vào hai file trên).
+
+**Đang chờ chủ repo:** duyệt 50 mục đợt 1. Chủ repo đã chọn duyệt bằng chế độ duyệt (mục 6.5), nên làm 6.5 trước.
+
+**Việc tiếp theo, theo thứ tự:**
+1. Làm chế độ duyệt (mục 6.5) và lệnh `npm run duyet`; cập nhật README.
+2. Chủ repo duyệt đợt 1; sửa dữ liệu theo góp ý (văn phong, độ dài `sac_thai`, tên nhóm). Các điểm Claude chưa chắc, cần chủ repo xác nhận: từ "mỹ lệ" (mục *đẹp*), từ lóng "làm màu" (mục *thể hiện*), lưu ý "bảo đảm"/"đảm bảo" (mục *bảo đảm*).
+3. Soạn 6 file còn lại (`thong-dung-02..04`, `hanh-chinh-02..04`), không trùng `id` với 50 mục đã có, chạy `npm run check` sau mỗi file.
+4. Viết `docs/prompt-tao-du-lieu.md` (README đang trỏ tới file này nhưng file chưa có).
+5. Chức năng phụ mục 6.2: xem trước file JSON trên máy, PWA offline, chế độ tối.
+
+**Ghi chú làm việc:**
+- Chạy thử trên máy: `npm run build`, rồi mở `dist/` qua máy chủ tĩnh (file `.claude/launch.json` cấu hình `python3 -m http.server 8765 -d dist`; thư mục `.claude/` không commit).
+- Commit trên máy sau mỗi giai đoạn; chỉ push khi chủ repo đồng ý. Push lên `main` thì Vercel (và GitHub Pages) tự deploy.
+
