@@ -5,7 +5,7 @@
 Website tra cứu từ đồng nghĩa, gần nghĩa tiếng Việt, **phân nhóm theo sắc thái**: nhẹ hơn, tương đương hay mạnh hơn, trang trọng hay khẩu ngữ. Với mỗi từ, website cho biết cách dùng từng từ thay thế, gợi ý nên chọn từ nào cho mục đích nào, những điều cần lưu ý và các từ trái nghĩa.
 
 - Địa chỉ: **https://phuonglinh-ai.github.io/tho-chu/**
-- Địa chỉ chính trên Vercel: *(điền sau khi kết nối repo với Vercel, xem mục 5b)*
+- Địa chỉ chính trên Vercel: **https://thochu.vercel.app** (xem mục 5b)
 - Tìm được cả khi gõ có dấu lẫn không dấu ("khó khăn" hay "kho khan").
 - Tra ngược: gõ "trở ngại" cũng ra mục "gây khó khăn", vì "gây trở ngại" nằm trong một nhóm đồng nghĩa của mục đó.
 - Website hoàn toàn tĩnh: chỉ đọc dữ liệu JSON trong thư mục `data/`, không có máy chủ, không lưu gì của người dùng.
@@ -137,7 +137,7 @@ Vercel tự lấy code từ GitHub, chạy lệnh build và đưa website lên s
    - **Framework Preset:** để **Other**.
    - **Root Directory:** để nguyên `./`.
    - **Build and Output Settings:** không cần sửa; `vercel.json` đã quy định lệnh build là `npm run build` và thư mục kết quả là `dist`.
-5. Bấm **Deploy**. Khoảng 1 phút sau, Vercel hiện ảnh chụp website và địa chỉ. Ghi địa chỉ đó vào đầu README này.
+5. Bấm **Deploy**. Khoảng 1 phút sau, Vercel hiện ảnh chụp website và địa chỉ. Ghi địa chỉ đó vào đầu README này. (Đã làm: https://thochu.vercel.app)
 
 ### Sau đó
 

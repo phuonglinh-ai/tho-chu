@@ -7,7 +7,7 @@
 - Dùng tên này cho `<title>`, tiêu đề trang, README, `manifest.webmanifest` (PWA).
 - Mô tả "tra cứu từ đồng nghĩa theo sắc thái" chỉ là dòng giải thích phụ, không thay cho tên.
 - **Repo:** https://github.com/phuonglinh-ai/tho-chu.git (nhánh `main`). Địa chỉ GitHub Pages dự kiến: https://phuonglinh-ai.github.io/tho-chu/ (website phải chạy được dưới đường dẫn con `/tho-chu/`, nên mọi đường dẫn tài nguyên đều là đường dẫn tương đối).
-- **Deploy chính: Vercel** (chốt 2026-12-09, xem mục 7b). Địa chỉ Vercel do Vercel cấp khi import repo (thường là https://tho-chu.vercel.app nếu tên còn trống); ghi lại địa chỉ chính xác vào đây và README sau khi import. GitHub Pages (mục 7) vẫn giữ làm phương án dự phòng.
+- **Deploy chính: Vercel** (chốt 2026-12-09, xem mục 7b). Địa chỉ Vercel: **https://thochu.vercel.app** (dự án Vercel đã kết nối repo, deploy thành công ngày 2026-12-09). GitHub Pages (mục 7) vẫn giữ làm phương án dự phòng.
 
 ### Slogan (đã chốt): *Gọt giũa từng con chữ*
 
