@@ -65,7 +65,7 @@
       }
     ],
     "lien_quan": ["kho-khan", "phuc-tap", "thao-go-vuong-mac", "tao-dieu-kien", "chua-phu-hop"],
-    "da_duyet": false,
+    "da_duyet": true,
     "cap_nhat": "2026-12-09"
   },
   {
@@ -130,7 +130,7 @@
       }
     ],
     "lien_quan": ["thuc-hien", "chi-dao"],
-    "da_duyet": false,
+    "da_duyet": true,
     "cap_nhat": "2026-12-09"
   },
   {
@@ -174,7 +174,7 @@
       }
     ],
     "lien_quan": ["day-manh", "nang-cao"],
-    "da_duyet": false,
+    "da_duyet": true,
     "cap_nhat": "2026-12-09"
   },
   {
@@ -235,7 +235,7 @@
         "luu_y": ["\"Bảo lãnh\" là thuật ngữ pháp lý (bảo lãnh vay vốn, bảo lãnh tại ngoại); không dùng như \"bảo đảm\" thông thường."]
       }
     ],
-    "da_duyet": false,
+    "da_duyet": true,
     "cap_nhat": "2026-12-09"
   },
   {
@@ -278,7 +278,7 @@
         ]
       }
     ],
-    "da_duyet": false,
+    "da_duyet": true,
     "cap_nhat": "2026-12-09"
   },
   {
@@ -323,7 +323,7 @@
       }
     ],
     "lien_quan": ["gay-kho-khan", "khac-phuc"],
-    "da_duyet": false,
+    "da_duyet": true,
     "cap_nhat": "2026-12-09"
   },
   {
@@ -380,7 +380,7 @@
       }
     ],
     "lien_quan": ["gay-kho-khan"],
-    "da_duyet": false,
+    "da_duyet": true,
     "cap_nhat": "2026-12-09"
   },
   {
@@ -424,7 +424,7 @@
       }
     ],
     "lien_quan": ["nhanh-chong"],
-    "da_duyet": false,
+    "da_duyet": true,
     "cap_nhat": "2026-12-09"
   },
   {
@@ -466,7 +466,7 @@
       }
     ],
     "lien_quan": ["phoi-hop"],
-    "da_duyet": false,
+    "da_duyet": true,
     "cap_nhat": "2026-12-09"
   },
   {
@@ -516,7 +516,7 @@
       }
     ],
     "lien_quan": ["hieu-qua"],
-    "da_duyet": false,
+    "da_duyet": true,
     "cap_nhat": "2026-12-09"
   },
   {
@@ -560,7 +560,7 @@
       }
     ],
     "lien_quan": ["tang-cuong", "phat-trien"],
-    "da_duyet": false,
+    "da_duyet": true,
     "cap_nhat": "2026-12-09"
   },
   {
@@ -604,7 +604,7 @@
       }
     ],
     "lien_quan": ["tang-cuong", "trien-khai"],
-    "da_duyet": false,
+    "da_duyet": true,
     "cap_nhat": "2026-12-09"
   },
   {
@@ -650,7 +650,7 @@
       }
     ],
     "lien_quan": ["de-xuat"],
-    "da_duyet": false,
+    "da_duyet": true,
     "cap_nhat": "2026-12-09"
   },
   {
@@ -685,7 +685,7 @@
       }
     ],
     "lien_quan": ["kien-nghi"],
-    "da_duyet": false,
+    "da_duyet": true,
     "cap_nhat": "2026-12-09"
   },
   {
@@ -724,7 +724,7 @@
         "luu_y": ["\"Thanh tra\", \"kiểm toán\" là hoạt động có thẩm quyền theo luật; không dùng thay cho việc rà soát nội bộ."]
       }
     ],
-    "da_duyet": false,
+    "da_duyet": true,
     "cap_nhat": "2026-12-09"
   },
   {
@@ -802,7 +802,7 @@
       }
     ],
     "lien_quan": ["khac-phuc"],
-    "da_duyet": false,
+    "da_duyet": true,
     "cap_nhat": "2026-12-09"
   },
   {
@@ -877,7 +877,7 @@
       }
     ],
     "lien_quan": ["khac-phuc", "chan-chinh"],
-    "da_duyet": false,
+    "da_duyet": true,
     "cap_nhat": "2026-12-09"
   },
   {
@@ -921,7 +921,7 @@
       }
     ],
     "lien_quan": ["dong-bo"],
-    "da_duyet": false,
+    "da_duyet": true,
     "cap_nhat": "2026-12-09"
   },
   {
@@ -968,7 +968,7 @@
       }
     ],
     "lien_quan": ["khac-phuc", "xu-ly"],
-    "da_duyet": false,
+    "da_duyet": true,
     "cap_nhat": "2026-12-09"
   },
   {
@@ -1016,7 +1016,7 @@
       }
     ],
     "lien_quan": ["thao-go-vuong-mac", "chan-chinh", "han-che"],
-    "da_duyet": false,
+    "da_duyet": true,
     "cap_nhat": "2026-12-09"
   },
   {
@@ -1059,7 +1059,7 @@
       }
     ],
     "lien_quan": ["chi-dao"],
-    "da_duyet": false,
+    "da_duyet": true,
     "cap_nhat": "2026-12-09"
   },
   {
@@ -1095,7 +1095,7 @@
         "trai_nghia": [{ "tu": "bãi bỏ", "ghi_chu": "Làm mất hiệu lực của văn bản." }, { "tu": "thu hồi" }, { "tu": "hủy bỏ" }]
       }
     ],
-    "da_duyet": false,
+    "da_duyet": true,
     "cap_nhat": "2026-12-09"
   },
   {
@@ -1142,7 +1142,7 @@
       }
     ],
     "lien_quan": ["gay-kho-khan", "giup-do"],
-    "da_duyet": false,
+    "da_duyet": true,
     "cap_nhat": "2026-12-09"
   },
   {
@@ -1186,7 +1186,7 @@
       }
     ],
     "lien_quan": ["trien-khai"],
-    "da_duyet": false,
+    "da_duyet": true,
     "cap_nhat": "2026-12-09"
   },
   {
@@ -1232,7 +1232,7 @@
       }
     ],
     "lien_quan": ["huong-dan", "trien-khai"],
-    "da_duyet": false,
+    "da_duyet": true,
     "cap_nhat": "2026-12-09"
   }
 ]
