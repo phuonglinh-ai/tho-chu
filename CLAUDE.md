@@ -341,7 +341,7 @@ Một prompt mẫu để chủ repo dán vào Claude (hoặc dùng cùng skill t
 - Dữ liệu đợt 1: `data/thong-dung-01.json` (25 mục) và `data/hanh-chinh-01.json` (25 mục), `npm run check` 0 lỗi, 0 cảnh báo, toàn bộ `da_duyet: false`. File mẫu `data/mau.json` đã bỏ (3 mục mẫu đã chuyển vào hai file trên).
 - Chế độ duyệt (mục 6.5), làm xong trên máy: mở `#/duyet` để bật (lưu `localStorage` khóa `thochu.duyet.bat`, kết quả ở `thochu.duyet.ketQua`); màn `#/duyet` vừa là tiến độ vừa là "Xuất kết quả"; thanh duyệt nằm cuối trang chi tiết (không cố định, không che nội dung); khung duyệt và bộ lọc ở danh mục; nút tiến độ ở thanh đầu trang. Lệnh `npm run duyet` (`scripts/duyet.mjs`): nhận id từ tham số, `--tep`, hoặc stdin; chỉ lấy dòng "Duyệt:"; `--thu` chạy thử; `--ngay`; sửa đúng giá trị `da_duyet`/`cap_nhat` (giữ BOM, CRLF, thụt lề), rồi chạy `npm run check`. README có mục 2b.
 
-**Kết quả duyệt (2026-12-09):** chủ repo đã duyệt 75 mục (`thong-dung-01`, `hanh-chinh-01`, `thong-dung-02`), tất cả "Ổn", không có mục cần sửa; đã đổi `da_duyet: true` bằng `npm run duyet`. Đang chờ chủ repo duyệt 25 mục `hanh-chinh-02` tại https://thochu.vercel.app/#/duyet.
+**Kết quả duyệt (2026-12-09):** chủ repo đã duyệt 75 mục (`thong-dung-01`, `hanh-chinh-01`, `thong-dung-02`), tất cả "Ổn", không có mục cần sửa; đã đổi `da_duyet: true` bằng `npm run duyet`. Đang chờ chủ repo duyệt 125 mục (`hanh-chinh-02`, `thong-dung-03..04`, `hanh-chinh-03..04`) tại https://thochu.vercel.app/#/duyet.
 
 **Việc tiếp theo, theo thứ tự:**
 1. ~~Làm chế độ duyệt (mục 6.5) và lệnh `npm run duyet`; cập nhật README.~~ (xong)
@@ -349,7 +349,11 @@ Một prompt mẫu để chủ repo dán vào Claude (hoặc dùng cùng skill t
 3. Soạn 6 file còn lại (`thong-dung-02..04`, `hanh-chinh-02..04`), không trùng `id` với các mục đã có, chạy `npm run check` sau mỗi file.
    - **Đã xong `thong-dung-02`** (25 mục, soạn trong lúc chờ duyệt đợt 1, theo yêu cầu của chủ repo): giải thích, tìm hiểu, suy nghĩ, hiểu, sợ, tức giận, ngạc nhiên, hạnh phúc, mệt mỏi, chậm, thông minh, cẩn thận, tốt, xấu, lớn, nhỏ, ít, bao gồm, nhấn mạnh, đạt được, tăng, giảm, tiếp tục, cơ hội, vấn đề. `npm run check` 0 lỗi, 0 cảnh báo. Đã được chủ repo duyệt (`da_duyet: true`).
    - **Đã xong `hanh-chinh-02`** (25 mục): kiểm tra, giám sát, đánh giá, tổng kết, báo cáo, đề nghị, yêu cầu, quy định, quản lý, cải cách, đổi mới, hoàn thiện, tuyên truyền, vận động, ưu tiên, trọng tâm, minh bạch, trách nhiệm, vi phạm, lãng phí, phản ánh, tiếp thu, thống nhất, quyết liệt, bức xúc. `npm run check` 0 lỗi, 0 cảnh báo (tổng 100 mục). Đang chờ duyệt.
-   - Còn lại: `thong-dung-03..04`, `hanh-chinh-03..04`.
+   - **Đã xong `thong-dung-03`** (25 mục): bình tĩnh, chăm chỉ, dũng cảm, kiên nhẫn, khiêm tốn, trung thực, tự tin, lười biếng, ích kỷ, nghèo, giàu, mới, cũ, đúng, sai, khen, chê, yêu, ghét, quên, chọn, nhìn, biết, muốn, làm.
+   - **Đã xong `thong-dung-04`** (25 mục): ý kiến, mục tiêu, kết quả, nguyên nhân, kinh nghiệm, kiến thức, khả năng, thành công, thất bại, nguy hiểm, an toàn, chính xác, đầy đủ, nổi tiếng, kỳ lạ, bình thường, thường xuyên, đột ngột, chuẩn bị, so sánh, tránh, đồng ý, từ chối, cảm ơn, xin lỗi.
+   - **Đã xong `hanh-chinh-03`** (25 mục): tham mưu, phê duyệt, phân công, phân cấp, ủy quyền, điều chỉnh, sửa đổi, bổ sung, bãi bỏ, tạm dừng, đình chỉ, kỷ luật, khen thưởng, xử phạt, thu hồi, tiếp nhận, giải quyết, khiếu nại, tố cáo, thẩm quyền, thủ tục, hồ sơ, văn bản, chủ trương, chính sách. Thêm nhãn lĩnh vực mới `"pháp lý"` cho các mục thuật ngữ luật.
+   - **Đã xong `hanh-chinh-04`** (25 mục): bền vững, toàn diện, khả thi, hợp lý, thiết thực, nghiêm túc, chặt chẽ, linh hoạt, sáng tạo, tích cực, hiệu lực, công khai, dân chủ, đoàn kết, phát huy, khơi dậy, tập trung, cụ thể hóa, thể chế hóa, lồng ghép, huy động, nguồn lực, tồn tại, yếu kém, tiêu cực.
+   - Đủ 8 file, 200 mục; `npm run check` 0 lỗi, 0 cảnh báo. Toàn bộ dữ liệu khởi đầu (mục 8) đã soạn xong.
 4. Viết `docs/prompt-tao-du-lieu.md` (README đang trỏ tới file này nhưng file chưa có).
 5. Chức năng phụ mục 6.2: xem trước file JSON trên máy, PWA offline, chế độ tối.
 6. (Bổ sung 2026-12-09, chưa làm) Danh mục từ hay nhầm lẫn, từ láy, từ Hán Việt hay đọc sai, viết sai: xem mục 13.

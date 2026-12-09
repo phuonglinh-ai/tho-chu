@@ -1,0 +1,1313 @@
+[
+  {
+    "id": "y-kien",
+    "tu": "ý kiến",
+    "loai": "tu",
+    "tu_loai": "danh từ",
+    "linh_vuc": ["thông dụng", "hành chính"],
+    "nghia": [
+      {
+        "dinh_nghia": "Cách nghĩ, cách nhìn riêng của một người về một vấn đề, được nói ra.",
+        "nhom": [
+          {
+            "ten": "Nhóm trung tính",
+            "muc_do": "trung_tinh",
+            "muc": [
+              { "tu": "quan điểm", "sac_thai": "Cách nhìn có hệ thống, ổn định hơn một ý kiến nhất thời." },
+              { "tu": "nhận xét", "sac_thai": "Ý kiến đánh giá về một người, một việc cụ thể." },
+              { "tu": "nhận định", "sac_thai": "Ý kiến có tính phán đoán, dự báo: nhận định tình hình." },
+              { "tu": "suy nghĩ", "sac_thai": "Thân mật hơn: \"chia sẻ suy nghĩ của mình\"." }
+            ]
+          },
+          {
+            "ten": "Nhóm góp vào việc chung",
+            "muc": [
+              { "tu": "góp ý", "sac_thai": "Ý kiến đóng góp để hoàn thiện; thiện chí, xây dựng." },
+              { "tu": "kiến nghị", "sac_thai": "Ý kiến chính thức đề nghị cơ quan có thẩm quyền xem xét." },
+              { "tu": "đề xuất", "sac_thai": "Ý kiến kèm phương án cụ thể để chọn." }
+            ]
+          },
+          {
+            "ten": "Nhóm khẩu ngữ",
+            "muc": [
+              { "tu": "ý", "sac_thai": "Khẩu ngữ, ngắn gọn: \"ý anh thế nào?\"." },
+              { "tu": "cao kiến", "sac_thai": "Lịch sự, nể trọng, đôi khi đùa vui hoặc mỉa: \"xin cao kiến\"." }
+            ]
+          }
+        ],
+        "goi_y": [
+          { "muc_dich": "Lấy ý kiến nhân dân về dự thảo", "nen_dung": ["góp ý", "ý kiến đóng góp"] },
+          { "muc_dich": "Bài nghị luận, phản biện", "nen_dung": ["quan điểm", "nhận định"] }
+        ],
+        "luu_y": [
+          "\"Kiến nghị\" là ý kiến gửi lên cơ quan có thẩm quyền; không dùng cho ý kiến trao đổi ngang hàng."
+        ]
+      }
+    ],
+    "lien_quan": ["kien-nghi", "de-xuat", "suy-nghi"],
+    "da_duyet": false,
+    "cap_nhat": "2026-12-09"
+  },
+  {
+    "id": "muc-tieu",
+    "tu": "mục tiêu",
+    "loai": "tu",
+    "tu_loai": "danh từ",
+    "linh_vuc": ["thông dụng", "hành chính"],
+    "nghia": [
+      {
+        "dinh_nghia": "Cái đích cần đạt tới trong công việc, kế hoạch.",
+        "nhom": [
+          {
+            "ten": "Nhóm trung tính",
+            "muc_do": "trung_tinh",
+            "muc": [
+              { "tu": "mục đích", "sac_thai": "Cái muốn đạt tới, lý do làm việc gì; rộng và trừu tượng hơn \"mục tiêu\"." },
+              { "tu": "đích", "sac_thai": "Ngắn gọn, hình ảnh: đích đến, nhắm đúng đích." },
+              { "tu": "chỉ tiêu", "sac_thai": "Mục tiêu đo bằng con số cụ thể, thường do cấp trên giao." }
+            ]
+          },
+          {
+            "ten": "Nhóm dài hạn, trang trọng",
+            "muc": [
+              { "tu": "định hướng", "sac_thai": "Hướng đi chung, chưa cụ thể bằng mục tiêu." },
+              { "tu": "tầm nhìn", "sac_thai": "Hình dung về cái đích lâu dài; dùng trong chiến lược." },
+              { "tu": "lý tưởng", "sac_thai": "Mục đích cao đẹp nhất mà người ta theo đuổi suốt đời." }
+            ]
+          },
+          {
+            "ten": "Nhóm cá nhân",
+            "muc": [
+              { "tu": "hoài bão", "sac_thai": "Ước mơ lớn, ấp ủ lâu dài; văn viết." },
+              { "tu": "ước mơ", "sac_thai": "Điều mong muốn, có thể chưa thành kế hoạch cụ thể." }
+            ]
+          }
+        ],
+        "goi_y": [
+          { "muc_dich": "Kế hoạch, đề án", "nen_dung": ["mục tiêu", "chỉ tiêu"] },
+          { "muc_dich": "Chiến lược dài hạn", "nen_dung": ["tầm nhìn", "định hướng"] }
+        ],
+        "luu_y": [
+          "\"Mục đích\" trả lời câu hỏi \"để làm gì\"; \"mục tiêu\" là cái đích cụ thể, đo được. Trong đề án thường có cả hai.",
+          "\"Chỉ tiêu\" luôn gắn với con số; không dùng cho mục tiêu định tính."
+        ]
+      }
+    ],
+    "lien_quan": ["ket-qua", "dat-duoc"],
+    "da_duyet": false,
+    "cap_nhat": "2026-12-09"
+  },
+  {
+    "id": "ket-qua",
+    "tu": "kết quả",
+    "loai": "tu",
+    "tu_loai": "danh từ",
+    "linh_vuc": ["thông dụng", "hành chính"],
+    "nghia": [
+      {
+        "dinh_nghia": "Cái thu được sau một quá trình làm việc hoặc một sự việc.",
+        "nhom": [
+          {
+            "ten": "Nhóm trung tính",
+            "muc_do": "trung_tinh",
+            "muc": [
+              { "tu": "kết cục", "sac_thai": "Kết quả cuối cùng của sự việc, thường không như mong muốn." },
+              { "tu": "hệ quả", "sac_thai": "Điều tất yếu xảy ra do việc trước gây nên; trang trọng." },
+              { "tu": "hậu quả", "sac_thai": "Kết quả xấu do việc làm trước để lại." }
+            ]
+          },
+          {
+            "ten": "Nhóm tích cực",
+            "muc": [
+              { "tu": "thành quả", "sac_thai": "Kết quả tốt có được nhờ công sức." },
+              { "tu": "thành tích", "sac_thai": "Kết quả tốt được ghi nhận, khen thưởng." },
+              { "tu": "thành tựu", "sac_thai": "Kết quả lớn, có ý nghĩa lâu dài: thành tựu khoa học." }
+            ]
+          }
+        ],
+        "goi_y": [
+          { "muc_dich": "Báo cáo tổng kết", "nen_dung": ["kết quả", "thành tích"] },
+          { "muc_dich": "Nói về tác động xấu", "nen_dung": ["hậu quả"] },
+          { "muc_dich": "Lập luận nhân quả", "nen_dung": ["hệ quả"] }
+        ],
+        "luu_y": [
+          "\"Hậu quả\" luôn mang nghĩa xấu; \"hệ quả\" trung tính. Không nói \"hậu quả tốt\".",
+          "\"Thành tựu\" chỉ dùng cho kết quả lớn; dùng cho việc nhỏ dễ thành sáo rỗng."
+        ]
+      }
+    ],
+    "lien_quan": ["nguyen-nhan", "muc-tieu", "thanh-cong"],
+    "da_duyet": false,
+    "cap_nhat": "2026-12-09"
+  },
+  {
+    "id": "nguyen-nhan",
+    "tu": "nguyên nhân",
+    "loai": "tu",
+    "tu_loai": "danh từ",
+    "linh_vuc": ["thông dụng", "hành chính"],
+    "nghia": [
+      {
+        "dinh_nghia": "Điều làm nảy sinh ra một sự việc, một kết quả.",
+        "nhom": [
+          {
+            "ten": "Nhóm trung tính",
+            "muc_do": "trung_tinh",
+            "muc": [
+              { "tu": "lý do", "sac_thai": "Điều được nêu ra để giải thích việc làm của con người; gần với động cơ." },
+              { "tu": "căn nguyên", "sac_thai": "Nguyên nhân sâu xa, gốc rễ; trang trọng." },
+              { "tu": "nguồn gốc", "sac_thai": "Chỗ bắt đầu sinh ra; rộng hơn nguyên nhân." }
+            ]
+          },
+          {
+            "ten": "Nhóm hình ảnh",
+            "muc": [
+              { "tu": "gốc rễ", "sac_thai": "Nguyên nhân sâu xa: giải quyết tận gốc rễ." },
+              { "tu": "cội nguồn", "sac_thai": "Văn chương; nguồn gốc xa xưa, hay dùng cho truyền thống, tình cảm." }
+            ]
+          },
+          {
+            "ten": "Nhóm khẩu ngữ",
+            "muc": [
+              { "tu": "tại", "sac_thai": "Khẩu ngữ, làm từ nối: \"tại trời mưa\"." },
+              { "tu": "do đâu", "sac_thai": "Khẩu ngữ, dùng trong câu hỏi: \"chuyện này do đâu?\"." }
+            ]
+          }
+        ],
+        "goi_y": [
+          { "muc_dich": "Báo cáo phân tích hạn chế", "nen_dung": ["nguyên nhân khách quan", "nguyên nhân chủ quan"] },
+          { "muc_dich": "Giải thích việc vắng mặt, chậm trễ", "nen_dung": ["lý do"] }
+        ],
+        "luu_y": [
+          "\"Lý do\" là điều được viện ra, có thể chưa phải nguyên nhân thật; \"nguyên nhân\" là cái thực sự gây ra.",
+          "Báo cáo hành chính thường chia \"nguyên nhân khách quan\" và \"nguyên nhân chủ quan\"."
+        ]
+      }
+    ],
+    "lien_quan": ["ket-qua", "van-de"],
+    "da_duyet": false,
+    "cap_nhat": "2026-12-09"
+  },
+  {
+    "id": "kinh-nghiem",
+    "tu": "kinh nghiệm",
+    "loai": "tu",
+    "tu_loai": "danh từ",
+    "linh_vuc": ["thông dụng"],
+    "nghia": [
+      {
+        "dinh_nghia": "Hiểu biết, kỹ năng có được nhờ đã trải qua thực tế.",
+        "nhom": [
+          {
+            "ten": "Nhóm trung tính",
+            "muc_do": "trung_tinh",
+            "muc": [
+              { "tu": "vốn sống", "sac_thai": "Hiểu biết tích lũy từ đời sống nói chung." },
+              { "tu": "từng trải", "sac_thai": "Tính từ; đã trải qua nhiều việc, nhiều cảnh đời." },
+              { "tu": "kinh nghiệm thực tiễn", "sac_thai": "Nhấn vào hiểu biết có từ thực tế công việc, đối lập với lý thuyết." }
+            ]
+          },
+          {
+            "ten": "Nhóm rút ra từ sự việc",
+            "muc": [
+              { "tu": "bài học", "sac_thai": "Điều rút ra sau một việc, nhất là việc thất bại." },
+              { "tu": "bài học kinh nghiệm", "sac_thai": "Hành chính, dùng trong báo cáo tổng kết." }
+            ]
+          },
+          {
+            "ten": "Nhóm tay nghề",
+            "muc": [
+              { "tu": "thâm niên", "sac_thai": "Thời gian làm một nghề, một việc; không đồng nhất với kinh nghiệm thực sự." },
+              { "tu": "tay nghề", "sac_thai": "Kỹ năng nghề nghiệp có được qua luyện tập, làm việc." },
+              { "tu": "lão luyện", "sac_thai": "Tính từ; rất nhiều kinh nghiệm, thành thạo." }
+            ]
+          }
+        ],
+        "goi_y": [
+          { "muc_dich": "Hồ sơ xin việc", "nen_dung": ["kinh nghiệm", "tay nghề"] },
+          { "muc_dich": "Báo cáo tổng kết", "nen_dung": ["bài học kinh nghiệm"] }
+        ],
+        "luu_y": [
+          "\"Thâm niên\" chỉ là độ dài thời gian; người có thâm niên chưa chắc có nhiều kinh nghiệm."
+        ]
+      }
+    ],
+    "lien_quan": ["kien-thuc", "tong-ket"],
+    "da_duyet": false,
+    "cap_nhat": "2026-12-09"
+  },
+  {
+    "id": "kien-thuc",
+    "tu": "kiến thức",
+    "loai": "tu",
+    "tu_loai": "danh từ",
+    "linh_vuc": ["thông dụng", "học thuật"],
+    "nghia": [
+      {
+        "dinh_nghia": "Những điều hiểu biết có được do học tập, tìm hiểu.",
+        "nhom": [
+          {
+            "ten": "Nhóm trung tính",
+            "muc_do": "trung_tinh",
+            "muc": [
+              { "tu": "hiểu biết", "sac_thai": "Rộng hơn, gồm cả điều học được và điều trải nghiệm." },
+              { "tu": "tri thức", "sac_thai": "Trang trọng, học thuật; khối hiểu biết của nhân loại hay của một lĩnh vực." },
+              { "tu": "học vấn", "sac_thai": "Trình độ hiểu biết có được qua học tập ở trường lớp." }
+            ]
+          },
+          {
+            "ten": "Nhóm nhấn mạnh độ rộng, sâu",
+            "muc_do": "manh",
+            "muc": [
+              { "tu": "học thức", "sac_thai": "Hiểu biết sâu rộng do học nhiều; hay nói về con người: người có học thức." },
+              { "tu": "uyên bác", "sac_thai": "Tính từ; hiểu biết sâu rộng, đáng nể; văn viết." }
+            ]
+          },
+          {
+            "ten": "Nhóm khẩu ngữ",
+            "muc": [
+              { "tu": "vốn liếng", "sac_thai": "Khẩu ngữ, hình ảnh: vốn liếng tiếng Anh." },
+              { "tu": "chữ nghĩa", "sac_thai": "Khẩu ngữ; hiểu biết do đi học, có khi hơi tự giễu." }
+            ]
+          }
+        ],
+        "goi_y": [
+          { "muc_dich": "Văn bản giáo dục", "nen_dung": ["kiến thức", "kỹ năng"] },
+          { "muc_dich": "Bài viết học thuật, triết học", "nen_dung": ["tri thức"] }
+        ],
+        "luu_y": [
+          "Phân biệt \"tri thức\" (hiểu biết) với \"trí thức\" (người làm việc trí óc: giới trí thức)."
+        ]
+      }
+    ],
+    "lien_quan": ["kinh-nghiem", "hieu", "biet"],
+    "da_duyet": false,
+    "cap_nhat": "2026-12-09"
+  },
+  {
+    "id": "kha-nang",
+    "tu": "khả năng",
+    "loai": "tu",
+    "tu_loai": "danh từ",
+    "linh_vuc": ["thông dụng"],
+    "nghia": [
+      {
+        "dinh_nghia": "Sức, trình độ đủ để làm được một việc.",
+        "nhom": [
+          {
+            "ten": "Nhóm trung tính",
+            "muc_do": "trung_tinh",
+            "muc": [
+              { "tu": "năng lực", "sac_thai": "Trang trọng; khả năng làm việc nói chung: năng lực chuyên môn." },
+              { "tu": "trình độ", "sac_thai": "Mức hiểu biết, kỹ năng đạt được, có thể xếp bậc." },
+              { "tu": "sức", "sac_thai": "Khẩu ngữ: quá sức, trong sức mình." }
+            ]
+          },
+          {
+            "ten": "Nhóm thiên bẩm",
+            "muc": [
+              { "tu": "năng khiếu", "sac_thai": "Khả năng bẩm sinh về một lĩnh vực, nhất là nghệ thuật, thể thao." },
+              { "tu": "tài năng", "sac_thai": "Khả năng vượt trội; mạnh hơn nhiều." }
+            ]
+          }
+        ],
+        "goi_y": [
+          { "muc_dich": "Đánh giá cán bộ, nhân sự", "nen_dung": ["năng lực", "trình độ"] }
+        ],
+        "luu_y": [
+          "\"Năng lực\" thiên về khả năng làm việc thực tế; \"trình độ\" thiên về mức đã đạt (bằng cấp, chứng chỉ)."
+        ]
+      },
+      {
+        "dinh_nghia": "Điều có thể xảy ra: khả năng mưa lớn.",
+        "nhom": [
+          {
+            "ten": "Nhóm trung tính",
+            "muc_do": "trung_tinh",
+            "muc": [
+              { "tu": "triển vọng", "sac_thai": "Khả năng tốt sẽ đến trong tương lai." },
+              { "tu": "xác suất", "sac_thai": "Học thuật; mức độ có thể xảy ra, đo bằng số." },
+              { "tu": "nguy cơ", "sac_thai": "Khả năng xảy ra điều xấu." }
+            ]
+          },
+          {
+            "ten": "Nhóm khẩu ngữ",
+            "muc": [
+              { "tu": "cửa", "sac_thai": "Khẩu ngữ: còn cửa, hết cửa." }
+            ]
+          }
+        ],
+        "luu_y": [
+          "\"Nguy cơ\" chỉ dùng cho điều xấu, \"triển vọng\" chỉ dùng cho điều tốt; \"khả năng\" dùng được cho cả hai."
+        ]
+      }
+    ],
+    "lien_quan": ["co-hoi", "kien-thuc"],
+    "da_duyet": false,
+    "cap_nhat": "2026-12-09"
+  },
+  {
+    "id": "thanh-cong",
+    "tu": "thành công",
+    "loai": "tu",
+    "tu_loai": "động từ, tính từ",
+    "linh_vuc": ["thông dụng"],
+    "nghia": [
+      {
+        "dinh_nghia": "Đạt được kết quả như mong muốn.",
+        "nhom": [
+          {
+            "ten": "Nhóm nhẹ hơn",
+            "muc_do": "nhe",
+            "muc": [
+              { "tu": "suôn sẻ", "sac_thai": "Diễn ra thuận lợi, không trục trặc." },
+              { "tu": "trót lọt", "sac_thai": "Làm xong mà không bị phát hiện, cản trở; thường có ý không chính đáng." }
+            ]
+          },
+          {
+            "ten": "Nhóm trung tính",
+            "muc_do": "trung_tinh",
+            "muc": [
+              { "tu": "thắng lợi", "sac_thai": "Trang trọng; dùng cho sự kiện lớn, cuộc đấu tranh, bầu cử: cuộc bầu cử thắng lợi." },
+              { "tu": "đạt kết quả", "sac_thai": "Cách nói rõ nghĩa, dùng trong báo cáo." }
+            ]
+          },
+          {
+            "ten": "Nhóm mạnh hơn",
+            "muc_do": "manh",
+            "muc": [
+              { "tu": "thành công rực rỡ", "sac_thai": "Rất thành công, gây tiếng vang." },
+              { "tu": "thắng lợi vẻ vang", "sac_thai": "Chính luận, trang trọng; dùng cho sự kiện lịch sử." }
+            ]
+          },
+          {
+            "ten": "Nhóm về sự nghiệp",
+            "muc": [
+              { "tu": "thành đạt", "sac_thai": "Đạt địa vị, sự nghiệp vững vàng; dùng cho người." },
+              { "tu": "thành danh", "sac_thai": "Nổi tiếng nhờ thành công trong một lĩnh vực." }
+            ]
+          }
+        ],
+        "goi_y": [
+          { "muc_dich": "Tin bài về hội nghị, sự kiện", "nen_dung": ["thành công tốt đẹp"] },
+          { "muc_dich": "Giới thiệu nhân vật", "nen_dung": ["thành đạt", "thành danh"] }
+        ],
+        "luu_y": [
+          "\"Trót lọt\" hay dùng cho việc xấu (trót lọt qua mắt kiểm tra); tránh dùng khi khen."
+        ],
+        "trai_nghia": [
+          { "tu": "thất bại" },
+          { "tu": "thua" }
+        ]
+      }
+    ],
+    "lien_quan": ["that-bai", "dat-duoc", "ket-qua"],
+    "da_duyet": false,
+    "cap_nhat": "2026-12-09"
+  },
+  {
+    "id": "that-bai",
+    "tu": "thất bại",
+    "loai": "tu",
+    "tu_loai": "động từ, danh từ",
+    "linh_vuc": ["thông dụng"],
+    "nghia": [
+      {
+        "dinh_nghia": "Không đạt được kết quả như mong muốn.",
+        "nhom": [
+          {
+            "ten": "Nhóm giảm nhẹ",
+            "muc_do": "nhe",
+            "muc": [
+              { "tu": "chưa thành công", "sac_thai": "Tế nhị, ngụ ý vẫn còn cơ hội." },
+              { "tu": "chưa đạt", "sac_thai": "Hành chính, giáo dục; nhẹ, khách quan." },
+              { "tu": "không như mong đợi", "sac_thai": "Lịch sự, tránh nói thẳng thất bại." }
+            ]
+          },
+          {
+            "ten": "Nhóm trung tính",
+            "muc_do": "trung_tinh",
+            "muc": [
+              { "tu": "thua", "sac_thai": "Trong thi đấu, tranh chấp: thua trận, thua kiện." },
+              { "tu": "hỏng", "sac_thai": "Khẩu ngữ; việc không thành: hỏng việc." }
+            ]
+          },
+          {
+            "ten": "Nhóm mạnh hơn",
+            "muc_do": "manh",
+            "muc": [
+              { "tu": "thảm bại", "sac_thai": "Thất bại nặng nề, thảm hại." },
+              { "tu": "đổ vỡ", "sac_thai": "Tan vỡ hoàn toàn: kế hoạch đổ vỡ, hôn nhân đổ vỡ." },
+              { "tu": "phá sản", "sac_thai": "Mất hết vốn liếng; nghĩa bóng: kế hoạch phá sản." }
+            ]
+          },
+          {
+            "ten": "Nhóm khẩu ngữ",
+            "muc": [
+              { "tu": "xôi hỏng bỏng không", "sac_thai": "Thành ngữ; mất cả hai đường, không được gì." },
+              { "tu": "trắng tay", "sac_thai": "Mất hết, không còn gì." }
+            ]
+          }
+        ],
+        "goi_y": [
+          { "muc_dich": "Báo cáo chỉ tiêu không hoàn thành", "nen_dung": ["chưa đạt", "chưa hoàn thành"] },
+          { "muc_dich": "Động viên người khác", "nen_dung": ["chưa thành công"] }
+        ],
+        "trai_nghia": [
+          { "tu": "thành công" },
+          { "tu": "thắng lợi" }
+        ]
+      }
+    ],
+    "lien_quan": ["thanh-cong", "kho-khan"],
+    "da_duyet": false,
+    "cap_nhat": "2026-12-09"
+  },
+  {
+    "id": "nguy-hiem",
+    "tu": "nguy hiểm",
+    "loai": "tu",
+    "tu_loai": "tính từ",
+    "linh_vuc": ["thông dụng"],
+    "nghia": [
+      {
+        "dinh_nghia": "Có thể gây tai họa, thiệt hại cho người hoặc vật.",
+        "nhom": [
+          {
+            "ten": "Nhóm nhẹ hơn",
+            "muc_do": "nhe",
+            "muc": [
+              { "tu": "rủi ro", "sac_thai": "Có khả năng xảy ra điều không may; trung tính, dùng nhiều trong kinh tế." },
+              { "tu": "mạo hiểm", "sac_thai": "Có nhiều rủi ro, đòi hỏi dám liều." },
+              { "tu": "không an toàn", "sac_thai": "Cách nói phủ định, nhẹ, khách quan." }
+            ]
+          },
+          {
+            "ten": "Nhóm mạnh hơn",
+            "muc_do": "manh",
+            "muc": [
+              { "tu": "hiểm nghèo", "sac_thai": "Rất nguy, dễ chết người; hay nói về bệnh tật: bệnh hiểm nghèo." },
+              { "tu": "nguy kịch", "sac_thai": "Ở mức nguy hiểm đến tính mạng, cần cấp cứu." },
+              { "tu": "chết người", "sac_thai": "Khẩu ngữ, nhấn mạnh mức nguy hiểm." }
+            ]
+          },
+          {
+            "ten": "Nhóm văn chương",
+            "muc": [
+              { "tu": "hiểm nguy", "sac_thai": "Danh từ hóa, văn chương: vượt qua hiểm nguy." },
+              { "tu": "hiểm trở", "sac_thai": "Dùng cho địa hình: núi non hiểm trở." }
+            ]
+          }
+        ],
+        "goi_y": [
+          { "muc_dich": "Biển cảnh báo, hướng dẫn an toàn", "nen_dung": ["nguy hiểm", "không an toàn"] },
+          { "muc_dich": "Báo cáo tài chính, đầu tư", "nen_dung": ["rủi ro"] }
+        ],
+        "luu_y": [
+          "\"Hiểm trở\" chỉ dùng cho đường sá, địa hình; \"hiểm nghèo\" dùng cho bệnh hoặc tình thế."
+        ],
+        "trai_nghia": [
+          { "tu": "an toàn" }
+        ]
+      }
+    ],
+    "lien_quan": ["an-toan"],
+    "da_duyet": false,
+    "cap_nhat": "2026-12-09"
+  },
+  {
+    "id": "an-toan",
+    "tu": "an toàn",
+    "loai": "tu",
+    "tu_loai": "tính từ",
+    "linh_vuc": ["thông dụng", "hành chính"],
+    "nghia": [
+      {
+        "dinh_nghia": "Yên ổn, không gặp nguy hiểm, không bị thiệt hại.",
+        "nhom": [
+          {
+            "ten": "Nhóm trung tính",
+            "muc_do": "trung_tinh",
+            "muc": [
+              { "tu": "yên ổn", "sac_thai": "Không có biến động, xáo trộn; dùng cho cuộc sống, tình hình." },
+              { "tu": "bình an", "sac_thai": "Yên lành, không gặp điều xấu; hay dùng trong lời chúc." },
+              { "tu": "vô sự", "sac_thai": "Không xảy ra chuyện gì; hơi văn viết." }
+            ]
+          },
+          {
+            "ten": "Nhóm kỹ thuật, hành chính",
+            "muc": [
+              { "tu": "bảo đảm an toàn", "sac_thai": "Hành chính; nhấn vào việc chủ động giữ an toàn." },
+              { "tu": "an ninh", "sac_thai": "Về trật tự xã hội, quốc gia; khác \"an toàn\" ở phạm vi." }
+            ]
+          },
+          {
+            "ten": "Nhóm khẩu ngữ",
+            "muc": [
+              { "tu": "chắc ăn", "sac_thai": "Khẩu ngữ; chắc chắn không hỏng việc." },
+              { "tu": "yên tâm", "sac_thai": "Nói về cảm giác không phải lo." }
+            ]
+          }
+        ],
+        "goi_y": [
+          { "muc_dich": "Lời chúc", "nen_dung": ["bình an"] },
+          { "muc_dich": "Văn bản về giao thông, lao động", "nen_dung": ["an toàn", "bảo đảm an toàn"] }
+        ],
+        "luu_y": [
+          "\"An toàn\" (safety) và \"an ninh\" (security) khác nhau: an toàn lao động, an ninh mạng. Có cụm dùng cả hai: an toàn thông tin, an ninh mạng."
+        ],
+        "trai_nghia": [
+          { "tu": "nguy hiểm" },
+          { "tu": "bất an", "ghi_chu": "Nhấn vào cảm giác lo sợ." }
+        ]
+      }
+    ],
+    "lien_quan": ["nguy-hiem", "bao-dam"],
+    "da_duyet": false,
+    "cap_nhat": "2026-12-09"
+  },
+  {
+    "id": "chinh-xac",
+    "tu": "chính xác",
+    "loai": "tu",
+    "tu_loai": "tính từ",
+    "linh_vuc": ["thông dụng", "học thuật"],
+    "nghia": [
+      {
+        "dinh_nghia": "Đúng hoàn toàn với thực tế hoặc yêu cầu, không sai lệch.",
+        "nhom": [
+          {
+            "ten": "Nhóm trung tính",
+            "muc_do": "trung_tinh",
+            "muc": [
+              { "tu": "đúng", "sac_thai": "Dạng gốc, rộng; không nhấn vào độ chuẩn từng chi tiết." },
+              { "tu": "chuẩn xác", "sac_thai": "Rất chính xác, đúng chuẩn mực." },
+              { "tu": "xác thực", "sac_thai": "Đúng với sự thật, đã được kiểm chứng: thông tin xác thực." }
+            ]
+          },
+          {
+            "ten": "Nhóm mạnh hơn",
+            "muc_do": "manh",
+            "muc": [
+              { "tu": "tuyệt đối chính xác", "sac_thai": "Nhấn mạnh không có bất kỳ sai lệch nào." }
+            ]
+          },
+          {
+            "ten": "Nhóm khẩu ngữ",
+            "muc": [
+              { "tu": "chuẩn", "sac_thai": "Khẩu ngữ; đúng y như yêu cầu." },
+              { "tu": "y chang", "sac_thai": "Khẩu ngữ Nam Bộ; giống hệt, không sai chút nào." }
+            ]
+          }
+        ],
+        "goi_y": [
+          { "muc_dich": "Số liệu, đo lường", "nen_dung": ["chính xác"] },
+          { "muc_dich": "Thông tin báo chí", "nen_dung": ["xác thực", "chính xác"] }
+        ],
+        "trai_nghia": [
+          { "tu": "sai lệch" },
+          { "tu": "thiếu chính xác" }
+        ]
+      }
+    ],
+    "lien_quan": ["dung", "sai", "can-than"],
+    "da_duyet": false,
+    "cap_nhat": "2026-12-09"
+  },
+  {
+    "id": "day-du",
+    "tu": "đầy đủ",
+    "loai": "tu",
+    "tu_loai": "tính từ",
+    "linh_vuc": ["thông dụng", "hành chính"],
+    "nghia": [
+      {
+        "dinh_nghia": "Có đủ tất cả những gì cần có, không thiếu phần nào.",
+        "nhom": [
+          {
+            "ten": "Nhóm trung tính",
+            "muc_do": "trung_tinh",
+            "muc": [
+              { "tu": "đủ", "sac_thai": "Ngắn gọn, khẩu ngữ hơn." },
+              { "tu": "trọn vẹn", "sac_thai": "Đủ cả, không sứt mẻ; thường dùng cho niềm vui, nghĩa tình." },
+              { "tu": "hoàn chỉnh", "sac_thai": "Đủ mọi bộ phận và đã xong: hồ sơ hoàn chỉnh." }
+            ]
+          },
+          {
+            "ten": "Nhóm mạnh hơn",
+            "muc_do": "manh",
+            "muc": [
+              { "tu": "toàn diện", "sac_thai": "Đủ mọi mặt; dùng cho đánh giá, phát triển." },
+              { "tu": "chu đáo", "sac_thai": "Đầy đủ và cẩn thận, không sơ sót: chuẩn bị chu đáo." },
+              { "tu": "tường tận", "sac_thai": "Đầy đủ đến từng chi tiết: giải thích tường tận." }
+            ]
+          },
+          {
+            "ten": "Nhóm về đời sống",
+            "muc": [
+              { "tu": "sung túc", "sac_thai": "Đầy đủ về vật chất, có của dư." },
+              { "tu": "no đủ", "sac_thai": "Có đủ ăn mặc, không thiếu thốn." }
+            ]
+          }
+        ],
+        "goi_y": [
+          { "muc_dich": "Yêu cầu về hồ sơ, thủ tục", "nen_dung": ["đầy đủ", "hoàn chỉnh"] },
+          { "muc_dich": "Đánh giá báo cáo, đề án", "nen_dung": ["toàn diện"] }
+        ],
+        "trai_nghia": [
+          { "tu": "thiếu" },
+          { "tu": "sơ sài" },
+          { "tu": "thiếu sót" }
+        ]
+      }
+    ],
+    "lien_quan": ["hoan-thien", "nhieu"],
+    "da_duyet": false,
+    "cap_nhat": "2026-12-09"
+  },
+  {
+    "id": "noi-tieng",
+    "tu": "nổi tiếng",
+    "loai": "tu",
+    "tu_loai": "tính từ",
+    "linh_vuc": ["thông dụng"],
+    "nghia": [
+      {
+        "dinh_nghia": "Được nhiều người biết đến.",
+        "nhom": [
+          {
+            "ten": "Nhóm trung tính",
+            "muc_do": "trung_tinh",
+            "muc": [
+              { "tu": "có tiếng", "sac_thai": "Được biết đến, thường vì điều tốt: thầy thuốc có tiếng." },
+              { "tu": "nổi danh", "sac_thai": "Văn viết hơn, giống \"nổi tiếng\"." },
+              { "tu": "danh tiếng", "sac_thai": "Có tiếng tăm tốt, được coi trọng." }
+            ]
+          },
+          {
+            "ten": "Nhóm mạnh hơn, trang trọng",
+            "muc_do": "manh",
+            "muc": [
+              { "tu": "lừng danh", "sac_thai": "Nổi tiếng khắp nơi; văn viết." },
+              { "tu": "lừng lẫy", "sac_thai": "Nổi tiếng vang dội, thường vì chiến công, sự nghiệp." },
+              { "tu": "lẫy lừng", "sac_thai": "Như \"lừng lẫy\"; văn chương." }
+            ]
+          },
+          {
+            "ten": "Nhóm tiêu cực",
+            "muc": [
+              { "tu": "khét tiếng", "sac_thai": "Nổi tiếng vì điều xấu: tên cướp khét tiếng." },
+              { "tu": "tai tiếng", "sac_thai": "Bị nhiều người biết vì chuyện không hay." }
+            ]
+          },
+          {
+            "ten": "Nhóm khẩu ngữ",
+            "muc": [
+              { "tu": "nổi đình nổi đám", "sac_thai": "Khẩu ngữ; nổi tiếng ồn ào, rầm rộ." },
+              { "tu": "có số má", "sac_thai": "Khẩu ngữ; có tiếng, có vị thế trong giới nào đó." }
+            ]
+          }
+        ],
+        "goi_y": [
+          { "muc_dich": "Giới thiệu danh nhân, nghệ sĩ", "nen_dung": ["nổi tiếng", "lừng danh"] },
+          { "muc_dich": "Tin pháp luật, tội phạm", "nen_dung": ["khét tiếng"] }
+        ],
+        "luu_y": [
+          "\"Khét tiếng\" luôn mang nghĩa xấu; không dùng để khen. \"Tai tiếng\" là tiếng xấu, không phải độ nổi tiếng."
+        ],
+        "trai_nghia": [
+          { "tu": "vô danh" },
+          { "tu": "ít người biết" }
+        ]
+      }
+    ],
+    "lien_quan": ["thanh-cong"],
+    "da_duyet": false,
+    "cap_nhat": "2026-12-09"
+  },
+  {
+    "id": "ky-la",
+    "tu": "kỳ lạ",
+    "loai": "tu",
+    "tu_loai": "tính từ",
+    "linh_vuc": ["thông dụng"],
+    "nghia": [
+      {
+        "dinh_nghia": "Khác hẳn thường ngày, gây ngạc nhiên, khó giải thích.",
+        "nhom": [
+          {
+            "ten": "Nhóm nhẹ hơn",
+            "muc_do": "nhe",
+            "muc": [
+              { "tu": "lạ", "sac_thai": "Dạng gốc, chưa quen, chưa gặp bao giờ." },
+              { "tu": "khác thường", "sac_thai": "Không như bình thường; khách quan, ít cảm xúc." },
+              { "tu": "lạ lùng", "sac_thai": "Lạ, gây thắc mắc; có cảm xúc hơn \"lạ\"." }
+            ]
+          },
+          {
+            "ten": "Nhóm mạnh hơn",
+            "muc_do": "manh",
+            "muc": [
+              { "tu": "kỳ quặc", "sac_thai": "Lạ đến mức khó chấp nhận; thường chê." },
+              { "tu": "quái lạ", "sac_thai": "Lạ lùng, khó hiểu; hay làm câu cảm thán." },
+              { "tu": "kỳ dị", "sac_thai": "Lạ đến mức kỳ quái, có khi đáng sợ." },
+              { "tu": "kỳ diệu", "sac_thai": "Lạ và tuyệt vời, như phép màu; khen." }
+            ]
+          },
+          {
+            "ten": "Nhóm khẩu ngữ",
+            "muc": [
+              { "tu": "lạ đời", "sac_thai": "Khẩu ngữ; trái thói thường, có ý chê nhẹ." },
+              { "tu": "dị", "sac_thai": "Khẩu ngữ giới trẻ; lạ, khác người." }
+            ]
+          }
+        ],
+        "goi_y": [
+          { "muc_dich": "Mô tả hiện tượng khoa học", "nen_dung": ["khác thường", "bất thường"] },
+          { "muc_dich": "Kể chuyện, gợi tò mò", "nen_dung": ["kỳ lạ", "lạ lùng", "kỳ diệu"] }
+        ],
+        "luu_y": [
+          "\"Kỳ diệu\" là khen, \"kỳ quặc\" là chê; hai từ không thay nhau được."
+        ],
+        "trai_nghia": [
+          { "tu": "bình thường" },
+          { "tu": "quen thuộc" }
+        ]
+      }
+    ],
+    "lien_quan": ["ngac-nhien", "binh-thuong"],
+    "da_duyet": false,
+    "cap_nhat": "2026-12-09"
+  },
+  {
+    "id": "binh-thuong",
+    "tu": "bình thường",
+    "loai": "tu",
+    "tu_loai": "tính từ",
+    "linh_vuc": ["thông dụng"],
+    "nghia": [
+      {
+        "dinh_nghia": "Như mọi khi, không có gì khác lạ.",
+        "nhom": [
+          {
+            "ten": "Nhóm trung tính",
+            "muc_do": "trung_tinh",
+            "muc": [
+              { "tu": "thông thường", "sac_thai": "Theo lệ thường, phổ biến; hơi trang trọng." },
+              { "tu": "thường lệ", "sac_thai": "Theo nếp quen, đều đặn: họp thường lệ." },
+              { "tu": "ổn định", "sac_thai": "Không biến động; dùng cho tình hình, sức khỏe." }
+            ]
+          },
+          {
+            "ten": "Nhóm khẩu ngữ",
+            "muc": [
+              { "tu": "như mọi khi", "sac_thai": "Khẩu ngữ, rõ nghĩa." },
+              { "tu": "vẫn thế", "sac_thai": "Khẩu ngữ, trả lời câu hỏi thăm." }
+            ]
+          }
+        ],
+        "trai_nghia": [
+          { "tu": "bất thường" },
+          { "tu": "khác thường" }
+        ]
+      },
+      {
+        "dinh_nghia": "Ở mức trung bình, không có gì nổi bật.",
+        "nhom": [
+          {
+            "ten": "Nhóm trung tính",
+            "muc_do": "trung_tinh",
+            "muc": [
+              { "tu": "tầm thường", "sac_thai": "Không có gì đáng kể; thường mang ý chê." },
+              { "tu": "xoàng", "sac_thai": "Khẩu ngữ; kém, không ra gì; chê." },
+              { "tu": "trung bình", "sac_thai": "Ở mức giữa, khách quan; cũng là một mức xếp loại." }
+            ]
+          },
+          {
+            "ten": "Nhóm giản dị",
+            "muc": [
+              { "tu": "giản dị", "sac_thai": "Không cầu kỳ; tốt, không chê." },
+              { "tu": "bình dị", "sac_thai": "Giản dị, gần gũi; văn chương, trân trọng." }
+            ]
+          }
+        ],
+        "luu_y": [
+          "\"Bình dị\" mang ý trân trọng, \"tầm thường\" mang ý chê; đều chỉ cái không nổi bật nhưng thái độ ngược nhau."
+        ],
+        "trai_nghia": [
+          { "tu": "nổi bật" },
+          { "tu": "xuất sắc" }
+        ]
+      }
+    ],
+    "lien_quan": ["ky-la"],
+    "da_duyet": false,
+    "cap_nhat": "2026-12-09"
+  },
+  {
+    "id": "thuong-xuyen",
+    "tu": "thường xuyên",
+    "loai": "tu",
+    "tu_loai": "tính từ, phó từ",
+    "linh_vuc": ["thông dụng", "hành chính"],
+    "nghia": [
+      {
+        "dinh_nghia": "Xảy ra nhiều lần, đều đặn, liên tục theo thời gian.",
+        "nhom": [
+          {
+            "ten": "Nhóm nhẹ hơn",
+            "muc_do": "nhe",
+            "muc": [
+              { "tu": "hay", "sac_thai": "Khẩu ngữ, phổ biến: hay đi muộn." },
+              { "tu": "thường", "sac_thai": "Ngắn gọn; xảy ra nhiều lần nhưng không nhất thiết đều đặn." }
+            ]
+          },
+          {
+            "ten": "Nhóm trung tính",
+            "muc_do": "trung_tinh",
+            "muc": [
+              { "tu": "đều đặn", "sac_thai": "Theo nhịp đều, không gián đoạn: tập thể dục đều đặn." },
+              { "tu": "định kỳ", "sac_thai": "Theo kỳ hạn cố định: khám sức khỏe định kỳ." },
+              { "tu": "liên tục", "sac_thai": "Không ngắt quãng." }
+            ]
+          },
+          {
+            "ten": "Nhóm mạnh hơn",
+            "muc_do": "manh",
+            "muc": [
+              { "tu": "luôn luôn", "sac_thai": "Lúc nào cũng thế, không có ngoại lệ." },
+              { "tu": "suốt ngày", "sac_thai": "Khẩu ngữ; nhiều đến mức gây khó chịu: suốt ngày cãi nhau." },
+              { "tu": "triền miên", "sac_thai": "Kéo dài không dứt; thường cho điều không hay." }
+            ]
+          }
+        ],
+        "goi_y": [
+          { "muc_dich": "Văn bản chỉ đạo", "nen_dung": ["thường xuyên", "định kỳ"] },
+          { "muc_dich": "Nói về điều xấu lặp lại", "nen_dung": ["triền miên", "liên tục"] }
+        ],
+        "luu_y": [
+          "\"Định kỳ\" là theo lịch cố định; \"thường xuyên\" chỉ là nhiều lần, chưa chắc có lịch."
+        ],
+        "trai_nghia": [
+          { "tu": "thỉnh thoảng" },
+          { "tu": "hiếm khi" },
+          { "tu": "đột xuất", "ghi_chu": "Hành chính, đối lập với \"thường xuyên\", \"định kỳ\": kiểm tra đột xuất." }
+        ]
+      }
+    ],
+    "lien_quan": ["tiep-tuc", "dot-ngot"],
+    "da_duyet": false,
+    "cap_nhat": "2026-12-09"
+  },
+  {
+    "id": "dot-ngot",
+    "tu": "đột ngột",
+    "loai": "tu",
+    "tu_loai": "tính từ",
+    "linh_vuc": ["thông dụng"],
+    "nghia": [
+      {
+        "dinh_nghia": "Xảy ra rất nhanh, bất ngờ, không có dấu hiệu báo trước.",
+        "nhom": [
+          {
+            "ten": "Nhóm trung tính",
+            "muc_do": "trung_tinh",
+            "muc": [
+              { "tu": "bất ngờ", "sac_thai": "Không lường trước; có thể tốt hoặc xấu." },
+              { "tu": "bất chợt", "sac_thai": "Xảy đến thoáng chốc, tình cờ; nhẹ nhàng hơn." },
+              { "tu": "thình lình", "sac_thai": "Rất nhanh, không kịp phản ứng." }
+            ]
+          },
+          {
+            "ten": "Nhóm khẩu ngữ",
+            "muc": [
+              { "tu": "bỗng dưng", "sac_thai": "Tự nhiên xảy ra, không rõ lý do." },
+              { "tu": "tự dưng", "sac_thai": "Khẩu ngữ, như \"bỗng dưng\"." },
+              { "tu": "bất thình lình", "sac_thai": "Khẩu ngữ, mạnh hơn \"thình lình\"." }
+            ]
+          },
+          {
+            "ten": "Nhóm hành chính",
+            "muc": [
+              { "tu": "đột xuất", "sac_thai": "Ngoài kế hoạch, không định trước: họp đột xuất, kiểm tra đột xuất." }
+            ]
+          }
+        ],
+        "goi_y": [
+          { "muc_dich": "Văn bản hành chính", "nen_dung": ["đột xuất"] },
+          { "muc_dich": "Kể chuyện", "nen_dung": ["bất chợt", "thình lình"] }
+        ],
+        "luu_y": [
+          "\"Đột xuất\" nói về công việc ngoài kế hoạch; \"đột ngột\" nói về sự thay đổi nhanh. Không nói \"thời tiết đột xuất\"."
+        ],
+        "trai_nghia": [
+          { "tu": "từ từ" },
+          { "tu": "dần dần" }
+        ]
+      }
+    ],
+    "lien_quan": ["ngac-nhien", "nhanh-chong", "thuong-xuyen"],
+    "da_duyet": false,
+    "cap_nhat": "2026-12-09"
+  },
+  {
+    "id": "chuan-bi",
+    "tu": "chuẩn bị",
+    "loai": "tu",
+    "tu_loai": "động từ",
+    "linh_vuc": ["thông dụng"],
+    "nghia": [
+      {
+        "dinh_nghia": "Sắp đặt sẵn những gì cần thiết để làm một việc.",
+        "nhom": [
+          {
+            "ten": "Nhóm trung tính",
+            "muc_do": "trung_tinh",
+            "muc": [
+              { "tu": "sửa soạn", "sac_thai": "Thân mật, đời thường: sửa soạn đi chơi." },
+              { "tu": "chuẩn bị sẵn", "sac_thai": "Nhấn vào việc đã xong từ trước." },
+              { "tu": "lo liệu", "sac_thai": "Tính toán và sắp xếp mọi việc." }
+            ]
+          },
+          {
+            "ten": "Nhóm trang trọng",
+            "muc": [
+              { "tu": "trù bị", "sac_thai": "Hán Việt, trang trọng: hội nghị trù bị, ban trù bị." },
+              { "tu": "dự phòng", "sac_thai": "Chuẩn bị sẵn để đối phó khi cần: kinh phí dự phòng." }
+            ]
+          },
+          {
+            "ten": "Nhóm khẩu ngữ",
+            "muc": [
+              { "tu": "thu xếp", "sac_thai": "Sắp xếp công việc, thời gian để có thể làm việc khác." },
+              { "tu": "sắm sửa", "sac_thai": "Mua và chuẩn bị đồ dùng, nhất là dịp Tết, cưới xin." }
+            ]
+          }
+        ],
+        "goi_y": [
+          { "muc_dich": "Văn bản tổ chức hội nghị", "nen_dung": ["chuẩn bị", "trù bị"] },
+          { "muc_dich": "Phòng chống thiên tai, rủi ro", "nen_dung": ["dự phòng", "chủ động chuẩn bị"] }
+        ]
+      }
+    ],
+    "lien_quan": ["bat-dau", "can-than"],
+    "da_duyet": false,
+    "cap_nhat": "2026-12-09"
+  },
+  {
+    "id": "so-sanh",
+    "tu": "so sánh",
+    "loai": "tu",
+    "tu_loai": "động từ",
+    "linh_vuc": ["thông dụng", "học thuật"],
+    "nghia": [
+      {
+        "dinh_nghia": "Xem xét hai hay nhiều đối tượng để thấy chỗ giống và khác.",
+        "nhom": [
+          {
+            "ten": "Nhóm trung tính",
+            "muc_do": "trung_tinh",
+            "muc": [
+              { "tu": "đối chiếu", "sac_thai": "Đặt cạnh nhau để kiểm tra có khớp không: đối chiếu số liệu." },
+              { "tu": "so", "sac_thai": "Khẩu ngữ, ngắn gọn: so với năm ngoái." },
+              { "tu": "đối sánh", "sac_thai": "Học thuật; so sánh có hệ thống giữa các đối tượng." }
+            ]
+          },
+          {
+            "ten": "Nhóm cân nhắc",
+            "muc": [
+              { "tu": "cân nhắc", "sac_thai": "So sánh lợi hại để chọn; nhấn vào việc quyết định." },
+              { "tu": "cân đo", "sac_thai": "Khẩu ngữ; tính toán, so đo thiệt hơn." }
+            ]
+          },
+          {
+            "ten": "Nhóm tiêu cực",
+            "muc": [
+              { "tu": "so bì", "sac_thai": "So với người khác để ganh tị, đòi phần mình." },
+              { "tu": "so đo", "sac_thai": "Tính toán hơn thiệt một cách nhỏ nhen." }
+            ]
+          }
+        ],
+        "goi_y": [
+          { "muc_dich": "Kiểm tra hồ sơ, số liệu", "nen_dung": ["đối chiếu"] },
+          { "muc_dich": "Nghiên cứu", "nen_dung": ["so sánh", "đối sánh"] }
+        ],
+        "luu_y": [
+          "\"So bì\", \"so đo\" là thói xấu; không dùng thay \"so sánh\" trong văn bản trung tính."
+        ]
+      }
+    ],
+    "lien_quan": ["danh-gia"],
+    "da_duyet": false,
+    "cap_nhat": "2026-12-09"
+  },
+  {
+    "id": "tranh",
+    "tu": "tránh",
+    "loai": "tu",
+    "tu_loai": "động từ",
+    "linh_vuc": ["thông dụng"],
+    "nghia": [
+      {
+        "dinh_nghia": "Làm cho mình không phải gặp, không bị ảnh hưởng bởi điều gì.",
+        "nhom": [
+          {
+            "ten": "Nhóm trung tính",
+            "muc_do": "trung_tinh",
+            "muc": [
+              { "tu": "né", "sac_thai": "Khẩu ngữ; nghiêng người hoặc đổi hướng để khỏi gặp, khỏi bị trúng." },
+              { "tu": "phòng tránh", "sac_thai": "Chủ động đề phòng trước: phòng tránh tai nạn." },
+              { "tu": "ngăn ngừa", "sac_thai": "Không để điều xấu xảy ra." }
+            ]
+          },
+          {
+            "ten": "Nhóm tiêu cực",
+            "muc": [
+              { "tu": "né tránh", "sac_thai": "Cố ý không đối mặt: né tránh trách nhiệm." },
+              { "tu": "lảng tránh", "sac_thai": "Khéo léo không nói tới, không trả lời: lảng tránh câu hỏi." },
+              { "tu": "trốn tránh", "sac_thai": "Cố tình bỏ, không làm điều phải làm; nặng hơn." }
+            ]
+          },
+          {
+            "ten": "Nhóm khẩu ngữ",
+            "muc": [
+              { "tu": "lánh", "sac_thai": "Rời đi chỗ khác cho khỏi gặp: lánh mặt, lánh nạn." },
+              { "tu": "tránh xa", "sac_thai": "Giữ khoảng cách hẳn: tránh xa cám dỗ." }
+            ]
+          }
+        ],
+        "goi_y": [
+          { "muc_dich": "Khuyến cáo sức khỏe, an toàn", "nen_dung": ["phòng tránh", "hạn chế"] },
+          { "muc_dich": "Phê phán thái độ cán bộ", "nen_dung": ["né tránh", "đùn đẩy"] }
+        ],
+        "luu_y": [
+          "\"Né tránh\", \"lảng tránh\", \"trốn tránh\" đều hàm ý chê; \"phòng tránh\" là việc nên làm."
+        ],
+        "trai_nghia": [
+          { "tu": "đối mặt" },
+          { "tu": "đương đầu" }
+        ]
+      }
+    ],
+    "lien_quan": ["han-che", "trach-nhiem"],
+    "da_duyet": false,
+    "cap_nhat": "2026-12-09"
+  },
+  {
+    "id": "dong-y",
+    "tu": "đồng ý",
+    "loai": "tu",
+    "tu_loai": "động từ",
+    "linh_vuc": ["thông dụng", "hành chính"],
+    "nghia": [
+      {
+        "dinh_nghia": "Có cùng ý kiến hoặc chấp nhận điều người khác đề nghị.",
+        "nhom": [
+          {
+            "ten": "Nhóm nhẹ hơn",
+            "muc_do": "nhe",
+            "muc": [
+              { "tu": "chấp nhận", "sac_thai": "Nhận lấy, coi là được, có khi miễn cưỡng." },
+              { "tu": "ưng", "sac_thai": "Khẩu ngữ; bằng lòng, vừa ý." }
+            ]
+          },
+          {
+            "ten": "Nhóm trung tính",
+            "muc_do": "trung_tinh",
+            "muc": [
+              { "tu": "tán thành", "sac_thai": "Đồng ý với một ý kiến, chủ trương; thường khi biểu quyết." },
+              { "tu": "nhất trí", "sac_thai": "Mọi người cùng một ý; hay dùng trong biên bản họp." },
+              { "tu": "bằng lòng", "sac_thai": "Chịu theo, thuận theo lời đề nghị; đời thường." }
+            ]
+          },
+          {
+            "ten": "Nhóm mạnh hơn",
+            "muc_do": "manh",
+            "muc": [
+              { "tu": "hoàn toàn đồng ý", "sac_thai": "Nhấn mạnh không có điểm nào khác ý." },
+              { "tu": "ủng hộ", "sac_thai": "Đồng ý và sẵn sàng góp sức, đứng về phía." }
+            ]
+          },
+          {
+            "ten": "Nhóm hành chính, có thẩm quyền",
+            "muc": [
+              { "tu": "chấp thuận", "sac_thai": "Cơ quan có thẩm quyền đồng ý một đề nghị: chấp thuận chủ trương đầu tư." },
+              { "tu": "phê duyệt", "sac_thai": "Xem xét và đồng ý chính thức bằng văn bản." }
+            ]
+          }
+        ],
+        "goi_y": [
+          { "muc_dich": "Biên bản họp", "nen_dung": ["nhất trí", "tán thành"] },
+          { "muc_dich": "Văn bản trả lời của cơ quan", "nen_dung": ["chấp thuận", "đồng ý"] }
+        ],
+        "luu_y": [
+          "\"Chấp thuận\", \"phê duyệt\" chỉ dùng khi người đồng ý có thẩm quyền quyết định."
+        ],
+        "trai_nghia": [
+          { "tu": "phản đối" },
+          { "tu": "từ chối" },
+          { "tu": "bác bỏ", "ghi_chu": "Mạnh, trang trọng." }
+        ]
+      }
+    ],
+    "lien_quan": ["tu-choi", "thong-nhat", "phe-duyet"],
+    "da_duyet": false,
+    "cap_nhat": "2026-12-09"
+  },
+  {
+    "id": "tu-choi",
+    "tu": "từ chối",
+    "loai": "tu",
+    "tu_loai": "động từ",
+    "linh_vuc": ["thông dụng"],
+    "nghia": [
+      {
+        "dinh_nghia": "Không nhận, không đồng ý với điều người khác đưa ra hoặc đề nghị.",
+        "nhom": [
+          {
+            "ten": "Nhóm nhẹ hơn, khéo",
+            "muc_do": "nhe",
+            "muc": [
+              { "tu": "khước từ", "sac_thai": "Văn viết; từ chối một cách lịch sự, dứt khoát." },
+              { "tu": "xin phép không nhận", "sac_thai": "Rất lịch sự, khiêm tốn." },
+              { "tu": "chối", "sac_thai": "Khẩu ngữ; không nhận lời: chối khéo." }
+            ]
+          },
+          {
+            "ten": "Nhóm trung tính",
+            "muc_do": "trung_tinh",
+            "muc": [
+              { "tu": "không chấp nhận", "sac_thai": "Cách nói phủ định, rõ ràng." },
+              { "tu": "không nhận", "sac_thai": "Nói về quà, tiền, việc được giao." }
+            ]
+          },
+          {
+            "ten": "Nhóm mạnh hơn",
+            "muc_do": "manh",
+            "muc": [
+              { "tu": "cự tuyệt", "sac_thai": "Từ chối thẳng thừng, không chút nhượng bộ." },
+              { "tu": "bác bỏ", "sac_thai": "Gạt đi một ý kiến, đề nghị, lập luận; trang trọng." },
+              { "tu": "phủ nhận", "sac_thai": "Không thừa nhận là đúng, là có: phủ nhận cáo buộc." }
+            ]
+          }
+        ],
+        "goi_y": [
+          { "muc_dich": "Thư từ chối lịch sự", "nen_dung": ["xin phép không nhận", "rất tiếc không thể"] },
+          { "muc_dich": "Trả lời đơn, kiến nghị", "nen_dung": ["không chấp nhận", "bác bỏ"] }
+        ],
+        "luu_y": [
+          "\"Phủ nhận\" là không thừa nhận một sự việc; \"từ chối\" là không nhận lời. Không thay cho nhau."
+        ],
+        "trai_nghia": [
+          { "tu": "đồng ý" },
+          { "tu": "nhận lời" },
+          { "tu": "chấp thuận" }
+        ]
+      }
+    ],
+    "lien_quan": ["dong-y"],
+    "da_duyet": false,
+    "cap_nhat": "2026-12-09"
+  },
+  {
+    "id": "cam-on",
+    "tu": "cảm ơn",
+    "loai": "tu",
+    "tu_loai": "động từ",
+    "linh_vuc": ["thông dụng"],
+    "nghia": [
+      {
+        "dinh_nghia": "Bày tỏ lòng biết ơn khi được giúp đỡ hoặc nhận điều tốt.",
+        "nhom": [
+          {
+            "ten": "Nhóm trung tính",
+            "muc_do": "trung_tinh",
+            "muc": [
+              { "tu": "cám ơn", "sac_thai": "Biến thể cách viết, phổ biến ở miền Nam; cả hai cách đều được chấp nhận." },
+              { "tu": "biết ơn", "sac_thai": "Nhấn vào tình cảm ghi nhớ ơn, sâu hơn lời cảm ơn." }
+            ]
+          },
+          {
+            "ten": "Nhóm trang trọng",
+            "muc_do": "manh",
+            "muc": [
+              { "tu": "cảm tạ", "sac_thai": "Trang trọng, hơi cổ; dùng trong thư, lời phát biểu." },
+              { "tu": "tri ân", "sac_thai": "Ghi nhớ và đền đáp ơn; dùng cho dịp lễ, sự kiện." },
+              { "tu": "chân thành cảm ơn", "sac_thai": "Lời cảm ơn trang trọng trong thư từ, phát biểu." }
+            ]
+          },
+          {
+            "ten": "Nhóm khẩu ngữ",
+            "muc": [
+              { "tu": "cảm ơn nhiều", "sac_thai": "Thân mật, đời thường." },
+              { "tu": "đa tạ", "sac_thai": "Cổ, nay thường dùng đùa vui." }
+            ]
+          }
+        ],
+        "goi_y": [
+          { "muc_dich": "Thư cảm ơn, phát biểu", "nen_dung": ["chân thành cảm ơn", "trân trọng cảm ơn"] },
+          { "muc_dich": "Ngày lễ tri ân thầy cô, người có công", "nen_dung": ["tri ân"] }
+        ],
+        "luu_y": [
+          "\"Tri ân\" vốn có nghĩa là biết ơn; \"tri ân khách hàng\" nay phổ biến trong quảng cáo nhưng hơi sáo."
+        ],
+        "trai_nghia": [
+          { "tu": "vô ơn" },
+          { "tu": "bội ơn", "ghi_chu": "Mạnh, nặng nề." }
+        ]
+      }
+    ],
+    "lien_quan": ["xin-loi", "giup-do"],
+    "da_duyet": false,
+    "cap_nhat": "2026-12-09"
+  },
+  {
+    "id": "xin-loi",
+    "tu": "xin lỗi",
+    "loai": "cum_tu",
+    "tu_loai": "cụm động từ",
+    "linh_vuc": ["thông dụng"],
+    "nghia": [
+      {
+        "dinh_nghia": "Nhận là mình có lỗi và mong được bỏ qua.",
+        "nhom": [
+          {
+            "ten": "Nhóm nhẹ hơn",
+            "muc_do": "nhe",
+            "muc": [
+              { "tu": "thành thật xin lỗi", "sac_thai": "Nhấn vào sự thật lòng." },
+              { "tu": "rất tiếc", "sac_thai": "Bày tỏ tiếc, chưa hẳn nhận lỗi; dùng khi từ chối, thông báo tin không vui." }
+            ]
+          },
+          {
+            "ten": "Nhóm trang trọng",
+            "muc_do": "manh",
+            "muc": [
+              { "tu": "tạ lỗi", "sac_thai": "Trang trọng; xin lỗi kèm hành động bù đắp." },
+              { "tu": "cáo lỗi", "sac_thai": "Xin lỗi vì không đến được, không làm được việc đã hẹn: cáo lỗi vắng mặt." },
+              { "tu": "xin được thứ lỗi", "sac_thai": "Rất lịch sự, khiêm nhường." }
+            ]
+          },
+          {
+            "ten": "Nhóm thừa nhận",
+            "muc": [
+              { "tu": "nhận lỗi", "sac_thai": "Thừa nhận mình sai, có thể không kèm lời xin lỗi." },
+              { "tu": "nhận khuyết điểm", "sac_thai": "Hành chính, dùng trong kiểm điểm." }
+            ]
+          }
+        ],
+        "goi_y": [
+          { "muc_dich": "Thông báo của doanh nghiệp tới khách hàng", "nen_dung": ["chân thành xin lỗi", "rất tiếc"] },
+          { "muc_dich": "Không đến dự được", "nen_dung": ["cáo lỗi"] }
+        ],
+        "luu_y": [
+          "\"Cáo lỗi\" thường dùng khi vắng mặt, từ chối lời mời; không dùng khi nhận lỗi về một sai phạm.",
+          "\"Rất tiếc\" không phải lời nhận lỗi; dùng thay \"xin lỗi\" khi mình có lỗi dễ bị coi là né tránh."
+        ]
+      }
+    ],
+    "lien_quan": ["cam-on"],
+    "da_duyet": false,
+    "cap_nhat": "2026-12-09"
+  }
+]
