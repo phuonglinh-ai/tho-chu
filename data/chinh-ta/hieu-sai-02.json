@@ -1,0 +1,472 @@
+[
+  {
+    "id": "ct-cau-tha",
+    "dang": "hieu_sai",
+    "tieu_de": "cẩu thả",
+    "nhan": ["Hán Việt"],
+    "tom_tat": "\"Cẩu thả\" là qua loa, tạm bợ, làm cho xong chuyện; \"cẩu\" ở đây không phải con chó.",
+    "dung": [
+      {
+        "tu": "cẩu thả",
+        "han": "苟且",
+        "giai_nghia": "Làm qua loa, đại khái, thiếu cẩn thận, chỉ cốt cho xong.",
+        "vi_du": "Bài làm cẩu thả, chữ viết tẩy xóa khắp trang.",
+        "yeu_to": [
+          { "chu": "cẩu", "han": "苟", "nghia": "tạm bợ, qua loa, được chăng hay chớ", "nham": "\"cẩu\" là chó (狗), như trong \"hải cẩu\", \"cẩu tặc\"" },
+          { "chu": "thả", "han": "且", "nghia": "tạm thời, hãy tạm" }
+        ]
+      }
+    ],
+    "hieu_nham": [
+      { "cach_hieu": "cẩu thả là \"thả chó\", làm bừa như chó thả rông", "ghi_chu": "Cách giải thích vui hay được truyền miệng nhưng không đúng gốc: cả hai tiếng đều mang nghĩa tạm bợ, qua loa. Chữ \"thả\" cũng không phải \"thả\" thuần Việt (buông ra)." }
+    ],
+    "giai_thich": [
+      "\"Cẩu\" (苟) nghĩa là tạm bợ, qua quýt; \"thả\" (且) là tạm thời. Hai tiếng gần nghĩa ghép lại: làm cho tạm được, không chu đáo.",
+      "Nghĩa của từ không thay đổi: vẫn là thiếu cẩn thận. Chỉ có lời giải thích \"thả chó\" là sai."
+    ],
+    "meo_nho": "Cẩu thả là tạm bợ cả hai tiếng: làm tạm, làm qua.",
+    "lien_quan": ["can-than", "ct-chin-chu"],
+    "da_duyet": false,
+    "cap_nhat": "2026-12-12"
+  },
+  {
+    "id": "ct-qua-do",
+    "dang": "hieu_sai",
+    "tieu_de": "quá độ",
+    "nhan": ["Hán Việt"],
+    "tom_tat": "Có hai từ \"quá độ\": \"thời kỳ quá độ\" (過渡) là thời kỳ chuyển tiếp; \"ăn uống quá độ\" (過度) là quá mức.",
+    "dung": [
+      {
+        "tu": "quá độ",
+        "han": "過渡",
+        "giai_nghia": "(Thời kỳ, giai đoạn) chuyển tiếp từ trạng thái này sang trạng thái khác, như sang sông từ bờ này qua bờ kia.",
+        "vi_du": "Nền kinh tế đang ở thời kỳ quá độ, cơ chế cũ chưa mất hẳn, cơ chế mới chưa định hình.",
+        "yeu_to": [
+          { "chu": "quá", "han": "過", "nghia": "qua, vượt qua" },
+          { "chu": "độ", "han": "渡", "nghia": "qua sông, vượt qua (như trong \"độ\" ở \"phổ độ\", bến đò)", "nham": "\"độ\" là mức độ (度), nên \"thời kỳ quá độ\" bị hiểu thành \"thời kỳ thái quá\"" }
+        ]
+      },
+      {
+        "tu": "quá độ",
+        "han": "過度",
+        "giai_nghia": "Vượt quá mức bình thường, quá mức cho phép (thường nói về ăn uống, làm việc, vui chơi).",
+        "vi_du": "Làm việc quá độ khiến anh ngã bệnh.",
+        "yeu_to": [
+          { "chu": "quá", "han": "過", "nghia": "quá, vượt" },
+          { "chu": "độ", "han": "度", "nghia": "mức, chừng mực" }
+        ]
+      }
+    ],
+    "hieu_nham": [
+      { "cach_hieu": "thời kỳ quá độ là thời kỳ quá mức, thái quá", "ghi_chu": "Trong \"thời kỳ quá độ\", \"chính phủ quá độ\" (lâm thời), \"độ\" là vượt qua, không phải mức độ." }
+    ],
+    "giai_thich": [
+      "Hai từ đồng âm, viết giống nhau, khác chữ Hán. Phân biệt theo từ đi kèm: đi với \"thời kỳ\", \"giai đoạn\", \"bước\" là chuyển tiếp; đi sau động từ (ăn, uống, làm việc, chơi bời) là quá mức.",
+      "Muốn tránh hiểu lẫn: nghĩa chuyển tiếp có thể viết \"chuyển tiếp\", nghĩa quá mức có thể viết \"quá mức\", \"quá sức\"."
+    ],
+    "meo_nho": "Quá độ (渡) như qua đò: sang bờ bên kia. Quá độ (度) như quá mức độ.",
+    "da_duyet": false,
+    "cap_nhat": "2026-12-12"
+  },
+  {
+    "id": "ct-kiet-tac-kiet-xuat",
+    "dang": "hieu_sai",
+    "tieu_de": "kiệt tác / kiệt xuất",
+    "nhan": ["Hán Việt"],
+    "tom_tat": "\"Kiệt\" trong \"kiệt tác\", \"kiệt xuất\" là tài giỏi hơn người (như \"hào kiệt\"); không phải \"kiệt\" là cạn, hết.",
+    "dung": [
+      {
+        "tu": "kiệt tác",
+        "han": "傑作",
+        "giai_nghia": "Tác phẩm đặc biệt xuất sắc, có giá trị lớn.",
+        "vi_du": "\"Truyện Kiều\" là kiệt tác của văn học Việt Nam.",
+        "yeu_to": [
+          { "chu": "kiệt", "han": "傑", "nghia": "tài giỏi hơn người, xuất chúng (như trong \"hào kiệt\", \"tuấn kiệt\")", "nham": "\"kiệt\" là cạn, hết (竭), như trong \"kiệt sức\", \"cạn kiệt\"" },
+          { "chu": "tác", "han": "作", "nghia": "làm ra; tác phẩm" }
+        ]
+      },
+      {
+        "tu": "kiệt xuất",
+        "han": "傑出",
+        "giai_nghia": "Tài năng vượt hẳn lên trên người khác.",
+        "vi_du": "Ông là một nhà quân sự kiệt xuất.",
+        "yeu_to": [
+          { "chu": "kiệt", "han": "傑", "nghia": "tài giỏi hơn người" },
+          { "chu": "xuất", "han": "出", "nghia": "vượt ra, nổi lên" }
+        ]
+      }
+    ],
+    "hieu_nham": [
+      { "cach_hieu": "kiệt tác là tác phẩm cuối cùng, làm đến kiệt sức", "ghi_chu": "\"Kiệt tác\" có thể là tác phẩm đầu tay hay bất kỳ tác phẩm nào, miễn là xuất sắc." }
+    ],
+    "giai_thich": [
+      "Tiếng Việt có hai chữ \"kiệt\" hay gặp: 傑 (giỏi, xuất chúng: hào kiệt, kiệt tác, kiệt xuất) và 竭 (cạn, hết: kiệt sức, kiệt quệ, khánh kiệt, cạn kiệt). Nghĩa gần như ngược nhau.",
+      "Phép thử: đặt cạnh \"hào kiệt\" (người tài giỏi). Nếu từ đang khen tài thì là 傑; nếu đang nói cạn, hết thì là 竭."
+    ],
+    "meo_nho": "Hào kiệt làm ra kiệt tác; người kiệt sức thì khánh kiệt.",
+    "lien_quan": ["ct-khanh-kiet"],
+    "da_duyet": false,
+    "cap_nhat": "2026-12-12"
+  },
+  {
+    "id": "ct-dao-han",
+    "dang": "hieu_sai",
+    "tieu_de": "đáo hạn",
+    "nhan": ["Hán Việt"],
+    "tom_tat": "\"Đáo hạn\" là đến hạn (phải trả, phải thanh toán); không phải \"đảo nợ\", vay chỗ này trả chỗ kia.",
+    "dung": [
+      {
+        "tu": "đáo hạn",
+        "giai_nghia": "Đến hạn phải thanh toán, phải hoàn trả (khoản vay, trái phiếu, hợp đồng tiền gửi).",
+        "vi_du": "Trái phiếu sẽ đáo hạn vào cuối năm sau.",
+        "yeu_to": [
+          { "chu": "đáo", "han": "到", "nghia": "đến, tới (như trong \"chu đáo\", \"đáo để\")", "nham": "\"đảo\" (xoay vòng, đảo nợ) vì gần âm" },
+          { "chu": "hạn", "han": "限", "nghia": "hạn định, kỳ hạn" }
+        ]
+      }
+    ],
+    "hieu_nham": [
+      { "cach_hieu": "đáo hạn là vay tạm để trả khoản nợ cũ rồi vay lại", "ghi_chu": "Quảng cáo \"dịch vụ đáo hạn ngân hàng\" dùng từ theo nghĩa này. Thực ra việc đó là \"đảo nợ\" hoặc \"vay tạm để tất toán\"; \"đáo hạn\" chỉ là thời điểm khoản vay đến hạn." }
+    ],
+    "giai_thich": [
+      "\"Đáo\" (到) là đến: \"chu đáo\" là đến khắp nơi, \"đáo để\" là đến đáy, đến cùng. \"Đáo hạn\" là đến hạn.",
+      "Cách dùng \"đáo hạn\" theo nghĩa \"đảo nợ\" sinh ra từ tên các dịch vụ cho vay ngắn ngày, rồi lan sang khẩu ngữ."
+    ],
+    "meo_nho": "Đáo hạn là đáo (đến) hạn. Xoay vòng nợ là đảo nợ.",
+    "chuan": "Văn bản ngân hàng, pháp luật dùng \"đáo hạn\", \"ngày đáo hạn\" theo nghĩa đến hạn. Nghĩa \"đảo nợ\" chỉ gặp trong quảng cáo và khẩu ngữ.",
+    "da_duyet": false,
+    "cap_nhat": "2026-12-12"
+  },
+  {
+    "id": "ct-nhan-tinh-the-thai",
+    "dang": "hieu_sai",
+    "tieu_de": "nhân tình thế thái",
+    "nhan": ["Hán Việt", "thành ngữ"],
+    "tom_tat": "\"Nhân tình thế thái\" là tình người và thói đời; \"nhân tình\" ở đây không phải người tình.",
+    "dung": [
+      {
+        "tu": "nhân tình thế thái",
+        "han": "人情世態",
+        "giai_nghia": "Tình người và thói đời (thường hàm ý đổi thay, ấm lạnh, khi thịnh khi suy).",
+        "vi_du": "Trải qua thăng trầm, ông thấm thía nhân tình thế thái.",
+        "yeu_to": [
+          { "chu": "nhân tình", "han": "人情", "nghia": "tình người, tình cảm giữa người với người", "nham": "\"nhân tình\" là người tình (thường ngoài hôn nhân)" },
+          { "chu": "thế", "han": "世", "nghia": "đời" },
+          { "chu": "thái", "han": "態", "nghia": "dáng vẻ, thói (như trong \"thái độ\", \"trạng thái\")" }
+        ]
+      }
+    ],
+    "hieu_nham": [
+      { "cach_hieu": "nhân tình thế thái là chuyện tình ái, ngoại tình", "ghi_chu": "Thành ngữ nói về lòng người, thói đời nói chung, như \"lúc giàu bạn bè đông, lúc nghèo không ai hỏi\"." }
+    ],
+    "giai_thich": [
+      "Trong tiếng Việt, \"nhân tình\" đứng riêng thường nghĩa là người tình. Nhưng trong thành ngữ này, \"nhân tình\" giữ nghĩa Hán Việt gốc là tình người, đi đôi với \"thế thái\" là thói đời.",
+      "Cách đọc khác: \"thế thái nhân tình\", cùng nghĩa."
+    ],
+    "meo_nho": "Nhân tình đi với thế thái: tình người đi với thói đời.",
+    "da_duyet": false,
+    "cap_nhat": "2026-12-12"
+  },
+  {
+    "id": "ct-tam-sao-that-ban",
+    "dang": "hieu_sai",
+    "tieu_de": "tam sao thất bản",
+    "nhan": ["Hán Việt", "thành ngữ"],
+    "tom_tat": "\"Tam sao thất bản\" là chép đi chép lại ba lần thì mất bản gốc: truyền qua nhiều người thì sai lệch; \"sao\" là sao chép.",
+    "dung": [
+      {
+        "tu": "tam sao thất bản",
+        "han": "三抄失本",
+        "giai_nghia": "Qua nhiều lần chép lại, kể lại thì nội dung bị sai lệch, không còn đúng như ban đầu.",
+        "vi_du": "Tin đồn truyền qua mấy nhóm chat đã tam sao thất bản, chẳng còn giống sự việc thật.",
+        "yeu_to": [
+          { "chu": "tam", "han": "三", "nghia": "ba (chỉ nhiều lần)" },
+          { "chu": "sao", "han": "抄", "nghia": "chép lại (như trong \"sao chép\", \"bản sao\", \"sao y bản chính\")", "nham": "\"sao\" là ngôi sao, hoặc \"sao\" để hỏi (vì sao)" },
+          { "chu": "thất", "han": "失", "nghia": "mất" },
+          { "chu": "bản", "han": "本", "nghia": "gốc, bản gốc" }
+        ]
+      }
+    ],
+    "hieu_nham": [
+      { "cach_hieu": "\"sao\" là ngôi sao, \"thất\" là số bảy", "ghi_chu": "Nghĩa cả câu thường được dùng đúng, nhưng từng tiếng hay bị đoán theo âm thuần Việt hoặc theo \"thất\" là bảy (七). Ở đây \"sao\" là chép, \"thất\" là mất (失)." }
+    ],
+    "giai_thich": [
+      "Thời chưa có máy in, sách vở được chép tay; mỗi lần chép lại có thể sai thêm vài chữ, chép ba lần thì khác hẳn bản gốc. Từ đó thành ngữ dùng cho mọi thông tin truyền qua nhiều tay.",
+      "\"Thất\" (失) là mất, như trong \"thất lạc\", \"thất bại\", \"tổn thất\"."
+    ],
+    "meo_nho": "Sao y bản chính thì đúng; tam sao thì thất bản.",
+    "da_duyet": false,
+    "cap_nhat": "2026-12-12"
+  },
+  {
+    "id": "ct-da-doan",
+    "dang": "hieu_sai",
+    "tieu_de": "đa đoan",
+    "nhan": ["Hán Việt"],
+    "tom_tat": "\"Đa đoan\" là nhiều mối, nhiều chuyện phải lo, đời nhiều truân chuyên; không phải \"đa tình\" hay \"đoan trang\".",
+    "dung": [
+      {
+        "tu": "đa đoan",
+        "han": "多端",
+        "giai_nghia": "Có nhiều việc, nhiều mối phải lo toan; (cuộc đời) lắm chuyện rắc rối, nhiều gian truân.",
+        "vi_du": "Bà một mình gánh vác việc nhà đa đoan suốt mấy chục năm.",
+        "yeu_to": [
+          { "chu": "đa", "han": "多", "nghia": "nhiều" },
+          { "chu": "đoan", "han": "端", "nghia": "đầu mối, mối (việc)", "nham": "\"đoan\" trong \"đoan trang\" (ngay ngắn, nết na), nên tưởng là khen phẩm hạnh; hoặc nhầm với \"đa tình\"" }
+        ]
+      }
+    ],
+    "hieu_nham": [
+      { "cach_hieu": "đa đoan là đa tình, lắm mối tình", "ghi_chu": "Cụm \"hồng nhan đa đoan\" nói người đẹp hay gặp lận đận, truân chuyên, không nói người đẹp nhiều tình." }
+    ],
+    "giai_thich": [
+      "Chữ 端 có nhiều nghĩa: ngay ngắn (đoan trang, đoan chính) và đầu mối (đa đoan, cực đoan, vô đoan). Trong \"đa đoan\" là nghĩa đầu mối: nhiều mối, nhiều chuyện.",
+      "\"Cực đoan\" cũng dùng nghĩa đầu mối: đi tới tận đầu mút, tận cùng một phía."
+    ],
+    "meo_nho": "Đa đoan là đa mối: nhiều mối lo, nhiều chuyện.",
+    "da_duyet": false,
+    "cap_nhat": "2026-12-12"
+  },
+  {
+    "id": "ct-thien-kien",
+    "dang": "hieu_sai",
+    "tieu_de": "thiên kiến",
+    "nhan": ["Hán Việt"],
+    "tom_tat": "\"Thiên kiến\" là cách nhìn lệch về một phía, thiếu khách quan; \"thiên\" ở đây là lệch, không phải trời.",
+    "dung": [
+      {
+        "tu": "thiên kiến",
+        "han": "偏見",
+        "giai_nghia": "Cách nhìn, ý kiến nghiêng lệch về một phía, không công bằng, không khách quan.",
+        "vi_du": "Nhà tuyển dụng cần bỏ thiên kiến về tuổi tác khi đánh giá ứng viên.",
+        "yeu_to": [
+          { "chu": "thiên", "han": "偏", "nghia": "lệch, nghiêng về một bên (như trong \"thiên vị\", \"thiên lệch\")", "nham": "\"thiên\" là trời (天) hoặc nghìn (千), nên tưởng là \"cái nhìn trời phú\"" },
+          { "chu": "kiến", "han": "見", "nghia": "thấy; ý kiến, cách nhìn" }
+        ]
+      }
+    ],
+    "hieu_nham": [
+      { "cach_hieu": "thiên kiến là hiểu biết bẩm sinh, cái nhìn sâu sắc", "ghi_chu": "\"Thiên kiến\" luôn mang nghĩa xấu: nhìn lệch. Cái nhìn sâu xa nói là \"tầm nhìn\", \"viễn kiến\", \"kiến giải\"." }
+    ],
+    "giai_thich": [
+      "\"Thiên\" (偏) là lệch, cùng chữ với \"thiên vị\" (lệch về một bên), \"thiên lệch\", \"thiên về\". Thiên kiến gần với \"định kiến\" (ý nghĩ định sẵn) nhưng nhấn vào chỗ lệch, không công bằng."
+    ],
+    "meo_nho": "Thiên kiến cùng họ với thiên vị: đều lệch về một bên.",
+    "da_duyet": false,
+    "cap_nhat": "2026-12-12"
+  },
+  {
+    "id": "ct-thien-do",
+    "dang": "hieu_sai",
+    "tieu_de": "thiên đô",
+    "nhan": ["Hán Việt"],
+    "tom_tat": "\"Thiên đô\" là dời đô (thiên: dời đi); không phải \"kinh đô nghìn năm\" hay \"kinh đô của trời\".",
+    "dung": [
+      {
+        "tu": "thiên đô",
+        "han": "遷都",
+        "giai_nghia": "Dời kinh đô từ nơi này sang nơi khác.",
+        "vi_du": "Năm 1010, vua Lý Thái Tổ thiên đô từ Hoa Lư ra Đại La, đổi tên là Thăng Long.",
+        "yeu_to": [
+          { "chu": "thiên", "han": "遷", "nghia": "dời, chuyển đi (như trong \"thiên di\", \"thiên cư\", \"biến thiên\")", "nham": "\"thiên\" là nghìn (千) hoặc trời (天), nhất là khi nói về Thăng Long nghìn năm" },
+          { "chu": "đô", "han": "都", "nghia": "kinh đô" }
+        ]
+      }
+    ],
+    "hieu_nham": [
+      { "cach_hieu": "thiên đô là kinh đô nghìn năm, kinh đô của trời", "ghi_chu": "\"Chiếu dời đô\" có tên chữ Hán là \"Thiên đô chiếu\" (遷都詔): bài chiếu về việc dời đô." }
+    ],
+    "giai_thich": [
+      "\"Thiên\" (遷) là dời, chuyển: \"thiên di\" (di chuyển chỗ ở, như chim thiên di), \"thiên cư\" (dời nhà), \"biến thiên\" (biến đổi). Thiên đô là dời đô."
+    ],
+    "meo_nho": "Thiên đô như thiên di: dời đi nơi khác.",
+    "da_duyet": false,
+    "cap_nhat": "2026-12-12"
+  },
+  {
+    "id": "ct-trang-giang-dai-hai",
+    "dang": "hieu_sai",
+    "tieu_de": "tràng giang đại hải",
+    "nhan": ["Hán Việt", "thành ngữ"],
+    "tom_tat": "\"Tràng giang đại hải\" là sông dài biển rộng: (nói, viết) dài dòng lan man; \"tràng\" là dài, không phải \"tràn\".",
+    "dung": [
+      {
+        "tu": "tràng giang đại hải",
+        "han": "長江大海",
+        "giai_nghia": "Dài dòng, lan man, không dứt (thường nói về lời nói, bài viết).",
+        "vi_du": "Bản báo cáo tràng giang đại hải mà chưa nêu được kiến nghị nào.",
+        "yeu_to": [
+          { "chu": "tràng", "han": "長", "nghia": "dài (cách đọc khác của \"trường\")", "nham": "\"tràn\" (tràn ra), vì nghĩ tới nước sông tràn" },
+          { "chu": "giang", "han": "江", "nghia": "sông" },
+          { "chu": "đại", "han": "大", "nghia": "lớn" },
+          { "chu": "hải", "han": "海", "nghia": "biển" }
+        ]
+      }
+    ],
+    "sai": [
+      { "tu": "tràn giang đại hải", "ghi_chu": "Hiểu \"tràng\" là \"tràn\" nên viết sai." }
+    ],
+    "hieu_nham": [
+      { "cach_hieu": "tràng giang đại hải là nhiều, tràn lan (nói về số lượng)", "ghi_chu": "Thành ngữ chê sự dài dòng, lan man của lời nói, bài viết; không dùng để nói số lượng nhiều." }
+    ],
+    "giai_thich": [
+      "\"Tràng\" là một cách đọc của chữ 長 (dài), cũng đọc là \"trường\" như trong \"trường giang\", \"trường thọ\". Bài thơ \"Tràng giang\" của Huy Cận cũng là \"sông dài\".",
+      "Sông dài biển rộng: lời nói như sông chảy mãi, như biển không bờ."
+    ],
+    "meo_nho": "Tràng giang là sông dài, như bài thơ \"Tràng giang\".",
+    "da_duyet": false,
+    "cap_nhat": "2026-12-12"
+  },
+  {
+    "id": "ct-toi-hau-thu",
+    "dang": "hieu_sai",
+    "tieu_de": "tối hậu thư",
+    "nhan": ["Hán Việt"],
+    "tom_tat": "\"Tối hậu thư\" là thư (lời) cảnh cáo sau cùng; \"tối\" ở đây là \"nhất\", như trong \"tối đa\", \"tối ưu\".",
+    "dung": [
+      {
+        "tu": "tối hậu thư",
+        "giai_nghia": "Văn bản, lời yêu cầu sau cùng, kèm đe dọa sẽ dùng biện pháp mạnh nếu không được đáp ứng; nghĩa rộng là lời cảnh cáo cuối cùng.",
+        "vi_du": "Ban quản lý gửi tối hậu thư: quá hạn mà không dỡ công trình sai phép thì sẽ cưỡng chế.",
+        "yeu_to": [
+          { "chu": "tối", "han": "最", "nghia": "nhất, cực (như trong \"tối đa\", \"tối thiểu\", \"tối ưu\", \"tối cao\")", "nham": "\"tối\" là buổi tối, tối tăm" },
+          { "chu": "hậu", "han": "後", "nghia": "sau" },
+          { "chu": "thư", "han": "書", "nghia": "thư, văn bản" }
+        ]
+      }
+    ],
+    "hieu_nham": [
+      { "cach_hieu": "dùng \"tối hậu thư\" cho một lời nhắc, một yêu cầu bình thường", "ghi_chu": "\"Tối hậu\" là sau cùng nhất: tối hậu thư là lời yêu cầu cuối cùng, kèm hậu quả nếu không làm, không còn thương lượng. Lời nhắc thông thường không phải tối hậu thư." }
+    ],
+    "giai_thich": [
+      "\"Tối\" (最) là nhất: \"tối đa\" là nhiều nhất, \"tối thiểu\" là ít nhất, \"tối ưu\" là tốt nhất, \"tối hậu\" là sau cùng nhất."
+    ],
+    "meo_nho": "Tối đa, tối thiểu, tối hậu: đều là \"nhất\".",
+    "da_duyet": false,
+    "cap_nhat": "2026-12-12"
+  },
+  {
+    "id": "ct-vo-tien-khoang-hau",
+    "dang": "hieu_sai",
+    "tieu_de": "vô tiền khoáng hậu",
+    "nhan": ["Hán Việt", "thành ngữ"],
+    "tom_tat": "\"Vô tiền khoáng hậu\" là trước chưa từng có, sau cũng khó có; \"khoáng\" là trống vắng, không phải khoáng sản.",
+    "dung": [
+      {
+        "tu": "vô tiền khoáng hậu",
+        "han": "無前曠後",
+        "giai_nghia": "Chưa từng có trước đây và về sau cũng hiếm có; có một không hai.",
+        "vi_du": "Đó là một cuộc di dân vô tiền khoáng hậu trong lịch sử vùng đất này.",
+        "yeu_to": [
+          { "chu": "vô", "han": "無", "nghia": "không có" },
+          { "chu": "tiền", "han": "前", "nghia": "trước" },
+          { "chu": "khoáng", "han": "曠", "nghia": "trống, vắng (như trong \"khoáng đạt\", \"khoáng dã\")", "nham": "\"khoáng\" là khoáng sản, khoáng chất (礦)" },
+          { "chu": "hậu", "han": "後", "nghia": "sau" }
+        ]
+      }
+    ],
+    "hieu_nham": [
+      { "cach_hieu": "dùng \"vô tiền khoáng hậu\" với nghĩa \"rất lớn, rất ghê gớm\"", "ghi_chu": "Thành ngữ nhấn vào chỗ có một không hai, không chỉ chỗ to lớn. Sự việc lớn nhưng đã từng xảy ra thì không phải vô tiền khoáng hậu." },
+      { "cach_hieu": "\"tiền\" là tiền bạc, \"khoáng\" là khoáng sản", "ghi_chu": "\"Tiền\" ở đây là phía trước (前), \"khoáng\" là trống vắng (曠)." }
+    ],
+    "giai_thich": [
+      "Cấu trúc đối: \"vô tiền\" (trước không có) và \"khoáng hậu\" (sau bỏ trống). Thành ngữ dùng được cho cả chuyện tốt và chuyện xấu, miễn là có một không hai.",
+      "Thành ngữ gần nghĩa: \"có một không hai\", \"độc nhất vô nhị\", \"chưa từng có\"."
+    ],
+    "meo_nho": "Vô tiền là trước không có, khoáng hậu là sau để trống.",
+    "chuan": "Chữ Hán của thành ngữ này được ghi theo cách viết phổ biến trong các sách giải nghĩa thành ngữ Hán Việt; nên đối chiếu lại khi có điều kiện.",
+    "da_duyet": false,
+    "cap_nhat": "2026-12-12"
+  },
+  {
+    "id": "ct-bat-tinh-nhan-su",
+    "dang": "hieu_sai",
+    "tieu_de": "bất tỉnh nhân sự",
+    "nhan": ["Hán Việt", "thành ngữ"],
+    "tom_tat": "\"Bất tỉnh nhân sự\" là mê man, không còn biết gì việc đời xung quanh; \"nhân sự\" ở đây không phải nhân sự cơ quan.",
+    "dung": [
+      {
+        "tu": "bất tỉnh nhân sự",
+        "han": "不省人事",
+        "giai_nghia": "Ngất đi, mê man, không còn biết gì về những gì đang diễn ra xung quanh.",
+        "vi_du": "Nạn nhân được đưa vào viện trong tình trạng bất tỉnh nhân sự.",
+        "yeu_to": [
+          { "chu": "bất", "han": "不", "nghia": "không" },
+          { "chu": "tỉnh", "han": "省", "nghia": "biết, nhận ra" },
+          { "chu": "nhân", "han": "人", "nghia": "người" },
+          { "chu": "sự", "han": "事", "nghia": "việc; \"nhân sự\" ở đây là việc người, việc đời xung quanh", "nham": "đọc \"nhân sự\" như nhân sự (cán bộ, nhân viên) của cơ quan" }
+        ]
+      }
+    ],
+    "hieu_nham": [
+      { "cach_hieu": "\"nhân sự\" là cán bộ, nhân viên, công tác tổ chức", "ghi_chu": "Hiểu như vậy thì thành ngữ thành vô nghĩa, hoặc chỉ còn là lối chơi chữ. Nghĩa thật là mê man, không biết gì việc xung quanh." }
+    ],
+    "giai_thich": [
+      "\"Nhân sự\" trong thành ngữ là việc của người đời, những gì đang xảy ra xung quanh. Nghĩa \"công tác cán bộ, nhân viên\" là nghĩa mới, hình thành về sau.",
+      "Có thể nói gọn là \"bất tỉnh\"; thêm \"nhân sự\" để nhấn mạnh mức độ mê man hoàn toàn."
+    ],
+    "meo_nho": "Bất tỉnh nhân sự: không biết gì việc đời, không phải việc phòng nhân sự.",
+    "da_duyet": false,
+    "cap_nhat": "2026-12-12"
+  },
+  {
+    "id": "ct-tu-co-vo-than",
+    "dang": "hieu_sai",
+    "tieu_de": "tứ cố vô thân",
+    "nhan": ["Hán Việt", "thành ngữ"],
+    "tom_tat": "\"Tứ cố vô thân\" là nhìn bốn phía không có ai thân thích; \"cố\" là nhìn quanh, không phải \"cũ\" hay \"cố gắng\".",
+    "dung": [
+      {
+        "tu": "tứ cố vô thân",
+        "han": "四顧無親",
+        "giai_nghia": "Một thân một mình, không có họ hàng, người thân hay ai để nương tựa.",
+        "vi_du": "Lên thành phố tứ cố vô thân, cậu phải tự xoay xở mọi thứ.",
+        "yeu_to": [
+          { "chu": "tứ", "han": "四", "nghia": "bốn (bốn phía)" },
+          { "chu": "cố", "han": "顧", "nghia": "ngoảnh nhìn, đoái nhìn (như trong \"chiếu cố\", \"cố vấn\")", "nham": "\"cố\" là cũ (故) hoặc \"cố\" trong \"cố gắng\"" },
+          { "chu": "vô", "han": "無", "nghia": "không" },
+          { "chu": "thân", "han": "親", "nghia": "người thân, họ hàng" }
+        ]
+      }
+    ],
+    "hieu_nham": [
+      { "cach_hieu": "\"cố\" là cũ: không còn người quen cũ nào", "ghi_chu": "Đoán theo \"cố nhân\", \"cố hương\". Thực ra \"tứ cố\" là ngoảnh nhìn bốn phía; thành ngữ tả cảnh cô độc, ngoảnh đâu cũng không thấy người thân." }
+    ],
+    "giai_thich": [
+      "\"Cố\" (顧) là quay đầu nhìn, đoái hoài: \"chiếu cố\" là đoái nhìn tới, \"cố vấn\" là người được hỏi ý kiến, \"tứ cố\" là nhìn bốn phía.",
+      "\"Thân\" (親) ở đây là người thân, họ hàng (như \"thân thích\", \"song thân\"), không phải thân thể."
+    ],
+    "meo_nho": "Tứ cố là nhìn bốn phía: chiếu cố, cố vấn đều là \"nhìn tới\".",
+    "da_duyet": false,
+    "cap_nhat": "2026-12-12"
+  },
+  {
+    "id": "ct-hieu-ky",
+    "dang": "hieu_sai",
+    "tieu_de": "hiếu kỳ",
+    "nhan": ["Hán Việt"],
+    "tom_tat": "\"Hiếu\" trong \"hiếu kỳ\", \"hiếu học\", \"hiếu khách\" là thích, ưa; không phải \"hiếu\" trong \"hiếu thảo\".",
+    "dung": [
+      {
+        "tu": "hiếu kỳ",
+        "han": "好奇",
+        "giai_nghia": "Thích tìm hiểu những điều lạ, mới; tò mò.",
+        "vi_du": "Đám đông hiếu kỳ vây quanh hiện trường vụ va chạm.",
+        "yeu_to": [
+          { "chu": "hiếu", "han": "好", "nghia": "thích, ưa (như trong \"hiếu học\", \"hiếu khách\", \"hiếu thắng\", \"hiếu động\")", "nham": "\"hiếu\" trong \"hiếu thảo\", \"có hiếu\" (孝, kính cha mẹ)" },
+          { "chu": "kỳ", "han": "奇", "nghia": "lạ (như trong \"kỳ lạ\", \"kỳ diệu\")" }
+        ]
+      }
+    ],
+    "hieu_nham": [
+      { "cach_hieu": "người hiếu khách, hiếu học là người có hiếu", "ghi_chu": "Hiếu học là thích học, hiếu khách là thích tiếp khách, hiếu thắng là thích hơn người: không liên quan tới đạo hiếu." }
+    ],
+    "giai_thich": [
+      "Tiếng Việt có hai chữ \"hiếu\" hay gặp: 好 (thích: hiếu kỳ, hiếu học, hiếu khách, hiếu chiến, hiếu sắc) và 孝 (thảo với cha mẹ: hiếu thảo, hiếu nghĩa, báo hiếu, đám hiếu).",
+      "Phép thử: thay \"hiếu\" bằng \"thích\". \"Thích học\", \"thích khách tới chơi\", \"thích điều lạ\" đều hợp nghĩa, nên đó là chữ 好."
+    ],
+    "meo_nho": "Hiếu kỳ, hiếu học, hiếu khách: đọc \"hiếu\" thành \"thích\".",
+    "da_duyet": false,
+    "cap_nhat": "2026-12-12"
+  }
+]
