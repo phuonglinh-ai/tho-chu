@@ -117,7 +117,7 @@
       "Nghĩa 9 là khẩu ngữ Nam Bộ, ít gặp trong văn viết.",
       "Ranh giới giữa nghĩa 7 và nghĩa 8 không thật rạch ròi: \"chịu ăn\", \"chịu nghe\" có thể hiểu theo cả hai, tùy ngữ cảnh."
     ],
-    "da_duyet": false,
+    "da_duyet": true,
     "cap_nhat": "2026-12-12"
   },
   {
@@ -234,7 +234,7 @@
     "luu_y": [
       "\"Ăn năn\" (hối hận) là một từ riêng, không liên quan tới các nghĩa trên."
     ],
-    "da_duyet": false,
+    "da_duyet": true,
     "cap_nhat": "2026-12-12"
   },
   {
@@ -355,7 +355,7 @@
       { "cau": "Đánh bùn sang ao", "giai_thich": "Chuyển cái xấu từ chỗ này sang chỗ khác, rốt cuộc chẳng được việc gì." },
       { "cau": "Đánh kẻ chạy đi, không ai đánh người chạy lại", "giai_thich": "Người biết lỗi quay về thì nên tha thứ." }
     ],
-    "da_duyet": false,
+    "da_duyet": true,
     "cap_nhat": "2026-12-12"
   },
   {
@@ -451,7 +451,7 @@
       { "cau": "Chạy ngược chạy xuôi", "giai_thich": "Đi khắp nơi lo toan, vất vả.", "nghia": 4 },
       { "cau": "Chạy như cờ lông công", "giai_thich": "Chạy đi chạy lại nhiều nơi, vất vả mà không đâu vào đâu." }
     ],
-    "da_duyet": false,
+    "da_duyet": true,
     "cap_nhat": "2026-12-12"
   },
   {
@@ -543,7 +543,7 @@
       { "cau": "Bắt chạch đằng đuôi", "giai_thich": "Làm việc không nắm đúng chỗ chính nên khó thành." },
       { "cau": "Bắt khoan bắt nhặt", "giai_thich": "Khắt khe, bắt bẻ từng chút một.", "nghia": 8 }
     ],
-    "da_duyet": false,
+    "da_duyet": true,
     "cap_nhat": "2026-12-12"
   },
   {
@@ -651,7 +651,7 @@
     "luu_y": [
       "Nghĩa 8 và 9 là cách dùng ngữ pháp: \"đi\" không còn chỉ sự di chuyển mà chỉ chiều thay đổi hoặc lời giục."
     ],
-    "da_duyet": false,
+    "da_duyet": true,
     "cap_nhat": "2026-12-12"
   },
   {
@@ -736,7 +736,7 @@
       { "cum": "nặng nợ", "giai_thich": "Mắc nợ nhiều; nghĩa rộng là còn vướng một mối ràng buộc, một món nợ ân tình." },
       { "cum": "nặng gánh", "giai_thich": "Phải gánh vác nhiều việc, nhiều trách nhiệm." }
     ],
-    "da_duyet": false,
+    "da_duyet": true,
     "cap_nhat": "2026-12-12"
   },
   {
@@ -812,7 +812,7 @@
       "\"Nước ngọt\" có hai nghĩa: đồ uống có đường (nghĩa 1) và nước không mặn (nghĩa 3).",
       "\"Ngọt xớt\" ở nghĩa 6 là khẩu ngữ, không nên dùng trong văn viết trang trọng."
     ],
-    "da_duyet": false,
+    "da_duyet": true,
     "cap_nhat": "2026-12-12"
   }
 ]
