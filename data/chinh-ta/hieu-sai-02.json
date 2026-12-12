@@ -26,7 +26,7 @@
     ],
     "meo_nho": "Cẩu thả là tạm bợ cả hai tiếng: làm tạm, làm qua.",
     "lien_quan": ["can-than", "ct-chin-chu"],
-    "da_duyet": false,
+    "da_duyet": true,
     "cap_nhat": "2026-12-12"
   },
   {
@@ -65,7 +65,7 @@
       "Muốn tránh hiểu lẫn: nghĩa chuyển tiếp có thể viết \"chuyển tiếp\", nghĩa quá mức có thể viết \"quá mức\", \"quá sức\"."
     ],
     "meo_nho": "Quá độ (渡) như qua đò: sang bờ bên kia. Quá độ (度) như quá mức độ.",
-    "da_duyet": false,
+    "da_duyet": true,
     "cap_nhat": "2026-12-12"
   },
   {
@@ -105,7 +105,7 @@
     ],
     "meo_nho": "Hào kiệt làm ra kiệt tác; người kiệt sức thì khánh kiệt.",
     "lien_quan": ["ct-khanh-kiet"],
-    "da_duyet": false,
+    "da_duyet": true,
     "cap_nhat": "2026-12-12"
   },
   {
@@ -134,7 +134,7 @@
     ],
     "meo_nho": "Đáo hạn là đáo (đến) hạn. Xoay vòng nợ là đảo nợ.",
     "chuan": "Văn bản ngân hàng, pháp luật dùng \"đáo hạn\", \"ngày đáo hạn\" theo nghĩa đến hạn. Nghĩa \"đảo nợ\" chỉ gặp trong quảng cáo và khẩu ngữ.",
-    "da_duyet": false,
+    "da_duyet": true,
     "cap_nhat": "2026-12-12"
   },
   {
@@ -164,7 +164,7 @@
       "Cách đọc khác: \"thế thái nhân tình\", cùng nghĩa."
     ],
     "meo_nho": "Nhân tình đi với thế thái: tình người đi với thói đời.",
-    "da_duyet": false,
+    "da_duyet": true,
     "cap_nhat": "2026-12-12"
   },
   {
@@ -195,7 +195,7 @@
       "\"Thất\" (失) là mất, như trong \"thất lạc\", \"thất bại\", \"tổn thất\"."
     ],
     "meo_nho": "Sao y bản chính thì đúng; tam sao thì thất bản.",
-    "da_duyet": false,
+    "da_duyet": true,
     "cap_nhat": "2026-12-12"
   },
   {
@@ -224,7 +224,7 @@
       "\"Cực đoan\" cũng dùng nghĩa đầu mối: đi tới tận đầu mút, tận cùng một phía."
     ],
     "meo_nho": "Đa đoan là đa mối: nhiều mối lo, nhiều chuyện.",
-    "da_duyet": false,
+    "da_duyet": true,
     "cap_nhat": "2026-12-12"
   },
   {
@@ -252,7 +252,7 @@
       "\"Thiên\" (偏) là lệch, cùng chữ với \"thiên vị\" (lệch về một bên), \"thiên lệch\", \"thiên về\". Thiên kiến gần với \"định kiến\" (ý nghĩ định sẵn) nhưng nhấn vào chỗ lệch, không công bằng."
     ],
     "meo_nho": "Thiên kiến cùng họ với thiên vị: đều lệch về một bên.",
-    "da_duyet": false,
+    "da_duyet": true,
     "cap_nhat": "2026-12-12"
   },
   {
@@ -280,7 +280,7 @@
       "\"Thiên\" (遷) là dời, chuyển: \"thiên di\" (di chuyển chỗ ở, như chim thiên di), \"thiên cư\" (dời nhà), \"biến thiên\" (biến đổi). Thiên đô là dời đô."
     ],
     "meo_nho": "Thiên đô như thiên di: dời đi nơi khác.",
-    "da_duyet": false,
+    "da_duyet": true,
     "cap_nhat": "2026-12-12"
   },
   {
@@ -314,7 +314,7 @@
       "Sông dài biển rộng: lời nói như sông chảy mãi, như biển không bờ."
     ],
     "meo_nho": "Tràng giang là sông dài, như bài thơ \"Tràng giang\".",
-    "da_duyet": false,
+    "da_duyet": true,
     "cap_nhat": "2026-12-12"
   },
   {
@@ -342,7 +342,7 @@
       "\"Tối\" (最) là nhất: \"tối đa\" là nhiều nhất, \"tối thiểu\" là ít nhất, \"tối ưu\" là tốt nhất, \"tối hậu\" là sau cùng nhất."
     ],
     "meo_nho": "Tối đa, tối thiểu, tối hậu: đều là \"nhất\".",
-    "da_duyet": false,
+    "da_duyet": true,
     "cap_nhat": "2026-12-12"
   },
   {
@@ -375,7 +375,7 @@
     ],
     "meo_nho": "Vô tiền là trước không có, khoáng hậu là sau để trống.",
     "chuan": "Chữ Hán của thành ngữ này được ghi theo cách viết phổ biến trong các sách giải nghĩa thành ngữ Hán Việt; nên đối chiếu lại khi có điều kiện.",
-    "da_duyet": false,
+    "da_duyet": true,
     "cap_nhat": "2026-12-12"
   },
   {
@@ -406,7 +406,7 @@
       "Có thể nói gọn là \"bất tỉnh\"; thêm \"nhân sự\" để nhấn mạnh mức độ mê man hoàn toàn."
     ],
     "meo_nho": "Bất tỉnh nhân sự: không biết gì việc đời, không phải việc phòng nhân sự.",
-    "da_duyet": false,
+    "da_duyet": true,
     "cap_nhat": "2026-12-12"
   },
   {
@@ -437,7 +437,7 @@
       "\"Thân\" (親) ở đây là người thân, họ hàng (như \"thân thích\", \"song thân\"), không phải thân thể."
     ],
     "meo_nho": "Tứ cố là nhìn bốn phía: chiếu cố, cố vấn đều là \"nhìn tới\".",
-    "da_duyet": false,
+    "da_duyet": true,
     "cap_nhat": "2026-12-12"
   },
   {
@@ -466,7 +466,7 @@
       "Phép thử: thay \"hiếu\" bằng \"thích\". \"Thích học\", \"thích khách tới chơi\", \"thích điều lạ\" đều hợp nghĩa, nên đó là chữ 好."
     ],
     "meo_nho": "Hiếu kỳ, hiếu học, hiếu khách: đọc \"hiếu\" thành \"thích\".",
-    "da_duyet": false,
+    "da_duyet": true,
     "cap_nhat": "2026-12-12"
   }
 ]
