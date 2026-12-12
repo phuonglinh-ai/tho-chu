@@ -1,0 +1,1804 @@
+[
+  {
+    "id": "ct-lam-sang",
+    "dang": "hieu_sai",
+    "tieu_de": "lâm sàng",
+    "nhan": ["Hán Việt"],
+    "tom_tat": "\"Lâm sàng\" là ở bên giường bệnh, tức là trực tiếp khám và chữa trên người bệnh; \"sàng\" là cái giường, không phải sàng lọc.",
+    "dung": [
+      {
+        "tu": "lâm sàng",
+        "han": "臨床",
+        "giai_nghia": "Thuộc về việc trực tiếp khám, theo dõi, chữa trị người bệnh (khác với nghiên cứu trong phòng thí nghiệm).",
+        "vi_du": "Sinh viên y năm thứ tư bắt đầu đi thực tập lâm sàng ở bệnh viện.",
+        "yeu_to": [
+          { "chu": "lâm", "han": "臨", "nghia": "đến gần, ở ngay bên (như trong \"lâm chung\", \"lâm thời\")" },
+          { "chu": "sàng", "han": "床", "nghia": "cái giường (ở đây là giường bệnh)", "nham": "\"sàng\" là sàng lọc, sàng sảy, nên \"lâm sàng\" bị hiểu là \"sàng lọc bệnh\"" }
+        ]
+      }
+    ],
+    "hieu_nham": [
+      { "cach_hieu": "thử nghiệm lâm sàng là thử nghiệm để sàng lọc, chọn lọc", "ghi_chu": "Thử nghiệm lâm sàng là thử thuốc hay cách điều trị trên người bệnh hoặc người tình nguyện, sau khi đã thử trong phòng thí nghiệm. Không có chuyện sàng lọc trong nghĩa của từ." }
+    ],
+    "giai_thich": [
+      "\"Lâm\" (臨) là đến gần, \"sàng\" (床) là giường. Nghĩa đen của \"lâm sàng\" là \"đến bên giường bệnh\": việc của thầy thuốc trực tiếp khám và chữa.",
+      "\"Triệu chứng lâm sàng\" là triệu chứng thấy được khi khám người bệnh. Các xét nghiệm hỗ trợ (xét nghiệm máu, chụp chiếu...) gọi là \"cận lâm sàng\"."
+    ],
+    "meo_nho": "Lâm sàng là bên giường bệnh; cận lâm sàng là xét nghiệm đứng bên cạnh.",
+    "da_duyet": false,
+    "cap_nhat": "2026-12-12"
+  },
+  {
+    "id": "ct-co-nhan",
+    "dang": "hieu_sai",
+    "tieu_de": "cố nhân",
+    "nhan": ["Hán Việt"],
+    "tom_tat": "\"Cố nhân\" là người quen cũ, bạn cũ, có khi là người thương cũ; trong tiếng Việt hiện nay ít dùng để chỉ người đã mất.",
+    "dung": [
+      {
+        "tu": "cố nhân",
+        "han": "故人",
+        "giai_nghia": "Người quen biết từ trước, bạn cũ, người thương cũ.",
+        "vi_du": "Gặp lại cố nhân nơi đất khách, hai người ngồi kể chuyện đến khuya.",
+        "yeu_to": [
+          { "chu": "cố", "han": "故", "nghia": "cũ, xưa (như trong \"cố hương\", \"cố đô\", \"cố tri\")", "nham": "\"cố\" là đã mất, như trong \"cố nhạc sĩ\", \"người quá cố\"" },
+          { "chu": "nhân", "han": "人", "nghia": "người" }
+        ]
+      }
+    ],
+    "hieu_nham": [
+      { "cach_hieu": "cố nhân là người đã khuất", "ghi_chu": "Chữ \"cố\" (故) đúng là có nghĩa \"đã mất\" trong cách nói \"cố + chức danh, tên người\". Nhưng \"cố nhân\" trong văn thơ tiếng Việt chủ yếu chỉ người cũ, bạn cũ." }
+    ],
+    "giai_thich": [
+      "\"Cố\" (故) có hai nét nghĩa gần nhau: \"cũ, xưa\" (\"cố hương\" là quê cũ, \"cố đô\" là kinh đô cũ) và \"đã chết\" (\"nhà văn quá cố\", \"cố nhạc sĩ\"). Trong \"cố nhân\", nét nghĩa thường dùng là \"cũ\".",
+      "Khi muốn nói người đã mất, tiếng Việt thường dùng \"người quá cố\", \"người đã khuất\"."
+    ],
+    "meo_nho": "Cố nhân như cố hương: người cũ, quê cũ.",
+    "chuan": "Trong Hán văn, \"cố nhân\" có khi cũng chỉ người đã chết, và một số từ điển tiếng Việt ghi cả nghĩa này. Ở đây chỉ lưu ý cách dùng phổ biến, không coi cách hiểu \"người đã khuất\" là sai hoàn toàn.",
+    "da_duyet": false,
+    "cap_nhat": "2026-12-12"
+  },
+  {
+    "id": "ct-mao-muoi",
+    "dang": "hieu_sai",
+    "tieu_de": "mạo muội",
+    "nhan": ["Hán Việt"],
+    "tom_tat": "\"Mạo muội\" là liều làm, liều nói điều mình chưa chắc có phải phép không; \"muội\" là tối, không rõ, không phải em gái.",
+    "dung": [
+      {
+        "tu": "mạo muội",
+        "han": "冒昧",
+        "giai_nghia": "Đánh liều, đường đột làm hay nói điều gì khi biết có thể không phải phép (thường dùng khi nói khiêm tốn về mình).",
+        "vi_du": "Tôi xin mạo muội góp một ý nhỏ.",
+        "yeu_to": [
+          { "chu": "mạo", "han": "冒", "nghia": "liều, xông pha bất chấp (như \"mạo hiểm\")" },
+          { "chu": "muội", "han": "昧", "nghia": "tối, mờ, không sáng suốt (như \"ngu muội\", \"mông muội\")", "nham": "\"muội\" là em gái (妹), như trong \"tỷ muội\", \"hiền muội\"" }
+        ]
+      }
+    ],
+    "hieu_nham": [
+      { "cach_hieu": "\"mạo muội\" có dính dáng đến \"muội\" là em gái, hoặc là lời lẽ riêng của nữ giới", "ghi_chu": "Hai chữ \"muội\" khác nhau. \"Mạo muội\" dùng cho cả nam lẫn nữ, khi muốn nói khiêm nhường rằng mình liều nói, liều làm." }
+    ],
+    "giai_thich": [
+      "\"Mạo\" (冒) là liều, bất chấp; \"muội\" (昧) là tối, không rõ. Mạo muội là liều làm khi chưa rõ có nên hay không, nên thường đi trong lời khiêm tốn: \"xin mạo muội\", \"tôi mạo muội hỏi\".",
+      "Vì là lời tự hạ mình, không nên dùng \"mạo muội\" cho việc làm của người đối diện: nói \"anh mạo muội\" thành ra chê người ta liều lĩnh, thiếu phép."
+    ],
+    "meo_nho": "Mạo muội là mạo hiểm lúc mông muội: liều khi chưa rõ.",
+    "lien_quan": ["ct-dao-mao"],
+    "da_duyet": false,
+    "cap_nhat": "2026-12-12"
+  },
+  {
+    "id": "ct-hong-nhan-bac-menh",
+    "dang": "hieu_sai",
+    "tieu_de": "hồng nhan bạc mệnh",
+    "nhan": ["Hán Việt", "thành ngữ"],
+    "tom_tat": "\"Bạc\" trong \"hồng nhan bạc mệnh\" là mỏng: người đẹp thường có số phận mỏng manh, lận đận. Câu này không chê người đẹp bạc tình.",
+    "dung": [
+      {
+        "tu": "hồng nhan bạc mệnh",
+        "han": "紅顏薄命",
+        "giai_nghia": "Người con gái đẹp thường gặp số phận không may, cuộc đời long đong hoặc ngắn ngủi.",
+        "vi_du": "Nhắc đến Thúy Kiều, người ta hay nhắc đến chữ \"hồng nhan bạc mệnh\".",
+        "yeu_to": [
+          { "chu": "hồng", "han": "紅", "nghia": "đỏ" },
+          { "chu": "nhan", "han": "顏", "nghia": "mặt, nét mặt (\"hồng nhan\" là má hồng, chỉ người đẹp)" },
+          { "chu": "bạc", "han": "薄", "nghia": "mỏng, ít ỏi (như \"mỏng manh\", \"đạm bạc\")", "nham": "\"bạc\" là bạc tình, phụ bạc, nên câu này bị hiểu là \"người đẹp hay bạc tình\"" },
+          { "chu": "mệnh", "han": "命", "nghia": "số mệnh, số phận" }
+        ]
+      }
+    ],
+    "hieu_nham": [
+      { "cach_hieu": "hồng nhan bạc mệnh là người đẹp thì hay phụ tình, bạc bẽo", "ghi_chu": "Câu nói về số phận người đẹp, không phê phán tính nết. \"Bạc mệnh\" là mệnh mỏng: phúc phận ít, dễ gặp truân chuyên." }
+    ],
+    "giai_thich": [
+      "\"Bạc\" (薄) là mỏng. \"Bạc mệnh\" là số phận mỏng manh; \"bạc phận\", \"phận bạc\" cũng cùng nghĩa.",
+      "\"Bạc tình\" cũng dùng chữ \"bạc\" này (tình mỏng, tức ít tình nghĩa). Nhưng trong \"bạc mệnh\", chữ \"bạc\" đi với \"mệnh\", nói về số phận chứ không nói về tấm lòng."
+    ],
+    "meo_nho": "Bạc mệnh là mệnh mỏng; bạc tình mới là lòng mỏng.",
+    "lien_quan": ["ct-da-doan", "ct-doan-truong"],
+    "da_duyet": false,
+    "cap_nhat": "2026-12-12"
+  },
+  {
+    "id": "ct-thuong-hai-tang-dien",
+    "dang": "hieu_sai",
+    "tieu_de": "thương hải tang điền",
+    "nhan": ["Hán Việt", "thành ngữ"],
+    "tom_tat": "\"Tang điền\" là ruộng dâu, không dính gì đến tang tóc: biển xanh hóa ruộng dâu, chỉ cuộc đời đổi thay lớn lao.",
+    "dung": [
+      {
+        "tu": "thương hải tang điền",
+        "han": "滄海桑田",
+        "giai_nghia": "Biển xanh biến thành ruộng dâu; chỉ sự thay đổi lớn lao của cuộc đời, của thời thế.",
+        "vi_du": "Mấy chục năm mới về, làng cũ đã thương hải tang điền, không còn nhận ra.",
+        "yeu_to": [
+          { "chu": "thương", "han": "滄", "nghia": "xanh thẫm (màu nước biển)", "nham": "\"thương\" là thương đau (傷)" },
+          { "chu": "hải", "han": "海", "nghia": "biển" },
+          { "chu": "tang", "han": "桑", "nghia": "cây dâu (lá nuôi tằm)", "nham": "\"tang\" là tang tóc, đám tang (喪)" },
+          { "chu": "điền", "han": "田", "nghia": "ruộng" }
+        ]
+      }
+    ],
+    "hieu_nham": [
+      { "cach_hieu": "thương hải tang điền là nỗi đau thương, tang tóc", "ghi_chu": "Thành ngữ nói về sự đổi thay, không nhất thiết là chuyện buồn. Dễ hiểu lầm vì \"thương\" và \"tang\" gợi tới \"thương đau\", \"tang tóc\"." }
+    ],
+    "giai_thich": [
+      "\"Thương hải\" là biển xanh, \"tang điền\" là ruộng dâu. Biển cạn thành ruộng là hình ảnh của thời gian rất dài và đổi thay rất lớn.",
+      "Truyện Kiều mở đầu bằng ý này: \"cuộc bể dâu\". \"Bể dâu\" chính là cách nói thuần Việt của \"thương hải tang điền\"."
+    ],
+    "meo_nho": "Thương hải tang điền là bể dâu: biển hóa ruộng dâu.",
+    "lien_quan": ["ct-tang-thuong"],
+    "da_duyet": false,
+    "cap_nhat": "2026-12-12"
+  },
+  {
+    "id": "ct-tang-thuong",
+    "dang": "hieu_sai",
+    "tieu_de": "tang thương",
+    "nhan": ["Hán Việt"],
+    "tom_tat": "\"Tang thương\" là ruộng dâu và biển xanh, rút từ \"thương hải tang điền\", chỉ những đổi thay lớn của cuộc đời; từ này không ghép từ \"tang tóc\" và \"đau thương\".",
+    "dung": [
+      {
+        "tu": "tang thương",
+        "han": "桑滄",
+        "giai_nghia": "Những biến đổi lớn lao, thường kèm nhiều vất vả, mất mát, mà con người hay đất nước trải qua.",
+        "vi_du": "Gương mặt bà hằn dấu tang thương của mấy cuộc chiến tranh.",
+        "yeu_to": [
+          { "chu": "tang", "han": "桑", "nghia": "cây dâu (ruộng dâu)", "nham": "\"tang\" là tang tóc (喪)" },
+          { "chu": "thương", "han": "滄", "nghia": "biển xanh (rút từ \"thương hải\")", "nham": "\"thương\" là đau thương (傷)" }
+        ]
+      }
+    ],
+    "hieu_nham": [
+      { "cach_hieu": "tang thương là tang tóc và đau thương", "ghi_chu": "Cách hiểu rất phổ biến, vì nghĩa bóng của từ cũng gần với mất mát. Nhưng gốc của từ là hình ảnh ruộng dâu và biển xanh, nhấn vào sự đổi thay." }
+    ],
+    "giai_thich": [
+      "\"Tang thương\" là \"ruộng dâu, biển xanh\", rút gọn từ thành ngữ \"thương hải tang điền\". Tiếng Hán hiện đại thường viết theo thứ tự \"thương tang\" (滄桑); tiếng Việt quen nói \"tang thương\".",
+      "Vì đổi thay lớn thường đi kèm mất mát, nghĩa của từ trong tiếng Việt nghiêng về buồn thương. Dùng \"tang thương\" cho cảnh đau buồn là đúng; chỉ có lời giải thích \"tang tóc cộng đau thương\" là không đúng gốc."
+    ],
+    "meo_nho": "Tang thương là dâu và biển: bãi bể nương dâu.",
+    "chuan": "Thứ tự chữ 桑滄 ứng với cách đọc tiếng Việt \"tang thương\"; tiếng Hán hiện đại thường viết 滄桑. Nên đối chiếu lại khi cần dẫn chữ Hán.",
+    "lien_quan": ["ct-thuong-hai-tang-dien"],
+    "da_duyet": false,
+    "cap_nhat": "2026-12-12"
+  },
+  {
+    "id": "ct-tam-phuc",
+    "dang": "hieu_sai",
+    "tieu_de": "tâm phúc",
+    "nhan": ["Hán Việt"],
+    "tom_tat": "\"Tâm phúc\" là tim và bụng: người thân tín như ruột gan của mình; \"phúc\" ở đây là bụng, không phải phúc đức.",
+    "dung": [
+      {
+        "tu": "tâm phúc",
+        "han": "心腹",
+        "giai_nghia": "Rất thân cận, được tin cậy hoàn toàn, có thể giao việc kín (thường nói \"người tâm phúc\", \"kẻ tâm phúc\").",
+        "vi_du": "Ông chỉ giao việc này cho mấy người tâm phúc.",
+        "yeu_to": [
+          { "chu": "tâm", "han": "心", "nghia": "tim, lòng" },
+          { "chu": "phúc", "han": "腹", "nghia": "bụng (như \"phúc mạc\" là màng bụng)", "nham": "\"phúc\" là phúc đức, may mắn (福), nên \"tâm phúc\" bị hiểu là \"lòng tốt, có phúc\"" }
+        ]
+      }
+    ],
+    "hieu_nham": [
+      { "cach_hieu": "người tâm phúc là người có tấm lòng phúc hậu", "ghi_chu": "\"Tâm phúc\" nói về độ thân tín, không khen tính nết. Tay chân thân tín của một tên trùm cũng gọi là \"kẻ tâm phúc\"." }
+    ],
+    "giai_thich": [
+      "\"Tâm\" là tim, \"phúc\" (腹) là bụng. Tim và bụng là chỗ sâu kín nhất trong người, nên \"tâm phúc\" chỉ người gần gũi như ruột gan, biết hết chuyện kín.",
+      "Đừng nhầm với \"phúc hậu\" là hiền lành, nhân từ: hai chữ \"phúc\" khác nhau."
+    ],
+    "meo_nho": "Tâm phúc là tim với bụng: thân như ruột gan.",
+    "lien_quan": ["ct-phe-phu"],
+    "da_duyet": false,
+    "cap_nhat": "2026-12-12"
+  },
+  {
+    "id": "ct-phe-phu",
+    "dang": "hieu_sai",
+    "tieu_de": "phế phủ",
+    "nhan": ["Hán Việt"],
+    "tom_tat": "\"Phế phủ\" là phổi và ruột gan, chỉ tận đáy lòng; \"phế\" ở đây là phổi, không phải bỏ đi.",
+    "dung": [
+      {
+        "tu": "phế phủ",
+        "han": "肺腑",
+        "giai_nghia": "Tận đáy lòng, từ tình cảm sâu kín, chân thành nhất (thường nói \"lời nói từ phế phủ\", \"cảm động đến phế phủ\").",
+        "vi_du": "Đó là những lời từ phế phủ của một người mẹ.",
+        "yeu_to": [
+          { "chu": "phế", "han": "肺", "nghia": "phổi (như \"phế quản\", \"phế nang\")", "nham": "\"phế\" là bỏ đi, hư hỏng (廢), như \"phế liệu\", \"phế phẩm\"" },
+          { "chu": "phủ", "han": "腑", "nghia": "các cơ quan trong bụng (như \"ngũ tạng lục phủ\")" }
+        ]
+      }
+    ],
+    "hieu_nham": [
+      { "cach_hieu": "\"lời từ phế phủ\" là lời bỏ đi, lời vô dụng", "ghi_chu": "Ngược hẳn nghĩa: \"lời từ phế phủ\" là lời chân thành nhất. Dễ hiểu sai khi chỉ quen \"phế\" trong \"phế liệu\", \"phế thải\"." }
+    ],
+    "giai_thich": [
+      "\"Phế\" (肺) là phổi, \"phủ\" (腑) là các cơ quan trong bụng. Phổi và ruột gan là phần sâu nhất bên trong con người, nên \"từ phế phủ\" là từ tận đáy lòng.",
+      "Tiếng Việt có cách nói tương tự: \"từ đáy lòng\", \"tận ruột gan\"."
+    ],
+    "meo_nho": "Phế phủ như phế quản: phổi, ruột gan, tận trong lòng.",
+    "lien_quan": ["ct-tam-phuc"],
+    "da_duyet": false,
+    "cap_nhat": "2026-12-12"
+  },
+  {
+    "id": "ct-tham-can-co-de",
+    "dang": "hieu_sai",
+    "tieu_de": "thâm căn cố đế",
+    "nhan": ["Hán Việt", "thành ngữ"],
+    "tom_tat": "\"Đế\" trong \"thâm căn cố đế\" là cái cuống: rễ sâu, cuống chắc, chỉ thói quen, tư tưởng đã bám rất chặt.",
+    "dung": [
+      {
+        "tu": "thâm căn cố đế",
+        "han": "深根固蒂",
+        "giai_nghia": "Đã ăn sâu, bám chặt từ lâu, khó thay đổi, khó nhổ bỏ (thường nói về thói quen xấu, định kiến).",
+        "vi_du": "Tư tưởng trọng nam khinh nữ còn thâm căn cố đế ở nhiều nơi.",
+        "yeu_to": [
+          { "chu": "thâm", "han": "深", "nghia": "sâu" },
+          { "chu": "căn", "han": "根", "nghia": "rễ (như \"căn nguyên\", \"căn bản\")" },
+          { "chu": "cố", "han": "固", "nghia": "bền, chắc (như \"kiên cố\", \"củng cố\")" },
+          { "chu": "đế", "han": "蒂", "nghia": "cuống (của hoa, quả)", "nham": "\"đế\" là chân đế, bệ đỡ, hoặc là vua (帝)" }
+        ]
+      }
+    ],
+    "hieu_nham": [
+      { "cach_hieu": "\"đế\" là phần đế, bệ đỡ ở dưới cùng", "ghi_chu": "Nghĩa chung của thành ngữ thường được hiểu đúng (đã ăn sâu, khó bỏ), nhưng ít ai biết \"đế\" là cái cuống. Rễ sâu, cuống chắc: cây bám đất, quả bám cành." }
+    ],
+    "giai_thich": [
+      "Bốn tiếng ghép thành hai cặp: \"thâm căn\" (rễ sâu) và \"cố đế\" (cuống chắc). Cây rễ sâu thì khó nhổ, quả cuống chắc thì khó rụng.",
+      "Thành ngữ thường dùng cho cái xấu khó bỏ, ít khi dùng để khen."
+    ],
+    "meo_nho": "Rễ sâu, cuống chắc: thâm căn cố đế.",
+    "da_duyet": false,
+    "cap_nhat": "2026-12-12"
+  },
+  {
+    "id": "ct-khuc-chiet",
+    "dang": "hieu_sai",
+    "tieu_de": "khúc chiết",
+    "nhan": ["Hán Việt"],
+    "tom_tat": "\"Khúc chiết\" trong tiếng Việt là rõ ràng, mạch lạc, có đầu có đuôi; không phải quanh co, rắc rối.",
+    "dung": [
+      {
+        "tu": "khúc chiết",
+        "han": "曲折",
+        "giai_nghia": "(Lời nói, câu văn, cách trình bày) rõ ràng, mạch lạc, từng ý được tách bạch rành mạch.",
+        "vi_du": "Bản báo cáo trình bày khúc chiết, ai đọc cũng hiểu.",
+        "yeu_to": [
+          { "chu": "khúc", "han": "曲", "nghia": "đoạn, khúc (cũng có nghĩa là cong)", "nham": "\"khúc\" là khúc khuỷu, quanh co, nên \"khúc chiết\" bị hiểu là \"vòng vèo, rắc rối\"" },
+          { "chu": "chiết", "han": "折", "nghia": "gập, bẻ (thành từng đoạn)" }
+        ]
+      }
+    ],
+    "hieu_nham": [
+      { "cach_hieu": "khúc chiết là quanh co, rắc rối, khó hiểu", "ghi_chu": "Cách hiểu này ngược nghĩa trong tiếng Việt. Nói \"lời văn khúc chiết\" là khen, không phải chê." }
+    ],
+    "giai_thich": [
+      "Trong tiếng Hán, 曲折 có nghĩa là quanh co, gập ghềnh. Tiếng Việt dùng theo một nét nghĩa khác: chia ra từng khúc, từng đoạn rõ ràng, nên \"khúc chiết\" là rành mạch.",
+      "Muốn nói quanh co, rắc rối, dùng \"khúc khuỷu\", \"vòng vèo\", \"quanh co\", không dùng \"khúc chiết\"."
+    ],
+    "meo_nho": "Khúc chiết là chia từng khúc: rõ từng đoạn, không vòng vo.",
+    "chuan": "Nghĩa \"rõ ràng, mạch lạc\" là nghĩa các từ điển tiếng Việt ghi cho \"khúc chiết\". Nghĩa \"quanh co\" là nghĩa của từ này trong tiếng Hán; không nên đem nghĩa đó vào câu tiếng Việt.",
+    "lien_quan": ["ro-rang"],
+    "da_duyet": false,
+    "cap_nhat": "2026-12-12"
+  },
+  {
+    "id": "ct-tien-phong-xung-phong",
+    "dang": "hieu_sai",
+    "tieu_de": "tiên phong / xung phong",
+    "nhan": ["Hán Việt"],
+    "tom_tat": "\"Phong\" trong \"tiên phong\", \"xung phong\" là mũi nhọn của gươm giáo, không phải gió hay phong trào.",
+    "dung": [
+      {
+        "tu": "tiên phong",
+        "han": "先鋒",
+        "giai_nghia": "Đi đầu, mở đường (nghĩa gốc là đội quân đi trước); người hay đơn vị đi đầu trong một việc.",
+        "vi_du": "Hợp tác xã này đi tiên phong trong việc trồng lúa hữu cơ.",
+        "yeu_to": [
+          { "chu": "tiên", "han": "先", "nghia": "trước" },
+          { "chu": "phong", "han": "鋒", "nghia": "mũi nhọn của binh khí (như \"phong mang\")", "nham": "\"phong\" là gió (風), như \"phong trào\", \"phong cách\"" }
+        ]
+      },
+      {
+        "tu": "xung phong",
+        "han": "衝鋒",
+        "giai_nghia": "Xông lên đánh địch (nghĩa gốc); tự nguyện nhận làm trước một việc khó.",
+        "vi_du": "Cả lớp im lặng, chỉ có Lan xung phong lên bảng.",
+        "yeu_to": [
+          { "chu": "xung", "han": "衝", "nghia": "xông tới, lao vào" },
+          { "chu": "phong", "han": "鋒", "nghia": "mũi nhọn (mũi giáo của đội quân)" }
+        ]
+      }
+    ],
+    "hieu_nham": [
+      { "cach_hieu": "\"phong\" là gió: tiên phong là đón gió trước, xung phong là lao vào gió", "ghi_chu": "Hình ảnh nghe hợp lý nhưng không đúng gốc. \"Phong\" là mũi giáo: tiên phong là mũi nhọn đi trước, xung phong là xông lên như mũi nhọn." }
+    ],
+    "giai_thich": [
+      "\"Phong\" (鋒) là phần sắc nhọn của gươm giáo; \"tiên phong\" là đội quân làm mũi nhọn đi trước.",
+      "Khác với \"phong\" (風) là gió trong \"phong trào\", \"phong cách\", hay trong \"tiên phong đạo cốt\" (仙風道骨, dáng vẻ thanh cao như tiên). Hai cụm \"tiên phong\" đọc như nhau nhưng khác cả hai chữ."
+    ],
+    "meo_nho": "Tiên phong, xung phong: mũi giáo đi đầu.",
+    "da_duyet": false,
+    "cap_nhat": "2026-12-12"
+  },
+  {
+    "id": "ct-tri-ky",
+    "dang": "hieu_sai",
+    "tieu_de": "tri kỷ",
+    "nhan": ["Hán Việt"],
+    "tom_tat": "\"Tri kỷ\" là hiểu được mình; \"kỷ\" là bản thân, không phải kỷ niệm.",
+    "dung": [
+      {
+        "tu": "tri kỷ",
+        "han": "知己",
+        "giai_nghia": "Người hiểu thấu lòng mình, bạn rất thân (thường nói \"bạn tri kỷ\", \"tri âm tri kỷ\").",
+        "vi_du": "Đời người có được một người bạn tri kỷ đã là may.",
+        "yeu_to": [
+          { "chu": "tri", "han": "知", "nghia": "biết, hiểu" },
+          { "chu": "kỷ", "han": "己", "nghia": "mình, bản thân (như \"ích kỷ\", \"vị kỷ\", \"khắc kỷ\")", "nham": "\"kỷ\" là kỷ niệm (紀), nên \"tri kỷ\" bị hiểu là \"người có nhiều kỷ niệm với mình\"" }
+        ]
+      }
+    ],
+    "hieu_nham": [
+      { "cach_hieu": "bạn tri kỷ là bạn có nhiều kỷ niệm chung, bạn lâu năm", "ghi_chu": "Quen lâu năm chưa chắc là tri kỷ. Tri kỷ là người hiểu mình, có khi mới gặp đã hiểu." }
+    ],
+    "giai_thich": [
+      "\"Tri\" (知) là biết, \"kỷ\" (己) là mình. Tri kỷ là \"biết mình\", tức người thấu hiểu mình.",
+      "Chữ \"kỷ\" này có trong \"ích kỷ\" (lợi cho mình), \"vị kỷ\" (vì mình), \"khắc kỷ\" (kiềm chế mình). \"Tri âm\" (hiểu tiếng đàn) cũng chỉ bạn hiểu nhau, nên hay đi đôi: \"tri âm tri kỷ\"."
+    ],
+    "meo_nho": "Tri kỷ như ích kỷ: chữ \"kỷ\" là mình.",
+    "lien_quan": ["ct-khac-ky", "ich-ky"],
+    "da_duyet": false,
+    "cap_nhat": "2026-12-12"
+  },
+  {
+    "id": "ct-khac-ky",
+    "dang": "hieu_sai",
+    "tieu_de": "khắc kỷ",
+    "nhan": ["Hán Việt"],
+    "tom_tat": "\"Khắc kỷ\" là tự kiềm chế bản thân; \"khắc\" là thắng, chế ngự, không phải khắc nghiệt với người khác.",
+    "dung": [
+      {
+        "tu": "khắc kỷ",
+        "han": "克己",
+        "giai_nghia": "Tự kiềm chế ham muốn, cảm xúc của mình; sống nghiêm khắc với bản thân.",
+        "vi_du": "Ông sống khắc kỷ, ăn mặc giản dị, không bao giờ để cơn giận lấn át.",
+        "yeu_to": [
+          { "chu": "khắc", "han": "克", "nghia": "thắng, chế ngự (như \"khắc phục\", \"khắc chế\")", "nham": "\"khắc\" là khắc nghiệt, hà khắc (刻)" },
+          { "chu": "kỷ", "han": "己", "nghia": "mình, bản thân" }
+        ]
+      }
+    ],
+    "hieu_nham": [
+      { "cach_hieu": "khắc kỷ là khó tính, khắc nghiệt với mọi người", "ghi_chu": "Người khắc kỷ nghiêm với chính mình, chưa chắc nghiêm với người khác. \"Khắc kỷ\" thường mang ý khen." }
+    ],
+    "giai_thich": [
+      "\"Khắc\" (克) là thắng, chế ngự, cùng chữ với \"khắc phục\", \"khắc chế\". \"Kỷ\" (己) là mình. Khắc kỷ là thắng được chính mình.",
+      "Từ này còn dùng để gọi tên một trường phái triết học Hy Lạp cổ (chủ nghĩa khắc kỷ), đề cao sống điềm tĩnh, làm chủ cảm xúc."
+    ],
+    "meo_nho": "Khắc kỷ là khắc phục chính mình.",
+    "lien_quan": ["ct-tri-ky", "khac-phuc"],
+    "da_duyet": false,
+    "cap_nhat": "2026-12-12"
+  },
+  {
+    "id": "ct-thich-khach",
+    "dang": "hieu_sai",
+    "tieu_de": "thích khách",
+    "nhan": ["Hán Việt"],
+    "tom_tat": "\"Thích khách\" là kẻ ám sát; \"thích\" là đâm, không phải yêu thích, còn \"khách\" là người làm việc ấy, không phải khách đến chơi.",
+    "dung": [
+      {
+        "tu": "thích khách",
+        "han": "刺客",
+        "giai_nghia": "Kẻ lén giết một nhân vật quan trọng, thường bằng dao kiếm (từ hay gặp trong truyện, phim cổ trang).",
+        "vi_du": "Trong truyện, thích khách nấp sau rèm chờ nhà vua đi qua.",
+        "yeu_to": [
+          { "chu": "thích", "han": "刺", "nghia": "đâm (như trong \"kích thích\")", "nham": "\"thích\" là ưa thích, nên \"thích khách\" bị đoán là \"người thích tiếp khách\"" },
+          { "chu": "khách", "han": "客", "nghia": "người làm một việc gì đó (như \"chính khách\", \"kiếm khách\")" }
+        ]
+      }
+    ],
+    "hieu_nham": [
+      { "cach_hieu": "thích khách là người hiếu khách, thích tiếp khách", "ghi_chu": "Kiểu đoán theo nghĩa thuần Việt của \"thích\". Từ này ít gặp ngoài truyện kiếm hiệp, phim cổ trang, nên dễ đoán sai khi chỉ thấy trên giấy." }
+    ],
+    "giai_thich": [
+      "\"Thích\" (刺) là đâm. Cùng chữ này có \"kích thích\" (đâm vào cho động), \"thích chữ\" (xăm chữ lên da).",
+      "\"Khách\" (客) trong nhiều từ Hán Việt không phải khách mời mà là người làm một việc: \"chính khách\" (người làm chính trị), \"kiếm khách\" (người giỏi kiếm), \"mặc khách\" (người cầm bút)."
+    ],
+    "meo_nho": "Thích khách là kẻ đâm: \"thích\" như kích thích.",
+    "lien_quan": ["ct-tao-nhan-mac-khach"],
+    "da_duyet": false,
+    "cap_nhat": "2026-12-12"
+  },
+  {
+    "id": "ct-tuy-nghi",
+    "dang": "hieu_sai",
+    "tieu_de": "tùy nghi",
+    "nhan": ["Hán Việt"],
+    "tom_tat": "\"Tùy nghi\" là tùy theo chỗ thích hợp; \"nghi\" ở đây là hợp, không phải nghi ngờ.",
+    "dung": [
+      {
+        "tu": "tùy nghi",
+        "han": "隨宜",
+        "giai_nghia": "Tùy theo hoàn cảnh mà làm cho thích hợp; được tùy ý xử lý (hay gặp trong văn bản: \"tùy nghi sử dụng\").",
+        "vi_du": "Kinh phí còn lại giao đơn vị tùy nghi sử dụng.",
+        "yeu_to": [
+          { "chu": "tùy", "han": "隨", "nghia": "theo" },
+          { "chu": "nghi", "han": "宜", "nghia": "thích hợp, nên (như \"tiện nghi\", \"thích nghi\")", "nham": "\"nghi\" là nghi ngờ (疑), như \"khả nghi\", \"nghi vấn\"" }
+        ]
+      }
+    ],
+    "hieu_nham": [
+      { "cach_hieu": "tùy nghi là tùy theo nghi ngờ, hoặc dùng khi chưa chắc chắn", "ghi_chu": "Hiểu theo chữ \"nghi\" quen thuộc nhất. Thật ra \"tùy nghi sử dụng\" là được dùng linh hoạt theo việc, không có chuyện nghi ngờ." }
+    ],
+    "giai_thich": [
+      "Chữ \"nghi\" (宜) là thích hợp, có trong \"tiện nghi\" (tiện và hợp), \"thích nghi\" (hợp với), \"nghi gia nghi thất\" (hợp với cửa nhà, chỉ cô gái đảm đang).",
+      "Chữ \"nghi\" (疑) là ngờ, có trong \"nghi ngờ\", \"khả nghi\", \"đa nghi\". Hai chữ đọc giống nhau, nghĩa khác hẳn."
+    ],
+    "meo_nho": "Tùy nghi như thích nghi: theo chỗ hợp.",
+    "da_duyet": false,
+    "cap_nhat": "2026-12-12"
+  },
+  {
+    "id": "ct-dao-mao",
+    "dang": "hieu_sai",
+    "tieu_de": "đạo mạo",
+    "nhan": ["Hán Việt"],
+    "tom_tat": "\"Đạo mạo\" là dáng vẻ nghiêm trang, đạo đức; \"mạo\" là dáng vẻ bề ngoài, không phải giả mạo.",
+    "dung": [
+      {
+        "tu": "đạo mạo",
+        "han": "道貌",
+        "giai_nghia": "Có dáng vẻ nghiêm trang, chững chạc, ra vẻ người đứng đắn (có khi dùng với ý hơi mỉa).",
+        "vi_du": "Ông giáo già đạo mạo trong bộ khăn đóng áo dài.",
+        "yeu_to": [
+          { "chu": "đạo", "han": "道", "nghia": "đạo, đạo đức" },
+          { "chu": "mạo", "han": "貌", "nghia": "dáng vẻ, vẻ ngoài (như \"diện mạo\", \"dung mạo\", \"tướng mạo\")", "nham": "\"mạo\" là giả mạo (冒), nên \"đạo mạo\" bị hiểu là \"giả đạo đức\"" }
+        ]
+      }
+    ],
+    "hieu_nham": [
+      { "cach_hieu": "đạo mạo là đạo đức giả", "ghi_chu": "Từ này có khi mang ý mỉa (chỉ vẻ nghiêm trang bên ngoài), nhưng tự nó chỉ dáng vẻ. Nói một người \"đạo mạo\" không có nghĩa là bảo người đó giả dối." }
+    ],
+    "giai_thich": [
+      "\"Mạo\" (貌) là hình dáng, vẻ ngoài: \"diện mạo\" là vẻ mặt, \"dung mạo\" là dung nhan, \"tướng mạo\" là tướng người. \"Đạo mạo\" là vẻ ngoài của người có đạo đức.",
+      "Khác với \"mạo\" (冒) trong \"giả mạo\", \"mạo danh\", \"mạo hiểm\", nghĩa là liều, giả."
+    ],
+    "meo_nho": "Đạo mạo là diện mạo đạo đức.",
+    "chuan": "Tiếng Hán có thành ngữ \"đạo mạo ngạn nhiên\" (道貌岸然), thường dùng để mỉa kẻ ra vẻ đạo đức. Vì vậy sắc thái mỉa của \"đạo mạo\" là có thật; điều cần lưu ý chỉ là chữ \"mạo\" không có nghĩa \"giả\".",
+    "lien_quan": ["ct-mao-muoi"],
+    "da_duyet": false,
+    "cap_nhat": "2026-12-12"
+  },
+  {
+    "id": "ct-vong-nien",
+    "dang": "hieu_sai",
+    "tieu_de": "vong niên",
+    "nhan": ["Hán Việt"],
+    "tom_tat": "\"Bạn vong niên\" là bạn quên tuổi tác, tức bạn chênh nhau nhiều tuổi; \"vong\" là quên, không phải chết.",
+    "dung": [
+      {
+        "tu": "vong niên",
+        "han": "忘年",
+        "giai_nghia": "(Tình bạn) không kể tuổi tác, giữa những người chênh nhau nhiều tuổi (thường nói \"bạn vong niên\").",
+        "vi_du": "Cụ đồ và cậu sinh viên trở thành đôi bạn vong niên.",
+        "yeu_to": [
+          { "chu": "vong", "han": "忘", "nghia": "quên (như \"vong ân\", \"bị vong lục\")", "nham": "\"vong\" là chết, mất (亡), như \"vong hồn\", \"tử vong\", nên \"bạn vong niên\" bị hiểu là \"bạn đã mất\"" },
+          { "chu": "niên", "han": "年", "nghia": "năm, tuổi" }
+        ]
+      }
+    ],
+    "hieu_nham": [
+      { "cach_hieu": "bạn vong niên là người bạn đã qua đời", "ghi_chu": "Bạn vong niên là bạn còn sống, chỉ khác tuổi. \"Quên tuổi\" là không để ý đến chênh lệch tuổi khi kết bạn." }
+    ],
+    "giai_thich": [
+      "\"Vong\" (忘) là quên; chữ này có bộ \"tâm\" (lòng) ở dưới. Cùng chữ có \"vong ân bội nghĩa\" (quên ơn, trái nghĩa), \"bị vong lục\" (sổ ghi để khỏi quên).",
+      "Chữ \"vong\" (亡) là mất, chết: \"vong hồn\", \"vong quốc\", \"tử vong\". Hai chữ đọc như nhau."
+    ],
+    "meo_nho": "Vong niên như vong ân: quên tuổi, chứ không mất người.",
+    "da_duyet": false,
+    "cap_nhat": "2026-12-12"
+  },
+  {
+    "id": "ct-ai-ngai",
+    "dang": "hieu_sai",
+    "tieu_de": "ái ngại",
+    "nhan": ["Hán Việt"],
+    "tom_tat": "\"Ái ngại\" là không yên lòng vì thương người khác; dùng như \"ngại ngùng, e ngại cho bản thân\" là đã xa nghĩa gốc.",
+    "dung": [
+      {
+        "tu": "ái ngại",
+        "giai_nghia": "Cảm thấy không đành lòng, không yên tâm khi thấy người khác gặp khó khăn, vất vả.",
+        "vi_du": "Nhìn cụ già đội mưa bán vé số, ai cũng ái ngại.",
+        "yeu_to": [
+          { "chu": "ái", "han": "愛", "nghia": "thương, yêu", "nham": "tiếng \"ái\" bị bỏ qua, chỉ hiểu theo tiếng \"ngại\", nên \"ái ngại\" thành \"ngại ngùng\"" },
+          { "chu": "ngại", "nghia": "lo, e ngại" }
+        ]
+      }
+    ],
+    "hieu_nham": [
+      { "cach_hieu": "ái ngại là ngại ngùng, ngại làm một việc gì đó", "ghi_chu": "Câu \"tôi ái ngại khi phải phát biểu\" dùng từ này cho sự ngại của bản thân. Nghĩa gốc là áy náy, thương cảm cho người khác." }
+    ],
+    "giai_thich": [
+      "\"Ái\" là thương. \"Ái ngại\" là vừa thương vừa lo cho người khác: thấy người gặp cảnh khó mà mình không đành lòng.",
+      "Nói về sự ngại của chính mình, nên dùng \"ngại\", \"e ngại\", \"ngại ngùng\", \"ngần ngại\"."
+    ],
+    "meo_nho": "Ái ngại là ngại vì thương người.",
+    "chuan": "Một số từ điển ghi thêm nghĩa \"e ngại, ngần ngại\" vì cách dùng này đã khá phổ biến. Ở đây chỉ lưu ý nghĩa gốc là thương cảm cho người khác, không coi cách dùng mới là sai hoàn toàn. Không ghi chữ Hán cho cả từ vì chưa đối chiếu được.",
+    "da_duyet": false,
+    "cap_nhat": "2026-12-12"
+  },
+  {
+    "id": "ct-he-luy",
+    "dang": "hieu_sai",
+    "tieu_de": "hệ lụy",
+    "nhan": ["Hán Việt"],
+    "tom_tat": "\"Hệ lụy\" gốc là sự ràng buộc, vướng víu; \"lụy\" ở đây là liên lụy, không phải nước mắt.",
+    "dung": [
+      {
+        "tu": "hệ lụy",
+        "giai_nghia": "Sự ràng buộc, vướng víu làm khổ mình (nghĩa gốc); nay thường dùng chỉ hậu quả xấu kéo theo.",
+        "vi_du": "Quyết định vội vàng ấy để lại nhiều hệ lụy cho cả gia đình.",
+        "yeu_to": [
+          { "chu": "hệ", "nghia": "buộc, ràng (như \"liên hệ\", \"quan hệ\")" },
+          { "chu": "lụy", "han": "累", "nghia": "ràng buộc, làm liên lụy (như \"liên lụy\", \"phiền lụy\")", "nham": "\"lụy\" là nước mắt (như \"châu lụy\"), nên \"hệ lụy\" bị hiểu là \"chuyện đau buồn đẫm nước mắt\"" }
+        ]
+      }
+    ],
+    "hieu_nham": [
+      { "cach_hieu": "hệ lụy là nỗi đau buồn, nước mắt", "ghi_chu": "Từ này nói về sự kéo theo, ràng buộc, không nói về nước mắt. Hai tiếng \"lụy\" chỉ đọc giống nhau." }
+    ],
+    "giai_thich": [
+      "\"Hệ\" là buộc, \"lụy\" (累) là dính líu, làm phiền lụy. Hệ lụy là những ràng buộc, vướng mắc kéo theo.",
+      "Nghĩa \"hậu quả xấu kéo theo\" là nghĩa mở rộng, nay rất phổ biến trên báo chí. \"Lụy\" chỉ nước mắt (淚) là chữ khác, gặp trong thơ văn cũ: \"châu lụy\", \"lụy nhỏ\"."
+    ],
+    "meo_nho": "Hệ lụy là liên lụy kéo theo, không phải lụy rơi.",
+    "chuan": "Nghĩa gốc trong từ điển là \"sự ràng buộc làm khổ\"; nghĩa \"hậu quả xấu\" là nghĩa đã lan rộng và được nhiều từ điển mới ghi. Không ghi chữ Hán cho cả từ vì chữ \"hệ\" có hai cách viết (系, 繫) chưa đối chiếu.",
+    "da_duyet": false,
+    "cap_nhat": "2026-12-12"
+  },
+  {
+    "id": "ct-thien-co",
+    "dang": "hieu_sai",
+    "tieu_de": "thiên cổ",
+    "nhan": ["Hán Việt"],
+    "tom_tat": "\"Thiên cổ\" là nghìn xưa; \"người thiên cổ\" là người đã mất. \"Thiên\" ở đây là nghìn, không phải trời.",
+    "dung": [
+      {
+        "tu": "thiên cổ",
+        "han": "千古",
+        "giai_nghia": "Nghìn xưa, lâu đời; \"người thiên cổ\", \"về nơi thiên cổ\" là cách nói trang trọng chỉ người đã chết.",
+        "vi_du": "Ông đã thành người thiên cổ, chỉ còn lại những trang văn.",
+        "yeu_to": [
+          { "chu": "thiên", "han": "千", "nghia": "nghìn (như \"thiên lý\", \"thiên niên kỷ\")", "nham": "\"thiên\" là trời (天), nên \"về nơi thiên cổ\" bị hiểu là \"về trời\"" },
+          { "chu": "cổ", "han": "古", "nghia": "xưa" }
+        ]
+      }
+    ],
+    "hieu_nham": [
+      { "cach_hieu": "thiên cổ là cõi trời, \"về nơi thiên cổ\" là lên trời", "ghi_chu": "Nghĩa chung của câu (đã chết) không đổi, nhưng hình ảnh là đi vào nghìn năm xưa, trở thành người của quá khứ, không phải bay lên trời." }
+    ],
+    "giai_thich": [
+      "\"Thiên\" (千) là nghìn, \"cổ\" (古) là xưa. Thiên cổ là nghìn xưa: \"tiếng thơm thiên cổ\", \"hận thiên cổ\".",
+      "Cùng chữ \"thiên\" (千) có \"thiên thu\" (nghìn mùa thu, chỉ mãi mãi), \"thiên niên kỷ\". Khác với \"thiên\" (天) là trời trong \"thiên đường\", \"thiên tai\"."
+    ],
+    "meo_nho": "Thiên cổ như thiên thu: nghìn năm, không phải trời.",
+    "lien_quan": ["ct-ta-the"],
+    "da_duyet": false,
+    "cap_nhat": "2026-12-12"
+  },
+  {
+    "id": "ct-ta-the",
+    "dang": "hieu_sai",
+    "tieu_de": "tạ thế",
+    "nhan": ["Hán Việt"],
+    "tom_tat": "\"Tạ thế\" là từ giã cõi đời; \"tạ\" ở đây là từ biệt, không phải cảm tạ.",
+    "dung": [
+      {
+        "tu": "tạ thế",
+        "han": "謝世",
+        "giai_nghia": "Chết, qua đời (cách nói trang trọng).",
+        "vi_du": "Nhà thơ tạ thế năm tám mươi tuổi.",
+        "yeu_to": [
+          { "chu": "tạ", "han": "謝", "nghia": "từ biệt, từ giã (như \"tạ từ\")", "nham": "\"tạ\" là cảm ơn, như \"cảm tạ\", \"đa tạ\", nên \"tạ thế\" bị hiểu là \"tạ ơn cuộc đời\"" },
+          { "chu": "thế", "han": "世", "nghia": "đời, cõi đời" }
+        ]
+      }
+    ],
+    "hieu_nham": [
+      { "cach_hieu": "tạ thế là tạ ơn cuộc đời", "ghi_chu": "Chữ \"tạ\" (謝) có cả nghĩa \"cảm ơn\" và \"từ biệt\". Trong \"tạ thế\", \"tạ từ\", nó mang nghĩa từ biệt." }
+    ],
+    "giai_thich": [
+      "Cùng một chữ \"tạ\" (謝) nhưng hai nghĩa: cảm ơn (\"cảm tạ\", \"tạ lễ\") và từ biệt, khước từ (\"tạ thế\", \"tạ từ\"). Chữ \"tạ\" chỉ đơn vị đo (một trăm ki-lô-gam) là chuyện khác.",
+      "\"Tạ thế\", \"từ trần\" (từ bỏ cõi trần), \"qua đời\" đều chỉ cái chết, sắc thái trang trọng."
+    ],
+    "meo_nho": "Tạ thế là tạ từ cõi thế: từ biệt cõi đời.",
+    "lien_quan": ["ct-thien-co"],
+    "da_duyet": false,
+    "cap_nhat": "2026-12-12"
+  },
+  {
+    "id": "ct-yeu-nhan",
+    "dang": "hieu_sai",
+    "tieu_de": "yếu nhân",
+    "nhan": ["Hán Việt"],
+    "tom_tat": "\"Yếu nhân\" là người quan trọng; \"yếu\" ở đây là trọng yếu, không phải yếu đuối.",
+    "dung": [
+      {
+        "tu": "yếu nhân",
+        "han": "要人",
+        "giai_nghia": "Nhân vật quan trọng, có địa vị cao (thường trong chính trị, quân sự).",
+        "vi_du": "Khu vực này được bảo vệ nghiêm ngặt vì có nhiều yếu nhân đến dự hội nghị.",
+        "yeu_to": [
+          { "chu": "yếu", "han": "要", "nghia": "quan trọng, cốt yếu (như \"trọng yếu\", \"chủ yếu\", \"thiết yếu\")", "nham": "\"yếu\" là yếu đuối (弱), nên \"yếu nhân\" bị hiểu là người yếu thế, người cần giúp đỡ" },
+          { "chu": "nhân", "han": "人", "nghia": "người" }
+        ]
+      }
+    ],
+    "hieu_nham": [
+      { "cach_hieu": "yếu nhân là người yếu thế, người ốm yếu", "ghi_chu": "Nghĩa ngược hẳn. Từ này hay gặp trong tin tức: \"bảo vệ yếu nhân\", \"ám sát yếu nhân\"." }
+    ],
+    "giai_thich": [
+      "\"Yếu\" (要) là quan trọng, cần thiết: \"chủ yếu\", \"trọng yếu\", \"thiết yếu\", \"yếu tố\", \"trích yếu\" (tóm phần chính).",
+      "Chữ \"yếu\" (弱) là kém sức, như trong \"suy yếu\", \"yếu thế\". Cùng hiện tượng này có ở \"yếu điểm\" (điểm quan trọng)."
+    ],
+    "meo_nho": "Yếu nhân là người trọng yếu.",
+    "lien_quan": ["ct-yeu-diem-diem-yeu"],
+    "da_duyet": false,
+    "cap_nhat": "2026-12-12"
+  },
+  {
+    "id": "ct-lenh-ai",
+    "dang": "hieu_sai",
+    "tieu_de": "lệnh ái",
+    "nhan": ["Hán Việt"],
+    "tom_tat": "\"Lệnh ái\" là cách gọi kính trọng con gái của người khác; \"lệnh\" là tiếng tôn xưng, nên không dùng để nói về con mình.",
+    "dung": [
+      {
+        "tu": "lệnh ái",
+        "han": "令愛",
+        "giai_nghia": "Con gái của người đối diện hoặc người được nhắc đến (lời tôn xưng, trang trọng).",
+        "vi_du": "Xin chúc mừng ngày vui của lệnh ái.",
+        "yeu_to": [
+          { "chu": "lệnh", "han": "令", "nghia": "tốt đẹp; tiếng tôn xưng đặt trước từ chỉ người thân của người khác (như \"lệnh tôn\", \"lệnh đường\", \"lệnh lang\")", "nham": "\"lệnh\" chỉ được hiểu là mệnh lệnh, nên không ai nhận ra đây là lời tôn xưng" },
+          { "chu": "ái", "han": "愛", "nghia": "yêu; người được yêu quý" }
+        ]
+      }
+    ],
+    "hieu_nham": [
+      { "cach_hieu": "lệnh ái là con gái cưng, ai cũng dùng được, kể cả khi nói về con mình", "ghi_chu": "\"Lệnh ái\" là lời kính trọng dành cho con người khác. Nói \"lệnh ái của tôi\" là tự tôn xưng nhà mình, thành ra thất lễ hoặc buồn cười." }
+    ],
+    "giai_thich": [
+      "\"Lệnh\" (令) ngoài nghĩa mệnh lệnh còn có nghĩa \"tốt đẹp\", dùng để tôn xưng người nhà của người khác: \"lệnh tôn\" (cha của ngài), \"lệnh đường\" (mẹ của ngài), \"lệnh lang\" (con trai của ngài), \"lệnh ái\" (con gái của ngài).",
+      "Cùng kiểu: \"phu nhân\" là lời tôn xưng vợ người khác. Khi nói về vợ mình, lối cũ dùng lời khiêm như \"nhà tôi\", \"tiện nội\"."
+    ],
+    "meo_nho": "Lệnh ái là con gái nhà người, không phải con nhà mình.",
+    "da_duyet": false,
+    "cap_nhat": "2026-12-12"
+  },
+  {
+    "id": "ct-thi-phi",
+    "dang": "hieu_sai",
+    "tieu_de": "thị phi",
+    "nhan": ["Hán Việt"],
+    "tom_tat": "\"Thị phi\" là phải và trái, đúng và sai; nghĩa thường gặp là lời bàn tán, đơm đặt. \"Thị\" là đúng, không phải chợ.",
+    "dung": [
+      {
+        "tu": "thị phi",
+        "han": "是非",
+        "giai_nghia": "Phải và trái, đúng và sai (nghĩa gốc); lời ra tiếng vào, bàn tán, đặt điều về người khác.",
+        "vi_du": "Cô chuyển chỗ làm để tránh thị phi.",
+        "yeu_to": [
+          { "chu": "thị", "han": "是", "nghia": "phải, đúng", "nham": "\"thị\" là chợ (市), như \"thị trường\", \"thành thị\", nên \"thị phi\" bị đoán là \"chuyện chợ búa\"" },
+          { "chu": "phi", "han": "非", "nghia": "không phải, sai" }
+        ]
+      }
+    ],
+    "hieu_nham": [
+      { "cach_hieu": "thị phi là chuyện chợ búa, chuyện tầm phào ngoài chợ", "ghi_chu": "Đoán theo nghĩa bóng có vẻ hợp, nhưng gốc của từ là \"phải, trái\": người ta bàn tán ai đúng ai sai, nên mới thành lời ra tiếng vào." }
+    ],
+    "giai_thich": [
+      "\"Thị\" (是) là đúng, phải; \"phi\" (非) là sai, không phải. \"Thị phi\" là chuyện phải trái, từ đó chỉ những lời bàn tán, phê phán.",
+      "Cùng cặp chữ có \"khẩu thị tâm phi\" (miệng nói phải, lòng nghĩ trái), \"thực sự cầu thị\" (tìm điều đúng)."
+    ],
+    "meo_nho": "Thị phi là phải trái: người ta bàn ai phải ai trái.",
+    "lien_quan": ["ct-cau-thi"],
+    "da_duyet": false,
+    "cap_nhat": "2026-12-12"
+  },
+  {
+    "id": "ct-cau-thi",
+    "dang": "hieu_sai",
+    "tieu_de": "cầu thị",
+    "nhan": ["Hán Việt"],
+    "tom_tat": "\"Cầu thị\" là tìm điều đúng; trong \"thực sự cầu thị\", \"thực sự\" là sự việc có thật, không phải \"thật sự\".",
+    "dung": [
+      {
+        "tu": "cầu thị",
+        "han": "求是",
+        "giai_nghia": "Có tinh thần tìm điều đúng, điều thật, sẵn sàng nghe ý kiến để sửa sai (thường nói \"tinh thần cầu thị\").",
+        "vi_du": "Lãnh đạo xã tiếp thu ý kiến người dân với tinh thần cầu thị.",
+        "yeu_to": [
+          { "chu": "cầu", "han": "求", "nghia": "tìm, mong (như \"yêu cầu\", \"nhu cầu\")" },
+          { "chu": "thị", "han": "是", "nghia": "điều đúng, lẽ phải" }
+        ]
+      },
+      {
+        "tu": "thực sự cầu thị",
+        "han": "實事求是",
+        "giai_nghia": "Căn cứ vào sự việc có thật để tìm ra điều đúng; làm việc theo thực tế, không theo ý muốn chủ quan.",
+        "vi_du": "Đánh giá cán bộ phải thực sự cầu thị, căn cứ vào kết quả công việc.",
+        "yeu_to": [
+          { "chu": "thực", "han": "實", "nghia": "có thật, thực tế" },
+          { "chu": "sự", "han": "事", "nghia": "sự việc", "nham": "\"thực sự\" bị hiểu là \"thật sự\" (quả thật, thật lòng), nên cả câu thành \"thật lòng cầu thị\"" }
+        ]
+      }
+    ],
+    "hieu_nham": [
+      { "cach_hieu": "\"thực sự cầu thị\" là \"thật sự cầu thị\", tức là thật lòng muốn sửa sai", "ghi_chu": "Câu gốc có hai vế: từ việc thật (\"thực sự\") mà tìm điều đúng (\"cầu thị\"). \"Thực sự\" ở đây là \"sự việc có thật\", không phải trạng từ \"thật sự\"." }
+    ],
+    "giai_thich": [
+      "\"Cầu\" là tìm, \"thị\" (是) là điều đúng. \"Tinh thần cầu thị\" là muốn biết điều đúng, nghe được cả ý kiến trái chiều.",
+      "Hiểu \"thực sự cầu thị\" thành \"thật sự cầu thị\" không làm câu sai đi nhiều, nhưng mất ý chính: phải căn cứ vào thực tế."
+    ],
+    "meo_nho": "Thực sự cầu thị: từ sự thật mà tìm điều đúng.",
+    "chuan": "Văn bản hiện nay thường viết \"thực sự cầu thị\" theo cách đọc Hán Việt; cũng có nơi viết \"thật sự cầu thị\" vì hiểu \"thực sự\" là \"thật sự\". Ở đây chỉ nêu gốc của thành ngữ, không coi cách viết kia là lỗi.",
+    "lien_quan": ["ct-thi-phi", "thuc-chat"],
+    "da_duyet": false,
+    "cap_nhat": "2026-12-12"
+  },
+  {
+    "id": "ct-tao-nhan-mac-khach",
+    "dang": "hieu_sai",
+    "tieu_de": "tao nhân mặc khách",
+    "nhan": ["Hán Việt", "thành ngữ"],
+    "tom_tat": "\"Tao nhân mặc khách\" là những người làm thơ, viết văn; \"mặc\" là mực, không phải mặc kệ, mặc áo.",
+    "dung": [
+      {
+        "tu": "tao nhân mặc khách",
+        "han": "騷人墨客",
+        "giai_nghia": "Những người làm thơ, viết văn, ưa thưởng ngoạn phong cảnh (cách nói văn chương).",
+        "vi_du": "Hồ Tây xưa là nơi tao nhân mặc khách hay tìm đến ngâm vịnh.",
+        "yeu_to": [
+          { "chu": "tao", "han": "騷", "nghia": "thơ, người làm thơ (gốc từ bài \"Ly tao\" của Khuất Nguyên)" },
+          { "chu": "nhân", "han": "人", "nghia": "người" },
+          { "chu": "mặc", "han": "墨", "nghia": "mực (như \"thủy mặc\" là vẽ bằng mực nước)", "nham": "\"mặc\" là mặc kệ hoặc mặc áo, nên \"mặc khách\" bị đoán là \"khách vãng lai, ai đến thì đến\"" },
+          { "chu": "khách", "han": "客", "nghia": "người (làm một việc gì đó)" }
+        ]
+      }
+    ],
+    "hieu_nham": [
+      { "cach_hieu": "mặc khách là khách vãng lai, khách qua đường", "ghi_chu": "\"Mặc khách\" là \"người của mực\", tức người cầm bút. Hay gặp trong văn tả cảnh chùa chiền, hồ núi." }
+    ],
+    "giai_thich": [
+      "\"Tao nhân\" là người làm thơ (theo tên bài \"Ly tao\"), \"mặc khách\" là người dùng mực, tức người viết. Hai vế cùng chỉ giới văn chương.",
+      "Chữ \"mặc\" (墨) có trong \"tranh thủy mặc\" (tranh vẽ bằng mực nước). Khác với \"mặc\" thuần Việt trong \"mặc kệ\", \"mặc áo\"."
+    ],
+    "meo_nho": "Mặc khách là khách của mực: người cầm bút.",
+    "lien_quan": ["ct-thich-khach"],
+    "da_duyet": false,
+    "cap_nhat": "2026-12-12"
+  },
+  {
+    "id": "ct-sinh-linh-do-than",
+    "dang": "hieu_sai",
+    "tieu_de": "sinh linh đồ thán",
+    "nhan": ["Hán Việt", "thành ngữ"],
+    "tom_tat": "\"Đồ thán\" là bùn và than: dân chúng khổ như rơi vào bùn lầy, lửa than. \"Thán\" ở đây không phải than thở.",
+    "dung": [
+      {
+        "tu": "sinh linh đồ thán",
+        "han": "生靈塗炭",
+        "giai_nghia": "Dân chúng (muôn loài) phải chịu cảnh khổ cực, chết chóc cùng cực, thường do chiến tranh, loạn lạc.",
+        "vi_du": "Chiến tranh kéo dài khiến sinh linh đồ thán.",
+        "yeu_to": [
+          { "chu": "sinh", "han": "生", "nghia": "sống" },
+          { "chu": "linh", "han": "靈", "nghia": "linh hồn; loài có linh tính (\"sinh linh\" là dân chúng, muôn loài)" },
+          { "chu": "đồ", "han": "塗", "nghia": "bùn" },
+          { "chu": "thán", "han": "炭", "nghia": "than (than lửa)", "nham": "\"thán\" là than thở, cảm thán (嘆)" }
+        ]
+      }
+    ],
+    "hieu_nham": [
+      { "cach_hieu": "đồ thán là than thở; \"sinh linh đồ thán\" là dân chúng than vãn", "ghi_chu": "Nghĩa gần nhau nên ít người nhận ra. Nhưng \"đồ thán\" là bùn và than, một hình ảnh, không phải tiếng than." }
+    ],
+    "giai_thich": [
+      "\"Đồ\" (塗) là bùn, \"thán\" (炭) là than. Rơi vào bùn lầy và than lửa là hình ảnh khổ cực tột cùng.",
+      "Tiếng Việt có từ \"lầm than\" gợi cùng một hình ảnh: \"cảnh lầm than\", \"đời lầm than\"."
+    ],
+    "meo_nho": "Đồ thán là bùn với than, như \"lầm than\".",
+    "da_duyet": false,
+    "cap_nhat": "2026-12-12"
+  },
+  {
+    "id": "ct-huu-xa-tu-nhien-huong",
+    "dang": "hieu_sai",
+    "tieu_de": "hữu xạ tự nhiên hương",
+    "nhan": ["Hán Việt", "thành ngữ"],
+    "tom_tat": "\"Xạ\" là xạ hương, chất thơm lấy từ con hươu xạ; không phải \"bắn\" hay \"tỏa ra\".",
+    "dung": [
+      {
+        "tu": "hữu xạ tự nhiên hương",
+        "han": "有麝自然香",
+        "giai_nghia": "Có tài, có phẩm chất tốt thì tự khắc người ta biết đến, không cần khoe khoang.",
+        "vi_du": "Quán nhỏ trong hẻm mà khách vẫn kéo đến đông: hữu xạ tự nhiên hương.",
+        "yeu_to": [
+          { "chu": "hữu", "han": "有", "nghia": "có" },
+          { "chu": "xạ", "han": "麝", "nghia": "con hươu xạ; chất xạ hương lấy từ con vật này", "nham": "\"xạ\" là bắn (射), như \"xạ thủ\", \"phóng xạ\", nên câu bị hiểu là \"cứ tỏa ra thì tự thơm\"" },
+          { "chu": "tự nhiên", "han": "自然", "nghia": "tự khắc, không cần làm gì" },
+          { "chu": "hương", "han": "香", "nghia": "thơm" }
+        ]
+      }
+    ],
+    "hieu_nham": [
+      { "cach_hieu": "\"xạ\" là tỏa ra, bắn ra như phóng xạ", "ghi_chu": "Ý chung của câu thường được hiểu đúng; chỉ có tiếng \"xạ\" là bị đoán sai. Có xạ hương trong người thì tự nhiên thơm, không phải khoe." }
+    ],
+    "giai_thich": [
+      "\"Xạ\" (麝) là con hươu xạ; xạ hương là chất thơm lấy từ tuyến của nó, rất quý. Có xạ thì tự thơm, không cần quạt cho người khác ngửi.",
+      "Chữ \"xạ\" (射) là bắn, có trong \"xạ thủ\", \"phóng xạ\", \"bức xạ\". Hai chữ đọc như nhau."
+    ],
+    "meo_nho": "Hữu xạ là có xạ hương: thơm mà không cần khoe.",
+    "da_duyet": false,
+    "cap_nhat": "2026-12-12"
+  },
+  {
+    "id": "ct-an-cu-lac-nghiep",
+    "dang": "hieu_sai",
+    "tieu_de": "an cư lạc nghiệp",
+    "nhan": ["Hán Việt", "thành ngữ"],
+    "tom_tat": "\"Lạc nghiệp\" là vui với nghề; \"lạc\" là vui, không phải lạc mất. Câu gốc cũng không phải \"an cư lập nghiệp\".",
+    "dung": [
+      {
+        "tu": "an cư lạc nghiệp",
+        "han": "安居樂業",
+        "giai_nghia": "Có chỗ ở ổn định và vui vẻ làm ăn, sinh sống.",
+        "vi_du": "Chính sách đất đai rõ ràng giúp người dân an cư lạc nghiệp.",
+        "yeu_to": [
+          { "chu": "an", "han": "安", "nghia": "yên" },
+          { "chu": "cư", "han": "居", "nghia": "ở" },
+          { "chu": "lạc", "han": "樂", "nghia": "vui (như \"lạc quan\", \"an lạc\")", "nham": "\"lạc\" là lạc mất, lạc đường, hoặc bị nghe thành \"lập\" (lập nghiệp)" },
+          { "chu": "nghiệp", "han": "業", "nghia": "nghề nghiệp, công việc làm ăn" }
+        ]
+      }
+    ],
+    "hieu_nham": [
+      { "cach_hieu": "\"an cư lạc nghiệp\" là \"an cư lập nghiệp\": có nhà rồi mới lập nghiệp được", "ghi_chu": "Câu gốc là \"lạc nghiệp\" (vui với nghề). \"An cư lập nghiệp\" là cách nói khác, mang ý \"ổn định chỗ ở rồi mới gây dựng sự nghiệp\", không phải câu thành ngữ gốc." }
+    ],
+    "giai_thich": [
+      "\"Lạc\" (樂) là vui; \"lạc nghiệp\" là vui với nghề. Câu thành ngữ nói về cuộc sống yên ổn: chỗ ở yên, làm ăn vui.",
+      "Chữ \"lạc\" này có trong \"lạc quan\", \"an lạc\", \"cực lạc\". Cùng chữ ấy đọc là \"nhạc\" thì nghĩa là âm nhạc."
+    ],
+    "meo_nho": "Lạc nghiệp là vui nghề, như lạc quan là vui nhìn.",
+    "chuan": "\"An cư lập nghiệp\" đã thành cách nói phổ biến. Ở đây chỉ nêu câu gốc, không coi cách nói kia là lỗi.",
+    "da_duyet": false,
+    "cap_nhat": "2026-12-12"
+  },
+  {
+    "id": "ct-kho-tan-cam-lai",
+    "dang": "hieu_sai",
+    "tieu_de": "khổ tận cam lai",
+    "nhan": ["Hán Việt", "thành ngữ"],
+    "tom_tat": "\"Cam\" là ngọt, không phải quả cam: đắng hết thì ngọt đến.",
+    "dung": [
+      {
+        "tu": "khổ tận cam lai",
+        "han": "苦盡甘來",
+        "giai_nghia": "Hết khổ rồi đến lúc sung sướng; sau gian nan là ngày tốt đẹp.",
+        "vi_du": "Sau bao năm làm thuê, giờ anh đã có xưởng riêng, đúng là khổ tận cam lai.",
+        "yeu_to": [
+          { "chu": "khổ", "han": "苦", "nghia": "đắng; khổ" },
+          { "chu": "tận", "han": "盡", "nghia": "hết" },
+          { "chu": "cam", "han": "甘", "nghia": "ngọt (như \"cam thảo\" là cỏ ngọt)", "nham": "\"cam\" là quả cam" },
+          { "chu": "lai", "han": "來", "nghia": "đến" }
+        ]
+      }
+    ],
+    "hieu_nham": [
+      { "cach_hieu": "\"cam\" là quả cam: hết khổ thì có cam ăn", "ghi_chu": "Thường chỉ là cách nói đùa, nhưng cũng có người tưởng thật. \"Khổ\" và \"cam\" là cặp đắng và ngọt." }
+    ],
+    "giai_thich": [
+      "\"Khổ\" (苦) vốn là đắng, \"cam\" (甘) là ngọt. Thành ngữ dùng vị đắng, ngọt để nói khổ, sướng.",
+      "Chữ \"cam\" này có trong \"đồng cam cộng khổ\" (cùng chịu ngọt bùi, đắng cay), \"cam thảo\", \"cam tâm\" (đành lòng chịu)."
+    ],
+    "meo_nho": "Khổ tận cam lai: đắng hết, ngọt sang.",
+    "lien_quan": ["ct-dong-cam-cong-kho"],
+    "da_duyet": false,
+    "cap_nhat": "2026-12-12"
+  },
+  {
+    "id": "ct-cu-an-te-mi",
+    "dang": "hieu_sai",
+    "tieu_de": "cử án tề mi",
+    "nhan": ["Hán Việt", "thành ngữ"],
+    "tom_tat": "\"Án\" trong \"cử án tề mi\" là cái mâm, cái khay đựng thức ăn, không phải vụ án: vợ nâng mâm ngang mày dâng chồng.",
+    "dung": [
+      {
+        "tu": "cử án tề mi",
+        "han": "舉案齊眉",
+        "giai_nghia": "Vợ chồng kính trọng, hòa thuận với nhau (theo điển người vợ nâng mâm cơm ngang mày dâng chồng).",
+        "vi_du": "Hai ông bà sống với nhau cử án tề mi suốt năm mươi năm.",
+        "yeu_to": [
+          { "chu": "cử", "han": "舉", "nghia": "nâng, cất lên" },
+          { "chu": "án", "han": "案", "nghia": "cái mâm, cái khay đựng thức ăn", "nham": "\"án\" là vụ án, bản án" },
+          { "chu": "tề", "han": "齊", "nghia": "ngang bằng" },
+          { "chu": "mi", "han": "眉", "nghia": "lông mày" }
+        ]
+      }
+    ],
+    "hieu_nham": [
+      { "cach_hieu": "\"án\" là vụ án, nên câu bị đoán là vợ chồng phân xử công bằng với nhau", "ghi_chu": "Câu nói về sự kính trọng giữa vợ chồng, không dính gì đến xét xử." }
+    ],
+    "giai_thich": [
+      "Điển tích kể nàng Mạnh Quang mỗi bữa dâng cơm cho chồng là Lương Hồng đều nâng mâm ngang mày để tỏ lòng kính. Từ đó \"cử án tề mi\" chỉ vợ chồng tôn trọng nhau.",
+      "\"Án\" (案) gốc là cái bàn thấp, cái khay; về sau mới có nghĩa hồ sơ, vụ việc (từ bàn làm việc của quan mà ra \"vụ án\"). Thành ngữ này dùng nghĩa gốc."
+    ],
+    "meo_nho": "Cử án tề mi: nâng mâm ngang mày.",
+    "lien_quan": ["ct-bach-nien-giai-lao"],
+    "da_duyet": false,
+    "cap_nhat": "2026-12-12"
+  },
+  {
+    "id": "ct-tham-son-cung-coc",
+    "dang": "hieu_sai",
+    "tieu_de": "thâm sơn cùng cốc",
+    "nhan": ["Hán Việt", "thành ngữ"],
+    "tom_tat": "\"Cùng cốc\" là khe núi tận cùng; \"cốc\" là khe, thung giữa núi, không phải cái cốc hay ngũ cốc.",
+    "dung": [
+      {
+        "tu": "thâm sơn cùng cốc",
+        "han": "深山窮谷",
+        "giai_nghia": "Nơi núi sâu, khe hẻm hẻo lánh, xa xôi, ít người lui tới.",
+        "vi_du": "Đoàn bác sĩ lặn lội vào tận thâm sơn cùng cốc để khám bệnh.",
+        "yeu_to": [
+          { "chu": "thâm", "han": "深", "nghia": "sâu" },
+          { "chu": "sơn", "han": "山", "nghia": "núi" },
+          { "chu": "cùng", "han": "窮", "nghia": "tận cùng, hết đường", "nham": "\"cùng\" là cùng khổ, nghèo cùng" },
+          { "chu": "cốc", "han": "谷", "nghia": "khe, thung lũng giữa núi (như \"sơn cốc\")", "nham": "\"cốc\" là cái cốc uống nước, hoặc \"cốc\" trong \"ngũ cốc\" (穀)" }
+        ]
+      }
+    ],
+    "hieu_nham": [
+      { "cach_hieu": "thâm sơn cùng cốc là nơi nghèo khổ, đói kém", "ghi_chu": "Thành ngữ nói về sự xa xôi, hẻo lánh của địa thế. Nơi đó có thể nghèo, nhưng nghĩa của câu là xa và sâu." }
+    ],
+    "giai_thich": [
+      "Hai vế song song: \"thâm sơn\" (núi sâu) và \"cùng cốc\" (khe tận cùng). \"Cùng\" (窮) ở đây là tận cùng, như trong \"cùng đường\".",
+      "\"Cốc\" (谷) là khe, thung giữa hai núi. Chữ \"cốc\" (穀) trong \"ngũ cốc\" là hạt lúa, khác chữ."
+    ],
+    "meo_nho": "Thâm sơn cùng cốc: núi sâu, khe tận cùng.",
+    "da_duyet": false,
+    "cap_nhat": "2026-12-12"
+  },
+  {
+    "id": "ct-tien-tram-hau-tau",
+    "dang": "hieu_sai",
+    "tieu_de": "tiền trảm hậu tấu",
+    "nhan": ["Hán Việt", "thành ngữ"],
+    "tom_tat": "\"Tấu\" là tâu lên vua: chém trước rồi mới tâu sau; nay chỉ làm trước, báo cáo sau. \"Tấu\" ở đây không phải biểu diễn.",
+    "dung": [
+      {
+        "tu": "tiền trảm hậu tấu",
+        "han": "先斬後奏",
+        "giai_nghia": "Làm trước rồi mới báo cáo, xin phép sau (nghĩa gốc: được quyền chém kẻ có tội trước rồi mới tâu vua).",
+        "vi_du": "Anh ấy tiền trảm hậu tấu, mua nhà xong mới bàn với vợ.",
+        "yeu_to": [
+          { "chu": "tiền", "nghia": "trước (chữ gốc 先 đọc là \"tiên\")" },
+          { "chu": "trảm", "han": "斬", "nghia": "chém" },
+          { "chu": "hậu", "han": "後", "nghia": "sau" },
+          { "chu": "tấu", "han": "奏", "nghia": "tâu, trình lên vua (như \"tấu sớ\", \"dâng tấu\")", "nham": "\"tấu\" là biểu diễn (như \"độc tấu\", \"tấu hài\"), nên câu bị đoán thành chuyện nói đùa, diễn trò" }
+        ]
+      }
+    ],
+    "hieu_nham": [
+      { "cach_hieu": "tiền trảm hậu tấu là chém trước rồi diễn trò, kể chuyện sau", "ghi_chu": "Thường là cách chơi chữ, nhưng nhiều người không biết \"tấu\" là tâu với vua. Câu này nói về việc làm vượt quyền rồi mới báo, không có gì là đùa." }
+    ],
+    "giai_thich": [
+      "\"Tấu\" (奏) gốc là trình lên vua; tờ trình gọi là \"tấu\", \"tấu sớ\". Nghĩa \"biểu diễn nhạc\" (diễn tấu, độc tấu) là nghĩa khác của cùng chữ.",
+      "Nay câu này dùng cho việc tự ý làm trước, báo sau, thường mang ý trách nhẹ hoặc đùa."
+    ],
+    "meo_nho": "Trảm trước, tấu sau: chém rồi mới tâu.",
+    "chuan": "Câu chữ Hán là 先斬後奏, đọc đúng âm là \"tiên trảm hậu tấu\"; tiếng Việt quen nói \"tiền trảm hậu tấu\". Cả hai cách đều gặp và đều được hiểu.",
+    "da_duyet": false,
+    "cap_nhat": "2026-12-12"
+  },
+  {
+    "id": "ct-cao-luong-my-vi",
+    "dang": "hieu_sai",
+    "tieu_de": "cao lương mỹ vị",
+    "nhan": ["Hán Việt", "thành ngữ"],
+    "tom_tat": "\"Cao lương\" là thịt béo và gạo ngon, không phải cây cao lương (lúa miến): \"cao lương mỹ vị\" là các món ăn ngon, sang.",
+    "dung": [
+      {
+        "tu": "cao lương mỹ vị",
+        "han": "膏粱美味",
+        "giai_nghia": "Những món ăn ngon, quý, sang trọng.",
+        "vi_du": "Không cần cao lương mỹ vị, chỉ cần bữa cơm có đủ mọi người.",
+        "yeu_to": [
+          { "chu": "cao", "han": "膏", "nghia": "mỡ, thịt béo", "nham": "\"cao\" là cao lớn, nên \"cao lương\" bị hiểu là cây cao lương (高粱)" },
+          { "chu": "lương", "han": "粱", "nghia": "gạo ngon, kê hạt to" },
+          { "chu": "mỹ", "han": "美", "nghia": "ngon, đẹp" },
+          { "chu": "vị", "han": "味", "nghia": "vị, món ăn" }
+        ]
+      }
+    ],
+    "hieu_nham": [
+      { "cach_hieu": "cao lương là cây cao lương (lúa miến), một loại ngũ cốc thô", "ghi_chu": "Cây cao lương (高粱) là loại cây khác, hạt thô, ngày xưa không phải món sang. \"Cao lương\" trong thành ngữ (膏粱) là thịt béo, gạo ngon." }
+    ],
+    "giai_thich": [
+      "\"Cao\" (膏) là mỡ, chất béo; \"lương\" (粱) là thứ kê, gạo hạt to ngon. \"Cao lương\" chỉ đồ ăn béo ngon của nhà giàu.",
+      "Cây cao lương (lúa miến) viết 高粱: chữ \"cao\" là cao lớn. Hai từ chỉ trùng âm."
+    ],
+    "meo_nho": "Cao lương mỹ vị: mỡ béo, gạo ngon, vị đẹp.",
+    "da_duyet": false,
+    "cap_nhat": "2026-12-12"
+  },
+  {
+    "id": "ct-tu-dai-giai-khong",
+    "dang": "hieu_sai",
+    "tieu_de": "tứ đại giai không",
+    "nhan": ["Hán Việt", "thành ngữ"],
+    "tom_tat": "\"Tứ đại\" là bốn yếu tố đất, nước, lửa, gió tạo nên thân người theo nhà Phật; không phải \"tửu, sắc, tài, khí\".",
+    "dung": [
+      {
+        "tu": "tứ đại giai không",
+        "han": "四大皆空",
+        "giai_nghia": "Theo đạo Phật: thân người do bốn yếu tố đất, nước, lửa, gió hợp thành, vốn không bền, không thật (nghĩa rộng: buông bỏ, không còn vướng bận).",
+        "vi_du": "Ông cười: già rồi, tứ đại giai không, giữ của làm gì.",
+        "yeu_to": [
+          { "chu": "tứ", "han": "四", "nghia": "bốn" },
+          { "chu": "đại", "han": "大", "nghia": "yếu tố lớn tạo nên vạn vật (địa, thủy, hỏa, phong)", "nham": "\"tứ đại\" là bốn thứ cám dỗ \"tửu, sắc, tài, khí\"" },
+          { "chu": "giai", "han": "皆", "nghia": "đều" },
+          { "chu": "không", "han": "空", "nghia": "trống rỗng, không có thật" }
+        ]
+      }
+    ],
+    "hieu_nham": [
+      { "cach_hieu": "tứ đại giai không là không rượu, không gái, không tiền, không nóng giận", "ghi_chu": "Cách hiểu dân gian rất phổ biến, gặp cả trong tiếng Hoa. Nghĩa trong kinh Phật là bốn yếu tố (đất, nước, lửa, gió) tạo nên thân người đều là không." }
+    ],
+    "giai_thich": [
+      "\"Tứ đại\" (四大) trong đạo Phật là địa (đất), thủy (nước), hỏa (lửa), phong (gió). Thân người do bốn thứ này hợp lại nên không bền, không thật.",
+      "\"Tửu, sắc, tài, khí\" là bộ bốn khác, hay gặp trong lời răn dạy, nhưng không phải \"tứ đại\"."
+    ],
+    "meo_nho": "Tứ đại là đất, nước, lửa, gió.",
+    "chuan": "Cách hiểu \"tửu, sắc, tài, khí\" là cách nói dân gian, có khi dùng để đùa. Khi viết nghiêm túc về Phật học nên dùng nghĩa bốn yếu tố.",
+    "da_duyet": false,
+    "cap_nhat": "2026-12-12"
+  },
+  {
+    "id": "ct-danh-lam-thang-canh",
+    "dang": "hieu_sai",
+    "tieu_de": "danh lam thắng cảnh",
+    "nhan": ["Hán Việt", "thành ngữ"],
+    "tom_tat": "\"Danh lam\" là ngôi chùa nổi tiếng; \"lam\" là chùa (già lam), không phải màu xanh lam hay hơi núi.",
+    "dung": [
+      {
+        "tu": "danh lam thắng cảnh",
+        "han": "名藍勝景",
+        "giai_nghia": "Chùa chiền nổi tiếng và phong cảnh đẹp (nghĩa rộng: những nơi đẹp, nổi tiếng nên đến thăm).",
+        "vi_du": "Ninh Bình có nhiều danh lam thắng cảnh.",
+        "yeu_to": [
+          { "chu": "danh", "han": "名", "nghia": "có tiếng" },
+          { "chu": "lam", "han": "藍", "nghia": "chùa (rút từ \"già lam\", phiên âm tiếng Phạn chỉ nơi tăng chúng ở)", "nham": "\"lam\" là màu xanh lam, hoặc hơi núi (\"sơn lam chướng khí\"), nên \"danh lam\" bị hiểu là \"núi non nổi tiếng\"" },
+          { "chu": "thắng", "han": "勝", "nghia": "đẹp, hơn hẳn (như \"thắng tích\")" },
+          { "chu": "cảnh", "han": "景", "nghia": "cảnh" }
+        ]
+      }
+    ],
+    "hieu_nham": [
+      { "cach_hieu": "danh lam là cảnh núi non, sông nước đẹp", "ghi_chu": "Gốc của \"danh lam\" là chùa nổi tiếng. Nay cả cụm \"danh lam thắng cảnh\" được dùng chung cho nơi đẹp, nổi tiếng, nên dùng cho cảnh thiên nhiên cũng không sai." }
+    ],
+    "giai_thich": [
+      "\"Già lam\" là phiên âm từ tiếng Phạn, chỉ khu chùa, nơi tăng ni tu hành. \"Danh lam\" là chùa nổi tiếng; \"thắng cảnh\" là cảnh đẹp.",
+      "Chữ \"lam\" này viết bằng chữ 藍 (vốn là màu chàm) chỉ vì mượn âm. \"Lam\" (嵐) là hơi núi, trong \"lam chướng\"."
+    ],
+    "meo_nho": "Danh lam là chùa danh tiếng, thắng cảnh là cảnh đẹp.",
+    "chuan": "Nghĩa rộng (nơi đẹp, nổi tiếng nói chung) đã phổ biến và được chấp nhận. Lưu ý ở đây chỉ để biết gốc của chữ \"lam\".",
+    "da_duyet": false,
+    "cap_nhat": "2026-12-12"
+  },
+  {
+    "id": "ct-doan-truong",
+    "dang": "hieu_sai",
+    "tieu_de": "đoạn trường",
+    "nhan": ["Hán Việt"],
+    "tom_tat": "\"Đoạn trường\" là đứt ruột, chỉ nỗi đau đớn tột cùng; \"trường\" là ruột, không phải dài hay con đường.",
+    "dung": [
+      {
+        "tu": "đoạn trường",
+        "han": "斷腸",
+        "giai_nghia": "Đau đớn như đứt ruột (thường nói \"nỗi đoạn trường\", \"khúc đoạn trường\").",
+        "vi_du": "Truyện Kiều có tên gốc là \"Đoạn trường tân thanh\", tiếng kêu mới về nỗi đau đứt ruột.",
+        "yeu_to": [
+          { "chu": "đoạn", "han": "斷", "nghia": "đứt, cắt" },
+          { "chu": "trường", "han": "腸", "nghia": "ruột (nay trong y học thường đọc \"tràng\": \"đại tràng\", \"tá tràng\")", "nham": "\"trường\" là dài (長), như \"trường kỳ\", nên \"đoạn trường\" bị hiểu là \"quãng đường dài\"" }
+        ]
+      },
+      {
+        "tu": "can trường",
+        "han": "肝腸",
+        "giai_nghia": "Gan dạ, không sợ hãi (gan và ruột: lòng dạ cứng cỏi).",
+        "vi_du": "Người lính can trường giữ đảo.",
+        "yeu_to": [
+          { "chu": "can", "han": "肝", "nghia": "gan" },
+          { "chu": "trường", "han": "腸", "nghia": "ruột" }
+        ]
+      }
+    ],
+    "hieu_nham": [
+      { "cach_hieu": "đoạn trường là \"đoạn đường dài\", chặng đường gian nan", "ghi_chu": "Nghe hợp với cuộc đời Kiều, nhưng \"đoạn trường\" là đứt ruột: nỗi đau, không phải con đường." }
+    ],
+    "giai_thich": [
+      "\"Trường\" (腸) là ruột. \"Đoạn trường\" là ruột đứt từng khúc vì đau.",
+      "\"Can trường\" (gan ruột) chỉ lòng gan dạ. Khác với \"trường\" (長) là dài, trong \"trường kỳ\", \"trường thọ\"."
+    ],
+    "meo_nho": "Đoạn trường là đứt ruột, như đại tràng là ruột già.",
+    "lien_quan": ["ct-hong-nhan-bac-menh"],
+    "da_duyet": false,
+    "cap_nhat": "2026-12-12"
+  },
+  {
+    "id": "ct-suong-phu",
+    "dang": "hieu_sai",
+    "tieu_de": "sương phụ",
+    "nhan": ["Hán Việt"],
+    "tom_tat": "\"Sương phụ\" là người đàn bà góa chồng; \"sương\" là góa, không phải sương sớm.",
+    "dung": [
+      {
+        "tu": "sương phụ",
+        "han": "孀婦",
+        "giai_nghia": "Người phụ nữ góa chồng (từ cũ, văn chương).",
+        "vi_du": "Trong truyện cổ, người sương phụ tảo tần nuôi con ăn học.",
+        "yeu_to": [
+          { "chu": "sương", "han": "孀", "nghia": "góa chồng", "nham": "\"sương\" là sương sớm, sương gió (霜), nên \"sương phụ\" bị hiểu là \"người đàn bà dãi dầu sương gió\"" },
+          { "chu": "phụ", "han": "婦", "nghia": "người đàn bà, vợ" }
+        ]
+      }
+    ],
+    "hieu_nham": [
+      { "cach_hieu": "sương phụ là người phụ nữ lam lũ, dãi nắng dầm sương", "ghi_chu": "Nghĩa này dễ đoán vì người góa chồng thường vất vả, nhưng \"sương phụ\" chỉ cảnh góa bụa." }
+    ],
+    "giai_thich": [
+      "\"Sương\" (孀) có bộ \"nữ\", nghĩa là góa chồng. \"Sương phụ\", \"sương cư\" (ở góa) là từ cũ.",
+      "Hay gặp trong văn cũ, câu đối, truyện. Lời thường ngày dùng \"góa phụ\", \"người vợ góa\", \"quả phụ\"."
+    ],
+    "meo_nho": "Sương phụ là góa phụ.",
+    "da_duyet": false,
+    "cap_nhat": "2026-12-12"
+  },
+  {
+    "id": "ct-so-truong",
+    "dang": "hieu_sai",
+    "tieu_de": "sở trường",
+    "nhan": ["Hán Việt"],
+    "tom_tat": "\"Sở trường\" là chỗ giỏi, mặt mạnh; \"trường\" ở đây là hơn người, không phải trường học hay sân bãi.",
+    "dung": [
+      {
+        "tu": "sở trường",
+        "han": "所長",
+        "giai_nghia": "Cái mà mình giỏi, làm tốt hơn hẳn những việc khác (trái với \"sở đoản\").",
+        "vi_du": "Viết lách là sở trường của cô, còn thuyết trình là sở đoản.",
+        "yeu_to": [
+          { "chu": "sở", "han": "所", "nghia": "cái, điều (từ chỉ cái được nói tới)" },
+          { "chu": "trường", "han": "長", "nghia": "dài, từ đó là hơn, giỏi", "nham": "\"trường\" là trường học, sân bãi (場), nên \"sở trường\" bị hiểu là \"sân nhà\", nơi mình quen thuộc" }
+        ]
+      }
+    ],
+    "hieu_nham": [
+      { "cach_hieu": "sở trường là nơi mình quen thuộc, \"sân nhà\" của mình", "ghi_chu": "Có khi người ta nói \"sân này là sở trường của đội bóng\" theo nghĩa nơi chốn. Nghĩa đúng là cái mình giỏi, không chỉ nơi chốn." }
+    ],
+    "giai_thich": [
+      "\"Trường\" (長) là dài; dài hơn người khác thì là hơn, giỏi hơn. \"Sở trường\" là cái mình hơn người; \"sở đoản\" (短, ngắn) là cái mình kém.",
+      "Cặp chữ này có trong \"lấy sở trường bù sở đoản\", \"dương trường tị đoản\" (phát huy chỗ mạnh, tránh chỗ yếu)."
+    ],
+    "meo_nho": "Sở trường dài, sở đoản ngắn: hơn và kém.",
+    "lien_quan": ["ct-yeu-diem-diem-yeu"],
+    "da_duyet": false,
+    "cap_nhat": "2026-12-12"
+  },
+  {
+    "id": "ct-tai-ong-that-ma",
+    "dang": "hieu_sai",
+    "tieu_de": "tái ông thất mã",
+    "nhan": ["Hán Việt", "thành ngữ"],
+    "tom_tat": "\"Tái ông\" là ông lão ở vùng biên ải; \"tái\" là cửa ải, không phải \"lại, lần nữa\".",
+    "dung": [
+      {
+        "tu": "tái ông thất mã",
+        "han": "塞翁失馬",
+        "giai_nghia": "Họa phúc khó lường, chuyện tưởng xấu có khi hóa tốt và ngược lại (theo chuyện ông lão ở biên ải mất ngựa).",
+        "vi_du": "Mất việc hóa ra lại có dịp mở tiệm riêng, đúng là tái ông thất mã.",
+        "yeu_to": [
+          { "chu": "tái", "han": "塞", "nghia": "cửa ải, vùng biên giới (đọc \"tắc\" thì là lấp, nghẽn)", "nham": "\"tái\" là lại, lần nữa (再), như \"tái diễn\", \"tái bản\", nên \"tái ông\" bị đoán là \"ông lão lại mất ngựa\"" },
+          { "chu": "ông", "han": "翁", "nghia": "ông lão" },
+          { "chu": "thất", "han": "失", "nghia": "mất" },
+          { "chu": "mã", "han": "馬", "nghia": "ngựa" }
+        ]
+      }
+    ],
+    "hieu_nham": [
+      { "cach_hieu": "tái ông thất mã là ông lão \"lại\" mất ngựa, mất ngựa lần nữa", "ghi_chu": "Chuyện chỉ có một lần mất ngựa. Ông lão sống ở vùng biên ải, mất ngựa, rồi ngựa quay về dẫn theo ngựa khác." }
+    ],
+    "giai_thich": [
+      "Điển tích kể: ông lão ở vùng biên ải mất ngựa, người ta đến an ủi, ông bảo chưa chắc đã là họa; ít lâu ngựa về dẫn theo ngựa tốt. Người ta đến mừng, ông bảo chưa chắc đã là phúc; quả nhiên con ông cưỡi ngựa mới, ngã què chân. Người ta lại đến an ủi, ông bảo chưa chắc đã là họa; về sau có chiến tranh, con ông nhờ què mà không phải đi lính.",
+      "\"Tái\" (塞) là vùng biên ải: \"biên tái\", \"quan tái\". Cùng chữ đọc \"tắc\" là lấp, nghẽn: \"bế tắc\"."
+    ],
+    "meo_nho": "Tái ông là ông lão biên tái.",
+    "da_duyet": false,
+    "cap_nhat": "2026-12-12"
+  },
+  {
+    "id": "ct-bat-trac",
+    "dang": "hieu_sai",
+    "tieu_de": "bất trắc",
+    "nhan": ["Hán Việt"],
+    "tom_tat": "\"Bất trắc\" là không lường trước được; \"trắc\" là đo lường, không phải \"trắc trở\".",
+    "dung": [
+      {
+        "tu": "bất trắc",
+        "han": "不測",
+        "giai_nghia": "Không lường trước được (thường nói về điều rủi ro, tai họa bất ngờ).",
+        "vi_du": "Mang theo ít tiền dự phòng, nhỡ có chuyện bất trắc.",
+        "yeu_to": [
+          { "chu": "bất", "han": "不", "nghia": "không" },
+          { "chu": "trắc", "han": "測", "nghia": "đo, lường (như \"trắc nghiệm\", \"trắc địa\")", "nham": "\"trắc\" là trắc trở, gập ghềnh, nên \"bất trắc\" bị hiểu thẳng là \"trắc trở, rủi ro\"" }
+        ]
+      }
+    ],
+    "hieu_nham": [
+      { "cach_hieu": "bất trắc là trắc trở, gian nan", "ghi_chu": "Nếu \"trắc\" là trắc trở thì \"bất trắc\" phải là \"không trắc trở\", ngược với nghĩa thật. Từ này chỉ những điều không đo lường, dự liệu được." }
+    ],
+    "giai_thich": [
+      "\"Trắc\" (測) là đo: \"trắc nghiệm\" (đo bằng cách thử), \"trắc địa\" (đo đất). \"Bất trắc\" là không đo lường trước được, từ đó chỉ rủi ro bất ngờ.",
+      "\"Trắc trở\" là từ khác, nói về sự gập ghềnh, khó khăn. Hai từ có nghĩa gần nhau trong đời thường nên dễ lẫn."
+    ],
+    "meo_nho": "Bất trắc là không trắc được: không đo, không đoán trước.",
+    "da_duyet": false,
+    "cap_nhat": "2026-12-12"
+  },
+  {
+    "id": "ct-tu-tuat",
+    "dang": "hieu_sai",
+    "tieu_de": "tử tuất",
+    "nhan": ["Hán Việt"],
+    "tom_tat": "\"Tuất\" trong \"chế độ tử tuất\", \"tiền tuất\" là thương xót, cứu giúp; không phải năm Tuất (con chó).",
+    "dung": [
+      {
+        "tu": "tử tuất",
+        "giai_nghia": "Chế độ, khoản tiền nhà nước hay quỹ bảo hiểm trợ cấp cho thân nhân khi người lao động, người có công qua đời.",
+        "vi_du": "Gia đình được nhận trợ cấp tử tuất sau khi bố mất.",
+        "yeu_to": [
+          { "chu": "tử", "han": "死", "nghia": "chết" },
+          { "chu": "tuất", "han": "恤", "nghia": "thương xót, cứu giúp (như \"tiền tuất\", \"trợ cấp tuất\")", "nham": "\"tuất\" là năm Tuất, con chó (戌), một trong mười hai con giáp" }
+        ]
+      }
+    ],
+    "hieu_nham": [
+      { "cach_hieu": "\"tuất\" là năm Tuất, con chó", "ghi_chu": "Không liên quan đến con giáp. Chữ \"tuất\" (恤) là thương xót, giúp đỡ người có tang." }
+    ],
+    "giai_thich": [
+      "\"Tuất\" (恤) có bộ \"tâm\", nghĩa là thương xót, giúp người gặp nạn. \"Tử tuất\" là chế độ giúp đỡ khi có người chết: tiền mai táng, trợ cấp tuất hằng tháng.",
+      "Chữ \"tuất\" (戌) là chi thứ mười một trong mười hai địa chi (Tý, Sửu... Tuất, Hợi). Hai chữ đọc giống nhau."
+    ],
+    "meo_nho": "Tuất có bộ tâm: thương xót người có tang.",
+    "da_duyet": false,
+    "cap_nhat": "2026-12-12"
+  },
+  {
+    "id": "ct-nghiep-du",
+    "dang": "hieu_sai",
+    "tieu_de": "nghiệp dư",
+    "nhan": ["Hán Việt"],
+    "tom_tat": "\"Nghiệp dư\" gốc là làm ngoài nghề chính, không lấy làm nghề; nghĩa \"kém cỏi, non tay\" là nghĩa mở rộng về sau.",
+    "dung": [
+      {
+        "tu": "nghiệp dư",
+        "han": "業餘",
+        "giai_nghia": "Không chuyên, làm vào thời gian ngoài công việc chính (trái với \"chuyên nghiệp\").",
+        "vi_du": "Anh là kỹ sư, chơi đàn nghiệp dư vào cuối tuần.",
+        "yeu_to": [
+          { "chu": "nghiệp", "han": "業", "nghia": "nghề nghiệp" },
+          { "chu": "dư", "han": "餘", "nghia": "thừa, phần ngoài (như \"dư thừa\")", "nham": "\"dư\" bị hiểu là thừa thãi, vô ích, từ đó \"nghiệp dư\" thành \"kém, làm ẩu\"" }
+        ]
+      }
+    ],
+    "hieu_nham": [
+      { "cach_hieu": "nghiệp dư là kém cỏi, làm ăn không ra gì", "ghi_chu": "Nay hay dùng \"cách làm nghiệp dư\" để chê. Nghĩa gốc trung tính: làm ngoài giờ, không lấy làm nghề kiếm sống. Đội bóng nghiệp dư có thể chơi rất hay." }
+    ],
+    "giai_thich": [
+      "\"Dư\" (餘) là phần thừa ra ngoài. \"Nghiệp dư\" là phần thời gian ngoài nghề chính; người nghiệp dư làm vì yêu thích.",
+      "Nghĩa chê (thiếu bài bản, kém chuyên môn) là nghĩa mở rộng, có thật trong tiếng Việt hiện nay, nhưng không nên đem áp vào mọi chỗ: \"nhiếp ảnh gia nghiệp dư\", \"giải chạy nghiệp dư\" không có ý chê."
+    ],
+    "meo_nho": "Nghiệp dư là ngoài nghề: làm vì thích, không phải vì kém.",
+    "chuan": "Nghĩa chê \"thiếu chuyên nghiệp, non kém\" đã được nhiều người dùng và có từ điển ghi. Ở đây không coi là sai, chỉ lưu ý nghĩa gốc trung tính.",
+    "da_duyet": false,
+    "cap_nhat": "2026-12-12"
+  },
+  {
+    "id": "ct-khuyen-mai-khuyen-mai",
+    "dang": "hieu_sai",
+    "tieu_de": "khuyến mại / khuyến mãi",
+    "nhan": ["Hán Việt"],
+    "tom_tat": "\"Mại\" (賣) là bán, \"mãi\" (買) là mua: \"khuyến mại\" là khuyến khích việc bán, \"khuyến mãi\" là khuyến khích việc mua. Cả hai đều chỉ việc người bán dành ưu đãi cho khách.",
+    "dung": [
+      {
+        "tu": "khuyến mại",
+        "han": "勸賣",
+        "giai_nghia": "Hoạt động của người bán nhằm thúc đẩy việc bán hàng, cung ứng dịch vụ bằng cách dành lợi ích cho khách (giảm giá, tặng quà...). Đây là từ dùng trong Luật Thương mại.",
+        "vi_du": "Siêu thị khuyến mại giảm giá 30% trong tuần lễ vàng.",
+        "yeu_to": [
+          { "chu": "khuyến", "han": "勸", "nghia": "khuyên, khích lệ" },
+          { "chu": "mại", "han": "賣", "nghia": "bán (như \"mại dâm\" là bán dâm)", "nham": "\"mại\" và \"mãi\" bị coi là một tiếng đọc theo hai giọng, nên tưởng hai từ chỉ khác nhau về cách viết" }
+        ]
+      },
+      {
+        "tu": "khuyến mãi",
+        "han": "勸買",
+        "giai_nghia": "Cùng chỉ hoạt động trên, nhìn từ phía người mua: khuyến khích khách mua. Cách nói phổ biến trong đời thường, nhất là ở miền Nam.",
+        "vi_du": "Mua hai hộp được khuyến mãi thêm một hộp.",
+        "yeu_to": [
+          { "chu": "khuyến", "han": "勸", "nghia": "khuyên, khích lệ" },
+          { "chu": "mãi", "han": "買", "nghia": "mua (như \"mãi lộ\" là tiền mua đường)", "nham": "\"mãi\" là mãi mãi, nên \"khuyến mãi\" bị đùa là \"khuyến khích mãi mãi\"" }
+        ]
+      }
+    ],
+    "hieu_nham": [
+      { "cach_hieu": "\"khuyến mãi\" là viết sai của \"khuyến mại\" (hoặc ngược lại)", "ghi_chu": "Cả hai đều là từ Hán Việt có thật, chỉ khác chữ \"mại\" (bán) với \"mãi\" (mua). Văn bản pháp luật dùng \"khuyến mại\"; đời thường dùng cả hai." }
+    ],
+    "giai_thich": [
+      "Hai chữ gần giống nhau: \"mãi\" (買) là mua, \"mại\" (賣) là bán (thêm nét ở trên, ý là đem cái đã mua ra bán). Cặp này có trong \"mãi lộ\" (tiền mua đường) và \"mại dâm\" (bán dâm).",
+      "Vì đều chỉ việc người bán ưu đãi khách, dùng từ nào cũng được hiểu. Trong hợp đồng, văn bản hành chính nên dùng \"khuyến mại\" cho đúng thuật ngữ luật."
+    ],
+    "meo_nho": "Mại là bán (mại dâm), mãi là mua (mãi lộ).",
+    "chuan": "Luật Thương mại dùng \"khuyến mại\". \"Khuyến mãi\" là cách nói phổ biến, nhiều từ điển ghi nhận; không coi là sai chính tả.",
+    "da_duyet": false,
+    "cap_nhat": "2026-12-12"
+  },
+  {
+    "id": "ct-lung-doan",
+    "dang": "hieu_sai",
+    "tieu_de": "lũng đoạn",
+    "nhan": ["Hán Việt"],
+    "tom_tat": "\"Lũng đoạn\" gốc là gò đất cao đứng riêng: kẻ trèo lên gò cao nhìn khắp chợ để vơ hết lợi. \"Lũng\" không phải thung lũng, \"đoạn\" không phải cắt đứt.",
+    "dung": [
+      {
+        "tu": "lũng đoạn",
+        "han": "壟斷",
+        "giai_nghia": "Nắm độc quyền, chi phối, thao túng để thu lợi riêng (thường nói về thị trường, kinh tế, chính trị).",
+        "vi_du": "Vài doanh nghiệp lớn lũng đoạn thị trường phân bón.",
+        "yeu_to": [
+          { "chu": "lũng", "han": "壟", "nghia": "gò đất, bờ đất cao", "nham": "\"lũng\" là thung lũng, vùng trũng giữa núi" },
+          { "chu": "đoạn", "han": "斷", "nghia": "dứt, (gò) đứng tách riêng", "nham": "\"đoạn\" là cắt đứt, chia cắt" }
+        ]
+      }
+    ],
+    "hieu_nham": [
+      { "cach_hieu": "lũng đoạn là chia cắt, làm đứt đoạn (thị trường)", "ghi_chu": "Nghĩa thật là chiếm độc quyền để kiếm lợi, không phải chia cắt. Hiểu sai vì quen \"đoạn\" là đứt." }
+    ],
+    "giai_thich": [
+      "Sách Mạnh Tử kể chuyện một kẻ đi chợ, tìm chỗ gò đất cao đứng riêng mà trèo lên, nhìn khắp phải trái để vơ hết mối lợi. \"Lũng đoạn\" (gò cao) từ đó chỉ việc độc chiếm lợi lộc.",
+      "Nghĩa hiện nay trong tiếng Việt: thao túng, nắm độc quyền. Gần nghĩa với \"độc quyền\", \"thao túng\", \"chi phối\"."
+    ],
+    "meo_nho": "Lũng đoạn là đứng gò cao mà vơ lợi.",
+    "da_duyet": false,
+    "cap_nhat": "2026-12-12"
+  },
+  {
+    "id": "ct-phien-dien",
+    "dang": "hieu_sai",
+    "tieu_de": "phiến diện",
+    "nhan": ["Hán Việt"],
+    "tom_tat": "\"Phiến diện\" là chỉ thấy một mặt; \"phiến\" là mảnh, một phía, không phải kích động.",
+    "dung": [
+      {
+        "tu": "phiến diện",
+        "han": "片面",
+        "giai_nghia": "Chỉ nhìn thấy, chỉ xét một mặt, một phía của sự việc, không toàn diện.",
+        "vi_du": "Đánh giá như vậy là phiến diện, mới nghe một bên đã kết luận.",
+        "yeu_to": [
+          { "chu": "phiến", "han": "片", "nghia": "mảnh, tấm; một phía (như \"phiến đá\", \"phiến lá\")", "nham": "\"phiến\" là xúi giục, kích động (煽), như \"phiến động\"" },
+          { "chu": "diện", "han": "面", "nghia": "mặt" }
+        ]
+      }
+    ],
+    "hieu_nham": [
+      { "cach_hieu": "phiến diện là có ý xúi giục, kích động", "ghi_chu": "Một nhận xét phiến diện chỉ là thiếu toàn diện, không có ý xấu. Hai chữ \"phiến\" khác nhau." }
+    ],
+    "giai_thich": [
+      "\"Phiến\" (片) là một mảnh, một tấm. \"Phiến diện\" là một mặt, đối lập với \"toàn diện\" (mọi mặt).",
+      "\"Phiến\" (煽) là quạt lửa, xúi giục, có trong \"phiến động\". Hai chữ chỉ cùng âm."
+    ],
+    "meo_nho": "Phiến diện là một phiến, một mặt; toàn diện là mọi mặt.",
+    "lien_quan": ["toan-dien", "ct-thien-kien"],
+    "da_duyet": false,
+    "cap_nhat": "2026-12-12"
+  },
+  {
+    "id": "ct-thien-tu",
+    "dang": "hieu_sai",
+    "tieu_de": "thiên tư",
+    "nhan": ["Hán Việt"],
+    "tom_tat": "Có hai từ \"thiên tư\": \"thiên tư\" (天資) là tư chất trời cho; \"thiên tư\" (偏私) là thiên vị vì tình riêng.",
+    "dung": [
+      {
+        "tu": "thiên tư",
+        "han": "天資",
+        "giai_nghia": "Tư chất, năng khiếu bẩm sinh, trời phú.",
+        "vi_du": "Cậu bé có thiên tư về âm nhạc, nghe một lần là đàn lại được.",
+        "yeu_to": [
+          { "chu": "thiên", "han": "天", "nghia": "trời" },
+          { "chu": "tư", "han": "資", "nghia": "tư chất, vốn liếng" }
+        ]
+      },
+      {
+        "tu": "thiên tư",
+        "han": "偏私",
+        "giai_nghia": "Thiên vị, nghiêng về một bên vì tình riêng, không công bằng (thường nói \"không chút thiên tư\").",
+        "vi_du": "Người làm trọng tài phải xử không thiên tư.",
+        "yeu_to": [
+          { "chu": "thiên", "han": "偏", "nghia": "lệch, nghiêng (như \"thiên vị\", \"thiên lệch\")", "nham": "\"thiên\" là trời (天), nên \"xử không thiên tư\" bị hiểu là \"xử không có tài\"" },
+          { "chu": "tư", "han": "私", "nghia": "riêng (như \"tư lợi\", \"riêng tư\")" }
+        ]
+      }
+    ],
+    "hieu_nham": [
+      { "cach_hieu": "\"xử không thiên tư\" là xử không có tài", "ghi_chu": "Trong câu nói về sự công bằng, \"thiên tư\" là thiên vị vì tình riêng. Phân biệt theo ngữ cảnh: nói về tài năng thì là 天資, nói về công bằng thì là 偏私." }
+    ],
+    "giai_thich": [
+      "Hai từ đồng âm, viết giống nhau, khác chữ Hán, khác hẳn nghĩa.",
+      "Mẹo phân biệt: đi với \"có\", \"trời cho\", \"về âm nhạc\" là tư chất; đi với \"không\", \"xử\", \"công bằng\" là thiên vị."
+    ],
+    "meo_nho": "Thiên tư trời cho là tài; thiên tư lệch lòng là thiên vị.",
+    "lien_quan": ["ct-thien-kien"],
+    "da_duyet": false,
+    "cap_nhat": "2026-12-12"
+  },
+  {
+    "id": "ct-bang-ha",
+    "dang": "hieu_sai",
+    "tieu_de": "băng hà",
+    "nhan": ["Hán Việt"],
+    "tom_tat": "Có hai từ \"băng hà\": \"băng hà\" là vua mất, và \"băng hà\" (冰河) là sông băng. Nói vua băng hà không liên quan gì đến băng tuyết.",
+    "dung": [
+      {
+        "tu": "băng hà",
+        "han": "崩遐",
+        "giai_nghia": "(Vua) chết, qua đời (từ dùng riêng cho vua chúa).",
+        "vi_du": "Vua băng hà, thái tử lên nối ngôi.",
+        "yeu_to": [
+          { "chu": "băng", "han": "崩", "nghia": "đổ sụp (như núi lở); dùng để nói cái chết của vua", "nham": "\"băng\" là băng giá (冰), nên \"vua băng hà\" bị hiểu là \"lạnh giá, hóa băng\"" },
+          { "chu": "hà", "han": "遐", "nghia": "xa (đi xa)" }
+        ]
+      },
+      {
+        "tu": "băng hà",
+        "han": "冰河",
+        "giai_nghia": "Khối băng lớn trôi chậm trên núi cao hoặc ở vùng cực; sông băng.",
+        "vi_du": "Thời kỳ băng hà, băng phủ kín phần lớn Bắc bán cầu.",
+        "yeu_to": [
+          { "chu": "băng", "han": "冰", "nghia": "băng, nước đá" },
+          { "chu": "hà", "han": "河", "nghia": "sông" }
+        ]
+      }
+    ],
+    "hieu_nham": [
+      { "cach_hieu": "\"vua băng hà\" có liên quan đến băng tuyết, hoặc vua chết vì lạnh", "ghi_chu": "Hai từ đồng âm. \"Băng\" (崩) là sụp đổ: cái chết của vua được ví như núi lở." }
+    ],
+    "giai_thich": [
+      "Ngày xưa cái chết được gọi khác nhau theo địa vị; với vua chúa dùng \"băng\" (崩), như núi lở. \"Băng hà\", \"thăng hà\" (lên chốn xa) đều là lời nói về vua mất.",
+      "\"Băng hà\" (冰河) là sông băng, khối băng khổng lồ; \"thời kỳ băng hà\" là thời kỳ Trái Đất lạnh, băng phủ rộng."
+    ],
+    "meo_nho": "Vua băng hà như núi lở; sông băng hà là sông nước đá.",
+    "chuan": "Chữ Hán 崩遐 cho nghĩa vua mất là theo cách ghi phổ biến; nên đối chiếu thêm khi cần dẫn chữ Hán.",
+    "da_duyet": false,
+    "cap_nhat": "2026-12-12"
+  },
+  {
+    "id": "ct-pho-ma",
+    "dang": "hieu_sai",
+    "tieu_de": "phò mã",
+    "nhan": ["Hán Việt"],
+    "tom_tat": "\"Phò mã\" là chồng của công chúa; gốc là chức quan coi ngựa phụ cho xe vua. \"Phò\" ở đây không phải phò tá.",
+    "dung": [
+      {
+        "tu": "phò mã",
+        "han": "駙馬",
+        "giai_nghia": "Chồng của công chúa, con rể của vua.",
+        "vi_du": "Vua gả công chúa cho trạng nguyên, phong làm phò mã.",
+        "yeu_to": [
+          { "chu": "phò", "han": "駙", "nghia": "ngựa kéo phụ, ngựa đóng thêm bên cạnh xe", "nham": "\"phò\" là phò tá, giúp đỡ (扶), nên \"phò mã\" bị hiểu là \"người giúp vua việc ngựa nghẽo\"" },
+          { "chu": "mã", "han": "馬", "nghia": "ngựa" }
+        ]
+      }
+    ],
+    "hieu_nham": [
+      { "cach_hieu": "phò mã là viên quan phò tá nhà vua", "ghi_chu": "Gốc là \"phò mã đô úy\" (駙馬都尉), chức quan coi ngựa phụ cho xe vua. Về sau con rể của vua thường được giữ chức này, nên \"phò mã\" thành tên gọi chồng công chúa." }
+    ],
+    "giai_thich": [
+      "\"Phò\" (駙) là ngựa đóng thêm bên cạnh. Thời Hán có chức \"phò mã đô úy\" trông coi ngựa phụ của xe vua; từ thời Ngụy Tấn, chức này thường trao cho con rể vua.",
+      "Chữ \"phò\" (扶) là giúp đỡ, có trong \"phò tá\", \"phò vua\", khác chữ với \"phò mã\"."
+    ],
+    "meo_nho": "Phò mã gốc là quan coi ngựa phụ.",
+    "da_duyet": false,
+    "cap_nhat": "2026-12-12"
+  },
+  {
+    "id": "ct-vu-quy",
+    "dang": "hieu_sai",
+    "tieu_de": "vu quy",
+    "nhan": ["Hán Việt"],
+    "tom_tat": "\"Vu quy\" là con gái về nhà chồng, nên \"lễ vu quy\" là lễ bên nhà gái. Nhà trai dùng \"lễ thành hôn\", \"lễ tân hôn\".",
+    "dung": [
+      {
+        "tu": "vu quy",
+        "han": "于歸",
+        "giai_nghia": "Con gái đi lấy chồng, về nhà chồng (\"lễ vu quy\" là lễ cưới tổ chức ở nhà gái).",
+        "vi_du": "Thiệp mời ghi: Trân trọng báo tin lễ vu quy của con gái chúng tôi...",
+        "yeu_to": [
+          { "chu": "vu", "han": "于", "nghia": "đi (về)" },
+          { "chu": "quy", "han": "歸", "nghia": "về; con gái lấy chồng gọi là \"quy\" (về nhà chồng)", "nham": "\"quy\" bị hiểu là \"về\" nói chung, nên \"vu quy\" bị dùng cho cả lễ cưới nhà trai" }
+        ]
+      }
+    ],
+    "hieu_nham": [
+      { "cach_hieu": "lễ vu quy là lễ cưới nói chung, nhà nào cũng dùng được", "ghi_chu": "Thiệp nhà trai ghi \"lễ vu quy\" là dùng nhầm. Nhà trai ghi \"lễ thành hôn\" (hoặc \"tân hôn\"); nhà gái ghi \"lễ vu quy\" (hoặc \"lễ xuất giá\")." }
+    ],
+    "giai_thich": [
+      "\"Vu quy\" (于歸) lấy từ câu Kinh Thi nói về cô gái về nhà chồng. Người xưa coi nhà chồng là nơi con gái \"về\", nên gọi lấy chồng là \"quy\".",
+      "Trên thiệp cưới: nhà gái dùng \"vu quy\", nhà trai dùng \"thành hôn\" hoặc \"tân hôn\". Nếu hai họ cùng tổ chức chung một tiệc, có thể ghi \"lễ thành hôn\"."
+    ],
+    "meo_nho": "Vu quy là cô dâu đi về nhà chồng: lễ nhà gái.",
+    "da_duyet": false,
+    "cap_nhat": "2026-12-12"
+  },
+  {
+    "id": "ct-yeu-dieu",
+    "dang": "hieu_sai",
+    "tieu_de": "yểu điệu",
+    "nhan": ["Hán Việt"],
+    "tom_tat": "\"Yểu điệu\" là dịu dàng, thướt tha, kín đáo; \"điệu\" ở đây không phải làm điệu, điệu đà.",
+    "dung": [
+      {
+        "tu": "yểu điệu",
+        "han": "窈窕",
+        "giai_nghia": "(Dáng người phụ nữ) mềm mại, thướt tha, dịu dàng (thường nói \"yểu điệu thục nữ\").",
+        "vi_du": "Cô gái yểu điệu trong tà áo dài.",
+        "yeu_to": [
+          { "chu": "yểu", "han": "窈", "nghia": "sâu kín, dịu dàng" },
+          { "chu": "điệu", "han": "窕", "nghia": "thanh nhã, dịu dàng", "nham": "\"điệu\" là làm điệu, điệu đà, nên \"yểu điệu\" bị hiểu là \"õng ẹo, làm dáng\"" }
+        ]
+      }
+    ],
+    "hieu_nham": [
+      { "cach_hieu": "yểu điệu là õng ẹo, làm điệu", "ghi_chu": "Trong khẩu ngữ, \"yểu điệu\" có khi bị dùng để chê người õng ẹo (nhất là chê đàn ông). Nghĩa gốc là khen: dáng dịu dàng, thướt tha." }
+    ],
+    "giai_thich": [
+      "\"Yểu điệu\" (窈窕) lấy từ câu Kinh Thi \"yểu điệu thục nữ\" (người con gái dịu dàng, hiền thục). Hai tiếng đều chỉ vẻ thanh nhã, kín đáo.",
+      "\"Thục\" (淑) trong \"thục nữ\" là hiền, tốt, như trong \"hiền thục\"."
+    ],
+    "meo_nho": "Yểu điệu thục nữ: dịu dàng, hiền thục, không phải làm điệu.",
+    "chuan": "Nghĩa chê \"õng ẹo, làm dáng\" có gặp trong khẩu ngữ, nhất là khi nói đùa về nam giới. Đó là cách dùng mở rộng, không phải nghĩa gốc.",
+    "da_duyet": false,
+    "cap_nhat": "2026-12-12"
+  },
+  {
+    "id": "ct-hong-phuc",
+    "dang": "hieu_sai",
+    "tieu_de": "hồng phúc",
+    "nhan": ["Hán Việt"],
+    "tom_tat": "\"Hồng phúc\" là phúc lớn; \"hồng\" ở đây là lớn (như trong \"hồng thủy\"), không phải màu hồng.",
+    "dung": [
+      {
+        "tu": "hồng phúc",
+        "han": "洪福",
+        "giai_nghia": "Phúc lớn (thường dùng trong lời cảm tạ, chúc tụng: \"nhờ hồng phúc của tổ tiên\").",
+        "vi_du": "Nhờ hồng phúc tổ tiên, con cháu đều nên người.",
+        "yeu_to": [
+          { "chu": "hồng", "han": "洪", "nghia": "lớn (như \"hồng thủy\" là nước lớn, \"khoan hồng\" là rộng lượng)", "nham": "\"hồng\" là màu hồng, màu đỏ (紅), như \"hồng nhan\", \"hồng quân\"" },
+          { "chu": "phúc", "han": "福", "nghia": "phúc, điều may" }
+        ]
+      }
+    ],
+    "hieu_nham": [
+      { "cach_hieu": "hồng phúc là phúc lành, may mắn như màu hồng", "ghi_chu": "Nghĩa chung (điều may) không sai, chỉ có tiếng \"hồng\" bị hiểu lệch. \"Hồng\" (洪) là lớn, cùng chữ trong \"khoan hồng\" (rộng lượng tha thứ)." }
+    ],
+    "giai_thich": [
+      "\"Hồng\" (洪) là lớn, rộng: \"hồng thủy\" (lụt lớn), \"khoan hồng\" (rộng lượng tha thứ).",
+      "\"Hồng\" (紅) là đỏ: \"hồng nhan\", \"hồng quân\", \"hồng ngoại\". Hai chữ đọc như nhau."
+    ],
+    "meo_nho": "Hồng phúc như hồng thủy: lớn lắm.",
+    "lien_quan": ["ct-hong-nhan-bac-menh"],
+    "da_duyet": false,
+    "cap_nhat": "2026-12-12"
+  },
+  {
+    "id": "ct-kha-o",
+    "dang": "hieu_sai",
+    "tieu_de": "khả ố",
+    "nhan": ["Hán Việt"],
+    "tom_tat": "\"Khả ố\" là đáng ghét; \"ố\" ở đây là ghét, không phải vết ố, vết bẩn.",
+    "dung": [
+      {
+        "tu": "khả ố",
+        "han": "可惡",
+        "giai_nghia": "Đáng ghét, đáng ghê tởm (về hành vi, bộ mặt).",
+        "vi_du": "Bộ mặt khả ố của kẻ lừa đảo dần lộ ra.",
+        "yeu_to": [
+          { "chu": "khả", "han": "可", "nghia": "đáng (như \"khả ái\", \"khả kính\")" },
+          { "chu": "ố", "han": "惡", "nghia": "ghét (như \"ái ố\" là yêu ghét)", "nham": "\"ố\" là vết ố, vết bẩn (như \"áo ố vàng\"), nên \"khả ố\" bị hiểu là \"bẩn thỉu\"" }
+        ]
+      }
+    ],
+    "hieu_nham": [
+      { "cach_hieu": "khả ố là bẩn thỉu, nhơ nhuốc", "ghi_chu": "Nghĩa bóng có chỗ gần (đều là thứ khó chịu), nhưng \"ố\" là ghét. Khả ố là \"đáng ghét\", cùng kiểu với \"khả ái\" (đáng yêu), \"khả kính\" (đáng kính)." }
+    ],
+    "giai_thich": [
+      "\"Khả\" (可) là đáng: khả ái, khả kính, khả nghi. \"Ố\" (惡) là ghét: \"hỷ nộ ái ố\" là mừng, giận, yêu, ghét.",
+      "Cùng chữ 惡 đọc \"ác\" thì là xấu, độc ác. Vết ố trên vải là \"ố\" thuần Việt, không liên quan."
+    ],
+    "meo_nho": "Khả ố là đáng ghét, đối với khả ái là đáng yêu.",
+    "da_duyet": false,
+    "cap_nhat": "2026-12-12"
+  },
+  {
+    "id": "ct-bat-dac-di",
+    "dang": "hieu_sai",
+    "tieu_de": "bất đắc dĩ",
+    "nhan": ["Hán Việt"],
+    "tom_tat": "\"Bất đắc dĩ\" là không thể không làm, chẳng đặng đừng; \"đắc\" là được, \"dĩ\" là thôi, không phải \"không đắc ý\".",
+    "dung": [
+      {
+        "tu": "bất đắc dĩ",
+        "han": "不得已",
+        "giai_nghia": "Buộc phải làm, không thể khác được, dù không muốn.",
+        "vi_du": "Bất đắc dĩ tôi mới phải từ chối lời mời.",
+        "yeu_to": [
+          { "chu": "bất", "han": "不", "nghia": "không" },
+          { "chu": "đắc", "han": "得", "nghia": "được (như \"đắc thắng\", \"đắc cử\")", "nham": "\"đắc\" là đắc ý, vừa lòng, nên \"bất đắc dĩ\" bị hiểu là \"không vừa ý, bực mình\"" },
+          { "chu": "dĩ", "han": "已", "nghia": "thôi, dừng" }
+        ]
+      }
+    ],
+    "hieu_nham": [
+      { "cach_hieu": "bất đắc dĩ là không đắc ý, không vui", "ghi_chu": "Không vui là hệ quả, không phải nghĩa của từ. \"Bất đắc dĩ\" là \"không thể thôi được\", tức là buộc phải làm." }
+    ],
+    "giai_thich": [
+      "\"Bất đắc dĩ\" (不得已) dịch sát là \"không được thôi\". Việc gì đã không thể thôi, không thể tránh thì đành làm.",
+      "Tiếng Việt có cách nói tương đương: \"chẳng đặng đừng\", \"chẳng đừng được\", \"đành phải\". \"Vạn bất đắc dĩ\" là nhấn mạnh: hết cách rồi mới làm."
+    ],
+    "meo_nho": "Bất đắc dĩ là không được thôi: đành phải làm.",
+    "da_duyet": false,
+    "cap_nhat": "2026-12-12"
+  },
+  {
+    "id": "ct-triet-de",
+    "dang": "hieu_sai",
+    "tieu_de": "triệt để",
+    "nhan": ["Hán Việt"],
+    "tom_tat": "\"Triệt để\" là thấu tới đáy, đến nơi đến chốn; \"triệt\" là thấu suốt, không phải triệt hạ, \"để\" là đáy.",
+    "dung": [
+      {
+        "tu": "triệt để",
+        "han": "徹底",
+        "giai_nghia": "Đến nơi đến chốn, đến tận cùng, không còn sót.",
+        "vi_du": "Phải giải quyết triệt để, không để tình trạng này tái diễn.",
+        "yeu_to": [
+          { "chu": "triệt", "han": "徹", "nghia": "thấu suốt, xuyên qua (như \"quán triệt\", \"thấu triệt\")", "nham": "\"triệt\" là triệt hạ, triệt phá, nên \"triệt để\" bị hiểu là \"tiêu diệt, xóa sạch\"" },
+          { "chu": "để", "han": "底", "nghia": "đáy (như trong \"đáo để\", \"căn để\")" }
+        ]
+      }
+    ],
+    "hieu_nham": [
+      { "cach_hieu": "triệt để là tiêu diệt sạch, dẹp bỏ hết", "ghi_chu": "Có chỗ trùng ý (xử lý triệt để thì không còn sót), nhưng từ không mang nghĩa tiêu diệt. \"Hiểu triệt để\", \"nghiên cứu triệt để\" là hiểu, nghiên cứu đến tận đáy." }
+    ],
+    "giai_thich": [
+      "\"Triệt\" (徹) là thấu suốt, cùng chữ trong \"quán triệt\" (thấu suốt từ đầu đến cuối). \"Để\" (底) là đáy. Triệt để là thấu tới đáy.",
+      "Cùng chữ \"để\" có \"đáo để\" (đến đáy, ý là ghê gớm, quá chừng)."
+    ],
+    "meo_nho": "Triệt để là quán triệt tới đáy.",
+    "lien_quan": ["quan-triet"],
+    "da_duyet": false,
+    "cap_nhat": "2026-12-12"
+  },
+  {
+    "id": "ct-quan-tu-tieu-nhan",
+    "dang": "hieu_sai",
+    "tieu_de": "quân tử / tiểu nhân",
+    "nhan": ["Hán Việt"],
+    "tom_tat": "\"Quân tử\" là người có nhân cách cao; \"quân\" là vua, bậc trên, không phải quân lính. \"Tiểu nhân\" là kẻ nhỏ nhen về nhân cách, không phải người thấp bé.",
+    "dung": [
+      {
+        "tu": "quân tử",
+        "han": "君子",
+        "giai_nghia": "Người có đạo đức, nhân cách cao thượng (theo quan niệm Nho giáo).",
+        "vi_du": "Quân tử nhất ngôn: đã hứa thì phải giữ lời.",
+        "yeu_to": [
+          { "chu": "quân", "han": "君", "nghia": "vua, người cai trị, bậc trên", "nham": "\"quân\" là quân lính (軍)" },
+          { "chu": "tử", "han": "子", "nghia": "người, bậc (tiếng gọi tôn trọng, như trong \"Khổng Tử\")" }
+        ]
+      },
+      {
+        "tu": "tiểu nhân",
+        "han": "小人",
+        "giai_nghia": "Kẻ có nhân cách thấp kém, nhỏ nhen, hay mưu lợi riêng, đối lập với quân tử.",
+        "vi_du": "Chỉ có tiểu nhân mới nói xấu sau lưng người khác.",
+        "yeu_to": [
+          { "chu": "tiểu", "han": "小", "nghia": "nhỏ (ở đây là nhỏ nhen về lòng dạ)", "nham": "\"tiểu\" là nhỏ về vóc dáng, tuổi tác, nên \"tiểu nhân\" bị hiểu là \"người tí hon\", \"trẻ con\"" },
+          { "chu": "nhân", "han": "人", "nghia": "người" }
+        ]
+      }
+    ],
+    "hieu_nham": [
+      { "cach_hieu": "tiểu nhân là người thấp bé, người tí hon", "ghi_chu": "\"Tiểu nhân\" là lời chê nhân cách. Người thấp bé thì nói \"người nhỏ con\", \"người tí hon\"." },
+      { "cach_hieu": "quân tử là người làm quan, người có chức quyền", "ghi_chu": "Nghĩa gốc xa xưa đúng là người cai trị, nhưng trong tiếng Việt, \"quân tử\" là người có đức. Có chức quyền mà kém đức vẫn có thể là tiểu nhân." }
+    ],
+    "giai_thich": [
+      "Theo Nho giáo, \"quân tử\" gốc là con nhà vua chúa, người cai trị; dần dần chỉ người có đức. \"Tiểu nhân\" gốc là dân thường, dần chỉ người kém đức.",
+      "Ngày xưa \"tiểu nhân\" còn là lời tự xưng khiêm nhường của dân với quan (\"tiểu nhân xin bẩm\"). Nay chủ yếu còn nghĩa chê."
+    ],
+    "meo_nho": "Quân tử là bậc trên về đức, tiểu nhân là kẻ nhỏ về lòng.",
+    "da_duyet": false,
+    "cap_nhat": "2026-12-12"
+  },
+  {
+    "id": "ct-phan-phuc",
+    "dang": "hieu_sai",
+    "tieu_de": "phản phúc",
+    "nhan": ["Hán Việt"],
+    "tom_tat": "\"Phản phúc\" là tráo trở, lật lọng; \"phúc\" ở đây là lật lại, không phải phúc đức. Trong \"phúc đáp\", \"phúc\" cũng không phải phúc đức mà là đáp lại.",
+    "dung": [
+      {
+        "tu": "phản phúc",
+        "han": "反覆",
+        "giai_nghia": "Tráo trở, lật lọng, hay thay lòng, không giữ lời.",
+        "vi_du": "Kẻ phản phúc thì không thể giao việc lớn.",
+        "yeu_to": [
+          { "chu": "phản", "han": "反", "nghia": "trở lại, ngược lại" },
+          { "chu": "phúc", "han": "覆", "nghia": "lật, úp; lật đi lật lại", "nham": "\"phúc\" là phúc đức (福), nên \"phản phúc\" bị hiểu là \"phản lại ơn phúc\", \"vô ơn\"" }
+        ]
+      },
+      {
+        "tu": "phúc đáp",
+        "giai_nghia": "Trả lời lại (thường dùng cho thư, công văn).",
+        "vi_du": "Sở đã có văn bản phúc đáp kiến nghị của cử tri.",
+        "yeu_to": [
+          { "chu": "phúc", "nghia": "lại, đáp lại", "nham": "\"phúc\" là phúc đức, nên \"phúc đáp\" bị hiểu là lời đáp mang điều tốt lành" },
+          { "chu": "đáp", "han": "答", "nghia": "trả lời" }
+        ]
+      }
+    ],
+    "hieu_nham": [
+      { "cach_hieu": "phản phúc là vô ơn, bạc phúc", "ghi_chu": "Gần nghĩa với \"phản bội\" nhưng nhấn vào sự lật lọng, thay đổi thất thường; không nói về chuyện ơn phúc." },
+      { "cach_hieu": "phúc đáp là lời đáp mang điều tốt lành", "ghi_chu": "\"Phúc đáp\" là trả lời lại một văn bản đã nhận, không mang nghĩa chúc phúc." }
+    ],
+    "giai_thich": [
+      "\"Phản phúc\" (反覆) gốc là lật đi lật lại; người hay lật lọng gọi là phản phúc. Gần nghĩa: \"tráo trở\", \"lật lọng\", \"phản trắc\".",
+      "\"Phúc\" trong \"phúc đáp\", \"phúc trình\", \"phúc khảo\" là lặp lại, xét lại, đáp lại. Ở đây không ghi chữ Hán cho \"phúc đáp\" vì các nguồn còn viết khác nhau (復, 覆)."
+    ],
+    "meo_nho": "Phản phúc là lật đi lật lại; phúc đáp là đáp lại.",
+    "da_duyet": false,
+    "cap_nhat": "2026-12-12"
+  }
+]
