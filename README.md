@@ -9,6 +9,7 @@ Website tra cứu từ đồng nghĩa, gần nghĩa tiếng Việt, **phân nhó
 - Tìm được cả khi gõ có dấu lẫn không dấu ("khó khăn" hay "kho khan").
 - Tra ngược: gõ "trở ngại" cũng ra mục "gây khó khăn", vì "gây trở ngại" nằm trong một nhóm đồng nghĩa của mục đó.
 - Phần **Chính tả & dễ nhầm**: từ hay viết sai, từ Hán Việt dễ viết nhầm, cặp từ dễ dùng lẫn (xem mục 2c).
+- Phần **Lời Tử tế**: 100 tình huống khó nói hằng ngày, mỗi tình huống một lời hồi đáp tử tế, xếp theo 25 chủ đề (xem mục 2d).
 - Website hoàn toàn tĩnh: chỉ đọc dữ liệu JSON trong thư mục `data/`, không có máy chủ, không lưu gì của người dùng.
 
 ---
@@ -127,6 +128,19 @@ Từ láy không thành loại riêng: từ láy nào hay viết sai hay dễ nh
 - **Liên kết chéo:** trang đồng nghĩa có khối "Dễ nhầm, dễ viết sai" khi một mục chính tả trỏ tới nó qua `lien_quan`, hoặc có cùng cách viết đúng.
 - **Duyệt:** chế độ duyệt và lệnh `npm run duyet` dùng chung cho cả hai phần.
 
+## 2d. Phần "Lời Tử tế"
+
+Mục thứ ba ở đầu trang (địa chỉ `#/ltt`), chuyển từ website cũ "Từ điển của sự Tử tế" (nội dung chủ repo tự soạn). Mỗi tình huống có: cảm xúc dễ nổi lên ("Cảm xúc xáo động"), mức độ xoa dịu, và một lời hồi đáp tử tế có nút sao chép.
+
+- **Chủ đề thay cho Chương.** Danh sách chủ đề nằm riêng trong `data/loi-tu-te/chu-de.json` (mảng các `{ "id", "ten", "mo_ta" }`); **thứ tự trong mảng là thứ tự hiển thị** (Chủ đề 1, 2, ...). Mỗi tình huống chỉ ghi `"chu_de": "<id chủ đề>"`. Muốn đổi tên, đổi thứ tự hay thêm chủ đề: chỉ sửa file này. Muốn chuyển một tình huống sang chủ đề khác: sửa `chu_de` của tình huống đó.
+- **Bối cảnh** (`boi_canh`): nhãn phụ, gắn được nhiều nhãn (công sở, gia đình, tình yêu, bạn bè, người lạ, nơi công cộng, trên mạng, kinh doanh, người lớn tuổi). Website dùng để lọc trong danh mục.
+- **Tình huống** nằm ở `data/loi-tu-te/tinh-huong-*.json` (mỗi file là một mảng), định dạng trong `schema/loi-tu-te.schema.json`. `id` theo quy ước `ltt-` và số ba chữ số (`ltt-101`); số này là "Tình huống 101" trên website.
+- **Trong lời đáp:** chỗ người dùng tự điền viết trong ngoặc vuông `[Tên dự án]` (website tô nổi, vẫn chép kèm khi sao chép); lời dẫn hành động viết trong ngoặc tròn `(Nhắn tin)` (website in nghiêng, **không** chép khi sao chép).
+- **Tình huống khen** (chủ đề "Khen không Nịnh") dùng `nguy_co` (`{ "muc": 70, "ghi_chu": "nguy cơ lộ" }`, hiển thị "Nguy cơ thành nịnh 70/100") thay cho `cam_xuc`.
+- **Danh mục** chia theo chủ đề, mỗi chủ đề gập/mở được; ô "Chuyển tới chủ đề" thay cho bảng chữ cái. Mỗi chủ đề có trang riêng (`#/ltt/chu-de/<id>`) liệt kê mọi tình huống kèm lời đáp. Màn chào có mục lục 25 chủ đề.
+- **Tìm kiếm:** tìm theo tình huống; bật "Tìm cả trong nội dung" thì tìm cả trong lời đáp, cảm xúc và tên chủ đề.
+- **Soạn thêm:** dùng prompt riêng ở cuối [docs/prompt-tao-du-lieu.md](docs/prompt-tao-du-lieu.md). Chế độ duyệt và `npm run duyet` dùng chung.
+
 ---
 
 ## 3. Khi build thất bại
@@ -237,7 +251,8 @@ Cùng một bản build chạy được ở cả hai nơi (website dùng đườ
 ```
 data/          Dữ liệu nguồn (mỗi file là một mảng các mục)
 data/chinh-ta/ Dữ liệu phần Chính tả & dễ nhầm
-schema/        JSON Schema của một mục: entry (đồng nghĩa), chinh-ta (tài liệu, gợi ý khi soạn trong VS Code)
+data/loi-tu-te/ Dữ liệu phần Lời Tử tế: chu-de.json (danh sách chủ đề) và tinh-huong-*.json
+schema/        JSON Schema: entry (đồng nghĩa), chinh-ta, loi-tu-te, loi-tu-te-chu-de (tài liệu, gợi ý khi soạn trong VS Code)
 scripts/       build.mjs: kiểm tra, gộp dữ liệu, tạo chỉ mục tìm kiếm; duyet.mjs: đánh dấu đã duyệt
 site/          Mã nguồn website (HTML, CSS, JavaScript thuần, font)
 docs/          Prompt mẫu để nhờ Claude soạn dữ liệu

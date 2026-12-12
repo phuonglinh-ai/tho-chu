@@ -1,0 +1,347 @@
+[
+  {
+    "id": "ltt-001",
+    "tinh_huong": "Đồng nghiệp nói: \"Bài thuyết trình của cậu hôm nay dở tệ.\"",
+    "chu_de": "tiep-nhan-chi-trich",
+    "boi_canh": [
+      "công sở"
+    ],
+    "cam_xuc": "Phòng thủ",
+    "muc_xoa_diu": 70,
+    "loi_dap": "Cảm ơn cậu đã thẳng thắn. Cậu thấy phần nào lan man hoặc khó hiểu nhất? Mình muốn chỉnh sửa cụ thể hơn.",
+    "da_duyet": true,
+    "cap_nhat": "2026-12-12"
+  },
+  {
+    "id": "ltt-002",
+    "tinh_huong": "Sếp nói: \"Tiến độ này không ổn chút nào.\"",
+    "chu_de": "tiep-nhan-chi-trich",
+    "boi_canh": [
+      "công sở"
+    ],
+    "cam_xuc": "Lo âu",
+    "muc_xoa_diu": 95,
+    "loi_dap": "Em xin lỗi vì để anh/chị phải nhắc. Em đang vướng ở [Vấn đề cụ thể]. Ngay chiều nay em sẽ gửi timeline điều chỉnh.",
+    "da_duyet": true,
+    "cap_nhat": "2026-12-12"
+  },
+  {
+    "id": "ltt-003",
+    "tinh_huong": "Người yêu: \"Anh/Em chẳng bao giờ chịu lắng nghe.\"",
+    "chu_de": "tiep-nhan-chi-trich",
+    "boi_canh": [
+      "tình yêu"
+    ],
+    "cam_xuc": "Tức giận/Tủi thân",
+    "muc_xoa_diu": 90,
+    "loi_dap": "Anh/Em xin lỗi vì khiến em cảm thấy vậy. Anh/Em im lặng bây giờ để nghe em nói hết đây.",
+    "da_duyet": true,
+    "cap_nhat": "2026-12-12"
+  },
+  {
+    "id": "ltt-004",
+    "tinh_huong": "Khách hàng: \"Giá bên anh cao hơn 20%.\"",
+    "chu_de": "tiep-nhan-chi-trich",
+    "boi_canh": [
+      "kinh doanh"
+    ],
+    "cam_xuc": "Phản bác",
+    "muc_xoa_diu": 80,
+    "loi_dap": "Vâng, tôi hiểu mức giá là quan trọng. Nếu xét về [Bảo hành/Hậu mãi], phần chênh lệch đó đảm bảo sản phẩm bền hơn 3 năm.",
+    "da_duyet": true,
+    "cap_nhat": "2026-12-12"
+  },
+  {
+    "id": "ltt-005",
+    "tinh_huong": "Bạn chê món ăn: \"Mặn quá.\"",
+    "chu_de": "tiep-nhan-chi-trich",
+    "boi_canh": [
+      "bạn bè"
+    ],
+    "cam_xuc": "Tổn thương",
+    "muc_xoa_diu": 75,
+    "loi_dap": "Chết thật, tay mình hôm nay nặng muối rồi. Có cần gọi thêm cơm trắng hay pha ấm trà đỡ mặn nhé?",
+    "da_duyet": true,
+    "cap_nhat": "2026-12-12"
+  },
+  {
+    "id": "ltt-006",
+    "tinh_huong": "Sếp yêu cầu làm thêm tối thứ 7",
+    "chu_de": "tu-choi-ranh-gioi",
+    "boi_canh": [
+      "công sở"
+    ],
+    "cam_xuc": "Muốn hét KHÔNG",
+    "muc_xoa_diu": 85,
+    "loi_dap": "Em có lịch cá nhân không dời được tối thứ 7. Em có thể dậy sớm 6h Chủ nhật làm bù để kịp deadline không ạ?",
+    "da_duyet": true,
+    "cap_nhat": "2026-12-12"
+  },
+  {
+    "id": "ltt-007",
+    "tinh_huong": "Bạn nhờ vay tiền khi mình đang kẹt",
+    "chu_de": "tu-choi-ranh-gioi",
+    "boi_canh": [
+      "bạn bè"
+    ],
+    "cam_xuc": "Từ chối thẳng",
+    "muc_xoa_diu": 65,
+    "loi_dap": "Ngại quá, tài chính tháng này của tớ cũng hơi eo hẹp. Cậu thử hỏi bên [Người khác] xem, hoặc tớ giới thiệu mối làm thêm.",
+    "da_duyet": true,
+    "cap_nhat": "2026-12-12"
+  },
+  {
+    "id": "ltt-008",
+    "tinh_huong": "Bị mời rượu/bia khi không uống được",
+    "chu_de": "tu-choi-ranh-gioi",
+    "boi_canh": [
+      "công sở",
+      "bạn bè"
+    ],
+    "cam_xuc": "Từ chối dứt khoát",
+    "muc_xoa_diu": 80,
+    "loi_dap": "Bác sĩ dặn em dùng thuốc kỵ rượu rồi ạ. Em xin phép uống trà và rót mời các anh cho trọn tình cảm.",
+    "da_duyet": true,
+    "cap_nhat": "2026-12-12"
+  },
+  {
+    "id": "ltt-009",
+    "tinh_huong": "Đồng nghiệp đùn đẩy việc khó",
+    "chu_de": "tu-choi-ranh-gioi",
+    "boi_canh": [
+      "công sở"
+    ],
+    "cam_xuc": "Việc của cậu cơ mà?",
+    "muc_xoa_diu": 60,
+    "loi_dap": "Phần chính vẫn phải do cậu quyết định vì cậu là chủ trì. Tớ có thể ngồi nghe cậu brainstorm ý tưởng trong 15 phút.",
+    "da_duyet": true,
+    "cap_nhat": "2026-12-12"
+  },
+  {
+    "id": "ltt-010",
+    "tinh_huong": "Bị hỏi về chuyện lương thưởng",
+    "chu_de": "tu-choi-ranh-gioi",
+    "boi_canh": [
+      "bạn bè",
+      "gia đình"
+    ],
+    "cam_xuc": "Phòng thủ/Bối rối",
+    "muc_xoa_diu": 50,
+    "loi_dap": "Vẫn đủ sống và thi thoảng dám gọi thêm topping trà sữa nhé!",
+    "da_duyet": true,
+    "cap_nhat": "2026-12-12"
+  },
+  {
+    "id": "ltt-011",
+    "tinh_huong": "Gặp sếp trong thang máy (30s)",
+    "chu_de": "nguoi-la-nguoi-tren",
+    "boi_canh": [
+      "công sở"
+    ],
+    "cam_xuc": "Không gây khó chịu",
+    "muc_xoa_diu": 60,
+    "loi_dap": "Em thấy dự án [Tên dự án] có vẻ đang chạy suôn sẻ ạ. Không khí team phấn khích lắm.",
+    "da_duyet": true,
+    "cap_nhat": "2026-12-12"
+  },
+  {
+    "id": "ltt-012",
+    "tinh_huong": "Lần đầu gặp bố mẹ người yêu",
+    "chu_de": "nguoi-la-nguoi-tren",
+    "boi_canh": [
+      "tình yêu",
+      "gia đình"
+    ],
+    "cam_xuc": "Tạo ấn tượng ngoan",
+    "muc_xoa_diu": 75,
+    "loi_dap": "Cháu nghe [Tên ny] kể bác có vườn lan đẹp lắm. Sáng sớm tưới cây ở đây chắc mát lắm ạ?",
+    "da_duyet": true,
+    "cap_nhat": "2026-12-12"
+  },
+  {
+    "id": "ltt-013",
+    "tinh_huong": "Đi muộn 15 phút vì tắc đường",
+    "chu_de": "nguoi-la-nguoi-tren",
+    "boi_canh": [
+      "công sở"
+    ],
+    "cam_xuc": "Tránh bị đánh giá",
+    "muc_xoa_diu": 85,
+    "loi_dap": "Em thật sự xin lỗi vì đến muộn. Đường [Địa điểm] đang phong tỏa. Em đã gửi mail slide, mọi người cứ bắt đầu ạ.",
+    "da_duyet": true,
+    "cap_nhat": "2026-12-12"
+  },
+  {
+    "id": "ltt-014",
+    "tinh_huong": "Nhắc người lạ vứt rác đúng chỗ",
+    "chu_de": "nguoi-la-nguoi-tren",
+    "boi_canh": [
+      "người lạ",
+      "nơi công cộng"
+    ],
+    "cam_xuc": "Thay đổi hành vi",
+    "muc_xoa_diu": 80,
+    "loi_dap": "Anh/Chị ơi, chắc lúc nãy anh chị không để ý thùng rác đằng kia. Để em cầm giúp cho ạ.",
+    "da_duyet": true,
+    "cap_nhat": "2026-12-12"
+  },
+  {
+    "id": "ltt-015",
+    "tinh_huong": "Gọi điện nhầm số",
+    "chu_de": "nguoi-la-nguoi-tren",
+    "boi_canh": [
+      "người lạ"
+    ],
+    "cam_xuc": "Tránh bị chửi",
+    "muc_xoa_diu": 99,
+    "loi_dap": "Ôi cháu xin lỗi bác vì gọi nhầm ạ. Chúc bác buổi chiều vui vẻ!",
+    "da_duyet": true,
+    "cap_nhat": "2026-12-12"
+  },
+  {
+    "id": "ltt-016",
+    "tinh_huong": "Đồng nghiệp mặc áo mới",
+    "chu_de": "khen-khong-ninh",
+    "boi_canh": [
+      "công sở"
+    ],
+    "nguy_co": {
+      "muc": 70,
+      "ghi_chu": "nguy cơ lộ"
+    },
+    "muc_xoa_diu": 70,
+    "loi_dap": "Cái cổ áo này hợp với kiểu tóc hôm nay của cậu thật đấy.",
+    "da_duyet": true,
+    "cap_nhat": "2026-12-12"
+  },
+  {
+    "id": "ltt-017",
+    "tinh_huong": "Khen báo cáo của cấp dưới",
+    "chu_de": "khen-khong-ninh",
+    "boi_canh": [
+      "công sở"
+    ],
+    "nguy_co": {
+      "muc": 30,
+      "ghi_chu": "nếu họ làm tốt"
+    },
+    "muc_xoa_diu": 80,
+    "loi_dap": "Phần phân tích dữ liệu ở trang 5 cậu làm rất trực quan. Đây là điểm sáng.",
+    "da_duyet": true,
+    "cap_nhat": "2026-12-12"
+  },
+  {
+    "id": "ltt-018",
+    "tinh_huong": "Khen con của sếp",
+    "chu_de": "khen-khong-ninh",
+    "boi_canh": [
+      "công sở"
+    ],
+    "nguy_co": {
+      "muc": 95,
+      "ghi_chu": "nguy cơ nịnh"
+    },
+    "muc_xoa_diu": 60,
+    "loi_dap": "Cháu nó lanh lợi quá, đúng là gen của sếp.",
+    "da_duyet": true,
+    "cap_nhat": "2026-12-12"
+  },
+  {
+    "id": "ltt-019",
+    "tinh_huong": "Khen người lạ trên mạng xã hội",
+    "chu_de": "khen-khong-ninh",
+    "boi_canh": [
+      "trên mạng",
+      "người lạ"
+    ],
+    "nguy_co": {
+      "muc": 50,
+      "ghi_chu": "tùy ngữ cảnh"
+    },
+    "muc_xoa_diu": 80,
+    "loi_dap": "Nhìn ảnh này làm mình nhớ những ngày mưa ở Đà Lạt quá.",
+    "da_duyet": true,
+    "cap_nhat": "2026-12-12"
+  },
+  {
+    "id": "ltt-020",
+    "tinh_huong": "Khen người già còn minh mẫn",
+    "chu_de": "khen-khong-ninh",
+    "boi_canh": [
+      "người lớn tuổi"
+    ],
+    "nguy_co": {
+      "muc": 10,
+      "ghi_chu": "luôn an toàn"
+    },
+    "muc_xoa_diu": 90,
+    "loi_dap": "Bác nhớ tỉ mỉ thế này thì tụi cháu còn phải học nhiều.",
+    "da_duyet": true,
+    "cap_nhat": "2026-12-12"
+  },
+  {
+    "id": "ltt-021",
+    "tinh_huong": "Bị hỏi câu hỏi hóc búa chưa có đáp án",
+    "chu_de": "hoi-hop-thuyet-trinh",
+    "boi_canh": [
+      "công sở"
+    ],
+    "cam_xuc": "Hoảng loạn/Lấp liếm",
+    "muc_xoa_diu": 80,
+    "loi_dap": "Đó là một câu hỏi rất đúng trọng tâm. Để không làm mất thời gian hội nghị, cho phép em ghi nhận lại và trả lời chi tiết qua email sau buổi họp.",
+    "da_duyet": true,
+    "cap_nhat": "2026-12-12"
+  },
+  {
+    "id": "ltt-022",
+    "tinh_huong": "Ý tưởng của bạn bị phản đối kịch liệt",
+    "chu_de": "hoi-hop-thuyet-trinh",
+    "boi_canh": [
+      "công sở"
+    ],
+    "cam_xuc": "Tự ái/Bảo vệ",
+    "muc_xoa_diu": 60,
+    "loi_dap": "Em xin cảm ơn góc nhìn của anh. Để chắc chắn hơn, chúng ta có thể thử test A/B trong 1 tuần trước khi quyết định không ạ?",
+    "da_duyet": true,
+    "cap_nhat": "2026-12-12"
+  },
+  {
+    "id": "ltt-023",
+    "tinh_huong": "Phát hiện sếp nói sai số liệu quan trọng",
+    "chu_de": "hoi-hop-thuyet-trinh",
+    "boi_canh": [
+      "công sở"
+    ],
+    "cam_xuc": "Băn khoăn/Im lặng",
+    "muc_xoa_diu": 65,
+    "loi_dap": "Dạ em có một thông tin bổ sung ạ. Số liệu ở báo cáo mới nhất của Vụ Kế hoạch đang là [Số mới].",
+    "da_duyet": true,
+    "cap_nhat": "2026-12-12"
+  },
+  {
+    "id": "ltt-024",
+    "tinh_huong": "Bạn bị réo phát biểu khi đang lơ đãng",
+    "chu_de": "hoi-hop-thuyet-trinh",
+    "boi_canh": [
+      "công sở"
+    ],
+    "cam_xuc": "Tim đập nhanh",
+    "muc_xoa_diu": 85,
+    "loi_dap": "Cảm ơn vì đã cho tôi thêm vài giây. Tôi muốn nghe thêm một ý kiến nữa trước khi tổng hợp quan điểm của mình.",
+    "da_duyet": true,
+    "cap_nhat": "2026-12-12"
+  },
+  {
+    "id": "ltt-025",
+    "tinh_huong": "Thành viên nhóm tranh luận gay gắt",
+    "chu_de": "hoi-hop-thuyet-trinh",
+    "boi_canh": [
+      "công sở"
+    ],
+    "cam_xuc": "Ức chế/Can thiệp",
+    "muc_xoa_diu": 75,
+    "loi_dap": "Tôi thấy cả hai bạn đều muốn dự án tốt lên. Chúng ta dừng ở đây 5 phút uống nước, sau đó chỉ tập trung vào dữ liệu file Excel nhé.",
+    "da_duyet": true,
+    "cap_nhat": "2026-12-12"
+  }
+]

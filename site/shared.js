@@ -426,3 +426,158 @@ export function firstLetter(word) {
 }
 
 export const ALPHABET = ['A', 'Ă', 'Â', 'B', 'C', 'D', 'Đ', 'E', 'Ê', 'G', 'H', 'I', 'K', 'L', 'M', 'N', 'O', 'Ô', 'Ơ', 'P', 'Q', 'R', 'S', 'T', 'U', 'Ư', 'V', 'X', 'Y'];
+
+/* ---------- Lời Tử tế (data/loi-tu-te/*.json) ---------- */
+
+/** File danh sách chủ đề trong data/loi-tu-te/; các file .json còn lại là tình huống. */
+export const LTT_CHU_DE_FILE = 'chu-de.json';
+
+/** id dành riêng cho đường dẫn #/ltt/tim/... và #/ltt/chu-de/..., không dùng làm id mục. */
+const LTT_RESERVED_IDS = ['tim', 'chu-de'];
+
+/** Tách lời đáp thành các phần: chữ thường, chỗ cần điền [ ... ] và lời dẫn hành động ( ... ). */
+export function loiDapParts(text) {
+  const parts = [];
+  const re = /\[[^\]]+\]|\([^)]+\)/g;
+  let last = 0;
+  let m;
+  while ((m = re.exec(text))) {
+    if (m.index > last) parts.push({ t: 'text', s: text.slice(last, m.index) });
+    parts.push({ t: m[0][0] === '[' ? 'slot' : 'cue', s: m[0] });
+    last = m.index + m[0].length;
+  }
+  if (last < text.length) parts.push({ t: 'text', s: text.slice(last) });
+  return parts;
+}
+
+/** Chữ để sao chép: bỏ lời dẫn hành động trong ngoặc tròn, giữ chỗ cần điền [ ... ]. */
+export function loiDapCopy(text) {
+  return loiDapParts(text).filter((p) => p.t !== 'cue').map((p) => p.s).join('').replace(/\s+/g, ' ').trim();
+}
+
+/**
+ * Kiểm tra danh sách chủ đề (data/loi-tu-te/chu-de.json): một mảng { id, ten, mo_ta? }, thứ tự trong mảng là thứ tự hiển thị.
+ * Trả về mảng lỗi dạng { truong, loi }.
+ */
+export function validateChuDe(list) {
+  const errors = [];
+  const err = (truong, loi) => errors.push({ truong, loi });
+  if (!Array.isArray(list)) {
+    err('(cả file)', `phải là một mảng [ ... ] các chủ đề, đang là ${typeName(list)}.`);
+    return errors;
+  }
+  if (!list.length) err('(cả file)', 'chưa có chủ đề nào.');
+  const seen = new Map();
+  list.forEach((c, i) => {
+    const p = `[${i}]`;
+    if (c === null || typeof c !== 'object' || Array.isArray(c)) return err(p, `mỗi chủ đề phải là đối tượng { "id": ..., "ten": ... }, đang là ${typeName(c)}.`);
+    for (const k of Object.keys(c)) {
+      if (!['id', 'ten', 'mo_ta'].includes(k)) err(`${p}.${k}`, 'trường lạ, không có trong schema (các trường hợp lệ: id, ten, mo_ta). Kiểm tra lỗi gõ tên trường.');
+    }
+    if (typeof c.id !== 'string' || !SLUG.test(c.id)) err(`${p}.id`, `${'id' in c ? `"${c.id}" không hợp lệ` : 'thiếu trường bắt buộc'}: chỉ dùng chữ thường không dấu, số và dấu "-" (ví dụ "tiep-nhan-chi-trich").`);
+    else if (seen.has(c.id)) err(`${p}.id`, `trùng id với chủ đề [${seen.get(c.id)}].`);
+    else seen.set(c.id, i);
+    if (typeof c.ten !== 'string' || !c.ten.trim()) err(`${p}.ten`, 'thiếu tên chủ đề (chuỗi, không để trống).');
+    if ('mo_ta' in c && (typeof c.mo_ta !== 'string' || !c.mo_ta.trim())) err(`${p}.mo_ta`, 'phải là chuỗi, không để trống (hoặc bỏ trường này).');
+  });
+  return errors;
+}
+
+/**
+ * Kiểm tra một tình huống theo schema/loi-tu-te.schema.json.
+ * chuDeIds: tập id chủ đề hợp lệ (bỏ qua nếu không truyền, ví dụ khi xem trước một file lẻ).
+ * Trả về mảng lỗi dạng { truong, loi }.
+ */
+export function validateLoiTuTe(entry, chuDeIds) {
+  const errors = [];
+  const err = (truong, loi) => errors.push({ truong, loi });
+  const isObj = (v) => v !== null && typeof v === 'object' && !Array.isArray(v);
+  const str = (obj, key, required) => {
+    if (!(key in obj)) { if (required) err(key, 'thiếu trường bắt buộc.'); return false; }
+    const v = obj[key];
+    if (typeof v !== 'string') { err(key, `phải là chuỗi, đang là ${typeName(v)}.`); return false; }
+    if (!v.trim()) { err(key, 'không được để trống.'); return false; }
+    return true;
+  };
+  const strArray = (key, pattern, patternMsg) => {
+    if (!(key in entry)) return;
+    const list = entry[key];
+    if (!Array.isArray(list)) return err(key, `phải là mảng, đang là ${typeName(list)}.`);
+    const seen = new Set();
+    list.forEach((v, i) => {
+      if (typeof v !== 'string') return err(`${key}[${i}]`, `phải là chuỗi, đang là ${typeName(v)}.`);
+      if (!v.trim()) return err(`${key}[${i}]`, 'không được để trống.');
+      if (pattern && !pattern.test(v)) err(`${key}[${i}]`, patternMsg);
+      if (seen.has(v)) err(`${key}[${i}]`, `giá trị "${v}" bị lặp.`);
+      seen.add(v);
+    });
+  };
+  const score = (obj, key, path) => {
+    const v = obj[key];
+    if (typeof v !== 'number' || !Number.isInteger(v) || v < 0 || v > 100) {
+      err(path, `phải là số nguyên từ 0 đến 100 (không có dấu % hay ngoặc kép), đang là ${JSON.stringify(v)}.`);
+    }
+  };
+
+  if (!isObj(entry)) {
+    err('(cả mục)', `mỗi tình huống phải là một đối tượng { ... }, đang là ${typeName(entry)}.`);
+    return errors;
+  }
+  const allowed = ['id', 'tinh_huong', 'chu_de', 'boi_canh', 'cam_xuc', 'nguy_co', 'muc_xoa_diu', 'loi_dap', 'lien_quan', 'da_duyet', 'cap_nhat'];
+  for (const k of Object.keys(entry)) {
+    if (!allowed.includes(k)) err(k, `trường lạ, không có trong schema (các trường hợp lệ: ${allowed.join(', ')}). Kiểm tra lỗi gõ tên trường.`);
+  }
+
+  if (str(entry, 'id', true)) {
+    if (!SLUG.test(entry.id)) err('id', `"${entry.id}" không hợp lệ: chỉ dùng chữ thường không dấu, số và dấu "-" (ví dụ "ltt-101").`);
+    else if (LTT_RESERVED_IDS.includes(entry.id)) err('id', `"${entry.id}" là từ dành riêng cho đường dẫn của website, hãy đặt id khác.`);
+  }
+  str(entry, 'tinh_huong', true);
+  if (str(entry, 'chu_de', true) && chuDeIds && !chuDeIds.has(entry.chu_de)) {
+    err('chu_de', `không có chủ đề nào có id "${entry.chu_de}" trong data/loi-tu-te/${LTT_CHU_DE_FILE}.`);
+  }
+  strArray('boi_canh');
+
+  if ('cam_xuc' in entry) str(entry, 'cam_xuc', false);
+  if ('nguy_co' in entry) {
+    const n = entry.nguy_co;
+    if (!isObj(n)) err('nguy_co', `phải là đối tượng { "muc": 70, "ghi_chu": "..." }, đang là ${typeName(n)}.`);
+    else {
+      for (const k of Object.keys(n)) if (!['muc', 'ghi_chu'].includes(k)) err(`nguy_co.${k}`, 'trường lạ (các trường hợp lệ: muc, ghi_chu).');
+      if (!('muc' in n)) err('nguy_co.muc', 'thiếu trường bắt buộc.');
+      else score(n, 'muc', 'nguy_co.muc');
+      if ('ghi_chu' in n && (typeof n.ghi_chu !== 'string' || !n.ghi_chu.trim())) err('nguy_co.ghi_chu', 'phải là chuỗi, không để trống (hoặc bỏ trường này).');
+    }
+  }
+  if (!('cam_xuc' in entry) && !('nguy_co' in entry)) err('cam_xuc', 'thiếu trường bắt buộc (cần "cam_xuc", hoặc "nguy_co" với tình huống khen).');
+
+  if (!('muc_xoa_diu' in entry)) err('muc_xoa_diu', 'thiếu trường bắt buộc.');
+  else score(entry, 'muc_xoa_diu', 'muc_xoa_diu');
+
+  if (str(entry, 'loi_dap', true)) {
+    const open = (entry.loi_dap.match(/\[/g) || []).length;
+    const close = (entry.loi_dap.match(/\]/g) || []).length;
+    if (open !== close) err('loi_dap', 'số ngoặc vuông [ ] không khớp: chỗ cần điền phải viết dạng [Tên dự án].');
+    const po = (entry.loi_dap.match(/\(/g) || []).length;
+    const pc = (entry.loi_dap.match(/\)/g) || []).length;
+    if (po !== pc) err('loi_dap', 'số ngoặc tròn ( ) không khớp: lời dẫn hành động phải viết dạng (Nhắn tin).');
+  }
+
+  strArray('lien_quan', SLUG, 'phải là id của một mục (chữ thường không dấu, nối bằng "-").');
+
+  if (!('da_duyet' in entry)) err('da_duyet', 'thiếu trường bắt buộc (dữ liệu chưa rà soát thì ghi false).');
+  else if (typeof entry.da_duyet !== 'boolean') err('da_duyet', `phải là true hoặc false (không có ngoặc kép), đang là ${JSON.stringify(entry.da_duyet)}.`);
+
+  if ('cap_nhat' in entry && str(entry, 'cap_nhat', false)) {
+    const ok = DATE.test(entry.cap_nhat) && !Number.isNaN(Date.parse(entry.cap_nhat + 'T00:00:00Z'));
+    if (!ok) err('cap_nhat', `phải là ngày dạng YYYY-MM-DD (ví dụ "2026-12-09"), đang là "${entry.cap_nhat}".`);
+  }
+  return errors;
+}
+
+/** Cảnh báo cho một tình huống đã hợp lệ. */
+export function loiTuTeWarnings(entry) {
+  const out = [];
+  if (!loiDapCopy(entry.loi_dap)) out.push({ truong: 'loi_dap', loi: 'lời đáp chỉ có lời dẫn trong ngoặc tròn, không có câu nói nào để sao chép.' });
+  return out;
+}

@@ -1,0 +1,75 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://phuonglinh-ai.github.io/tho-chu/schema/loi-tu-te.schema.json",
+  "title": "Một tình huống Lời Tử tế của Thợ Chữ",
+  "description": "Mỗi file trong data/loi-tu-te/ (trừ chu-de.json) là một mảng các tình huống theo schema này. Bộ kiểm tra thực tế khi build nằm ở site/shared.js (validateLoiTuTe, thông báo lỗi tiếng Việt); file này dùng làm tài liệu và để trình soạn thảo gợi ý.",
+  "type": "object",
+  "additionalProperties": false,
+  "required": ["id", "tinh_huong", "chu_de", "muc_xoa_diu", "loi_dap", "da_duyet"],
+  "anyOf": [{ "required": ["cam_xuc"] }, { "required": ["nguy_co"] }],
+  "properties": {
+    "id": {
+      "description": "Slug không dấu, chữ thường, nối bằng '-'. Duy nhất trên toàn bộ dữ liệu. Quy ước: 'ltt-' và số thứ tự ba chữ số (ltt-001). Không được là 'tim' hay 'chu-de'.",
+      "type": "string",
+      "pattern": "^[a-z0-9]+(-[a-z0-9]+)*$",
+      "not": { "enum": ["tim", "chu-de"] }
+    },
+    "tinh_huong": {
+      "description": "Tình huống, viết ngắn gọn như một tiêu đề. Ví dụ: Sếp yêu cầu làm thêm tối thứ 7.",
+      "type": "string",
+      "minLength": 1
+    },
+    "chu_de": {
+      "description": "id của một chủ đề trong data/loi-tu-te/chu-de.json.",
+      "type": "string",
+      "pattern": "^[a-z0-9]+(-[a-z0-9]+)*$"
+    },
+    "boi_canh": {
+      "description": "Nhãn bối cảnh dùng để lọc, gắn được nhiều nhãn. Đang dùng: công sở, gia đình, tình yêu, bạn bè, người lạ, nơi công cộng, trên mạng, kinh doanh, người lớn tuổi.",
+      "type": "array",
+      "items": { "type": "string", "minLength": 1 },
+      "uniqueItems": true
+    },
+    "cam_xuc": {
+      "description": "Cảm xúc xáo động: phản ứng tự nhiên dễ có trong tình huống. Ví dụ: Phòng thủ; Tức giận/Tủi thân.",
+      "type": "string",
+      "minLength": 1
+    },
+    "nguy_co": {
+      "description": "Dùng cho tình huống khen: nguy cơ lời khen bị xem là nịnh, thang 0–100, kèm ghi chú ngắn.",
+      "type": "object",
+      "additionalProperties": false,
+      "required": ["muc"],
+      "properties": {
+        "muc": { "type": "integer", "minimum": 0, "maximum": 100 },
+        "ghi_chu": { "type": "string", "minLength": 1 }
+      }
+    },
+    "muc_xoa_diu": {
+      "description": "Mức độ xoa dịu của lời đáp, số nguyên 0–100 (hiển thị thành phần trăm).",
+      "type": "integer",
+      "minimum": 0,
+      "maximum": 100
+    },
+    "loi_dap": {
+      "description": "Lời hồi đáp tử tế. Chỗ người dùng tự điền viết trong ngoặc vuông: [Tên dự án]. Lời dẫn hành động viết trong ngoặc tròn: (Nhắn tin); phần này không được chép khi bấm sao chép.",
+      "type": "string",
+      "minLength": 1
+    },
+    "lien_quan": {
+      "description": "Mảng id của các mục liên quan (ở bất kỳ phần nào của website).",
+      "type": "array",
+      "items": { "type": "string", "pattern": "^[a-z0-9]+(-[a-z0-9]+)*$" },
+      "uniqueItems": true
+    },
+    "da_duyet": {
+      "description": "true nếu chủ repo đã rà soát; dữ liệu AI soạn mặc định là false.",
+      "type": "boolean"
+    },
+    "cap_nhat": {
+      "description": "Ngày cập nhật, dạng YYYY-MM-DD.",
+      "type": "string",
+      "pattern": "^\\d{4}-\\d{2}-\\d{2}$"
+    }
+  }
+}

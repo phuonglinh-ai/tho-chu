@@ -1,0 +1,22 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://phuonglinh-ai.github.io/tho-chu/schema/loi-tu-te-chu-de.schema.json",
+  "title": "Danh sách chủ đề Lời Tử tế của Thợ Chữ",
+  "description": "File data/loi-tu-te/chu-de.json. Thứ tự trong mảng là thứ tự hiển thị (Chủ đề 1, 2, ...). Bộ kiểm tra thực tế nằm ở site/shared.js (validateChuDe).",
+  "type": "array",
+  "minItems": 1,
+  "items": {
+    "type": "object",
+    "additionalProperties": false,
+    "required": ["id", "ten"],
+    "properties": {
+      "id": {
+        "description": "Slug không dấu, chữ thường, nối bằng '-'. Các tình huống trỏ tới chủ đề bằng id này (trường chu_de).",
+        "type": "string",
+        "pattern": "^[a-z0-9]+(-[a-z0-9]+)*$"
+      },
+      "ten": { "description": "Tên chủ đề hiển thị.", "type": "string", "minLength": 1 },
+      "mo_ta": { "description": "Một câu giới thiệu chủ đề (không bắt buộc).", "type": "string", "minLength": 1 }
+    }
+  }
+}

@@ -1,5 +1,5 @@
 // Thợ Chữ · website tra cứu (JavaScript thuần, chỉ đọc JSON).
-import { normalize, levenshtein, MUC_DO, LOAI, DANG, exactKey, collator, firstLetter, ALPHABET } from './shared.js';
+import { normalize, levenshtein, MUC_DO, LOAI, DANG, exactKey, collator, firstLetter, ALPHABET, loiDapParts, loiDapCopy } from './shared.js';
 
 const SITE = 'Thợ Chữ';
 const SLOGAN = 'Gọt giũa từng con chữ';
@@ -18,6 +18,7 @@ const els = {
   clear: $('#nut-xoa'),
   contentToggle: $('#khung-noi-dung'),
   inContent: $('#tim-noi-dung'),
+  contentHint: $('#goi-y-noi-dung'),
   filters: $('#loc-linh-vuc'),
   alphabet: $('#bang-chu-cai'),
   meta: $('#trang-thai-ds'),
@@ -43,6 +44,9 @@ const SEC = {
     placeholder: 'khó khăn, kho khan…',
     hint: 'Gõ có dấu hay không dấu đều được.',
     contentToggle: true,
+    contentHint: '(từ nằm trong các nhóm đồng nghĩa)',
+    contentWhere: 'trong các nhóm đồng nghĩa',
+    insideLabel: 'Xuất hiện trong mục khác',
     filterLabel: 'Lọc theo lĩnh vực',
     facetName: 'lĩnh vực',
     tries: ['khó khăn', 'trở ngại', 'phức tạp'],
@@ -64,8 +68,28 @@ const SEC = {
     tries: ['khơi dạy', 'bàng quang', 'tiếp thu'],
     items: [], fields: [], field: '',
   },
+  ltt: {
+    key: 'ltt',
+    label: 'Lời Tử tế',
+    home: '#/ltt',
+    entryPrefix: '#/ltt/',
+    searchPrefix: '#/ltt/tim/',
+    topicPrefix: '#/ltt/chu-de/',
+    intro: 'Những tình huống khó nói hằng ngày, mỗi tình huống một lời hồi đáp tử tế để tham khảo, xếp theo chủ đề.',
+    searchLabel: 'Tìm tình huống',
+    placeholder: 'từ chối, xin lỗi, sếp…',
+    hint: 'Gõ có dấu hay không dấu đều được.',
+    contentToggle: true,
+    contentHint: '(trong lời đáp, cảm xúc và tên chủ đề)',
+    contentWhere: 'trong lời đáp, cảm xúc và tên chủ đề',
+    insideLabel: 'Khớp trong lời đáp, cảm xúc hoặc chủ đề',
+    filterLabel: 'Lọc theo bối cảnh',
+    facetName: 'bối cảnh',
+    tries: ['từ chối', 'xin lỗi', 'khen'],
+    items: [], fields: [], field: '',
+  },
 };
-const SEC_ORDER = ['dn', 'ct'];
+const SEC_ORDER = ['dn', 'ct', 'ltt'];
 
 const state = {
   sec: 'dn',          // mục lớn đang xem
@@ -75,6 +99,9 @@ const state = {
   ctByDn: new Map(),  // id mục đồng nghĩa → các mục chính tả liên quan
   wrong: new Map(),   // khóa giữ dấu của cách viết sai → [{ w, s }]
   rightExact: new Set(), // khóa giữ dấu của mọi cách viết đúng
+  topics: [],         // chủ đề Lời Tử tế, theo thứ tự hiển thị
+  topicById: new Map(),
+  openTopics: new Set(), // chủ đề đang mở trong danh mục Lời Tử tế
   query: '',          // chuỗi đang tìm
   rendered: null,     // hash đã hiển thị gần nhất
   cameFromList: false,
@@ -295,6 +322,8 @@ const icon = (name, cls = 'icon') => `<svg class="${cls}" aria-hidden="true"><us
 const isWide = () => window.matchMedia('(min-width: 900px)').matches;
 const hrefItem = (w) => SEC[w._sec].entryPrefix + encodeURIComponent(w.id);
 const hrefSearchIn = (sec, q) => SEC[sec].searchPrefix + encodeURIComponent(q);
+const hrefTopic = (t) => SEC.ltt.topicPrefix + encodeURIComponent(t.id);
+const pad2 = (n) => String(n).padStart(2, '0');
 
 function debounce(fn, ms) {
   let t;
@@ -349,11 +378,12 @@ function addFacets(s, items) {
 }
 
 async function loadData() {
-  const [words, index, ct] = await Promise.all([
+  const [words, index, ct, ltt] = await Promise.all([
     getJson('data/words.json'),
     getJson('data/search-index.json'),
     // Bản build cũ chưa có phần chính tả thì coi như rỗng
     getJson('data/chinh-ta.json').catch(() => []),
+    getJson('data/loi-tu-te.json').catch(() => ({ chu_de: [], tinh_huong: [] })),
   ]);
   state.index = index;
 
@@ -383,6 +413,26 @@ async function loadData() {
   });
   SEC.ct.items = ct;
   addFacets(SEC.ct, ct);
+
+  // Lời Tử tế: chủ đề theo thứ tự trong file, tình huống đã xếp sẵn theo chủ đề khi build
+  state.topics = ltt.chu_de.map((t, i) => ({ ...t, _n: i + 1, _k: normalize(t.ten), items: [] }));
+  for (const t of state.topics) state.topicById.set(t.id, t);
+  const lttItems = ltt.tinh_huong.filter((w) => state.topicById.has(w.chu_de));
+  lttItems.forEach((w, i) => {
+    const topic = state.topicById.get(w.chu_de);
+    const num = /^ltt-(\d+)$/.exec(w.id);
+    Object.assign(w, {
+      _sec: 'ltt', _i: i, _title: w.tinh_huong, _k: normalize(w.tinh_huong),
+      _topic: topic, _num: num ? Number(num[1]) : i + 1,
+      _facets: w.boi_canh || [],
+      _kCamXuc: alignedKey(w.cam_xuc || w.nguy_co?.ghi_chu || ''),
+      _kLoiDap: alignedKey(w.loi_dap),
+    });
+    topic.items.push(w);
+    state.byId.set(w.id, w);
+  });
+  SEC.ltt.items = lttItems;
+  addFacets(SEC.ltt, lttItems);
 
   // Liên kết chéo: mục đồng nghĩa → mục chính tả (theo lien_quan, hoặc cùng một cách viết đúng)
   for (const w of ct) {
@@ -455,7 +505,47 @@ function searchCt(raw) {
   return out.sort((a, b) => a.tier - b.tier || collator.compare(a.w._title, b.w._title));
 }
 
-const searchIn = (sec, raw, opts = {}) => (sec === 'ct' ? searchCt(raw) : searchDn(raw, opts));
+/**
+ * Khóa bỏ dấu giữ nguyên độ dài (mỗi ký tự gốc thành đúng một ký tự), để tìm vị trí khớp trong câu dài
+ * và cắt đoạn trích đúng chỗ trong chuỗi gốc.
+ */
+function alignedKey(text) {
+  return [...String(text).normalize('NFC')].map((c) => {
+    const n = c.toLowerCase().normalize('NFD').replace(/[\u0300-\u036f]/g, '').replace(/đ/g, 'd');
+    return /\s/.test(c) ? ' ' : n.length === 1 ? n : c.toLowerCase();
+  }).join('');
+}
+
+/** Đoạn trích quanh chỗ khớp, chữ khớp in đậm. */
+function snippet(text, key, q) {
+  const chars = [...String(text).normalize('NFC')];
+  const at = key.indexOf(q);
+  if (at < 0) return esc(text);
+  const from = Math.max(0, at - 28);
+  const to = Math.min(chars.length, at + q.length + 36);
+  return `${from > 0 ? '…' : ''}${esc(chars.slice(from, at).join(''))}<b>${esc(chars.slice(at, at + q.length).join(''))}</b>${esc(chars.slice(at + q.length, to).join(''))}${to < chars.length ? '…' : ''}`;
+}
+
+/**
+ * Phần Lời Tử tế. Thứ tự: 0–2 khớp tình huống (đúng, bắt đầu bằng, chứa),
+ * 3 khớp trong nội dung (tên chủ đề, cảm xúc, lời đáp). Cùng bậc thì giữ thứ tự chủ đề.
+ */
+function searchLtt(raw, { inContent }) {
+  const q = normalize(raw);
+  if (!q) return [];
+  const out = [];
+  for (const w of SEC.ltt.items) {
+    const tier = tierOf(w._k, q);
+    if (tier >= 0) { out.push({ w, tier, sub: 0, note: `Chủ đề “${esc(w._topic.ten)}”` }); continue; }
+    if (!inContent) continue;
+    if (w._topic._k.includes(q)) out.push({ w, tier: 3, sub: 0, note: `Thuộc chủ đề “<b>${esc(w._topic.ten)}</b>”` });
+    else if (w._kCamXuc.includes(q)) out.push({ w, tier: 3, sub: 1, note: `${w.cam_xuc ? 'Cảm xúc' : 'Nguy cơ'}: ${snippet(w.cam_xuc || w.nguy_co.ghi_chu, w._kCamXuc, q)}` });
+    else if (w._kLoiDap.includes(q)) out.push({ w, tier: 3, sub: 2, note: `Lời đáp: ${snippet(w.loi_dap, w._kLoiDap, q)}` });
+  }
+  return out.sort((a, b) => a.tier - b.tier || a.sub - b.sub || a.w._i - b.w._i);
+}
+
+const searchIn = (sec, raw, opts = {}) => (sec === 'ct' ? searchCt(raw) : sec === 'ltt' ? searchLtt(raw, opts) : searchDn(raw, opts));
 
 /** Gõ đúng một cách viết sai (có dấu) mà không trùng cách viết đúng nào: trả về các mục cần nhắc. */
 function wrongHits(raw) {
@@ -485,7 +575,9 @@ function suggestions(raw) {
     const d = Math.min(levenshtein(q, key), key.length > q.length ? levenshtein(q, key.slice(0, q.length)) + 1 : Infinity);
     if (d <= limit && (!best.has(id) || d < best.get(id))) best.set(id, d);
   };
-  if (state.sec === 'ct') {
+  if (state.sec === 'ltt') {
+    for (const w of SEC.ltt.items) consider(w._k, w.id);
+  } else if (state.sec === 'ct') {
     for (const w of SEC.ct.items) {
       for (const k of w._keys) consider(k, w.id);
       for (const { k } of w._sai) consider(k, w.id);
@@ -512,11 +604,20 @@ function applySection() {
     if (a.dataset.sec === s.key) a.setAttribute('aria-current', 'page');
     else a.removeAttribute('aria-current');
   }
+  // Màn hẹp: dải thẻ cuộn ngang được; đưa thẻ đang chọn vào tầm nhìn
+  const on = els.sections.querySelector('[aria-current]');
+  const box = els.sections;
+  if (on && box.scrollWidth > box.clientWidth) {
+    const left = on.offsetLeft - box.offsetLeft;
+    if (left < box.scrollLeft) box.scrollLeft = left;
+    else if (left + on.offsetWidth > box.scrollLeft + box.clientWidth) box.scrollLeft = left + on.offsetWidth - box.clientWidth;
+  }
   els.intro.textContent = s.intro;
   els.searchLabel.textContent = s.searchLabel;
   els.input.placeholder = s.placeholder;
   els.searchHint.textContent = s.hint;
   els.contentToggle.hidden = !s.contentToggle;
+  if (s.contentHint) els.contentHint.textContent = s.contentHint;
   els.filters.setAttribute('aria-label', s.filterLabel);
 }
 
@@ -542,11 +643,12 @@ function renderAlphabet(pool) {
 }
 
 function entryLink(w, extra = '', currentId) {
-  const posText = w._sec === 'ct' ? DANG[w.dang] : w.tu_loai;
+  const posText = w._sec === 'ct' ? DANG[w.dang] : w._sec === 'ltt' ? '' : w.tu_loai;
   const pos = posText ? `<span class="pos">${esc(posText)}</span>` : '';
   const cur = w.id === currentId ? ' aria-current="page"' : '';
   const badge = review.on ? rvBadge(reviewStatus(w)) : '';
-  return `<li><a class="entry-link" href="${hrefItem(w)}"${cur}>${badge}<span class="w">${esc(w._title)}</span>${pos}${extra}</a></li>`;
+  const num = w._sec === 'ltt' ? `<span class="num" aria-hidden="true">${pad2(w._num)}</span>` : '';
+  return `<li><a class="entry-link${num ? ' entry-link-num' : ''}" href="${hrefItem(w)}"${cur}>${badge}${num}<span class="w">${esc(w._title)}</span>${pos}${extra}</a></li>`;
 }
 const noteSpan = (html) => (html ? `<span class="note">${html}</span>` : '');
 
@@ -580,6 +682,7 @@ function renderList(currentId) {
     const base = s.items.filter(matchesReview);
     renderFilters(base);
     const pool = base.filter(matchesField);
+    if (s.key === 'ltt') { renderTopicList(base, pool, currentId); return; }
     renderAlphabet(pool);
     const rvNote = review.on && review.filter ? ` · đang lọc “${RV_LABEL[review.filter]}”` : '';
     els.meta.textContent = (s.field
@@ -617,7 +720,7 @@ function renderList(currentId) {
     els.list.innerHTML = `${wrong}<div class="empty">
       <p>Chưa có mục nào khớp với “<strong>${esc(q)}</strong>”${s.field ? ` trong ${s.facetName} “${esc(s.field)}”` : ''}.</p>
       ${hidden ? `<p>Có ${hidden} kết quả ở ${s.facetName} khác. <button type="button" class="link-btn" data-field="">Bỏ lọc</button></p>` : ''}
-      ${s.contentToggle && !els.inContent.checked ? `<p>Thử bật <button type="button" class="link-btn" data-enable-content>Tìm cả trong nội dung</button> để tìm trong các nhóm đồng nghĩa.</p>` : ''}
+      ${s.contentToggle && !els.inContent.checked ? `<p>Thử bật <button type="button" class="link-btn" data-enable-content>Tìm cả trong nội dung</button> để tìm ${esc(s.contentWhere)}.</p>` : ''}
       ${sug.length ? `<p>Có thể bạn muốn tìm:</p><ul>${sug.map((w) => `<li><a href="${hrefItem(w)}">${esc(w._title)}</a></li>`).join('')}</ul>` : (cross || wrong ? '' : '<p>Thử gõ ngắn hơn, hoặc kiểm tra lại chính tả.</p>')}
     </div>${cross}`;
     return;
@@ -629,10 +732,62 @@ function renderList(currentId) {
   let html = wrong;
   if (main.length) html += `<ol>${main.map((r) => entryLink(r.w, noteSpan(r.note), currentId)).join('')}</ol>`;
   if (inside.length) {
-    html += `<h2 class="eyebrow tier-head">Xuất hiện trong mục khác</h2><ol>${inside.map((r) =>
+    html += `<h2 class="eyebrow tier-head">${esc(s.insideLabel || 'Xuất hiện trong mục khác')}</h2><ol>${inside.map((r) =>
       entryLink(r.w, noteSpan(r.note), currentId)).join('')}</ol>`;
   }
   els.list.innerHTML = html + cross;
+}
+
+/* ---------- Danh mục Lời Tử tế: nhóm theo chủ đề, gập/mở được ---------- */
+function renderTopicList(base, pool, currentId) {
+  const s = cur();
+  const filtering = !!s.field || (review.on && !!review.filter);
+  const groups = state.topics.map((t) => ({ t, ws: pool.filter((w) => w._topic === t) })).filter((g) => g.ws.length);
+  const rvNote = review.on && review.filter ? ` · đang lọc “${RV_LABEL[review.filter]}”` : '';
+  els.meta.textContent = (s.field
+    ? `${pool.length} tình huống có bối cảnh “${s.field}”, trong ${groups.length} chủ đề`
+    : `${pool.length} tình huống trong ${groups.length} chủ đề`) + rvNote;
+
+  // Thanh nhảy tới chủ đề (thay cho bảng chữ cái)
+  els.alphabet.innerHTML = groups.length ? `<label class="topic-jump">
+      <span class="eyebrow">Chuyển tới chủ đề</span>
+      <select data-topic-jump>
+        <option value="">Chọn chủ đề…</option>
+        ${groups.map(({ t, ws }) => `<option value="${esc(t.id)}">${t._n}. ${esc(t.ten)} (${ws.length})</option>`).join('')}
+      </select>
+    </label>
+    <span class="topic-all">
+      <button type="button" class="link-btn" data-topics-all="open">Mở hết</button>
+      <button type="button" class="link-btn" data-topics-all="close">Thu gọn hết</button>
+    </span>` : '';
+
+  if (!pool.length) {
+    els.list.innerHTML = `<div class="empty"><p>Không còn tình huống nào${review.on && review.filter ? ` “${RV_LABEL[review.filter]}”` : ''}${s.field ? ` có bối cảnh “${esc(s.field)}”` : ''}.</p>
+      <p><button type="button" class="link-btn" data-field="">Xem tất cả</button></p></div>`;
+    return;
+  }
+  els.list.innerHTML = groups.map(({ t, ws }) => {
+    const open = filtering || state.openTopics.has(t.id);
+    return `<details class="topic" id="cd-${esc(t.id)}" data-topic="${esc(t.id)}"${open ? ' open' : ''}>
+      <summary><span class="topic-num">${pad2(t._n)}</span><span class="topic-name">${esc(t.ten)}</span><span class="topic-count" aria-label="${ws.length} tình huống">${ws.length}</span></summary>
+      <ol>${ws.map((w) => entryLink(w, '', currentId)).join('')}</ol>
+      <p class="topic-more"><a href="${hrefTopic(t)}">Xem cả chủ đề ${icon('next')}</a></p>
+    </details>`;
+  }).join('');
+}
+
+/** Mở một chủ đề trong danh mục và cuộn tới đó. */
+function jumpToTopic(id) {
+  state.openTopics.add(id);
+  const go = () => {
+    const d = document.getElementById(`cd-${id}`);
+    if (!d) return;
+    d.open = true;
+    d.scrollIntoView({ block: 'start', behavior: 'smooth' });
+    d.querySelector('summary')?.focus({ preventScroll: true });
+  };
+  if (els.body.classList.contains('view-detail') && !isWide()) { location.hash = SEC.ltt.home; requestAnimationFrame(go); }
+  else go();
 }
 
 /* ---------- Màn chào ---------- */
@@ -641,7 +796,9 @@ function renderWelcome() {
   const total = s.items.length;
   const approved = s.items.filter((w) => w.da_duyet).length;
   const samples = s.tries.filter((t) => searchIn(s.key, t, { inContent: true }).length);
-  const intro = s.key === 'ct'
+  const intro = s.key === 'ltt'
+    ? 'Những tình huống khó nói hằng ngày: bị chê, phải từ chối, lỡ nói sai, cần an ủi. Mỗi tình huống có cảm xúc dễ nổi lên, mức độ xoa dịu và một lời hồi đáp tử tế để tham khảo, xếp theo chủ đề.'
+    : s.key === 'ct'
     ? 'Những từ hay viết sai chính tả, từ Hán Việt dễ viết nhầm và các cặp từ dễ dùng lẫn. Mỗi mục cho biết cách viết đúng, vì sao, và một mẹo nhỏ để nhớ.'
     : 'Tra từ đồng nghĩa, gần nghĩa tiếng Việt theo sắc thái: nhẹ hơn, tương đương hay mạnh hơn, trang trọng hay khẩu ngữ. Mỗi từ kèm cách dùng, gợi ý chọn từ theo mục đích và những điều cần lưu ý.';
   els.detail.innerHTML = `<section class="welcome only-wide" aria-labelledby="chao">
@@ -650,8 +807,10 @@ function renderWelcome() {
     <hr class="welcome-rule">
     ${s.key === 'dn' ? '' : `<p class="eyebrow welcome-sec">${esc(s.label)}</p>`}
     <p class="welcome-intro">${intro}</p>
-    <p class="welcome-stats">${total} mục · ${approved} mục đã duyệt</p>
+    <p class="welcome-stats">${s.key === 'ltt' ? `${total} tình huống · ${state.topics.length} chủ đề` : `${total} mục · ${approved} mục đã duyệt`}</p>
     ${samples.length ? `<p class="welcome-try">Thử tra: ${samples.map((t) => `<a href="${hrefSearchIn(s.key, t)}">${esc(t)}</a>`).join(' · ')}</p>` : ''}
+    ${s.key === 'ltt' && state.topics.length ? `<nav class="welcome-toc" aria-labelledby="muc-luc"><h2 class="eyebrow" id="muc-luc">Mục lục</h2><ol>${state.topics.map((t) =>
+      `<li><a href="${hrefTopic(t)}"><span class="topic-num">${pad2(t._n)}</span>${esc(t.ten)}</a></li>`).join('')}</ol></nav>` : ''}
   </section>`;
 }
 
@@ -834,6 +993,81 @@ function renderCt(w) {
   </article>`;
 }
 
+/* ---------- Trang chi tiết: Lời Tử tế ---------- */
+const meterHtml = (v) => `<span class="meter" aria-hidden="true"><span style="width:${Math.max(0, Math.min(100, v))}%"></span></span>`;
+
+function loiDapHtml(text) {
+  return loiDapParts(text).map((p) => p.t === 'slot'
+    ? `<mark class="slot">${esc(p.s)}</mark>`
+    : p.t === 'cue' ? `<span class="cue">${esc(p.s)}</span>` : esc(p.s)).join('');
+}
+
+function renderLtt(w) {
+  const t = w._topic;
+  const parts = loiDapParts(w.loi_dap);
+  const hasSlot = parts.some((p) => p.t === 'slot');
+  const hasCue = parts.some((p) => p.t === 'cue');
+  const copyTextValue = loiDapCopy(w.loi_dap);
+  const tags = [
+    ...(w.boi_canh || []).map((b) => `<span class="tag">${esc(b)}</span>`),
+    pendingTag(w),
+    review.on ? rvJumpTag(w) : '',
+  ].join('');
+  const same = t.items.filter((x) => x !== w);
+  const meta = [
+    w.cam_xuc ? `<div><dt>Cảm xúc xáo động</dt><dd class="meta-strong">${esc(w.cam_xuc)}</dd></div>` : '',
+    w.nguy_co ? `<div><dt>Nguy cơ thành nịnh</dt><dd><span class="meta-strong">${w.nguy_co.muc}/100</span>${w.nguy_co.ghi_chu ? ` <span class="meta-note">(${esc(w.nguy_co.ghi_chu)})</span>` : ''}${meterHtml(w.nguy_co.muc)}</dd></div>` : '',
+    `<div><dt>Mức độ xoa dịu</dt><dd><span class="meta-strong">${w.muc_xoa_diu}%</span>${meterHtml(w.muc_xoa_diu)}</dd></div>`,
+  ].join('');
+
+  els.detail.innerHTML = `<article class="entry entry-ltt">
+    <a class="back-link only-narrow" href="${backHref()}" data-back>${icon('back')} Danh mục</a>
+    <header class="entry-head">
+      <p class="eyebrow"><a class="eyebrow-link" href="${hrefTopic(t)}">Chủ đề ${t._n} · ${esc(t.ten)}</a> <span class="nowrap"><span aria-hidden="true">❧</span> Tình huống ${pad2(w._num)}</span></p>
+      <h1 class="entry-title" tabindex="-1"><em>${esc(w.tinh_huong)}</em></h1>
+      ${tags ? `<div class="tags">${tags}</div>` : ''}
+    </header>
+    <dl class="ltt-meta">${meta}</dl>
+    <section class="reply" aria-labelledby="loi-dap-nhan">
+      <h2 class="eyebrow" id="loi-dap-nhan">Lời hồi đáp tử tế</h2>
+      <p class="reply-text">${loiDapHtml(w.loi_dap)}</p>
+      ${hasSlot || hasCue ? `<ul class="reply-hints hint">
+        ${hasSlot ? '<li>Thay phần trong <mark class="slot">[ngoặc vuông]</mark> cho hợp với hoàn cảnh của bạn.</li>' : ''}
+        ${hasCue ? '<li>Phần <span class="cue">(in nghiêng trong ngoặc tròn)</span> là lời dẫn, không được chép.</li>' : ''}
+      </ul>` : ''}
+      <p class="reply-actions"><button type="button" class="btn-solid" data-copy="${esc(copyTextValue)}">${icon('copy')} Sao chép lời nhắn</button></p>
+    </section>
+    ${same.length ? `<section class="related ltt-same"><h2 class="eyebrow">Cùng chủ đề “${esc(t.ten)}”</h2><ul>${same.map((x) =>
+      `<li><a href="${hrefItem(x)}">${esc(x._title)}</a></li>`).join('')}</ul></section>` : ''}
+    ${relatedHtml(w)}
+    ${review.on ? reviewBarHtml(w) : ''}
+    ${pagerHtml(w)}
+  </article>`;
+}
+
+function renderTopic(t) {
+  const prev = state.topics[t._n - 2];
+  const next = state.topics[t._n];
+  els.detail.innerHTML = `<article class="entry entry-topic">
+    <a class="back-link only-narrow" href="${SEC.ltt.home}" data-back>${icon('back')} Danh mục</a>
+    <header class="entry-head">
+      <p class="eyebrow">Lời Tử tế · Chủ đề ${t._n} / ${state.topics.length}</p>
+      <h1 class="entry-title" tabindex="-1"><em>${esc(t.ten)}</em></h1>
+      ${t.mo_ta ? `<p class="sense-def">${esc(t.mo_ta)}</p>` : ''}
+      <p class="hint">${t.items.length} tình huống</p>
+    </header>
+    <ol class="topic-cards">${t.items.map((w) => `<li>
+      <a href="${hrefItem(w)}"><span class="eyebrow">Tình huống ${pad2(w._num)}</span><span class="w">${esc(w.tinh_huong)}</span></a>
+      <p class="topic-card-reply">${loiDapHtml(w.loi_dap)}</p>
+    </li>`).join('')}</ol>
+    <nav class="pager" aria-label="Chủ đề trước và chủ đề sau">
+      ${prev ? `<a class="prev" href="${hrefTopic(prev)}" rel="prev"><span class="eyebrow">${icon('prev')} Chủ đề trước</span><span class="w">${esc(prev.ten)}</span></a>` : ''}
+      ${next ? `<a class="next" href="${hrefTopic(next)}" rel="next"><span class="eyebrow">Chủ đề sau ${icon('next')}</span><span class="w">${esc(next.ten)}</span></a>` : ''}
+    </nav>
+    <p class="entry-foot"><button type="button" class="link-btn" data-share>${icon('link')} Sao chép liên kết</button></p>
+  </article>`;
+}
+
 function renderNotFound(id) {
   els.detail.innerHTML = `<div class="notice">
     <a class="back-link only-narrow" href="${backHref()}" data-back>${icon('back')} Danh mục</a>
@@ -855,6 +1089,13 @@ function parseRoute() {
   if (m) return { name: 'tim', sec: 'ct', q: safeDecode(m[1]) };
   m = /^\/ct\/(.+)$/.exec(h);
   if (m) return { name: 'tu', sec: 'ct', id: safeDecode(m[1]) };
+  if (/^\/ltt\/?$/.test(h)) return { name: 'home', sec: 'ltt' };
+  m = /^\/ltt\/tim\/(.*)$/.exec(h);
+  if (m) return { name: 'tim', sec: 'ltt', q: safeDecode(m[1]) };
+  m = /^\/ltt\/chu-de\/(.+)$/.exec(h);
+  if (m) return { name: 'chu-de', sec: 'ltt', topic: safeDecode(m[1]) };
+  m = /^\/ltt\/(.+)$/.exec(h);
+  if (m) return { name: 'tu', sec: 'ltt', id: safeDecode(m[1]) };
   if (/^\/duyet\/?$/.test(h)) return { name: 'duyet', sec: state.sec };
   return { name: 'home', sec: 'dn' };
 }
@@ -892,12 +1133,32 @@ function render({ fromTyping = false } = {}) {
       window.scrollTo(0, 0);
       els.detail.querySelector('.entry-title')?.focus({ preventScroll: true });
     }
+  } else if (route.name === 'chu-de') {
+    const t = state.topicById.get(route.topic);
+    if (!wasDetail) state.listScroll = window.scrollY;
+    setView('detail');
+    if (t) state.openTopics.add(t.id);
+    renderList();
+    if (t) {
+      renderTopic(t);
+      document.title = `${t.ten} · ${SITE}`;
+    } else {
+      renderNotFound(route.topic);
+      document.title = `Không có mục này · ${SITE}`;
+    }
+    if (!fromTyping) {
+      if (!isWide()) window.scrollTo(0, 0);
+      els.detail.querySelector('.entry-title')?.focus({ preventScroll: true });
+      if (t) document.getElementById(`cd-${t.id}`)?.scrollIntoView({ block: 'nearest' });
+    }
   } else if (route.name === 'tu') {
     if (!wasDetail) state.listScroll = window.scrollY;
     setView('detail');
+    if (w?._topic) state.openTopics.add(w._topic.id);
     renderList(w?.id);
     if (w) {
       if (w._sec === 'ct') renderCt(w);
+      else if (w._sec === 'ltt') renderLtt(w);
       else renderEntry(w);
       document.title = `${w._title} · ${SITE}`;
     } else {
@@ -1063,6 +1324,15 @@ function bindEvents() {
       els.inContent.dispatchEvent(new Event('change'));
       return;
     }
+    const all = e.target.closest('[data-topics-all]');
+    if (all) {
+      const open = all.dataset.topicsAll === 'open';
+      for (const d of els.list.querySelectorAll('details.topic')) {
+        d.open = open;
+        open ? state.openTopics.add(d.dataset.topic) : state.openTopics.delete(d.dataset.topic);
+      }
+      return;
+    }
     const letter = e.target.closest('[data-letter]');
     if (letter && !letter.disabled) {
       const go = () => {
@@ -1072,6 +1342,20 @@ function bindEvents() {
       if (parseRoute().name === 'tu' && !isWide()) { location.hash = cur().home; requestAnimationFrame(go); }
       else go();
     }
+  });
+
+  // Lời Tử tế: ghi nhớ chủ đề đang mở/đóng; chọn chủ đề để nhảy tới
+  els.listPane.addEventListener('toggle', (e) => {
+    const d = e.target;
+    if (!(d instanceof HTMLDetailsElement) || !d.dataset.topic) return;
+    d.open ? state.openTopics.add(d.dataset.topic) : state.openTopics.delete(d.dataset.topic);
+  }, true);
+  els.listPane.addEventListener('change', (e) => {
+    const sel = e.target.closest('[data-topic-jump]');
+    if (!sel || !sel.value) return;
+    const id = sel.value;
+    sel.value = '';
+    jumpToTopic(id);
   });
 
   // Nút sao chép, quay lại, chia sẻ, chuyển nghĩa
@@ -1115,7 +1399,7 @@ function bindEvents() {
       return;
     }
     // Ghi nhận việc mở mục từ danh mục, để nút "← Danh mục" dùng Back của trình duyệt
-    const link = e.target.closest('a[href^="#/tu/"], a[href^="#/ct/"]');
+    const link = e.target.closest('a[href^="#/tu/"], a[href^="#/ct/"], a[href^="#/ltt/"]');
     if (link) state.cameFromList = !!link.closest('#danh-muc');
     // Chuyển mục lớn: bắt đầu lại từ danh mục của mục đó
     if (e.target.closest('#cac-muc a')) state.cameFromList = false;

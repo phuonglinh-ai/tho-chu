@@ -1,0 +1,333 @@
+[
+  {
+    "id": "ltt-026",
+    "tinh_huong": "Mẹ hỏi: \"Bao giờ mày lấy vợ/chồng?\"",
+    "chu_de": "gia-dinh-ho-hang",
+    "boi_canh": [
+      "gia đình"
+    ],
+    "cam_xuc": "Bực bội/Đánh trống lảng",
+    "muc_xoa_diu": 70,
+    "loi_dap": "Con đang cố gắng kiếm thật nhiều tiền để lấy được người như ý mẹ đây ạ.",
+    "da_duyet": true,
+    "cap_nhat": "2026-12-12"
+  },
+  {
+    "id": "ltt-027",
+    "tinh_huong": "Họ hàng so sánh lương với 'con nhà người ta'",
+    "chu_de": "gia-dinh-ho-hang",
+    "boi_canh": [
+      "gia đình"
+    ],
+    "cam_xuc": "Tổn thương/Tự ti",
+    "muc_xoa_diu": 55,
+    "loi_dap": "Dạ vâng, bạn ấy giỏi thật bác nhỉ. Cháu cũng đang học hỏi để năm sau bằng bạn ấy ạ.",
+    "da_duyet": true,
+    "cap_nhat": "2026-12-12"
+  },
+  {
+    "id": "ltt-028",
+    "tinh_huong": "Bố mẹ cãi nhau và lôi bạn làm trọng tài",
+    "chu_de": "gia-dinh-ho-hang",
+    "boi_canh": [
+      "gia đình"
+    ],
+    "cam_xuc": "Bất lực/Không chọn phe",
+    "muc_xoa_diu": 80,
+    "loi_dap": "Con thương cả hai người. Con đi pha cốc nước cam cho bố mẹ nguôi giận đã rồi mình nói chuyện sau ạ.",
+    "da_duyet": true,
+    "cap_nhat": "2026-12-12"
+  },
+  {
+    "id": "ltt-029",
+    "tinh_huong": "Vợ/Chồng nấu ăn thất bại nhưng đang rất vui",
+    "chu_de": "gia-dinh-ho-hang",
+    "boi_canh": [
+      "gia đình"
+    ],
+    "cam_xuc": "Giả vờ ngon",
+    "muc_xoa_diu": 60,
+    "loi_dap": "Món này lạ miệng thật đấy! Hình như em cho thêm [Gia vị] phải không? Ngon và ấm bụng!",
+    "da_duyet": true,
+    "cap_nhat": "2026-12-12"
+  },
+  {
+    "id": "ltt-030",
+    "tinh_huong": "Con cái học bài sao nhãng",
+    "chu_de": "gia-dinh-ho-hang",
+    "boi_canh": [
+      "gia đình"
+    ],
+    "cam_xuc": "Bực mình/Quát tháo",
+    "muc_xoa_diu": 50,
+    "loi_dap": "Mẹ thấy con đang hơi chán môn này. Để mẹ ngồi xuống đây làm cùng con 2 bài đầu nhé.",
+    "da_duyet": true,
+    "cap_nhat": "2026-12-12"
+  },
+  {
+    "id": "ltt-031",
+    "tinh_huong": "Bạn rủ đi chơi khi bạn cực kỳ mệt",
+    "chu_de": "ban-be-xa-giao",
+    "boi_canh": [
+      "bạn bè"
+    ],
+    "cam_xuc": "Muốn nằm nhà",
+    "muc_xoa_diu": 80,
+    "loi_dap": "Hôm nay tớ phải làm 'cái loa' cho cái giường mất rồi. Cho tớ nợ nhé, cuối tuần tớ mời cà phê bù.",
+    "da_duyet": true,
+    "cap_nhat": "2026-12-12"
+  },
+  {
+    "id": "ltt-032",
+    "tinh_huong": "Bạn than thở chuyện buồn lần thứ 100",
+    "chu_de": "ban-be-xa-giao",
+    "boi_canh": [
+      "bạn bè"
+    ],
+    "cam_xuc": "Chán ngán",
+    "muc_xoa_diu": 45,
+    "loi_dap": "Nghe cậu kể mình cũng thấy buồn lây. Cậu có muốn thử cách giải quyết khác không, hay chỉ cần tớ ở đây nghe?",
+    "da_duyet": true,
+    "cap_nhat": "2026-12-12"
+  },
+  {
+    "id": "ltt-033",
+    "tinh_huong": "Phát hiện bạn nói dối vô hại về điều nhỏ",
+    "chu_de": "ban-be-xa-giao",
+    "boi_canh": [
+      "bạn bè"
+    ],
+    "cam_xuc": "Phanh phui hay không?",
+    "muc_xoa_diu": 30,
+    "loi_dap": "Ừ, chuyện cũng hay đấy. Mà này, tớ nghe nói hình như có phiên bản khác là [Sự thật nhẹ nhàng].",
+    "da_duyet": true,
+    "cap_nhat": "2026-12-12"
+  },
+  {
+    "id": "ltt-034",
+    "tinh_huong": "Bạn tỏ tình nhưng bạn chỉ coi là bạn",
+    "chu_de": "ban-be-xa-giao",
+    "boi_canh": [
+      "bạn bè",
+      "tình yêu"
+    ],
+    "cam_xuc": "Khó xử/Mất bạn",
+    "muc_xoa_diu": 70,
+    "loi_dap": "Tớ thực sự trân trọng cậu và tình bạn này. Nên tớ không dám nói gì làm cậu hy vọng vì sợ mất cậu.",
+    "da_duyet": true,
+    "cap_nhat": "2026-12-12"
+  },
+  {
+    "id": "ltt-035",
+    "tinh_huong": "Bạn lỡ miệng tiết lộ bí mật của bạn",
+    "chu_de": "ban-be-xa-giao",
+    "boi_canh": [
+      "bạn bè"
+    ],
+    "cam_xuc": "Cay cú",
+    "muc_xoa_diu": 60,
+    "loi_dap": "Tớ biết cậu không cố ý. Nhưng lần sau chuyện tế nhị thế này tớ sẽ thì thầm nhỏ hơn để cậu khó kể lại nhé.",
+    "da_duyet": true,
+    "cap_nhat": "2026-12-12"
+  },
+  {
+    "id": "ltt-036",
+    "tinh_huong": "Nhân viên phục vụ làm đổ nước vào bạn",
+    "chu_de": "dich-vu-cong-cong",
+    "boi_canh": [
+      "nơi công cộng"
+    ],
+    "cam_xuc": "Tức điên lên",
+    "muc_xoa_diu": 70,
+    "loi_dap": "Không sao. Chắc hôm nay quán đông quá nên bạn luống cuống. Cho mình xin ít khăn giấy khô.",
+    "da_duyet": true,
+    "cap_nhat": "2026-12-12"
+  },
+  {
+    "id": "ltt-037",
+    "tinh_huong": "Bác sĩ khám nhanh như gió, muốn hỏi thêm",
+    "chu_de": "dich-vu-cong-cong",
+    "boi_canh": [
+      "nơi công cộng"
+    ],
+    "cam_xuc": "Ngại ngùng",
+    "muc_xoa_diu": 85,
+    "loi_dap": "Bác sĩ ơi, cháu có thêm câu hỏi nhỏ ạ. Cháu sợ về nhà thắc mắc không biết hỏi ai.",
+    "da_duyet": true,
+    "cap_nhat": "2026-12-12"
+  },
+  {
+    "id": "ltt-038",
+    "tinh_huong": "Người xếp hàng sau đứng sát rạt lưng",
+    "chu_de": "dich-vu-cong-cong",
+    "boi_canh": [
+      "nơi công cộng",
+      "người lạ"
+    ],
+    "cam_xuc": "Khó chịu",
+    "muc_xoa_diu": 65,
+    "loi_dap": "Anh/chị ơi, anh chị đứng sát quá em sợ quay lại lỡ va vào anh chị thì ngại.",
+    "da_duyet": true,
+    "cap_nhat": "2026-12-12"
+  },
+  {
+    "id": "ltt-039",
+    "tinh_huong": "Đứa trẻ bên cạnh la hét inh ỏi",
+    "chu_de": "dich-vu-cong-cong",
+    "boi_canh": [
+      "nơi công cộng",
+      "người lạ"
+    ],
+    "cam_xuc": "Đau đầu/Nhìn phụ huynh",
+    "muc_xoa_diu": 50,
+    "loi_dap": "(Nói với đứa trẻ) Cháu ơi, trong này mọi người làm việc yên lặng. Cháu muốn nhìn ra cửa sổ đếm xe với cô không?",
+    "da_duyet": true,
+    "cap_nhat": "2026-12-12"
+  },
+  {
+    "id": "ltt-040",
+    "tinh_huong": "Thang máy quá tải nhưng bạn vào trước",
+    "chu_de": "dich-vu-cong-cong",
+    "boi_canh": [
+      "nơi công cộng"
+    ],
+    "cam_xuc": "Hy sinh/Vào sau",
+    "muc_xoa_diu": 90,
+    "loi_dap": "Thôi em/cháu ở tầng thấp, em ra cho bác đi trước ạ.",
+    "da_duyet": true,
+    "cap_nhat": "2026-12-12"
+  },
+  {
+    "id": "ltt-041",
+    "tinh_huong": "Bị người lạ công kích cá nhân trong bình luận",
+    "chu_de": "online-mang-xa-hoi",
+    "boi_canh": [
+      "trên mạng",
+      "người lạ"
+    ],
+    "cam_xuc": "Tức máu",
+    "muc_xoa_diu": 40,
+    "loi_dap": "Cảm ơn góc nhìn của bạn. Chắc chúng ta quan điểm sống khác nhau. Chúc bạn buổi tối vui vẻ.",
+    "da_duyet": true,
+    "cap_nhat": "2026-12-12"
+  },
+  {
+    "id": "ltt-042",
+    "tinh_huong": "Bạn đăng ảnh khoe thành tích không ai like",
+    "chu_de": "online-mang-xa-hoi",
+    "boi_canh": [
+      "trên mạng"
+    ],
+    "cam_xuc": "Tủi thân/Ảo tưởng",
+    "muc_xoa_diu": 100,
+    "loi_dap": "(Tự bình luận) Cảm ơn những ai đã âm thầm ủng hộ mình nha. #BiếtƠn",
+    "da_duyet": true,
+    "cap_nhat": "2026-12-12"
+  },
+  {
+    "id": "ltt-043",
+    "tinh_huong": "Đọc được tin nhắn nhóm nói xấu sau lưng",
+    "chu_de": "online-mang-xa-hoi",
+    "boi_canh": [
+      "trên mạng"
+    ],
+    "cam_xuc": "Tổn thương",
+    "muc_xoa_diu": 75,
+    "loi_dap": "Tôi vừa vô tình đọc được đoạn chat này. Có lẽ tôi nên rời nhóm để mọi người thoải mái trao đổi. Chúc vui vẻ.",
+    "da_duyet": true,
+    "cap_nhat": "2026-12-12"
+  },
+  {
+    "id": "ltt-044",
+    "tinh_huong": "Đang họp Zoom thì con chạy vào khóc",
+    "chu_de": "online-mang-xa-hoi",
+    "boi_canh": [
+      "trên mạng",
+      "công sở"
+    ],
+    "cam_xuc": "Ngượng ngùng",
+    "muc_xoa_diu": 95,
+    "loi_dap": "Xin lỗi cả nhà, sự cố kỹ thuật từ 'phiên bản mini' của em một lát.",
+    "da_duyet": true,
+    "cap_nhat": "2026-12-12"
+  },
+  {
+    "id": "ltt-045",
+    "tinh_huong": "Nhận email cấp trên với giọng 'cộc'",
+    "chu_de": "online-mang-xa-hoi",
+    "boi_canh": [
+      "công sở"
+    ],
+    "cam_xuc": "Ức chế/Nghĩ bị ghét",
+    "muc_xoa_diu": 60,
+    "loi_dap": "Em đã nhận được mail của anh. Em sẽ cập nhật nội dung và phản hồi trước 5h chiều ạ.",
+    "da_duyet": true,
+    "cap_nhat": "2026-12-12"
+  },
+  {
+    "id": "ltt-046",
+    "tinh_huong": "Ai đó có mùi cơ thể ngồi cạnh",
+    "chu_de": "te-nhi-kho-noi",
+    "boi_canh": [
+      "công sở",
+      "nơi công cộng"
+    ],
+    "cam_xuc": "Chịu đựng/Nín thở",
+    "muc_xoa_diu": 30,
+    "loi_dap": "Phòng này hôm nay hơi bí nhỉ. Để mình mở hé cái cửa sổ cho thoáng.",
+    "da_duyet": true,
+    "cap_nhat": "2026-12-12"
+  },
+  {
+    "id": "ltt-047",
+    "tinh_huong": "Bạn có miếng rau dính vào răng",
+    "chu_de": "te-nhi-kho-noi",
+    "boi_canh": [
+      "bạn bè"
+    ],
+    "cam_xuc": "Giúp đỡ/Ngại chỉ trỏ",
+    "muc_xoa_diu": 70,
+    "loi_dap": "Ê, cậu cười xinh lắm nhưng để tớ làm 'trợ lý nha khoa' một giây nhé.",
+    "da_duyet": true,
+    "cap_nhat": "2026-12-12"
+  },
+  {
+    "id": "ltt-048",
+    "tinh_huong": "Đồng nghiệp khóc trong nhà vệ sinh",
+    "chu_de": "te-nhi-kho-noi",
+    "boi_canh": [
+      "công sở"
+    ],
+    "cam_xuc": "Lờ đi",
+    "muc_xoa_diu": 75,
+    "loi_dap": "(Nhắn tin) Tôi để tạm hộp khăn giấy ở bồn rửa mặt. Nếu cần cốc trà sữa, tôi ở bàn số 4.",
+    "da_duyet": true,
+    "cap_nhat": "2026-12-12"
+  },
+  {
+    "id": "ltt-049",
+    "tinh_huong": "Người thân bệnh nan y hỏi 'Có nặng không?'",
+    "chu_de": "te-nhi-kho-noi",
+    "boi_canh": [
+      "gia đình"
+    ],
+    "cam_xuc": "Đau đớn/Nói dối",
+    "muc_xoa_diu": 50,
+    "loi_dap": "Bác sĩ nói bây giờ quan trọng nhất là tinh thần. Mình cùng nhau chiến đấu với nó.",
+    "da_duyet": true,
+    "cap_nhat": "2026-12-12"
+  },
+  {
+    "id": "ltt-050",
+    "tinh_huong": "Bị người lạ hỏi 'Cháu có yêu Đảng không?'",
+    "chu_de": "te-nhi-kho-noi",
+    "boi_canh": [
+      "người lạ"
+    ],
+    "cam_xuc": "Cảnh giác/Chính trị",
+    "muc_xoa_diu": 50,
+    "loi_dap": "Cháu yêu hòa bình và sự phát triển của đất nước mình ạ.",
+    "da_duyet": true,
+    "cap_nhat": "2026-12-12"
+  }
+]

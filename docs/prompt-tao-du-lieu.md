@@ -222,3 +222,65 @@ Lỗi hay gặp riêng của phần này:
 | `dung` phải có ít nhất 2 phần tử | Mục `nham_nghia` cần đủ các từ để phân biệt, từ nào cũng có `giai_nghia`. |
 | Một từ vừa ở `dung` vừa ở `sai` | Bỏ khỏi một trong hai chỗ. |
 | `id` là `tim` | `tim` dành cho đường dẫn tìm kiếm của website; đặt id khác (nên bắt đầu bằng `ct-`). |
+
+## Prompt cho phần Lời Tử tế
+
+Dùng cho thư mục `data/loi-tu-te/` (schema ở `schema/loi-tu-te.schema.json`). Trước khi dán prompt:
+
+1. Mở `data/loi-tu-te/chu-de.json`, chép danh sách `id` và tên chủ đề vào chỗ `[DANH SÁCH CHỦ ĐỀ]`. Cần chủ đề mới thì thêm vào file này trước (thứ tự trong mảng là thứ tự hiển thị).
+2. Xem số `id` lớn nhất đang có (hiện là `ltt-100`), ghi số tiếp theo vào chỗ `[SỐ BẮT ĐẦU]`.
+3. Lưu kết quả thành file mới, ví dụ `data/loi-tu-te/tinh-huong-05.json`, rồi chạy `npm run check`.
+
+````text
+---
+Bạn là người biên soạn mục "Lời Tử tế" cho website tiếng Việt "Thợ Chữ": những tình huống giao tiếp khó nói hằng ngày, mỗi tình huống một lời hồi đáp tử tế, khéo léo, giữ được tình cảm và lòng tự trọng của cả hai bên. Hãy soạn dữ liệu cho các tình huống sau:
+
+[DANH SÁCH TÌNH HUỐNG, mỗi dòng một tình huống, có thể ghi kèm chủ đề mong muốn]
+
+Danh sách chủ đề (chỉ được dùng các id này cho "chu_de"):
+[DANH SÁCH CHỦ ĐỀ: id = tên]
+
+id bắt đầu từ ltt-[SỐ BẮT ĐẦU], tăng dần, ba chữ số (ltt-101, ltt-102, ...).
+
+YÊU CẦU ĐẦU RA
+- Chỉ trả về MỘT mảng JSON hợp lệ. Không kèm lời giải thích, không bọc trong khối ``` , không có chú thích trong JSON.
+- Dấu nháy kép thẳng ("); trong chuỗi cần nháy kép thì viết \" . Thụt lề 2 dấu cách.
+
+CẤU TRÚC MỘT MỤC
+{
+  "id": "ltt-101",
+  "tinh_huong": "Sếp yêu cầu làm thêm tối thứ 7",   // ngắn gọn như một tiêu đề; lời người khác nói thì đặt trong nháy: Sếp nói: \"...\"
+  "chu_de": "tu-choi-ranh-gioi",                    // id trong danh sách chủ đề
+  "boi_canh": ["công sở"],                          // một hoặc vài nhãn: công sở, gia đình, tình yêu, bạn bè, người lạ, nơi công cộng, trên mạng, kinh doanh, người lớn tuổi
+  "cam_xuc": "Muốn hét KHÔNG",                      // cảm xúc, phản ứng tự nhiên dễ nổi lên; ngắn, có thể dạng "Tức giận/Tủi thân"
+  "muc_xoa_diu": 85,                                // số nguyên 0–100: lời đáp xoa dịu được tình huống đến mức nào
+  "loi_dap": "Em có lịch cá nhân không dời được tối thứ 7. ...",
+  "da_duyet": false,
+  "cap_nhat": "[NGÀY HÔM NAY, YYYY-MM-DD]"
+}
+(Các dòng // ở trên chỉ để giải thích, KHÔNG được có trong JSON trả về.)
+
+Riêng tình huống khen (chủ đề khen-khong-ninh): thay "cam_xuc" bằng
+  "nguy_co": { "muc": 70, "ghi_chu": "nguy cơ lộ" }   // 0–100: nguy cơ lời khen bị xem là nịnh; ghi chú ngắn
+
+QUY TẮC CHO LỜI ĐÁP
+- Một đến ba câu, nói được thành lời ngay, tự nhiên như người thật nói; xưng hô hợp với quan hệ (em/anh chị, cháu/bác, tớ/cậu...).
+- Tử tế nhưng không nhún nhường quá mức, không nịnh, không nói dối gây hại; từ chối thì vẫn rõ ràng.
+- Chỗ người dùng phải tự điền viết trong ngoặc vuông, viết hoa chữ đầu: [Tên dự án], [Địa điểm].
+- Lời dẫn hành động (không phải lời nói) viết trong ngoặc tròn: (Nhắn tin), (Cười nhẹ). Phần này không được chép khi người dùng bấm sao chép, nên đừng đặt lời nói vào ngoặc tròn.
+- Nội dung tự soạn, không chép từ sách hay website khác. Tiếng Việt chuẩn, đúng chính tả, đúng dấu.
+- Toàn bộ "da_duyet": false.
+
+Trước khi trả lời, hãy tự rà lại: JSON hợp lệ, id không trùng và đúng thứ tự, "chu_de" có trong danh sách, "muc_xoa_diu" là số (không có dấu %), mỗi mục có "cam_xuc" hoặc "nguy_co". Sau đó chỉ trả về mảng JSON.
+---
+````
+
+Lỗi hay gặp riêng của phần này:
+
+| Hiện tượng | Cách xử lý |
+|---|---|
+| `chu_de`: không có chủ đề nào có id ... | Sửa cho đúng id trong `chu-de.json`, hoặc thêm chủ đề mới vào file đó. |
+| `muc_xoa_diu` phải là số nguyên từ 0 đến 100 | Viết `85`, không viết `"85%"`. |
+| Thiếu `cam_xuc` | Mỗi tình huống cần `cam_xuc`, hoặc `nguy_co` nếu là tình huống khen. |
+| Số ngoặc vuông / ngoặc tròn không khớp | Kiểm tra chỗ cần điền `[...]` và lời dẫn `(...)` trong `loi_dap`. |
+| Cảnh báo "chủ đề ... chưa có tình huống nào" | Chủ đề mới chưa có tình huống; không làm hỏng build, chủ đề chỉ chưa hiện trên website. |

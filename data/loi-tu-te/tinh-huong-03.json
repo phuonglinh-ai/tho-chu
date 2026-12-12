@@ -1,0 +1,331 @@
+[
+  {
+    "id": "ltt-051",
+    "tinh_huong": "Đồng nghiệp mượn đồ không trả",
+    "chu_de": "cong-viec-van-phong",
+    "boi_canh": [
+      "công sở"
+    ],
+    "cam_xuc": "Ngại đòi",
+    "muc_xoa_diu": 70,
+    "loi_dap": "Cậu ơi, mai mình có việc cần đến cái [Tên đồ]. Tối nay cậu dùng xong chưa cho mình xin lại nhé?",
+    "da_duyet": true,
+    "cap_nhat": "2026-12-12"
+  },
+  {
+    "id": "ltt-052",
+    "tinh_huong": "Thông báo tin giảm biên chế cho cấp dưới",
+    "chu_de": "cong-viec-van-phong",
+    "boi_canh": [
+      "công sở"
+    ],
+    "cam_xuc": "Áp lực/Tránh né",
+    "muc_xoa_diu": 80,
+    "loi_dap": "Đây là cuộc trò chuyện khó khăn nhất tuần này. Tôi sẽ dành 30 phút giải thích rõ quyền lợi của bạn.",
+    "da_duyet": true,
+    "cap_nhat": "2026-12-12"
+  },
+  {
+    "id": "ltt-053",
+    "tinh_huong": "Đến muộn trong buổi phỏng vấn",
+    "chu_de": "cong-viec-van-phong",
+    "boi_canh": [
+      "công sở"
+    ],
+    "cam_xuc": "Xấu hổ/Mất cơ hội",
+    "muc_xoa_diu": 90,
+    "loi_dap": "Em thành thật xin lỗi vì sự thiếu chuyên nghiệp này. Nếu được cho cơ hội, em sẽ chứng minh năng lực.",
+    "da_duyet": true,
+    "cap_nhat": "2026-12-12"
+  },
+  {
+    "id": "ltt-054",
+    "tinh_huong": "Đồng nghiệp nói xấu sếp, hỏi ý kiến",
+    "chu_de": "cong-viec-van-phong",
+    "boi_canh": [
+      "công sở"
+    ],
+    "cam_xuc": "Sợ liên lụy",
+    "muc_xoa_diu": 40,
+    "loi_dap": "Mỗi người có cách làm việc khác nhau. Tôi đang tập trung vào deadline của mình cậu ạ.",
+    "da_duyet": true,
+    "cap_nhat": "2026-12-12"
+  },
+  {
+    "id": "ltt-055",
+    "tinh_huong": "Khách hàng thất hứa thanh toán lần 3",
+    "chu_de": "cong-viec-van-phong",
+    "boi_canh": [
+      "kinh doanh"
+    ],
+    "cam_xuc": "Ức chế/Đòi nợ",
+    "muc_xoa_diu": 75,
+    "loi_dap": "Anh/Chị ơi, bên em sắp chốt sổ quý. Nếu gặp khó khăn về khoản thanh toán cứ báo em để em điều chỉnh kế hoạch ạ.",
+    "da_duyet": true,
+    "cap_nhat": "2026-12-12"
+  },
+  {
+    "id": "ltt-056",
+    "tinh_huong": "Va quẹt xe nhẹ với người lạ",
+    "chu_de": "bat-ngo-khan-cap",
+    "boi_canh": [
+      "người lạ",
+      "nơi công cộng"
+    ],
+    "cam_xuc": "Hoảng sợ/Cáu gắt",
+    "muc_xoa_diu": 85,
+    "loi_dap": "Anh/Chị có bị làm sao không ạ? Người ổn là mừng rồi. Xe để mình từ từ thương lượng.",
+    "da_duyet": true,
+    "cap_nhat": "2026-12-12"
+  },
+  {
+    "id": "ltt-057",
+    "tinh_huong": "Đi đường bị công an kiểm tra giấy tờ",
+    "chu_de": "bat-ngo-khan-cap",
+    "boi_canh": [
+      "nơi công cộng"
+    ],
+    "cam_xuc": "Tim đập chân run",
+    "muc_xoa_diu": 95,
+    "loi_dap": "Cháu chào các đồng chí ạ. Cháu có đầy đủ giấy tờ đây ạ. Các đồng chí vất vả quá!",
+    "da_duyet": true,
+    "cap_nhat": "2026-12-12"
+  },
+  {
+    "id": "ltt-058",
+    "tinh_huong": "Đi lạc ở nơi xa lạ, không có 4G",
+    "chu_de": "bat-ngo-khan-cap",
+    "boi_canh": [
+      "người lạ",
+      "nơi công cộng"
+    ],
+    "cam_xuc": "Hoảng loạn",
+    "muc_xoa_diu": 70,
+    "loi_dap": "Cô/Bác ơi, cháu từ xa đến bị lạc. Cô bác cho cháu hỏi đường ra bến xe buýt gần nhất với ạ?",
+    "da_duyet": true,
+    "cap_nhat": "2026-12-12"
+  },
+  {
+    "id": "ltt-059",
+    "tinh_huong": "Chứng kiến vụ cãi vã sắp đánh nhau",
+    "chu_de": "bat-ngo-khan-cap",
+    "boi_canh": [
+      "nơi công cộng"
+    ],
+    "cam_xuc": "Nhiều chuyện hay can?",
+    "muc_xoa_diu": 30,
+    "loi_dap": "(Gọi to) Công an phường tới kìa mọi người ơi! (Lùi ra xa và gọi 113)",
+    "da_duyet": true,
+    "cap_nhat": "2026-12-12"
+  },
+  {
+    "id": "ltt-060",
+    "tinh_huong": "Quên ví khi đi ăn sáng với bạn",
+    "chu_de": "bat-ngo-khan-cap",
+    "boi_canh": [
+      "bạn bè"
+    ],
+    "cam_xuc": "Quê độ/Xấu hổ",
+    "muc_xoa_diu": 80,
+    "loi_dap": "Chết, tớ để quên ví ở nhà rồi. Cho tớ 'cắm' bữa sáng nay, trưa tớ chuyển khoản trả luôn nhé?",
+    "da_duyet": true,
+    "cap_nhat": "2026-12-12"
+  },
+  {
+    "id": "ltt-061",
+    "tinh_huong": "Nghe tin bạn cùng lớp cũ qua đời",
+    "chu_de": "noi-loi-chia-buon",
+    "boi_canh": [
+      "bạn bè"
+    ],
+    "cam_xuc": "Sốc/Ngại gọi",
+    "muc_xoa_diu": 85,
+    "loi_dap": "(Nhắn tin) Mình là [Tên]. Mình vừa nghe tin mà bàng hoàng. Xin gửi lời chia buồn sâu sắc nhất.",
+    "da_duyet": true,
+    "cap_nhat": "2026-12-12"
+  },
+  {
+    "id": "ltt-062",
+    "tinh_huong": "Bạn sảy thai hoặc mất người thân",
+    "chu_de": "noi-loi-chia-buon",
+    "boi_canh": [
+      "bạn bè"
+    ],
+    "cam_xuc": "Đau lòng/Im lặng",
+    "muc_xoa_diu": 90,
+    "loi_dap": "Mình ở đây. Mình không biết nói gì ngoài việc mình ở ngay đây. Khi nào cần khóc hay yên lặng, cứ gọi mình.",
+    "da_duyet": true,
+    "cap_nhat": "2026-12-12"
+  },
+  {
+    "id": "ltt-063",
+    "tinh_huong": "Người quen đăng ảnh buồn thảm lên Facebook",
+    "chu_de": "noi-loi-chia-buon",
+    "boi_canh": [
+      "trên mạng"
+    ],
+    "cam_xuc": "Thương hại/Hỏi han",
+    "muc_xoa_diu": 60,
+    "loi_dap": "Ôm cậu một cái ảo thật chặt.",
+    "da_duyet": true,
+    "cap_nhat": "2026-12-12"
+  },
+  {
+    "id": "ltt-064",
+    "tinh_huong": "Làm mất hamster của bạn đang gửi nuôi",
+    "chu_de": "khi-ban-la-nguoi-co-loi",
+    "boi_canh": [
+      "bạn bè"
+    ],
+    "cam_xuc": "Ân hận/Chối tội",
+    "muc_xoa_diu": 75,
+    "loi_dap": "Tớ biết xin lỗi rất vô nghĩa. Tớ sẽ tìm mua bé khác, nhưng hiểu tình cảm không thể thay thế. Cho tớ trả góp lời xin lỗi nhé.",
+    "da_duyet": true,
+    "cap_nhat": "2026-12-12"
+  },
+  {
+    "id": "ltt-065",
+    "tinh_huong": "Chậm deadline làm ảnh hưởng cả team",
+    "chu_de": "khi-ban-la-nguoi-co-loi",
+    "boi_canh": [
+      "công sở"
+    ],
+    "cam_xuc": "Nhận lỗi/Đổ thừa",
+    "muc_xoa_diu": 95,
+    "loi_dap": "Lỗi này hoàn toàn do mình chủ quan. Tối nay mình thức xuyên đêm làm bù. Cả nhà cứ mắng mình thoải mái đi.",
+    "da_duyet": true,
+    "cap_nhat": "2026-12-12"
+  },
+  {
+    "id": "ltt-066",
+    "tinh_huong": "Nhắn nhầm tin 'chửi sếp' vào group có sếp",
+    "chu_de": "khi-ban-la-nguoi-co-loi",
+    "boi_canh": [
+      "công sở",
+      "trên mạng"
+    ],
+    "cam_xuc": "Tim ngừng đập",
+    "muc_xoa_diu": 70,
+    "loi_dap": "(Ngay lập tức) Sếp và mọi người ơi, em vừa bị hack tài khoản. Ai nhận được tin nhắn lạ bỏ qua và báo em với ạ!",
+    "da_duyet": true,
+    "cap_nhat": "2026-12-12"
+  },
+  {
+    "id": "ltt-067",
+    "tinh_huong": "Con hỏi: 'Sao bố mẹ hay cãi nhau?'",
+    "chu_de": "tre-em-giao-duc",
+    "boi_canh": [
+      "gia đình"
+    ],
+    "cam_xuc": "Chột dạ/Lảng tránh",
+    "muc_xoa_diu": 80,
+    "loi_dap": "Đôi khi người lớn bất đồng như lúc con và bạn tranh ô tô. Nhưng bố mẹ yêu con và cuối cùng vẫn làm lành.",
+    "da_duyet": true,
+    "cap_nhat": "2026-12-12"
+  },
+  {
+    "id": "ltt-068",
+    "tinh_huong": "Con vẽ bậy lên tường mới sơn",
+    "chu_de": "tre-em-giao-duc",
+    "boi_canh": [
+      "gia đình"
+    ],
+    "cam_xuc": "Tức sôi máu",
+    "muc_xoa_diu": 60,
+    "loi_dap": "Ồ, bức tranh 'Gia đình đi chơi' hả? Đẹp đấy nhưng nhầm chỗ rồi. Để mẹ đưa giấy trắng, con vẽ lại đẹp hơn rồi treo lên tủ lạnh.",
+    "da_duyet": true,
+    "cap_nhat": "2026-12-12"
+  },
+  {
+    "id": "ltt-069",
+    "tinh_huong": "Con thi trượt, thất vọng về bản thân",
+    "chu_de": "tre-em-giao-duc",
+    "boi_canh": [
+      "gia đình"
+    ],
+    "cam_xuc": "An ủi/So sánh",
+    "muc_xoa_diu": 75,
+    "loi_dap": "Mẹ thấy con buồn là biết con có ý chí. Ăn bánh đi, rồi mình cùng xem bài sai ở đâu, mai mốt gỡ lại.",
+    "da_duyet": true,
+    "cap_nhat": "2026-12-12"
+  },
+  {
+    "id": "ltt-070",
+    "tinh_huong": "Bị ép mua bảo hiểm qua điện thoại",
+    "chu_de": "tu-choi-kheo-dam-phan",
+    "boi_canh": [
+      "người lạ"
+    ],
+    "cam_xuc": "Phiền phức",
+    "muc_xoa_diu": 90,
+    "loi_dap": "Cảm ơn thông tin. Hiện tại tôi đã có đủ danh mục bảo vệ. Khi nào cần mở rộng, tôi sẽ chủ động gọi công ty em.",
+    "da_duyet": true,
+    "cap_nhat": "2026-12-12"
+  },
+  {
+    "id": "ltt-071",
+    "tinh_huong": "Đối tác ép giá thầu quá thấp",
+    "chu_de": "tu-choi-kheo-dam-phan",
+    "boi_canh": [
+      "kinh doanh"
+    ],
+    "cam_xuc": "Phẫn nộ/Chấp nhận lỗ",
+    "muc_xoa_diu": 70,
+    "loi_dap": "Với mức giá này, chúng tôi chỉ có thể cắt giảm [Dịch vụ A] hoặc [Bảo hành B]. Anh/chị có đồng ý không?",
+    "da_duyet": true,
+    "cap_nhat": "2026-12-12"
+  },
+  {
+    "id": "ltt-072",
+    "tinh_huong": "Người yêu muốn công khai ảnh tình cảm",
+    "chu_de": "tu-choi-kheo-dam-phan",
+    "boi_canh": [
+      "tình yêu",
+      "trên mạng"
+    ],
+    "cam_xuc": "Ngại ngùng/Sợ mất lòng",
+    "muc_xoa_diu": 65,
+    "loi_dap": "Em muốn giữ khoảnh khắc này cho riêng mình trước. Khi nào đẹp đôi hơn mình 'thả bom' một thể.",
+    "da_duyet": true,
+    "cap_nhat": "2026-12-12"
+  },
+  {
+    "id": "ltt-073",
+    "tinh_huong": "Đồng nghiệp ăn món nặng mùi trong phòng lạnh",
+    "chu_de": "van-hoa-cong-so",
+    "boi_canh": [
+      "công sở"
+    ],
+    "cam_xuc": "Khó chịu/Nhăn mặt",
+    "muc_xoa_diu": 55,
+    "loi_dap": "Đồ ăn thơm quá! Nhưng mùi này bay hơi lâu. Hay cậu ra pantry vừa ăn vừa hóng gió cho ngon miệng?",
+    "da_duyet": true,
+    "cap_nhat": "2026-12-12"
+  },
+  {
+    "id": "ltt-074",
+    "tinh_huong": "Sếp mời cả team đi ăn nhưng bạn có hẹn",
+    "chu_de": "van-hoa-cong-so",
+    "boi_canh": [
+      "công sở"
+    ],
+    "cam_xuc": "Áp lực đồng nghiệp",
+    "muc_xoa_diu": 75,
+    "loi_dap": "Tiếc quá, em có lịch khám bệnh từ tuần trước. Cả nhà ăn vui nhé, chụp ảnh gửi group cho em ké với.",
+    "da_duyet": true,
+    "cap_nhat": "2026-12-12"
+  },
+  {
+    "id": "ltt-075",
+    "tinh_huong": "Thấy đồng nghiệp bị tẩy chay tập thể",
+    "chu_de": "van-hoa-cong-so",
+    "boi_canh": [
+      "công sở"
+    ],
+    "cam_xuc": "Sợ liên lụy/Chính nghĩa",
+    "muc_xoa_diu": 60,
+    "loi_dap": "(Nhắn riêng) Tôi thấy chuyện đang diễn ra. Tôi không đủ sức thay đổi nhưng nếu cần người ăn trưa cùng, tôi sẵn sàng.",
+    "da_duyet": true,
+    "cap_nhat": "2026-12-12"
+  }
+]

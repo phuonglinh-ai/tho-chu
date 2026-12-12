@@ -14,7 +14,7 @@ import { readdirSync, readFileSync, writeFileSync, existsSync } from 'node:fs';
 import { join, dirname } from 'node:path';
 import { fileURLToPath } from 'node:url';
 import { spawnSync } from 'node:child_process';
-import { normalize } from '../site/shared.js';
+import { normalize, LTT_CHU_DE_FILE } from '../site/shared.js';
 
 const ROOT = join(dirname(fileURLToPath(import.meta.url)), '..');
 const DATA_DIR = join(ROOT, 'data');
@@ -189,8 +189,13 @@ function scanTopLevel(text) {
 /* ---------- Tìm và sửa ---------- */
 if (!existsSync(DATA_DIR)) fail('Không tìm thấy thư mục data/.');
 const jsonIn = (dir) => (existsSync(dir) ? readdirSync(dir).filter((f) => f.toLowerCase().endsWith('.json')).sort() : []);
-// Dữ liệu đồng nghĩa (data/*.json) và chính tả (data/chinh-ta/*.json); đường dẫn tính từ data/.
-const files = [...jsonIn(DATA_DIR), ...jsonIn(join(DATA_DIR, 'chinh-ta')).map((f) => `chinh-ta/${f}`)];
+// Dữ liệu đồng nghĩa (data/*.json), chính tả (data/chinh-ta/*.json) và Lời Tử tế (data/loi-tu-te/*.json,
+// trừ file danh sách chủ đề); đường dẫn tính từ data/.
+const files = [
+  ...jsonIn(DATA_DIR),
+  ...jsonIn(join(DATA_DIR, 'chinh-ta')).map((f) => `chinh-ta/${f}`),
+  ...jsonIn(join(DATA_DIR, 'loi-tu-te')).filter((f) => f !== LTT_CHU_DE_FILE).map((f) => `loi-tu-te/${f}`),
+];
 const wanted = new Set(ids);
 const found = new Map();       // id → file
 const already = [];
@@ -211,7 +216,7 @@ for (const f of files) {
   for (const it of items) {
     if (!it) continue;
     const id = it.props.id?.value;
-    const label = it.props.tu?.value ?? it.props.tieu_de?.value;
+    const label = it.props.tu?.value ?? it.props.tieu_de?.value ?? it.props.tinh_huong?.value;
     if (typeof id !== 'string' || !wanted.has(id)) continue;
     if (found.has(id)) {
       console.error(yellow(`⚠ id "${id}" có ở cả data/${found.get(id)} và data/${f}; chỉ sửa ở file đầu. Chạy npm run check để xem lỗi trùng id.`));

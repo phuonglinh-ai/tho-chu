@@ -6,12 +6,15 @@
 import { readdirSync, readFileSync, writeFileSync, mkdirSync, rmSync, cpSync, existsSync } from 'node:fs';
 import { join, dirname } from 'node:path';
 import { fileURLToPath } from 'node:url';
-import { validateEntry, entryWarnings, buildSearchIndex, collator, normalize, validateChinhTa, chinhTaIssues } from '../site/shared.js';
+import { validateEntry, entryWarnings, buildSearchIndex, collator, normalize, validateChinhTa, chinhTaIssues,
+  validateChuDe, validateLoiTuTe, loiTuTeWarnings, LTT_CHU_DE_FILE } from '../site/shared.js';
 
 const ROOT = join(dirname(fileURLToPath(import.meta.url)), '..');
 const DATA_DIR = join(ROOT, 'data');
 const CT_SUB = 'chinh-ta';
 const CT_DIR = join(DATA_DIR, CT_SUB);
+const LTT_SUB = 'loi-tu-te';
+const LTT_DIR = join(DATA_DIR, LTT_SUB);
 const SITE_DIR = join(ROOT, 'site');
 const DIST_DIR = join(ROOT, 'dist');
 const CHECK_ONLY = process.argv.includes('--check');
@@ -64,9 +67,9 @@ if (!files.length) {
 }
 
 /** Đọc mọi file .json trong một thư mục, kiểm tra từng mục bằng validate; trả về các mục hợp lệ. */
-function readDir(dir, prefix, validate) {
+function readDir(dir, prefix, validate, skip = []) {
   const out = []; // { entry, file, index }
-  const names = existsSync(dir) ? readdirSync(dir).filter((f) => f.toLowerCase().endsWith('.json')).sort() : [];
+  const names = existsSync(dir) ? readdirSync(dir).filter((f) => f.toLowerCase().endsWith('.json') && !skip.includes(f)).sort() : [];
   for (const name of names) {
     const file = prefix + name;
     let text = readFileSync(join(dir, name), 'utf8');
@@ -101,9 +104,33 @@ const ct = readDir(CT_DIR, `${CT_SUB}/`, validateChinhTa);
 const entries = dn.out;
 const ctEntries = ct.out;
 
+// Lời Tử tế: danh sách chủ đề trước, rồi các file tình huống
+let chuDe = [];
+const chuDePath = join(LTT_DIR, LTT_CHU_DE_FILE);
+const hasLtt = existsSync(LTT_DIR);
+if (hasLtt) {
+  if (!existsSync(chuDePath)) {
+    errors.push(`data/${LTT_SUB}/${LTT_CHU_DE_FILE}: thiếu file danh sách chủ đề (mảng các { "id": ..., "ten": ... }).`);
+  } else {
+    let text = readFileSync(chuDePath, 'utf8');
+    if (text.charCodeAt(0) === 0xfeff) text = text.slice(1);
+    try {
+      const data = JSON.parse(text);
+      const errs = validateChuDe(data);
+      for (const e of errs) errors.push(`data/${LTT_SUB}/${LTT_CHU_DE_FILE}: chủ đề ${bold(e.truong)}: ${e.loi}`);
+      if (!errs.length) chuDe = data;
+    } catch (e) {
+      errors.push(`data/${LTT_SUB}/${LTT_CHU_DE_FILE}: ${parseJsonError(text, e)}`);
+    }
+  }
+}
+const chuDeIds = new Set(chuDe.map((c) => c.id));
+const ltt = readDir(LTT_DIR, `${LTT_SUB}/`, (e) => validateLoiTuTe(e, chuDeIds), [LTT_CHU_DE_FILE]);
+const lttEntries = ltt.out;
+
 // 3. Trùng id
 const byId = new Map();
-for (const item of [...entries, ...ctEntries]) {
+for (const item of [...entries, ...ctEntries, ...lttEntries]) {
   const prev = byId.get(item.entry.id);
   if (prev) {
     errors.push(`Trùng id "${item.entry.id}": ${where(prev.file, prev.index, prev.entry)} và ${where(item.file, item.index, item.entry)}. Mỗi mục phải có id riêng.`);
@@ -142,6 +169,20 @@ for (const item of ctEntries) {
   });
 }
 
+const lttUsed = new Set();
+for (const item of lttEntries) {
+  const { entry, file, index } = item;
+  lttUsed.add(entry.chu_de);
+  for (const w of loiTuTeWarnings(entry)) warnings.push(`${where(file, index, entry)}: trường ${w.truong}: ${w.loi}`);
+  (entry.lien_quan || []).forEach((id, j) => {
+    if (!byId.has(id)) warnings.push(`${where(file, index, entry)}: trường lien_quan[${j}]: không có mục nào có id "${id}".`);
+    if (id === entry.id) warnings.push(`${where(file, index, entry)}: trường lien_quan[${j}]: mục tự trỏ tới chính nó.`);
+  });
+}
+for (const c of chuDe) {
+  if (!lttUsed.has(c.id)) warnings.push(`data/${LTT_SUB}/${LTT_CHU_DE_FILE}: chủ đề "${c.ten}" (id "${c.id}") chưa có tình huống nào.`);
+}
+
 // Báo cáo
 if (warnings.length) {
   console.log(yellow(bold(`\n⚠ ${warnings.length} cảnh báo (không làm thất bại build):`)));
@@ -158,6 +199,11 @@ const list = entries.map((x) => x.entry).sort((a, b) => collator.compare(a.tu, b
 const approved = list.filter((e) => e.da_duyet).length;
 const ctList = ctEntries.map((x) => x.entry).sort((a, b) => collator.compare(a.tieu_de, b.tieu_de) || a.id.localeCompare(b.id));
 const ctApproved = ctList.filter((e) => e.da_duyet).length;
+// Tình huống xếp theo thứ tự chủ đề, trong cùng chủ đề theo id
+const topicOrder = new Map(chuDe.map((c, i) => [c.id, i]));
+const lttList = lttEntries.map((x) => x.entry)
+  .sort((a, b) => topicOrder.get(a.chu_de) - topicOrder.get(b.chu_de) || a.id.localeCompare(b.id, 'en', { numeric: true }));
+const lttApproved = lttList.filter((e) => e.da_duyet).length;
 
 // 5–7. Xuất dist/
 if (!CHECK_ONLY) {
@@ -167,6 +213,7 @@ if (!CHECK_ONLY) {
   writeFileSync(join(DIST_DIR, 'data', 'words.json'), JSON.stringify(list));
   writeFileSync(join(DIST_DIR, 'data', 'search-index.json'), JSON.stringify(buildSearchIndex(list)));
   writeFileSync(join(DIST_DIR, 'data', 'chinh-ta.json'), JSON.stringify(ctList));
+  writeFileSync(join(DIST_DIR, 'data', 'loi-tu-te.json'), JSON.stringify({ chu_de: chuDe, tinh_huong: lttList }));
   writeFileSync(join(DIST_DIR, '.nojekyll'), '');
 }
 
@@ -174,6 +221,7 @@ if (!CHECK_ONLY) {
 console.log(green(bold(`\n✓ ${CHECK_ONLY ? 'Kiểm tra xong' : 'Build xong'}.`)));
 console.log(`  Đồng nghĩa:    ${list.length} mục trong ${dn.count} file, đã duyệt ${approved}/${list.length}`);
 console.log(`  Chính tả:      ${ctList.length} mục trong ${ct.count} file, đã duyệt ${ctApproved}/${ctList.length}`);
+console.log(`  Lời Tử tế:     ${lttList.length} tình huống, ${chuDe.length} chủ đề, trong ${ltt.count} file, đã duyệt ${lttApproved}/${lttList.length}`);
 console.log(`  Cảnh báo:      ${warnings.length}`);
 if (!CHECK_ONLY) console.log(`  Đầu ra:        dist/`);
 console.log('');

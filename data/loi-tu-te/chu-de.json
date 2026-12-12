@@ -1,0 +1,102 @@
+[
+  {
+    "id": "tiep-nhan-chi-trich",
+    "ten": "Tiếp nhận Chỉ trích"
+  },
+  {
+    "id": "tu-choi-ranh-gioi",
+    "ten": "Từ chối & Ranh giới"
+  },
+  {
+    "id": "nguoi-la-nguoi-tren",
+    "ten": "Người lạ & Người trên"
+  },
+  {
+    "id": "khen-khong-ninh",
+    "ten": "Khen không Nịnh"
+  },
+  {
+    "id": "hoi-hop-thuyet-trinh",
+    "ten": "Hội họp & Thuyết trình"
+  },
+  {
+    "id": "gia-dinh-ho-hang",
+    "ten": "Gia đình & Họ hàng"
+  },
+  {
+    "id": "ban-be-xa-giao",
+    "ten": "Bạn bè & Xã giao"
+  },
+  {
+    "id": "dich-vu-cong-cong",
+    "ten": "Dịch vụ & Công cộng"
+  },
+  {
+    "id": "online-mang-xa-hoi",
+    "ten": "Online & Mạng xã hội"
+  },
+  {
+    "id": "te-nhi-kho-noi",
+    "ten": "Tế nhị & Khó nói"
+  },
+  {
+    "id": "cong-viec-van-phong",
+    "ten": "Công việc & Văn phòng"
+  },
+  {
+    "id": "bat-ngo-khan-cap",
+    "ten": "Bất ngờ & Khẩn cấp"
+  },
+  {
+    "id": "noi-loi-chia-buon",
+    "ten": "Nói lời Chia buồn"
+  },
+  {
+    "id": "khi-ban-la-nguoi-co-loi",
+    "ten": "Khi bạn là Người có lỗi"
+  },
+  {
+    "id": "tre-em-giao-duc",
+    "ten": "Trẻ em & Giáo dục"
+  },
+  {
+    "id": "tu-choi-kheo-dam-phan",
+    "ten": "Từ chối Khéo & Đàm phán"
+  },
+  {
+    "id": "van-hoa-cong-so",
+    "ten": "Văn hóa Công sở"
+  },
+  {
+    "id": "giao-tiep-gen-z",
+    "ten": "Giao tiếp Gen Z"
+  },
+  {
+    "id": "tu-ve-tam-ly",
+    "ten": "Tự vệ Tâm lý"
+  },
+  {
+    "id": "lanh-dao-quan-ly",
+    "ten": "Lãnh đạo & Quản lý"
+  },
+  {
+    "id": "triet-ly-song-tu-te",
+    "ten": "Triết lý sống Tử tế"
+  },
+  {
+    "id": "tinh-yeu-hen-ho",
+    "ten": "Tình yêu & Hẹn hò"
+  },
+  {
+    "id": "ky-nang-sinh-ton",
+    "ten": "Kỹ năng Sinh tồn"
+  },
+  {
+    "id": "khi-ban-la-nguoi-giup-do",
+    "ten": "Khi bạn là Người giúp đỡ"
+  },
+  {
+    "id": "loi-cuoi",
+    "ten": "Lời cuối"
+  }
+]

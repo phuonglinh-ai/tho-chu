@@ -1,0 +1,322 @@
+[
+  {
+    "id": "ltt-076",
+    "tinh_huong": "Nhận email viết hoa toàn bộ từ người lớn",
+    "chu_de": "giao-tiep-gen-z",
+    "boi_canh": [
+      "người lớn tuổi"
+    ],
+    "cam_xuc": "Dễ nổi khùng",
+    "muc_xoa_diu": 70,
+    "loi_dap": "Dạ cháu đã nhận được thông tin ạ.",
+    "da_duyet": true,
+    "cap_nhat": "2026-12-12"
+  },
+  {
+    "id": "ltt-077",
+    "tinh_huong": "Chú bác nhắn tin dùng sai 'k' và 'c'",
+    "chu_de": "giao-tiep-gen-z",
+    "boi_canh": [
+      "người lớn tuổi",
+      "gia đình"
+    ],
+    "cam_xuc": "Dị ứng chính tả",
+    "muc_xoa_diu": 100,
+    "loi_dap": "Dạ vâng ạ.",
+    "da_duyet": true,
+    "cap_nhat": "2026-12-12"
+  },
+  {
+    "id": "ltt-078",
+    "tinh_huong": "Giải thích nghề 'Content Creator' cho ông bà",
+    "chu_de": "giao-tiep-gen-z",
+    "boi_canh": [
+      "người lớn tuổi",
+      "gia đình"
+    ],
+    "cam_xuc": "Khó giải thích",
+    "muc_xoa_diu": 85,
+    "loi_dap": "Dạ con làm phim quảng cáo nhỏ trên mạng ạ.",
+    "da_duyet": true,
+    "cap_nhat": "2026-12-12"
+  },
+  {
+    "id": "ltt-079",
+    "tinh_huong": "Bị đổ lỗi cho việc không phải mình làm",
+    "chu_de": "tu-ve-tam-ly",
+    "boi_canh": [
+      "công sở"
+    ],
+    "cam_xuc": "Ức chế/Bực mình",
+    "muc_xoa_diu": 85,
+    "loi_dap": "Tôi xin làm rõ để tránh hiểu lầm. Theo email ngày [Ngày], nhiệm vụ này đã bàn giao cho [Bên khác].",
+    "da_duyet": true,
+    "cap_nhat": "2026-12-12"
+  },
+  {
+    "id": "ltt-080",
+    "tinh_huong": "Ai đó khoe khoang quá lố làm bạn khó chịu",
+    "chu_de": "tu-ve-tam-ly",
+    "boi_canh": [
+      "bạn bè"
+    ],
+    "cam_xuc": "So sánh/Khinh bỉ",
+    "muc_xoa_diu": 70,
+    "loi_dap": "Chúc mừng bạn nhé. Mình ngưỡng mộ sự cố gắng của bạn đấy.",
+    "da_duyet": true,
+    "cap_nhat": "2026-12-12"
+  },
+  {
+    "id": "ltt-081",
+    "tinh_huong": "Bị hỏi dồn về chuyện riêng tư (Sao chưa có con?)",
+    "chu_de": "tu-ve-tam-ly",
+    "boi_canh": [
+      "gia đình"
+    ],
+    "cam_xuc": "Khó chịu/Xù lông",
+    "muc_xoa_diu": 50,
+    "loi_dap": "(Cười nhẹ) Dạ đây là chủ đề nhạy cảm của cháu. Mình nói chuyện khác vui hơn đi ạ.",
+    "da_duyet": true,
+    "cap_nhat": "2026-12-12"
+  },
+  {
+    "id": "ltt-082",
+    "tinh_huong": "Cần phê bình nhân viên không muốn họ nghỉ",
+    "chu_de": "lanh-dao-quan-ly",
+    "boi_canh": [
+      "công sở"
+    ],
+    "cam_xuc": "Khó xử/Nặng lời",
+    "muc_xoa_diu": 75,
+    "loi_dap": "[Tên], tôi có phản hồi về hiệu suất. Tôi đánh giá cao nhiệt tình của bạn. Nhưng kết quả khâu [A] đang là điểm nghẽn. Cùng tìm cách tháo gỡ nhé.",
+    "da_duyet": true,
+    "cap_nhat": "2026-12-12"
+  },
+  {
+    "id": "ltt-083",
+    "tinh_huong": "Nhân viên xin nghỉ đúng ngày cao điểm",
+    "chu_de": "lanh-dao-quan-ly",
+    "boi_canh": [
+      "công sở"
+    ],
+    "cam_xuc": "Ức chế/Ép ở lại",
+    "muc_xoa_diu": 80,
+    "loi_dap": "Tôi hiểu mong muốn của em. Nhưng thứ Hai là trận đánh lớn. Nếu em hỗ trợ hết sáng thứ Hai, chiều tôi duyệt nghỉ bù 2 ngày?",
+    "da_duyet": true,
+    "cap_nhat": "2026-12-12"
+  },
+  {
+    "id": "ltt-084",
+    "tinh_huong": "Được cấp dưới khen 'Sếp đẹp trai/xinh gái quá'",
+    "chu_de": "lanh-dao-quan-ly",
+    "boi_canh": [
+      "công sở"
+    ],
+    "cam_xuc": "Ngại/Nghi nịnh",
+    "muc_xoa_diu": 60,
+    "loi_dap": "Cảm ơn em. Giờ thì tập trung vào slide báo cáo nào.",
+    "da_duyet": true,
+    "cap_nhat": "2026-12-12"
+  },
+  {
+    "id": "ltt-085",
+    "tinh_huong": "Tài xế Grab hủy chuyến lúc trời mưa",
+    "chu_de": "triet-ly-song-tu-te",
+    "boi_canh": [
+      "nơi công cộng",
+      "người lạ"
+    ],
+    "cam_xuc": "Giận run/Đánh giá 1 sao",
+    "muc_xoa_diu": 70,
+    "loi_dap": "(Nhắn) Trời mưa to, em hủy chuyến cũng được, miễn anh chạy xe an toàn. Em tìm chuyến khác.",
+    "da_duyet": true,
+    "cap_nhat": "2026-12-12"
+  },
+  {
+    "id": "ltt-086",
+    "tinh_huong": "Thấy shipper ngã xe, đồ ăn đổ hết",
+    "chu_de": "triet-ly-song-tu-te",
+    "boi_canh": [
+      "nơi công cộng",
+      "người lạ"
+    ],
+    "cam_xuc": "Xót của/Đòi bồi thường",
+    "muc_xoa_diu": 95,
+    "loi_dap": "(Chạy lại) Anh có sao không? Xe hỏng nặng không? Đồ ăn để em gọi lại đơn khác.",
+    "da_duyet": true,
+    "cap_nhat": "2026-12-12"
+  },
+  {
+    "id": "ltt-087",
+    "tinh_huong": "Bị ăn cắp ví ở chợ",
+    "chu_de": "triet-ly-song-tu-te",
+    "boi_canh": [
+      "nơi công cộng"
+    ],
+    "cam_xuc": "Hoảng loạn/Tức tối",
+    "muc_xoa_diu": 60,
+    "loi_dap": "(Hít thở) Của đi thay người. Bình tĩnh gọi khóa thẻ ngân hàng trước đã.",
+    "da_duyet": true,
+    "cap_nhat": "2026-12-12"
+  },
+  {
+    "id": "ltt-088",
+    "tinh_huong": "Đối phương hủy hẹn phút chót lý do 'đau bụng'",
+    "chu_de": "tinh-yeu-hen-ho",
+    "boi_canh": [
+      "tình yêu"
+    ],
+    "cam_xuc": "Hụt hẫng/Nghi ngờ",
+    "muc_xoa_diu": 75,
+    "loi_dap": "Không sao đâu. Bạn ở nhà nghỉ ngơi uống nước ấm nhé. Khi nào khỏe mình gặp lại.",
+    "da_duyet": true,
+    "cap_nhat": "2026-12-12"
+  },
+  {
+    "id": "ltt-089",
+    "tinh_huong": "Người yêu cũ nhắn tin lúc nửa đêm",
+    "chu_de": "tinh-yeu-hen-ho",
+    "boi_canh": [
+      "tình yêu"
+    ],
+    "cam_xuc": "Rung động/Hoài niệm",
+    "muc_xoa_diu": 40,
+    "loi_dap": "Chúc anh/chị ngủ ngon.",
+    "da_duyet": true,
+    "cap_nhat": "2026-12-12"
+  },
+  {
+    "id": "ltt-090",
+    "tinh_huong": "Phát hiện người yêu 'thả thính' người khác",
+    "chu_de": "tinh-yeu-hen-ho",
+    "boi_canh": [
+      "tình yêu"
+    ],
+    "cam_xuc": "Đau đớn/Làm ầm",
+    "muc_xoa_diu": 80,
+    "loi_dap": "(Gửi ảnh chụp màn hình) Chúng ta cần nói chuyện nghiêm túc tối nay.",
+    "da_duyet": true,
+    "cap_nhat": "2026-12-12"
+  },
+  {
+    "id": "ltt-091",
+    "tinh_huong": "Mắc kẹt thang máy với người lạ",
+    "chu_de": "ky-nang-sinh-ton",
+    "boi_canh": [
+      "người lạ",
+      "nơi công cộng"
+    ],
+    "cam_xuc": "Căng thẳng/Im lặng",
+    "muc_xoa_diu": 85,
+    "loi_dap": "Chắc thang máy muốn mình có thêm bạn. Em là [Tên], làm tầng [Số] ạ.",
+    "da_duyet": true,
+    "cap_nhat": "2026-12-12"
+  },
+  {
+    "id": "ltt-092",
+    "tinh_huong": "Đi máy bay gặp nhiễu động mạnh",
+    "chu_de": "ky-nang-sinh-ton",
+    "boi_canh": [
+      "người lạ",
+      "nơi công cộng"
+    ],
+    "cam_xuc": "Sợ hãi/Cầu nguyện",
+    "muc_xoa_diu": 70,
+    "loi_dap": "(Nói với người bên cạnh) Hơi sợ nhỉ. Tôi đang tự nhủ 'Xe bus trên trời đi vào ổ gà' cho đỡ run.",
+    "da_duyet": true,
+    "cap_nhat": "2026-12-12"
+  },
+  {
+    "id": "ltt-093",
+    "tinh_huong": "Quên tên người đối diện đang chào nhiệt tình",
+    "chu_de": "ky-nang-sinh-ton",
+    "boi_canh": [
+      "bạn bè"
+    ],
+    "cam_xuc": "Xấu hổ",
+    "muc_xoa_diu": 75,
+    "loi_dap": "Ôi lâu quá không gặp! Xin lỗi, tớ 'não cá vàng' quên mất tên cậu rồi, nhắc lại giúp tớ.",
+    "da_duyet": true,
+    "cap_nhat": "2026-12-12"
+  },
+  {
+    "id": "ltt-094",
+    "tinh_huong": "Thấy người già loay hoay qua đường",
+    "chu_de": "khi-ban-la-nguoi-giup-do",
+    "boi_canh": [
+      "người lớn tuổi",
+      "nơi công cộng"
+    ],
+    "cam_xuc": "Ngại can thiệp/Vội",
+    "muc_xoa_diu": 95,
+    "loi_dap": "Bác ơi, để cháu khoác tay bác qua đường cho an toàn ạ.",
+    "da_duyet": true,
+    "cap_nhat": "2026-12-12"
+  },
+  {
+    "id": "ltt-095",
+    "tinh_huong": "Bạn bè hỏi mượn bài tập về nhà để chép",
+    "chu_de": "khi-ban-la-nguoi-giup-do",
+    "boi_canh": [
+      "bạn bè"
+    ],
+    "cam_xuc": "Ủng hộ gian lận?",
+    "muc_xoa_diu": 60,
+    "loi_dap": "Tớ không cho cậu chép đâu vì sợ cậu 'dính' lúc thi. Nhưng tớ ngồi đây giải thích cho cậu hiểu cách làm.",
+    "da_duyet": true,
+    "cap_nhat": "2026-12-12"
+  },
+  {
+    "id": "ltt-096",
+    "tinh_huong": "Khách Tây hỏi đường bằng tiếng Anh",
+    "chu_de": "khi-ban-la-nguoi-giup-do",
+    "boi_canh": [
+      "người lạ"
+    ],
+    "cam_xuc": "Run/Hào hứng",
+    "muc_xoa_diu": 90,
+    "loi_dap": "Go straight, then turn left. Big building, red sign. Can't miss it!",
+    "da_duyet": true,
+    "cap_nhat": "2026-12-12"
+  },
+  {
+    "id": "ltt-097",
+    "tinh_huong": "Trước khi rời cuộc trò chuyện dài",
+    "chu_de": "loi-cuoi",
+    "cam_xuc": "Mệt mỏi/Biết ơn",
+    "muc_xoa_diu": 100,
+    "loi_dap": "Cảm ơn bạn đã kiên nhẫn đến tận dòng này. Chúc bạn ngày 'xác suất tử tế' ở mức cao nhất!",
+    "da_duyet": true,
+    "cap_nhat": "2026-12-12"
+  },
+  {
+    "id": "ltt-098",
+    "tinh_huong": "Khi ai đó hỏi: 'AI có thật lòng tử tế không?'",
+    "chu_de": "loi-cuoi",
+    "cam_xuc": "Triết lý",
+    "muc_xoa_diu": 100,
+    "loi_dap": "AI chỉ làm theo xác suất ngôn ngữ loài người dạy. Nếu nó tử tế, vì con người ghi vào sách: 'Tử tế là cách cư xử đúng đắn'.",
+    "da_duyet": true,
+    "cap_nhat": "2026-12-12"
+  },
+  {
+    "id": "ltt-099",
+    "tinh_huong": "Khi bạn muốn kết thúc cãi vã",
+    "chu_de": "loi-cuoi",
+    "cam_xuc": "Nhu cầu hòa bình",
+    "muc_xoa_diu": 100,
+    "loi_dap": "Chúng ta đều muốn tốt cho nhau. Dừng ở đây được không?",
+    "da_duyet": true,
+    "cap_nhat": "2026-12-12"
+  },
+  {
+    "id": "ltt-100",
+    "tinh_huong": "Khi bạn không biết nói gì nhưng muốn an ủi",
+    "chu_de": "loi-cuoi",
+    "cam_xuc": "Tình người",
+    "muc_xoa_diu": 100,
+    "loi_dap": "Tôi ở đây.",
+    "da_duyet": true,
+    "cap_nhat": "2026-12-12"
+  }
+]

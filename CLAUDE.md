@@ -32,7 +32,7 @@ Website là phiên bản "đóng gói sẵn" của một skill Claude đã có: 
 - **Cách bổ sung dữ liệu duy nhất:** chủ repo thêm hoặc sửa file JSON trong thư mục `data/` (qua GitHub web, kể cả trên điện thoại, hoặc qua git). Sau khi push, GitHub Actions tự kiểm tra, gộp dữ liệu và deploy lại.
 - **Công nghệ đơn giản:** HTML, CSS, JavaScript thuần. Không dùng framework, không bundler. Script build chạy bằng Node.js, ưu tiên không có dependency (nếu cần kiểm tra schema thì chỉ dùng một thư viện nhẹ như `ajv`).
 - **Giao diện tiếng Việt**, ưu tiên hiển thị tốt trên điện thoại (mobile-first).
-- **Repo công khai.** GitHub Pages trên gói miễn phí chỉ chạy với repo public, nên mọi file trong repo (kể cả `data/`) đều công khai. Chỉ đưa vào dữ liệu tự soạn (qua skill rồi chủ repo rà soát). **Không chép nội dung từ sách, từ điển hay website khác**, kể cả từ hai ứng dụng cũ của chủ repo (nangcapvontu, tu-dien-tu-te: nội dung nangcapvontu lấy từ sách đã xuất bản).
+- **Repo công khai.** GitHub Pages trên gói miễn phí chỉ chạy với repo public, nên mọi file trong repo (kể cả `data/`) đều công khai. Chỉ đưa vào dữ liệu tự soạn (qua skill rồi chủ repo rà soát). **Không chép nội dung từ sách, từ điển hay website khác**, kể cả từ ứng dụng cũ nangcapvontu (nội dung lấy từ sách đã xuất bản). **Ngoại lệ (chốt 2026-12-12):** 100 tình huống của tu-dien-tu-te do chủ repo tự soạn, được chuyển vào tab "Lời Tử tế" (mục 14).
 
 ## 3. Cấu trúc repo đề xuất
 
@@ -44,11 +44,16 @@ Website là phiên bản "đóng gói sẵn" của một skill Claude đã có: 
 │   ├── thong-dung-01.json
 │   ├── hanh-chinh-01.json
 │   ├── ...
-│   └── chinh-ta/              # Phần Chính tả & dễ nhầm (mục 13.1), schema riêng
-│       └── dot-01.json
+│   ├── chinh-ta/              # Phần Chính tả & dễ nhầm (mục 13.1), schema riêng
+│   │   └── dot-01.json
+│   └── loi-tu-te/             # Phần Lời Tử tế (mục 14): chu-de.json + tinh-huong-*.json
+│       ├── chu-de.json
+│       └── tinh-huong-01.json
 ├── schema/
 │   ├── entry.schema.json      # JSON Schema cho một mục từ
-│   └── chinh-ta.schema.json   # JSON Schema cho một mục chính tả
+│   ├── chinh-ta.schema.json   # JSON Schema cho một mục chính tả
+│   ├── loi-tu-te.schema.json  # JSON Schema cho một tình huống Lời Tử tế
+│   └── loi-tu-te-chu-de.schema.json  # JSON Schema cho danh sách chủ đề
 ├── scripts/
 │   ├── build.mjs              # Kiểm tra + gộp dữ liệu + tạo chỉ mục tìm kiếm
 │   └── duyet.mjs              # npm run duyet: đánh dấu da_duyet cho danh sách id
@@ -64,7 +69,7 @@ Website là phiên bản "đóng gói sẵn" của một skill Claude đã có: 
 vercel.json                    # Cấu hình deploy Vercel (lệnh build, thư mục dist)
 ```
 
-Thư mục output khi build: `dist/` (không commit, chỉ dùng trong Actions). `dist/` gồm toàn bộ nội dung `site/` cộng với `dist/data/words.json`, `dist/data/search-index.json` và `dist/data/chinh-ta.json`.
+Thư mục output khi build: `dist/` (không commit, chỉ dùng trong Actions). `dist/` gồm toàn bộ nội dung `site/` cộng với `dist/data/words.json`, `dist/data/search-index.json`, `dist/data/chinh-ta.json` và `dist/data/loi-tu-te.json` (`{ chu_de, tinh_huong }`).
 
 ## 4. Định dạng dữ liệu (JSON)
 
@@ -368,6 +373,7 @@ Một prompt mẫu để chủ repo dán vào Claude (hoặc dùng cùng skill t
    - Việc còn lại: chờ chủ repo cung cấp thêm từ đầu vào để soạn đợt 2 (`data/chinh-ta/dot-02.json`, dùng prompt riêng trong `docs/prompt-tao-du-lieu.md`), rồi dừng cho duyệt như đợt 1.
    - README mục 2c và prompt riêng trong `docs/prompt-tao-du-lieu.md`.
 6. Chức năng phụ mục 6.2 (dời ra sau 13.1): xem trước file JSON trên máy, PWA offline, chế độ tối.
+7. **Mục 14 (tab "Lời Tử tế"), làm xong trên máy 2026-12-12, chưa push:** chuyển 100 tình huống từ tu-dien-tu-te, 25 chủ đề, gắn bối cảnh, `da_duyet: true` theo yêu cầu chủ repo (chủ repo báo sai sót thì sửa sau). Đã sửa 2 lỗi gõ: `ltt-094` "người gia" → "người già", `ltt-090` "Chúngua" → "Chúng ta". `npm run check`: 309 mục, 0 cảnh báo.
 
 **Ghi chú làm việc:**
 - Chạy thử trên máy: `npm run build`, rồi mở `dist/` qua máy chủ tĩnh (file `.claude/launch.json` cấu hình `python3 -m http.server 8765 -d dist`; thư mục `.claude/` không commit).
@@ -404,3 +410,19 @@ Ràng buộc ở mục 2 vẫn giữ: nội dung tự soạn, không chép từ 
 - **Giao diện:** hai mục ngang nhau ở đầu trang ("Đồng nghĩa", "Chính tả & dễ nhầm"); cấu trúc mã để sau này thêm mục khác dễ dàng. Đường dẫn: `#/ct` (danh mục), `#/ct/tim/<chuỗi>` (tìm), `#/ct/<id>` (chi tiết; vì vậy `id` không được là `tim`).
 - **Tìm kiếm:** gõ đúng một cách viết sai (có dấu) thì hiện lời nhắc cách viết đúng, ở cả hai mục. Kết quả tìm ở mục này có thêm nhóm nhỏ dẫn sang mục kia. Trang đồng nghĩa có khối "Dễ nhầm, dễ viết sai" dẫn sang các mục chính tả liên quan.
 - **Căn cứ chính tả:** chỗ nào các nguồn còn khác nhau thì ghi trong trường `chuan`, không tự chọn một cách là đúng duy nhất.
+
+## 14. Tab "Lời Tử tế" (chốt 2026-12-12)
+
+Chuyển toàn bộ dữ liệu của tu-dien-tu-te (https://tu-dien-tu-te.vercel.app, 100 tình huống, 25 chương) thành mục lớn thứ ba của Thợ Chữ. Chủ repo xác nhận nội dung này do mình tự soạn (xem ngoại lệ ở mục 2).
+
+**Quyết định đã chốt:**
+- Tên tab: **"Lời Tử tế"**; đường dẫn `#/ltt` (danh mục), `#/ltt/tim/<chuỗi>`, `#/ltt/chu-de/<id>` (trang chủ đề), `#/ltt/<id>` (chi tiết). `id` không được là `tim` hay `chu-de`.
+- **Giữ nguyên 25 chương**, gọi là "chủ đề", bỏ chữ "Chương N:"; tên giữ đúng như bản gốc. Danh sách nằm riêng trong `data/loi-tu-te/chu-de.json`, thứ tự mảng là thứ tự hiển thị; tình huống trỏ tới bằng `chu_de`.
+- **Nhãn bối cảnh** (`boi_canh`, nhiều nhãn, dùng để lọc): công sở, gia đình, tình yêu, bạn bè, người lạ, nơi công cộng, trên mạng, kinh doanh, người lớn tuổi. Do Claude gắn; tình huống 97–100 (chủ đề "Lời cuối") không gắn.
+- Trường: `id` (`ltt-001`…, số giữ đúng số tình huống cũ), `tinh_huong`, `chu_de`, `boi_canh`, `cam_xuc`, `nguy_co` (`{ muc, ghi_chu }`, riêng chủ đề "Khen không Nịnh": điểm số từng nằm lẫn trong trường cảm xúc), `muc_xoa_diu` (số 0–100), `loi_dap`, `lien_quan`, `da_duyet`, `cap_nhat`.
+- Lời đáp: `[...]` là chỗ cần điền (tô nổi, vẫn chép); `(...)` là lời dẫn hành động (in nghiêng, không chép khi bấm sao chép).
+- **`da_duyet: true`** cho cả 100 tình huống ngay khi chuyển (theo yêu cầu chủ repo; có sai sót thì chủ repo báo để sửa).
+- Bộ kiểm tra `validateChuDe()`, `validateLoiTuTe()` trong `site/shared.js`; build kiểm tra `chu_de` tồn tại, cảnh báo chủ đề chưa có tình huống; `duyet.mjs` đọc cả `data/loi-tu-te/` (trừ `chu-de.json`).
+- Giao diện: danh mục chia theo chủ đề (khối gập/mở `<details>`), ô "Chuyển tới chủ đề" thay bảng chữ cái, lọc theo bối cảnh; trang chi tiết có nhãn "Chủ đề N · … ❧ Tình huống NN", khối cảm xúc / nguy cơ / mức xoa dịu, khối lời đáp và nút "Sao chép lời nhắn", danh sách "Cùng chủ đề"; trang chủ đề liệt kê tình huống kèm lời đáp; màn chào có mục lục. Tìm theo tình huống; "Tìm cả trong nội dung" tìm thêm trong lời đáp, cảm xúc, tên chủ đề.
+- Website cũ tu-dien-tu-te giữ nguyên, không động tới.
+
