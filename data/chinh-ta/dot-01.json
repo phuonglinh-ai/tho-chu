@@ -27,7 +27,7 @@
   },
   {
     "id": "ct-yeu-diem-diem-yeu",
-    "dang": "nham_nghia",
+    "dang": "hieu_sai",
     "tieu_de": "yếu điểm / điểm yếu",
     "nhan": ["Hán Việt"],
     "tom_tat": "\"Yếu điểm\" là điểm quan trọng, cốt lõi; \"điểm yếu\" là chỗ kém. Hai từ gần như ngược nghĩa.",
@@ -38,7 +38,7 @@
         "giai_nghia": "Điểm quan trọng, chủ yếu, cốt lõi của một vấn đề.",
         "vi_du": "Báo cáo đã nêu đúng các yếu điểm của chính sách mới.",
         "yeu_to": [
-          { "chu": "yếu", "han": "要", "nghia": "quan trọng, cốt yếu" },
+          { "chu": "yếu", "han": "要", "nghia": "quan trọng, cốt yếu", "nham": "\"yếu\" thuần Việt nghĩa là kém, không khỏe" },
           { "chu": "điểm", "han": "點", "nghia": "chỗ, điểm" }
         ]
       },
@@ -48,6 +48,9 @@
         "vi_du": "Điểm yếu của đề án là chưa tính đến nguồn vốn."
       }
     ],
+    "hieu_nham": [
+      { "cach_hieu": "yếu điểm là điểm yếu, chỗ kém", "ghi_chu": "Do đọc \"yếu điểm\" như \"điểm yếu\" đảo trật tự; thực ra hai từ gần như ngược nghĩa." }
+    ],
     "giai_thich": [
       "\"Yếu\" trong \"yếu điểm\" là yếu tố Hán Việt nghĩa là quan trọng (như trong \"trọng yếu\", \"chủ yếu\", \"yếu tố\"), không phải \"yếu\" thuần Việt nghĩa là kém.",
       "Viết \"khắc phục các yếu điểm\" với ý \"khắc phục các điểm yếu\" là dùng sai nghĩa."
@@ -55,8 +58,8 @@
     "meo_nho": "Nghĩ tới \"trọng yếu\", \"chủ yếu\": yếu điểm là điểm chủ yếu.",
     "chuan": "Cách dùng \"yếu điểm\" theo nghĩa \"điểm yếu\" khá phổ biến trong lời nói hằng ngày. Mục này theo nghĩa gốc Hán Việt; trong văn bản trang trọng nên tránh dùng lẫn để khỏi hiểu ngược nghĩa.",
     "lien_quan": ["yeu-kem"],
-    "da_duyet": true,
-    "cap_nhat": "2026-12-09"
+    "da_duyet": false,
+    "cap_nhat": "2026-12-12"
   },
   {
     "id": "ct-de-bat-de-dat",

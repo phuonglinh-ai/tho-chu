@@ -8,7 +8,7 @@ Website tra cứu từ đồng nghĩa, gần nghĩa tiếng Việt, **phân nhó
 - Địa chỉ chính trên Vercel: **https://thochu.vercel.app** (xem mục 5b)
 - Tìm được cả khi gõ có dấu lẫn không dấu ("khó khăn" hay "kho khan").
 - Tra ngược: gõ "trở ngại" cũng ra mục "gây khó khăn", vì "gây trở ngại" nằm trong một nhóm đồng nghĩa của mục đó.
-- Phần **Chính tả & dễ nhầm**: từ hay viết sai, từ Hán Việt dễ viết nhầm, cặp từ dễ dùng lẫn (xem mục 2c).
+- Phần **Chính tả & dễ nhầm**: từ hay viết sai, từ Hán Việt dễ viết nhầm, cặp từ dễ dùng lẫn, từ hay bị hiểu sai nghĩa (xem mục 2c).
 - Phần **Lời Tử tế**: 97 tình huống khó nói hằng ngày, mỗi tình huống một lời hồi đáp tử tế, xếp theo 25 chủ đề (xem mục 2d).
 - Phần **Tiếng Việt giàu đẹp**: từ đa nghĩa, mỗi nghĩa kèm ví dụ, kết hợp cố định và thành ngữ (xem mục 2e).
 - Website hoàn toàn tĩnh: chỉ đọc dữ liệu JSON trong thư mục `data/`, không có máy chủ, không lưu gì của người dùng.
@@ -120,6 +120,7 @@ Sau đó chọn một trong hai cách:
 - **Dễ nhầm nghĩa** (`nham_nghia`): cặp, nhóm từ hay dùng lẫn, ví dụ "tiếp nhận / tiếp thu".
 - **Lỗi chính tả** (`chinh_ta`): cách viết sai hay gặp, ví dụ "khơi dậy" (không viết "khơi dạy").
 - **Hán Việt** (`han_viet`): từ Hán Việt hay viết sai, có giải nghĩa từng tiếng, ví dụ "bàng quan" (không viết "bàng quang").
+- **Hiểu sai nghĩa** (`hieu_sai`): từ viết đúng nhưng hay bị hiểu sai vì đoán sai nghĩa một tiếng, ví dụ "vị tha" ("tha" là người khác, không phải "tha thứ"). Mỗi mục ghi nghĩa đúng, nghĩa từng tiếng (tiếng hay bị hiểu nhầm có trường `nham`, website tô nổi) và các cách hiểu sai hay gặp (`hieu_nham`). Dữ liệu đợt đầu ở `data/chinh-ta/hieu-sai-01.json`.
 
 Từ láy không thành loại riêng: từ láy nào hay viết sai hay dễ nhầm thì gắn nhãn "từ láy".
 

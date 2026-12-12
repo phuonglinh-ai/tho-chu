@@ -259,6 +259,7 @@ export const DANG = {
   nham_nghia: 'Dễ nhầm nghĩa',
   chinh_ta: 'Lỗi chính tả',
   han_viet: 'Hán Việt',
+  hieu_sai: 'Hiểu sai nghĩa',
 };
 
 /** Các nhãn lỗi gợi ý (không bắt buộc dùng đúng danh sách này). */
@@ -320,7 +321,7 @@ export function validateChinhTa(entry) {
     return errors;
   }
 
-  checkKeys(entry, '', ['id', 'dang', 'tieu_de', 'nhan', 'tom_tat', 'dung', 'sai', 'giai_thich', 'meo_nho', 'chuan', 'lien_quan', 'da_duyet', 'cap_nhat']);
+  checkKeys(entry, '', ['id', 'dang', 'tieu_de', 'nhan', 'tom_tat', 'dung', 'sai', 'hieu_nham', 'giai_thich', 'meo_nho', 'chuan', 'lien_quan', 'da_duyet', 'cap_nhat']);
 
   if (str(entry, 'id', '', true)) {
     if (!SLUG.test(entry.id)) err('id', `"${entry.id}" không hợp lệ: chỉ dùng chữ thường không dấu, số và dấu "-" (ví dụ "khoi-day").`);
@@ -336,6 +337,8 @@ export function validateChinhTa(entry) {
   str(entry, 'tom_tat', '', true);
 
   const nham = entry.dang === 'nham_nghia';
+  const hieu = entry.dang === 'hieu_sai';
+  const canNghia = nham || hieu;
   const dung = arr(entry, 'dung', '', true, nham ? 2 : 1, nham ? ' (mục dễ nhầm cần ít nhất 2 từ để phân biệt)' : '');
   if (dung) {
     dung.forEach((d, i) => {
@@ -343,7 +346,7 @@ export function validateChinhTa(entry) {
       if (!isObj(d)) return err(p, `phải là đối tượng { "tu": ... }, đang là ${typeName(d)}.`);
       checkKeys(d, p, ['tu', 'giai_nghia', 'vi_du', 'han', 'yeu_to']);
       str(d, 'tu', p, true);
-      if (nham && !('giai_nghia' in d)) err(`${p}.giai_nghia`, 'thiếu trường bắt buộc (mục dễ nhầm phải giải nghĩa từng từ).');
+      if (canNghia && !('giai_nghia' in d)) err(`${p}.giai_nghia`, `thiếu trường bắt buộc (${nham ? 'mục dễ nhầm phải giải nghĩa từng từ' : 'mục hiểu sai nghĩa phải ghi nghĩa đúng'}).`);
       else if ('giai_nghia' in d) str(d, 'giai_nghia', p, false);
       if ('vi_du' in d) str(d, 'vi_du', p, false);
       if ('han' in d) str(d, 'han', p, false);
@@ -352,16 +355,21 @@ export function validateChinhTa(entry) {
         yt.forEach((y, j) => {
           const yp = `${p}.yeu_to[${j}]`;
           if (!isObj(y)) return err(yp, `phải là đối tượng { "chu": ..., "nghia": ... }, đang là ${typeName(y)}.`);
-          checkKeys(y, yp, ['chu', 'han', 'nghia']);
+          checkKeys(y, yp, ['chu', 'han', 'nghia', 'nham']);
           str(y, 'chu', yp, true);
           if ('han' in y) str(y, 'han', yp, false);
           str(y, 'nghia', yp, true);
+          if ('nham' in y) str(y, 'nham', yp, false);
         });
       }
     });
+    if (hieu && !dung.some((d) => isObj(d) && Array.isArray(d.yeu_to) && d.yeu_to.length)) {
+      err('dung', 'mục hiểu sai nghĩa phải có "yeu_to" giải nghĩa từng tiếng ở ít nhất một từ.');
+    }
   }
 
-  const sai = arr(entry, 'sai', '', dangOk && !nham, 1, dangOk && !nham ? ' (mục lỗi chính tả, Hán Việt phải ghi cách viết sai hay gặp)' : '');
+  const canSai = dangOk && !nham && !hieu;
+  const sai = arr(entry, 'sai', '', canSai, 1, canSai ? ' (mục lỗi chính tả, Hán Việt phải ghi cách viết sai hay gặp)' : '');
   if (sai) {
     sai.forEach((s, i) => {
       const p = `sai[${i}]`;
@@ -369,6 +377,17 @@ export function validateChinhTa(entry) {
       checkKeys(s, p, ['tu', 'ghi_chu']);
       str(s, 'tu', p, true);
       if ('ghi_chu' in s) str(s, 'ghi_chu', p, false);
+    });
+  }
+
+  const hn = arr(entry, 'hieu_nham', '', hieu, 1, hieu ? ' (mục hiểu sai nghĩa phải ghi cách hiểu sai hay gặp)' : '');
+  if (hn) {
+    hn.forEach((h, i) => {
+      const p = `hieu_nham[${i}]`;
+      if (!isObj(h)) return err(p, `phải là đối tượng { "cach_hieu": ... }, đang là ${typeName(h)}.`);
+      checkKeys(h, p, ['cach_hieu', 'ghi_chu']);
+      str(h, 'cach_hieu', p, true);
+      if ('ghi_chu' in h) str(h, 'ghi_chu', p, false);
     });
   }
 
@@ -405,6 +424,9 @@ export function chinhTaIssues(entry) {
   if (entry.tom_tat.trim().length < 10) canh_bao.push({ truong: 'tom_tat', loi: 'tóm tắt quá ngắn, nên ghi rõ quy tắc (ví dụ: Viết "khơi dậy", không viết "khơi dạy").' });
   if (entry.dang === 'han_viet' && !entry.dung.some((d) => d.yeu_to?.length)) {
     canh_bao.push({ truong: 'dung', loi: 'mục Hán Việt nên có "yeu_to" giải nghĩa từng tiếng.' });
+  }
+  if (entry.dang === 'hieu_sai' && !entry.dung.some((d) => d.yeu_to?.some((y) => y.nham))) {
+    canh_bao.push({ truong: 'dung', loi: 'mục hiểu sai nghĩa nên ghi "nham" ở tiếng hay bị hiểu nhầm (trong "yeu_to").' });
   }
   return { loi, canh_bao };
 }

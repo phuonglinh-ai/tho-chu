@@ -58,14 +58,14 @@ const SEC = {
     home: '#/ct',
     entryPrefix: '#/ct/',
     searchPrefix: '#/ct/tim/',
-    intro: 'Từ hay viết sai chính tả, từ Hán Việt dễ viết nhầm và những cặp từ dễ dùng lẫn: cách viết đúng, vì sao, mẹo nhớ.',
+    intro: 'Từ hay viết sai chính tả, từ Hán Việt dễ viết nhầm, những cặp từ dễ dùng lẫn và những từ hay bị hiểu sai nghĩa: cách viết, cách hiểu đúng, vì sao, mẹo nhớ.',
     searchLabel: 'Tìm từ, kể cả cách viết sai',
     placeholder: 'khơi dạy, bàng quang…',
     hint: 'Gõ cả cách viết sai cũng tìm được; có dấu hay không dấu đều được.',
     contentToggle: false,
     filterLabel: 'Lọc theo loại lỗi',
     facetName: 'loại',
-    tries: ['khơi dạy', 'bàng quang', 'tiếp thu'],
+    tries: ['khơi dạy', 'bàng quang', 'vị tha'],
     items: [], fields: [], field: '',
   },
   ltt: {
@@ -894,7 +894,7 @@ function renderWelcome() {
     : s.key === 'ltt'
     ? 'Những tình huống khó nói hằng ngày: bị chê, phải từ chối, lỡ nói sai, cần an ủi. Mỗi tình huống có cảm xúc dễ nổi lên, mức độ xoa dịu và một lời hồi đáp tử tế để tham khảo, xếp theo chủ đề.'
     : s.key === 'ct'
-    ? 'Những từ hay viết sai chính tả, từ Hán Việt dễ viết nhầm và các cặp từ dễ dùng lẫn. Mỗi mục cho biết cách viết đúng, vì sao, và một mẹo nhỏ để nhớ.'
+    ? 'Những từ hay viết sai chính tả, từ Hán Việt dễ viết nhầm, các cặp từ dễ dùng lẫn và những từ hay bị hiểu sai vì đoán nghĩa từng tiếng (vị tha không phải “tha thứ”). Mỗi mục cho biết cách viết, cách hiểu đúng, vì sao, và một mẹo nhỏ để nhớ.'
     : 'Tra từ đồng nghĩa, gần nghĩa tiếng Việt theo sắc thái: nhẹ hơn, tương đương hay mạnh hơn, trang trọng hay khẩu ngữ. Mỗi từ kèm cách dùng, gợi ý chọn từ theo mục đích và những điều cần lưu ý.';
   els.detail.innerHTML = `<section class="welcome only-wide" aria-labelledby="chao">
     <h1 class="welcome-name" id="chao">${SITE}</h1>
@@ -1109,7 +1109,7 @@ const hanSpan = (han) => (han ? ` <span class="han" lang="zh-Hant">${esc(han)}</
 function yeuToHtml(list) {
   if (!list?.length) return '';
   return `<dl class="yeu-to" aria-label="Nghĩa từng tiếng Hán Việt">${list.map((y) =>
-    `<div><dt>${esc(y.chu)}${hanSpan(y.han)}</dt><dd>${esc(y.nghia)}</dd></div>`).join('')}</dl>`;
+    `<div${y.nham ? ' class="yt-nham"' : ''}><dt>${esc(y.chu)}${hanSpan(y.han)}</dt><dd>${esc(y.nghia)}</dd>${y.nham ? `<dd class="yt-nham-note"><span class="mark mark-bad">Hay hiểu nhầm</span> ${esc(y.nham)}</dd>` : ''}</div>`).join('')}</dl>`;
 }
 
 function rightFormHtml(d) {
@@ -1128,8 +1128,16 @@ function wrongFormHtml(s) {
   </li>`;
 }
 
+function misreadHtml(h) {
+  return `<li>
+    <div class="form-word"><span class="mark mark-bad">${icon('close')} Hiểu sai</span><span class="word-misread">${esc(h.cach_hieu)}</span></div>
+    ${h.ghi_chu ? `<p class="form-def">${esc(h.ghi_chu)}</p>` : ''}
+  </li>`;
+}
+
 function renderCt(w) {
   const nham = w.dang === 'nham_nghia';
+  const hieu = w.dang === 'hieu_sai';
   const tags = [
     `<span class="tag">${esc(DANG[w.dang])}</span>`,
     ...(w.nhan || []).filter((n) => n !== DANG[w.dang]).map((n) => `<span class="tag">${esc(n)}</span>`),
@@ -1151,6 +1159,10 @@ function renderCt(w) {
       </table></div>
     </section>
     ${w.sai?.length ? `<section class="forms forms-wrong"><h2 class="eyebrow">Dùng sai hay gặp</h2><ul>${w.sai.map(wrongFormHtml).join('')}</ul></section>` : ''}`;
+  } else if (hieu) {
+    body = `<section class="forms forms-right forms-meaning"><h2 class="eyebrow">Nghĩa đúng</h2><ul>${w.dung.map(rightFormHtml).join('')}</ul></section>
+    <section class="forms forms-wrong"><h2 class="eyebrow">Hay hiểu sai</h2><ul>${w.hieu_nham.map(misreadHtml).join('')}</ul></section>
+    ${w.sai?.length ? `<section class="forms forms-wrong"><h2 class="eyebrow">Viết sai hay gặp</h2><ul>${w.sai.map(wrongFormHtml).join('')}</ul></section>` : ''}`;
   } else {
     body = `<div class="forms-grid">
       <section class="forms forms-right"><h2 class="eyebrow">Viết đúng</h2><ul>${w.dung.map(rightFormHtml).join('')}</ul></section>
@@ -1167,7 +1179,7 @@ function renderCt(w) {
     </header>
     <p class="sense-def ct-rule">${esc(w.tom_tat)}</p>
     ${body}
-    ${w.giai_thich?.length ? `<section class="block"><h2 class="eyebrow">${nham ? 'Cách phân biệt' : 'Vì sao'}</h2><ul class="notes">${w.giai_thich.map((g) => `<li>${esc(g)}</li>`).join('')}</ul></section>` : ''}
+    ${w.giai_thich?.length ? `<section class="block"><h2 class="eyebrow">${nham ? 'Cách phân biệt' : hieu ? 'Vì sao hay hiểu sai' : 'Vì sao'}</h2><ul class="notes">${w.giai_thich.map((g) => `<li>${esc(g)}</li>`).join('')}</ul></section>` : ''}
     ${w.meo_nho ? `<aside class="tip" aria-label="Mẹo nhớ"><h2 class="eyebrow">Mẹo nhớ</h2><p>${esc(w.meo_nho)}</p></aside>` : ''}
     ${w.chuan ? `<section class="block"><h2 class="eyebrow">Về chuẩn chính tả</h2><p class="chuan">${esc(w.chuan)}</p></section>` : ''}
     ${relatedHtml(w)}

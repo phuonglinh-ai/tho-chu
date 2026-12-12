@@ -470,6 +470,13 @@ table.shades { width: 100%; min-width: 340px; border-collapse: collapse; }
 .yeu-to dt { font-weight: 600; }
 .yeu-to dd { margin: 0; color: var(--ink-soft); }
 .yeu-to dd::before { content: '· '; color: var(--rule-strong); }
+.yeu-to .yt-nham { flex-wrap: wrap; }
+.yeu-to .yt-nham dt { text-decoration: underline wavy var(--lv-manh-fg); text-decoration-thickness: 1px; text-underline-offset: 4px; }
+.yeu-to .yt-nham-note { flex-basis: 100%; font-size: 0.875rem; }
+.yeu-to .yt-nham-note::before { content: none; }
+.yeu-to .yt-nham-note .mark { margin-right: 4px; }
+.forms-meaning { margin-bottom: 14px; }
+.word-misread { font-weight: 600; }
 .tip {
   margin: 4px 0 26px; padding: 12px 16px;
   background: var(--anto-bg); border-left: 3px solid var(--accent);

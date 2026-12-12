@@ -160,6 +160,7 @@ Có ba loại mục (`dang`):
 - `nham_nghia`: cặp, nhóm từ dễ nhầm nghĩa hoặc cách dùng (tiếp nhận / tiếp thu). Cần ít nhất 2 từ trong `dung`, từ nào cũng có `giai_nghia`.
 - `chinh_ta`: lỗi viết sai chính tả (khơi dậy, không viết "khơi dạy"). Bắt buộc có `sai`.
 - `han_viet`: từ Hán Việt hay viết sai, đọc sai (bàng quan, không viết "bàng quang"). Bắt buộc có `sai`; nên có `yeu_to` giải nghĩa từng tiếng.
+- `hieu_sai`: từ viết đúng nhưng hay bị hiểu sai vì đoán sai nghĩa một tiếng (vị tha: "tha" là người khác, không phải "tha thứ"). Mỗi từ trong `dung` có `giai_nghia`; ít nhất một từ có `yeu_to`, và tiếng hay bị hiểu nhầm có thêm `nham` (bị hiểu nhầm thành gì). Bắt buộc có `hieu_nham`. Không bắt buộc `sai`.
 
 Từ láy không phải loại riêng: chỉ đưa từ láy hay viết sai hoặc hay nhầm, gắn nhãn `"từ láy"` trong `nhan`.
 
@@ -179,7 +180,7 @@ YÊU CẦU ĐẦU RA
 CẤU TRÚC MỘT MỤC
 {
   "id": "ct-...",                 // bắt đầu bằng "ct-", chữ thường không dấu, nối bằng "-"; không trùng id đã có
-  "dang": "chinh_ta",             // "nham_nghia" | "chinh_ta" | "han_viet"
+  "dang": "chinh_ta",             // "nham_nghia" | "chinh_ta" | "han_viet" | "hieu_sai"
   "tieu_de": "khơi dậy",          // chinh_ta, han_viet: cách viết đúng; nham_nghia: các từ nối bằng " / "
   "nhan": ["vần"],                // không bắt buộc; gợi ý: hỏi/ngã, s/x, ch/tr, d/gi/r, l/n, n/ng, c/t, i/y, vần, từ láy, Hán Việt, viết hoa
   "tom_tat": "Viết \"khơi dậy\", không viết \"khơi dạy\".",   // một câu nêu quy tắc
@@ -189,10 +190,11 @@ CẤU TRÚC MỘT MỤC
       "giai_nghia": "...",        // nghĩa, cách dùng
       "vi_du": "...",             // không bắt buộc
       "han": "...",               // chữ Hán của cả từ, CHỈ ghi khi chắc chắn
-      "yeu_to": [ { "chu": "...", "han": "...", "nghia": "..." } ]   // Hán Việt: nghĩa từng tiếng; "han" chỉ ghi khi chắc chắn
+      "yeu_to": [ { "chu": "...", "han": "...", "nghia": "...", "nham": "..." } ]   // Hán Việt: nghĩa từng tiếng; "han" chỉ ghi khi chắc chắn; "nham" chỉ dùng ở hieu_sai
     }
   ],
   "sai": [ { "tu": "khơi dạy", "ghi_chu": "..." } ],   // bắt buộc với chinh_ta, han_viet; ghi_chu: vì sao hay sai, hoặc nghĩa khác của cách viết này
+  "hieu_nham": [ { "cach_hieu": "...", "ghi_chu": "..." } ],   // bắt buộc với hieu_sai: cách hiểu sai hay gặp, vì sao
   "giai_thich": ["..."],          // vì sao viết như vậy / cách phân biệt
   "meo_nho": "...",               // không bắt buộc
   "chuan": "...",                 // CHỈ ghi khi từ điển, quy định còn khác nhau; nêu cả hai cách, không tự chọn một cách là đúng duy nhất
@@ -210,7 +212,7 @@ QUY TẮC CHẤT LƯỢNG
 - Mẹo nhớ có ngoại lệ thì nói rõ là có ngoại lệ.
 - Tiếng Việt chuẩn, đúng chính tả, đúng dấu. Toàn bộ "da_duyet": false.
 
-Trước khi trả lời, hãy tự rà lại: JSON hợp lệ, id không trùng, mục chinh_ta/han_viet đều có "sai", mục nham_nghia có ít nhất 2 từ trong "dung". Sau đó chỉ trả về mảng JSON.
+Trước khi trả lời, hãy tự rà lại: JSON hợp lệ, id không trùng, mục chinh_ta/han_viet đều có "sai", mục nham_nghia có ít nhất 2 từ trong "dung", mục hieu_sai có "hieu_nham" và "yeu_to". Sau đó chỉ trả về mảng JSON.
 ---
 ````
 

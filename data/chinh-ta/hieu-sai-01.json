@@ -1,0 +1,545 @@
+[
+  {
+    "id": "ct-vi-tha",
+    "dang": "hieu_sai",
+    "tieu_de": "vị tha",
+    "nhan": ["Hán Việt"],
+    "tom_tat": "\"Vị tha\" là vì người khác, sẵn sàng đặt lợi ích người khác lên trên mình; không phải \"tha thứ\", \"khoan dung\".",
+    "dung": [
+      {
+        "tu": "vị tha",
+        "han": "爲他",
+        "giai_nghia": "Có tinh thần vì người khác, sẵn lòng hy sinh quyền lợi của mình cho người khác. Trái nghĩa với \"vị kỷ\".",
+        "vi_du": "Bà sống vị tha, cả đời lo cho người trong xóm hơn lo cho mình.",
+        "yeu_to": [
+          { "chu": "vị", "han": "爲", "nghia": "vì" },
+          { "chu": "tha", "han": "他", "nghia": "khác, người khác", "nham": "\"tha\" trong \"tha thứ\", \"tha lỗi\"" }
+        ]
+      },
+      {
+        "tu": "vị kỷ",
+        "han": "爲己",
+        "giai_nghia": "Chỉ vì mình, đặt lợi ích của bản thân lên trên hết. Là từ trái nghĩa của \"vị tha\".",
+        "vi_du": "Lối sống vị kỷ khiến anh dần xa cách bạn bè."
+      }
+    ],
+    "hieu_nham": [
+      { "cach_hieu": "vị tha là tha thứ, bỏ qua lỗi lầm", "ghi_chu": "Do \"tha\" trùng âm với \"tha\" trong \"tha thứ\". Câu \"hãy vị tha cho lỗi lầm của bạn\" là dùng sai." },
+      { "cach_hieu": "vị tha là khoan dung, độ lượng", "ghi_chu": "Người vị tha thường cũng rộng lượng nên hai ý hay đi cùng nhau, nhưng \"vị tha\" nhấn vào việc vì người khác, không phải việc tha thứ." }
+    ],
+    "giai_thich": [
+      "\"Tha\" (他) là khác, người khác, như trong \"tha nhân\" (người khác), \"tha hương\" (quê người), \"tha hóa\" (biến thành cái khác, thường là xấu đi).",
+      "Cặp \"vị tha\" và \"vị kỷ\" đối nhau đúng ở tiếng thứ hai: \"tha\" là người khác, \"kỷ\" (己) là mình, như trong \"ích kỷ\", \"tri kỷ\". Nghĩ tới \"vị kỷ\" là đoán được \"vị tha\"."
+    ],
+    "meo_nho": "Vị kỷ là vì mình, vị tha là vì người.",
+    "chuan": "Trong lời nói hằng ngày, \"lòng vị tha\" hay được dùng gần với \"lòng bao dung\". Từ điển phổ thông chỉ ghi nghĩa \"vì người khác\"; khi muốn nói tha thứ, nên dùng \"bao dung\", \"độ lượng\", \"khoan dung\".",
+    "lien_quan": ["ich-ky"],
+    "da_duyet": false,
+    "cap_nhat": "2026-12-12"
+  },
+  {
+    "id": "ct-cuu-canh",
+    "dang": "hieu_sai",
+    "tieu_de": "cứu cánh",
+    "nhan": ["Hán Việt"],
+    "tom_tat": "\"Cứu cánh\" là mục đích cuối cùng; không phải \"cái cứu giúp\", \"phao cứu sinh\".",
+    "dung": [
+      {
+        "tu": "cứu cánh",
+        "han": "究竟",
+        "giai_nghia": "Mục đích sau cùng mà mọi việc làm hướng tới; thường đặt đối lại với \"phương tiện\".",
+        "vi_du": "Tiền bạc chỉ là phương tiện, hạnh phúc mới là cứu cánh.",
+        "yeu_to": [
+          { "chu": "cứu", "han": "究", "nghia": "xét đến tận cùng (như trong \"nghiên cứu\")", "nham": "\"cứu\" trong \"cứu giúp\", \"cứu nạn\" (救, một chữ khác)" },
+          { "chu": "cánh", "han": "竟", "nghia": "cuối cùng, trọn vẹn" }
+        ]
+      }
+    ],
+    "hieu_nham": [
+      { "cach_hieu": "cứu cánh là cái giúp thoát khỏi khó khăn", "ghi_chu": "Rất phổ biến trên báo chí: \"vay nóng là cứu cánh cho người lao động\", \"tấm bằng là cứu cánh\". Ở các câu này nên dùng \"cứu tinh\", \"chỗ dựa\", \"lối thoát\", \"giải pháp\"." }
+    ],
+    "giai_thich": [
+      "\"Cứu\" (究) là xét cho tới cùng, cùng chữ với \"nghiên cứu\", \"cứu xét\"; \"cánh\" (竟) là cuối, hết. Cứu cánh là cái ở tận cùng, cái đích sau cùng.",
+      "Câu quen thuộc \"lấy cứu cánh biện minh cho phương tiện\" nghĩa là lấy mục đích tốt để bào chữa cho cách làm sai, đúng với nghĩa gốc của từ."
+    ],
+    "meo_nho": "Phương tiện và cứu cánh: cách đi và cái đích. Cần nói tới người, vật cứu mình thì dùng \"cứu tinh\".",
+    "chuan": "Nghĩa \"cái cứu giúp\" đã lan rộng, nhất là trên báo chí, và có người coi là nghĩa mới chấp nhận được. Từ điển phổ thông vẫn chỉ ghi nghĩa \"mục đích cuối cùng\"; văn bản cẩn trọng nên tránh dùng theo nghĩa \"cứu giúp\".",
+    "lien_quan": ["muc-tieu"],
+    "da_duyet": false,
+    "cap_nhat": "2026-12-12"
+  },
+  {
+    "id": "ct-bat-cap",
+    "dang": "hieu_sai",
+    "tieu_de": "bất cập",
+    "nhan": ["Hán Việt"],
+    "tom_tat": "\"Bất cập\" là không đạt tới, không theo kịp yêu cầu; không phải \"bất hợp lý\" hay \"mâu thuẫn\" nói chung.",
+    "dung": [
+      {
+        "tu": "bất cập",
+        "han": "不及",
+        "giai_nghia": "Không đạt tới mức cần có, không theo kịp đòi hỏi của thực tế; dùng làm danh từ là những chỗ còn chưa đáp ứng được yêu cầu.",
+        "vi_du": "Số giáo viên bất cập so với số học sinh tăng nhanh mỗi năm.",
+        "yeu_to": [
+          { "chu": "bất", "han": "不", "nghia": "không" },
+          { "chu": "cập", "han": "及", "nghia": "tới, kịp (như trong \"phổ cập\", \"cập bến\")", "nham": "bỏ qua nghĩa \"tới, kịp\", đoán cả cụm là \"bất hợp lý\"" }
+        ]
+      }
+    ],
+    "hieu_nham": [
+      { "cach_hieu": "bất cập là bất hợp lý, vô lý", "ghi_chu": "Ví dụ \"quy định này rất bất cập\" với ý \"rất vô lý\". Nếu ý là quy định không theo kịp thực tế thì dùng được; nếu ý là quy định sai, mâu thuẫn thì nên viết \"bất hợp lý\", \"chưa phù hợp\"." },
+      { "cach_hieu": "bất cập là sự trái ngược, nghịch lý", "ghi_chu": "Ví dụ \"bất cập ở chỗ thừa thầy thiếu thợ\": đây là nghịch lý, mất cân đối, không phải \"không đạt tới\"." }
+    ],
+    "giai_thich": [
+      "\"Cập\" (及) là tới, kịp: \"phổ cập\" là làm cho tới khắp mọi người, \"cập bến\" là tới bến. \"Bất cập\" là không tới, không kịp.",
+      "Thành ngữ \"thái quá và bất cập\" đặt hai cực cạnh nhau: quá mức và không tới mức. Đây là cách hiểu đúng nhất về \"bất cập\"."
+    ],
+    "meo_nho": "Phổ cập là tới khắp nơi, bất cập là không tới nơi.",
+    "chuan": "Cách dùng \"những bất cập\" theo nghĩa \"những chỗ chưa đáp ứng yêu cầu\" đã rất phổ biến trong văn bản hành chính và được chấp nhận. Chỗ cần tránh là dùng \"bất cập\" thay cho \"bất hợp lý\", \"mâu thuẫn\".",
+    "lien_quan": ["han-che", "chua-phu-hop"],
+    "da_duyet": false,
+    "cap_nhat": "2026-12-12"
+  },
+  {
+    "id": "ct-hy-huu",
+    "dang": "hieu_sai",
+    "tieu_de": "hy hữu",
+    "nhan": ["Hán Việt", "i/y"],
+    "tom_tat": "\"Hy hữu\" là hiếm có, ít khi xảy ra; không mang nghĩa \"thảm khốc\" hay \"đau lòng\".",
+    "dung": [
+      {
+        "tu": "hy hữu",
+        "han": "希有",
+        "giai_nghia": "Hiếm có, rất ít khi xảy ra; có thể là chuyện tốt hoặc chuyện xấu.",
+        "vi_du": "Ba anh em cùng đỗ thủ khoa một năm là chuyện hy hữu.",
+        "yeu_to": [
+          { "chu": "hy", "han": "希", "nghia": "hiếm, ít (thông với chữ 稀)", "nham": "\"hy\" trong \"hy sinh\" (犧, một chữ khác), nên tưởng là chuyện bi thảm" },
+          { "chu": "hữu", "han": "有", "nghia": "có" }
+        ]
+      }
+    ],
+    "hieu_nham": [
+      { "cach_hieu": "hy hữu là thảm khốc, đau lòng", "ghi_chu": "Do từ này hay xuất hiện trong tin tai nạn (\"tai nạn hy hữu\"). \"Tai nạn hy hữu\" chỉ có nghĩa là tai nạn hiếm gặp, kiểu tai nạn ít ai ngờ." },
+      { "cach_hieu": "dùng \"hy hữu\" cho chuyện vẫn thường xảy ra", "ghi_chu": "Ví dụ \"lại thêm một vụ hy hữu\" cho loại tai nạn tuần nào cũng có: đã thường gặp thì không còn hy hữu." }
+    ],
+    "giai_thich": [
+      "Chữ 希 có hai nghĩa: \"mong\" (trong \"hy vọng\") và \"hiếm\" (trong \"hy hữu\"). Ở \"hy hữu\" là nghĩa hiếm, hy hữu là hiếm có.",
+      "Về cách viết: \"hy hữu\" và \"hi hữu\" đều gặp, tùy theo quy ước viết i hay y."
+    ],
+    "meo_nho": "Hy hữu là hiếm hữu: hiếm khi có.",
+    "lien_quan": ["ky-la"],
+    "da_duyet": false,
+    "cap_nhat": "2026-12-12"
+  },
+  {
+    "id": "ct-khanh-kiet",
+    "dang": "hieu_sai",
+    "tieu_de": "khánh kiệt",
+    "nhan": ["Hán Việt"],
+    "tom_tat": "\"Khánh kiệt\" là hết sạch, cạn sạch (thường nói về tiền của); \"khánh\" ở đây không phải \"mừng\".",
+    "dung": [
+      {
+        "tu": "khánh kiệt",
+        "han": "罄竭",
+        "giai_nghia": "Hết sạch, không còn gì (tiền của, tài sản); thường nói về cảnh sa sút sau một biến cố.",
+        "vi_du": "Sau mấy năm chữa bệnh cho con, gia đình anh đã khánh kiệt.",
+        "yeu_to": [
+          { "chu": "khánh", "han": "罄", "nghia": "hết sạch, trống rỗng", "nham": "\"khánh\" trong \"quốc khánh\", \"khánh thành\" (慶, mừng)" },
+          { "chu": "kiệt", "han": "竭", "nghia": "cạn (như trong \"cạn kiệt\", \"kiệt sức\")" }
+        ]
+      }
+    ],
+    "hieu_nham": [
+      { "cach_hieu": "khánh kiệt là một dịp vui, mừng", "ghi_chu": "Do \"khánh\" (mừng) quen thuộc hơn nhiều. Hai chữ chỉ trùng âm; \"khánh kiệt\" luôn mang nghĩa xấu." }
+    ],
+    "giai_thich": [
+      "Cả hai tiếng đều nghĩa là hết, cạn: \"khánh\" (罄) là trống rỗng, \"kiệt\" (竭) là cạn. Ghép lại để nhấn mạnh: hết sạch.",
+      "Cùng âm \"khánh\" còn có cái khánh (磬), nhạc cụ bằng đá hay đồng treo ở chùa. Ba chữ khác nhau, chỉ đọc giống nhau."
+    ],
+    "meo_nho": "Khánh kiệt như cạn kiệt: chữ \"kiệt\" giữ nghĩa cho cả từ.",
+    "lien_quan": ["ngheo"],
+    "da_duyet": false,
+    "cap_nhat": "2026-12-12"
+  },
+  {
+    "id": "ct-hau-sinh-kha-uy",
+    "dang": "hieu_sai",
+    "tieu_de": "hậu sinh khả úy",
+    "nhan": ["Hán Việt", "thành ngữ"],
+    "tom_tat": "\"Hậu sinh khả úy\" là lớp sinh sau đáng nể; \"khả úy\" không phải \"khả ái\" (đáng yêu).",
+    "dung": [
+      {
+        "tu": "hậu sinh",
+        "han": "後生",
+        "giai_nghia": "Người sinh sau, lớp trẻ, thế hệ sau (thường dùng trong lời của người lớn tuổi).",
+        "vi_du": "Thầy luôn dành thời gian chỉ bảo cho lớp hậu sinh.",
+        "yeu_to": [
+          { "chu": "hậu", "han": "後", "nghia": "sau" },
+          { "chu": "sinh", "han": "生", "nghia": "sinh ra; người" }
+        ]
+      },
+      {
+        "tu": "hậu sinh khả úy",
+        "han": "後生可畏",
+        "giai_nghia": "Lớp người sinh sau có thể vượt người đi trước, đáng để nể trọng. Thường dùng để khen người trẻ giỏi.",
+        "vi_du": "Mới hai mươi tuổi đã có công trình được trích dẫn khắp nơi, đúng là hậu sinh khả úy.",
+        "yeu_to": [
+          { "chu": "khả", "han": "可", "nghia": "đáng, có thể" },
+          { "chu": "úy", "han": "畏", "nghia": "nể sợ, kính nể (như trong \"kính úy\", \"úy kỵ\")", "nham": "\"ái\" trong \"khả ái\" (đáng yêu), hoặc \"úy\" trong \"trung úy\" (尉, cấp bậc)" }
+        ]
+      }
+    ],
+    "hieu_nham": [
+      { "cach_hieu": "hậu sinh khả úy là lớp trẻ đáng yêu", "ghi_chu": "Do \"khả úy\" gần âm với \"khả ái\". Câu này khen tài, không khen dễ thương." },
+      { "cach_hieu": "hậu sinh khả úy là lớp trẻ đáng sợ, hỗn láo", "ghi_chu": "\"Úy\" là nể sợ theo nghĩa kính nể vì tài, không phải sợ vì hung dữ." }
+    ],
+    "giai_thich": [
+      "Câu này gốc từ sách Luận ngữ: người đi trước nhìn lớp sau mà nể, vì biết đâu sau này họ còn hơn mình.",
+      "\"Hậu sinh\" tự nó là từ trung tính, chỉ người sinh sau; không nên hiểu là \"non nớt\" hay \"kém\"."
+    ],
+    "meo_nho": "Khả úy là đáng nể, khả ái là đáng yêu: một chữ khác, nghĩa khác hẳn.",
+    "da_duyet": false,
+    "cap_nhat": "2026-12-12"
+  },
+  {
+    "id": "ct-doc-than",
+    "dang": "hieu_sai",
+    "tieu_de": "độc thân",
+    "nhan": ["Hán Việt"],
+    "tom_tat": "\"Độc thân\" là sống một mình, chưa hoặc không lập gia đình; khác \"đơn thân\" (một mình nuôi con), và không mang nghĩa \"cô độc\".",
+    "dung": [
+      {
+        "tu": "độc thân",
+        "han": "獨身",
+        "giai_nghia": "Sống một mình, không có vợ hoặc chồng (chưa kết hôn hay chọn không kết hôn).",
+        "vi_du": "Anh ấy đã bốn mươi tuổi và vẫn sống độc thân.",
+        "yeu_to": [
+          { "chu": "độc", "han": "獨", "nghia": "một mình, riêng một (như trong \"độc lập\", \"độc nhất\")", "nham": "\"độc\" trong \"độc hại\" (毒, một chữ khác), hoặc hiểu là cô độc, buồn bã" },
+          { "chu": "thân", "han": "身", "nghia": "thân mình, bản thân" }
+        ]
+      },
+      {
+        "tu": "đơn thân",
+        "giai_nghia": "Một mình, không có người cùng gánh vác; hay dùng trong \"mẹ đơn thân\", \"bố đơn thân\": người một mình nuôi con.",
+        "vi_du": "Chị là mẹ đơn thân, một mình nuôi hai đứa nhỏ ăn học."
+      }
+    ],
+    "hieu_nham": [
+      { "cach_hieu": "độc thân là cô đơn, lẻ loi, đáng thương", "ghi_chu": "\"Độc thân\" chỉ nói về tình trạng hôn nhân, không nói về cảm xúc. Nhiều người độc thân không hề cô đơn." },
+      { "cach_hieu": "dùng \"mẹ độc thân\" cho người đã ly hôn, một mình nuôi con", "ghi_chu": "Ý nhấn vào việc một mình nuôi con thì \"mẹ đơn thân\" rõ hơn; \"độc thân\" chỉ nói người đó không có chồng." }
+    ],
+    "giai_thich": [
+      "\"Độc\" (獨) là một mình, gặp trong \"độc lập\", \"độc thoại\", \"cô độc\", \"độc nhất vô nhị\". \"Cô độc\" có thêm \"cô\" (lẻ loi) mới mang nghĩa buồn; \"độc thân\" thì không."
+    ],
+    "meo_nho": "Độc thân: chưa có đôi. Đơn thân: một mình gánh con.",
+    "chuan": "Trong thực tế \"mẹ độc thân\" và \"mẹ đơn thân\" đều gặp. Mục này khuyên dùng \"đơn thân\" khi muốn nói tới việc một mình nuôi con.",
+    "da_duyet": false,
+    "cap_nhat": "2026-12-12"
+  },
+  {
+    "id": "ct-tu-tai",
+    "dang": "hieu_sai",
+    "tieu_de": "tự tại",
+    "nhan": ["Hán Việt"],
+    "tom_tat": "\"Tự tại\" là thong dong, tự do, không bị điều gì ràng buộc hay làm vướng bận; không phải \"tự mãn\" hay \"vô tâm\".",
+    "dung": [
+      {
+        "tu": "tự tại",
+        "han": "自在",
+        "giai_nghia": "Thong dong, ung dung, không bị ràng buộc, không vướng lo âu phiền muộn (gốc từ nhà Phật).",
+        "vi_du": "Về hưu, ông sống thong dong tự tại bên vườn cây.",
+        "yeu_to": [
+          { "chu": "tự", "han": "自", "nghia": "tự mình" },
+          { "chu": "tại", "han": "在", "nghia": "ở, có mặt (như trong \"hiện tại\", \"tồn tại\")", "nham": "đoán theo \"tự\" trong \"tự đắc\", \"tự mãn\", thành nghĩa kiêu ngạo" }
+        ]
+      }
+    ],
+    "hieu_nham": [
+      { "cach_hieu": "tự tại là tự đắc, tự mãn", "ghi_chu": "Từ này mang nghĩa tốt: tâm thế nhẹ nhõm, không bị trói buộc. Muốn chê thói kiêu ngạo thì dùng \"tự đắc\", \"tự mãn\"." },
+      { "cach_hieu": "tự tại là thản nhiên, mặc kệ, không có trách nhiệm", "ghi_chu": "Ví dụ \"gây tai nạn xong vẫn tự tại như không\": ý ở đây là \"thản nhiên\", \"trơ trơ\", không phải \"tự tại\"." }
+    ],
+    "giai_thich": [
+      "Nghĩa đen là \"tự mình ở đó\": tự chủ, không lệ thuộc. Trong nhà Phật, \"tự tại\" là thoát khỏi phiền não, không bị ngoại cảnh chi phối, như danh hiệu Quán Tự Tại (Quán Thế Âm).",
+      "Hay đi thành cụm \"thong dong tự tại\", \"an nhiên tự tại\"."
+    ],
+    "meo_nho": "Tự tại đi với an nhiên, thong dong: nhẹ nhõm, không vướng bận.",
+    "lien_quan": ["binh-tinh"],
+    "da_duyet": false,
+    "cap_nhat": "2026-12-12"
+  },
+  {
+    "id": "ct-tiem-can",
+    "dang": "hieu_sai",
+    "tieu_de": "tiệm cận",
+    "nhan": ["Hán Việt"],
+    "tom_tat": "\"Tiệm cận\" là tiến dần tới gần; không dùng thay cho \"tiếp cận\" (tới được, dùng được).",
+    "dung": [
+      {
+        "tu": "tiệm cận",
+        "han": "漸近",
+        "giai_nghia": "Dần dần tiến tới gần một mức, một chuẩn nào đó (có khi không bao giờ chạm hẳn); trong toán học có \"đường tiệm cận\".",
+        "vi_du": "Chất lượng đào tạo của trường đang tiệm cận chuẩn khu vực.",
+        "yeu_to": [
+          { "chu": "tiệm", "han": "漸", "nghia": "dần dần (như trong \"tiệm tiến\")", "nham": "bỏ qua nghĩa \"dần dần\", dùng như \"tiếp\" trong \"tiếp cận\"" },
+          { "chu": "cận", "han": "近", "nghia": "gần" }
+        ]
+      },
+      {
+        "tu": "tiếp cận",
+        "giai_nghia": "Đến gần để tiếp xúc; có điều kiện để sử dụng, hưởng một dịch vụ, nguồn lực.",
+        "vi_du": "Người dân vùng sâu đã được tiếp cận dịch vụ y tế cơ bản."
+      }
+    ],
+    "hieu_nham": [
+      { "cach_hieu": "tiệm cận là tiếp cận, tới được, dùng được", "ghi_chu": "Ví dụ \"người dân tiệm cận vốn vay\": ý là có được vốn vay, nên viết \"tiếp cận\"." }
+    ],
+    "giai_thich": [
+      "\"Tiệm\" (漸) là dần dần, từng bước; tiệm cận là gần lại từng chút. \"Tiếp cận\" (接近) là tới sát, tiếp xúc được.",
+      "Phép thử: thêm \"dần dần\" vào câu. Nếu câu vẫn hợp nghĩa (dần dần gần tới chuẩn) thì có thể dùng \"tiệm cận\"; nếu ý là \"có được, dùng được\" thì dùng \"tiếp cận\"."
+    ],
+    "meo_nho": "Tiệm cận là tiệm tiến: gần dần. Tiếp cận là tiếp xúc: chạm được.",
+    "da_duyet": false,
+    "cap_nhat": "2026-12-12"
+  },
+  {
+    "id": "ct-bao-bien",
+    "dang": "hieu_sai",
+    "tieu_de": "bao biện",
+    "nhan": ["Hán Việt"],
+    "tom_tat": "\"Bao biện\" gốc nghĩa là làm thay cả phần việc của người khác (bao biện làm thay); nghĩa \"biện bạch, chống chế\" là nghĩa lệch đi.",
+    "dung": [
+      {
+        "tu": "bao biện",
+        "han": "包辦",
+        "giai_nghia": "Ôm lấy làm hết, làm thay cả phần việc của người khác hoặc của tổ chức khác, không để họ tự làm.",
+        "vi_du": "Cấp trên không nên bao biện làm thay công việc của cơ sở.",
+        "yeu_to": [
+          { "chu": "bao", "han": "包", "nghia": "bọc, gồm hết, ôm lấy (như trong \"bao gồm\", \"bao thầu\")" },
+          { "chu": "biện", "han": "辦", "nghia": "làm, lo liệu (như trong \"biện pháp\")", "nham": "\"biện\" trong \"biện hộ\", \"biện bạch\", \"ngụy biện\" (辯, một chữ khác)" }
+        ]
+      }
+    ],
+    "hieu_nham": [
+      { "cach_hieu": "bao biện là biện bạch, viện cớ để chống chế", "ghi_chu": "Ví dụ \"đừng bao biện nữa\", \"lời bao biện\". Nghĩa này rất phổ biến trong khẩu ngữ và trên mạng; văn bản cẩn trọng nên dùng \"biện bạch\", \"chống chế\", \"đổ lỗi\", \"ngụy biện\"." }
+    ],
+    "giai_thich": [
+      "Cụm \"bao biện làm thay\" hay gặp trong văn bản về phân cấp, phân quyền: cấp trên ôm việc của cấp dưới, đoàn thể làm thay chính quyền.",
+      "Nghĩa \"biện bạch\" có lẽ xuất hiện vì người nói hiểu \"biện\" là \"biện luận\", và \"bao\" như \"bao che\"."
+    ],
+    "meo_nho": "Biện pháp và bao biện cùng một chữ \"biện\" (làm). Ngụy biện là một chữ \"biện\" khác (cãi).",
+    "chuan": "Nghĩa \"biện bạch, chống chế\" nay đã rất phổ biến, nhiều người coi là nghĩa mới của từ. Từ điển phổ thông vẫn ghi nghĩa chính là \"làm thay\"; trong văn bản hành chính nên giữ nghĩa này để khỏi hiểu lẫn.",
+    "lien_quan": ["phan-cap", "uy-quyen"],
+    "da_duyet": false,
+    "cap_nhat": "2026-12-12"
+  },
+  {
+    "id": "ct-vo-tu",
+    "dang": "hieu_sai",
+    "tieu_de": "vô tư",
+    "nhan": ["Hán Việt"],
+    "tom_tat": "\"Vô tư\" gốc là không vì lợi riêng, không thiên vị; mở rộng ra là hồn nhiên, không lo nghĩ. Không có nghĩa là \"vô ý thức\", \"tùy tiện\".",
+    "dung": [
+      {
+        "tu": "vô tư",
+        "han": "無私",
+        "giai_nghia": "Không nghĩ tới lợi ích riêng, không thiên vị (giúp đỡ vô tư, nhận xét vô tư); nghĩa mở rộng: hồn nhiên, không lo nghĩ (tuổi thơ vô tư).",
+        "vi_du": "Trọng tài phải vô tư, không thiên vị đội nào.",
+        "yeu_to": [
+          { "chu": "vô", "han": "無", "nghia": "không" },
+          { "chu": "tư", "han": "私", "nghia": "riêng, của riêng (như trong \"tư lợi\", \"riêng tư\")", "nham": "\"tư\" trong \"suy tư\", \"tư duy\" (思, một chữ khác), thành \"không suy nghĩ\"" }
+        ]
+      }
+    ],
+    "hieu_nham": [
+      { "cach_hieu": "vô tư là vô ý thức, bất chấp", "ghi_chu": "Ví dụ \"vô tư xả rác\", \"vô tư vượt đèn đỏ\". Đây là cách nói mỉa trong khẩu ngữ; văn bản nên dùng \"ngang nhiên\", \"thản nhiên\", \"tùy tiện\"." },
+      { "cach_hieu": "vô tư là cứ tự nhiên, không cần ngại", "ghi_chu": "Ví dụ \"cứ dùng vô tư\". Cách nói khẩu ngữ, không hợp văn bản trang trọng." }
+    ],
+    "giai_thich": [
+      "\"Tư\" (私) là riêng: \"tư lợi\" là lợi riêng, \"tư nhân\" là người riêng, \"chí công vô tư\" là rất công bằng, không riêng ai.",
+      "Nghĩa \"hồn nhiên, không lo nghĩ\" đã được từ điển ghi nhận. Nghĩa \"bất chấp, vô ý thức\" thì chỉ là cách nói mỉa, xa nghĩa gốc."
+    ],
+    "meo_nho": "Chí công vô tư: công bằng, không có riêng tư.",
+    "lien_quan": ["trung-thuc"],
+    "da_duyet": false,
+    "cap_nhat": "2026-12-12"
+  },
+  {
+    "id": "ct-co-huu",
+    "dang": "hieu_sai",
+    "tieu_de": "cố hữu",
+    "nhan": ["Hán Việt"],
+    "tom_tat": "\"Cố hữu\" (固有) là vốn có từ trước, gắn chặt với bản chất; \"cố\" ở đây là bền chắc, không phải \"cũ\".",
+    "dung": [
+      {
+        "tu": "cố hữu",
+        "han": "固有",
+        "giai_nghia": "Vốn có, sẵn có từ lâu, gắn liền với bản chất của sự vật, khó thay đổi.",
+        "vi_du": "Tính rụt rè cố hữu khiến anh ít khi phát biểu trong cuộc họp.",
+        "yeu_to": [
+          { "chu": "cố", "han": "固", "nghia": "bền chắc, vốn (như trong \"kiên cố\", \"củng cố\", \"cố định\")", "nham": "\"cố\" là cũ (故), như trong \"cố hương\", \"cố nhân\"" },
+          { "chu": "hữu", "han": "有", "nghia": "có" }
+        ]
+      }
+    ],
+    "hieu_nham": [
+      { "cach_hieu": "cố hữu là cũ, đã lỗi thời", "ghi_chu": "\"Thói quen cố hữu\" là thói quen đã thành nếp, gắn chặt với người đó, không phải \"thói quen cũ đã bỏ\"." }
+    ],
+    "giai_thich": [
+      "Có một từ đồng âm khác là \"cố hữu\" (故友) nghĩa là bạn cũ, nay rất ít dùng. Gần như mọi chỗ gặp \"cố hữu\" hiện nay là nghĩa \"vốn có\".",
+      "\"Cố\" (固) cũng có trong thành ngữ \"thâm căn cố đế\" (rễ sâu, cuống chắc): thói xấu đã ăn sâu, khó nhổ."
+    ],
+    "meo_nho": "Cố hữu như kiên cố: chắc, khó đổi.",
+    "da_duyet": false,
+    "cap_nhat": "2026-12-12"
+  },
+  {
+    "id": "ct-thuy-chung",
+    "dang": "hieu_sai",
+    "tieu_de": "thủy chung",
+    "nhan": ["Hán Việt"],
+    "tom_tat": "\"Thủy chung\" là trước sau như một (thủy: lúc đầu, chung: lúc cuối); \"thủy\" ở đây không phải nước.",
+    "dung": [
+      {
+        "tu": "thủy chung",
+        "han": "始終",
+        "giai_nghia": "Trước sau như một, trọn vẹn tình nghĩa từ đầu đến cuối (với vợ chồng, bạn bè, quê hương). Cũng nói \"chung thủy\".",
+        "vi_du": "Ông bà sống thủy chung với nhau hơn sáu mươi năm.",
+        "yeu_to": [
+          { "chu": "thủy", "han": "始", "nghia": "lúc đầu, bắt đầu (như trong \"nguyên thủy\", \"khai thủy\")", "nham": "\"thủy\" là nước (水), như trong \"thủy lợi\", \"thủy sản\"" },
+          { "chu": "chung", "han": "終", "nghia": "lúc cuối, kết thúc (như trong \"chung kết\", \"lâm chung\")" }
+        ]
+      }
+    ],
+    "hieu_nham": [
+      { "cach_hieu": "thủy chung là tình cảm trong như nước, chung một lòng", "ghi_chu": "Cách giải thích dân gian nghe hay nhưng không đúng gốc: \"thủy\" là đầu, \"chung\" là cuối." }
+    ],
+    "giai_thich": [
+      "Thủy chung là có đầu có cuối: lúc đầu thế nào thì lúc cuối vẫn thế. Thành ngữ \"hữu thủy hữu chung\" nghĩa là có trước có sau.",
+      "\"Chung thủy\" đảo trật tự nhưng cùng nghĩa, nay còn phổ biến hơn trong lời nói về tình cảm vợ chồng."
+    ],
+    "meo_nho": "Thủy chung là đầu cuối, như nguyên thủy và chung kết.",
+    "da_duyet": false,
+    "cap_nhat": "2026-12-12"
+  },
+  {
+    "id": "ct-dong-cam-cong-kho",
+    "dang": "hieu_sai",
+    "tieu_de": "đồng cam cộng khổ",
+    "nhan": ["Hán Việt", "thành ngữ"],
+    "tom_tat": "\"Đồng cam cộng khổ\" là cùng nếm ngọt, cùng chịu đắng: chia sẻ cả lúc sướng lẫn lúc khổ; \"cam\" là ngọt.",
+    "dung": [
+      {
+        "tu": "đồng cam cộng khổ",
+        "han": "同甘共苦",
+        "giai_nghia": "Cùng nhau chia sẻ cả niềm vui, sung sướng lẫn gian khổ, khó khăn.",
+        "vi_du": "Họ là những người bạn đã đồng cam cộng khổ suốt những năm chiến tranh.",
+        "yeu_to": [
+          { "chu": "đồng", "han": "同", "nghia": "cùng" },
+          { "chu": "cam", "han": "甘", "nghia": "ngọt", "nham": "quả cam, hoặc \"cam\" trong \"cam chịu\" (chịu đựng)" },
+          { "chu": "cộng", "han": "共", "nghia": "cùng, chung" },
+          { "chu": "khổ", "han": "苦", "nghia": "đắng; khổ cực" }
+        ]
+      }
+    ],
+    "hieu_nham": [
+      { "cach_hieu": "đồng cam cộng khổ là cùng cam chịu khổ cực", "ghi_chu": "Hiểu như vậy là chỉ còn một nửa nghĩa: thành ngữ nói cả lúc ngọt bùi (cam) lẫn lúc đắng cay (khổ)." }
+    ],
+    "giai_thich": [
+      "\"Cam\" (甘) và \"khổ\" (苦) là một cặp đối: ngọt và đắng, giống \"ngọt bùi\" và \"đắng cay\" trong tiếng Việt. Thành ngữ thuần Việt tương đương: \"chia ngọt sẻ bùi\", \"có phúc cùng hưởng, có họa cùng chia\".",
+      "Chữ 甘 cũng có nghĩa mở rộng là cam lòng, bằng lòng (như \"cam tâm\", \"cam chịu\"), nhưng trong thành ngữ này là nghĩa gốc \"ngọt\"."
+    ],
+    "meo_nho": "Cam là ngọt, khổ là đắng: cùng nếm cả ngọt lẫn đắng.",
+    "da_duyet": false,
+    "cap_nhat": "2026-12-12"
+  },
+  {
+    "id": "ct-bach-nien-giai-lao",
+    "dang": "hieu_sai",
+    "tieu_de": "bách niên giai lão",
+    "nhan": ["Hán Việt", "thành ngữ"],
+    "tom_tat": "\"Bách niên giai lão\" là trăm năm cùng nhau sống tới già; \"giai\" là cùng, không phải \"giai nhân\".",
+    "dung": [
+      {
+        "tu": "bách niên giai lão",
+        "han": "百年偕老",
+        "giai_nghia": "Vợ chồng sống với nhau trọn đời, cùng nhau tới lúc già; thường dùng làm lời chúc đám cưới.",
+        "vi_du": "Chúc hai bạn trăm năm hạnh phúc, bách niên giai lão.",
+        "yeu_to": [
+          { "chu": "bách", "han": "百", "nghia": "trăm" },
+          { "chu": "niên", "han": "年", "nghia": "năm" },
+          { "chu": "giai", "han": "偕", "nghia": "cùng nhau", "nham": "\"giai\" trong \"giai nhân\" (佳, đẹp) hoặc \"giai đoạn\" (階, bậc)" },
+          { "chu": "lão", "han": "老", "nghia": "già" }
+        ]
+      }
+    ],
+    "hieu_nham": [
+      { "cach_hieu": "bách niên giai lão là trăm năm đẹp mãi", "ghi_chu": "Do \"giai\" gần với \"giai nhân\". Lời chúc nhấn vào chuyện ở bên nhau tới già, không phải chuyện đẹp." }
+    ],
+    "giai_thich": [
+      "\"Giai\" (偕) là cùng, đi cùng nhau. Bách niên giai lão là trăm năm cùng già: chúc đôi vợ chồng sống cùng nhau trọn đời.",
+      "Lời chúc thuần Việt tương đương: \"đầu bạc răng long\", \"trăm năm hạnh phúc\"."
+    ],
+    "meo_nho": "Giai lão là cùng già: như \"đầu bạc răng long\".",
+    "da_duyet": false,
+    "cap_nhat": "2026-12-12"
+  },
+  {
+    "id": "ct-tu-mau",
+    "dang": "hieu_sai",
+    "tieu_de": "từ mẫu",
+    "nhan": ["Hán Việt", "thành ngữ"],
+    "tom_tat": "\"Từ mẫu\" là người mẹ hiền; \"lương y như từ mẫu\" là thầy thuốc giỏi phải như mẹ hiền.",
+    "dung": [
+      {
+        "tu": "từ mẫu",
+        "han": "慈母",
+        "giai_nghia": "Người mẹ hiền, thương con. Hay gặp nhất trong câu \"lương y như từ mẫu\": người thầy thuốc giỏi phải thương người bệnh như mẹ hiền thương con.",
+        "vi_du": "Lương y như từ mẫu: bác sĩ không chỉ chữa bệnh mà còn phải biết thương người bệnh.",
+        "yeu_to": [
+          { "chu": "từ", "han": "慈", "nghia": "hiền, thương yêu (như trong \"nhân từ\", \"từ bi\", \"từ thiện\")", "nham": "\"từ\" là lời, chữ (詞), hoặc \"từ\" trong \"từ bỏ\", \"từ biệt\" (辭)" },
+          { "chu": "mẫu", "han": "母", "nghia": "mẹ" }
+        ]
+      }
+    ],
+    "hieu_nham": [
+      { "cach_hieu": "từ mẫu chỉ là \"mẹ\" nói chung", "ghi_chu": "\"Mẫu\" mới là mẹ; \"từ\" thêm vào ý hiền từ, thương con. Câu \"lương y như từ mẫu\" mạnh ở chính chữ \"từ\" này." }
+    ],
+    "giai_thich": [
+      "\"Từ\" (慈) là lòng thương của người trên với người dưới: \"từ bi\", \"nhân từ\", \"hiền từ\", \"từ thiện\". Đối với nó là \"nghiêm\": \"nghiêm phụ từ mẫu\" là cha nghiêm, mẹ hiền.",
+      "\"Lương\" (良) trong \"lương y\" là tốt, giỏi, như \"lương thiện\", \"lương tâm\"."
+    ],
+    "meo_nho": "Từ mẫu là mẹ hiền từ.",
+    "da_duyet": false,
+    "cap_nhat": "2026-12-12"
+  },
+  {
+    "id": "ct-tien-quyet",
+    "dang": "hieu_sai",
+    "tieu_de": "tiên quyết",
+    "nhan": ["Hán Việt"],
+    "tom_tat": "\"Tiên quyết\" là phải có, phải giải quyết trước; không phải \"có tính quyết định nhất\".",
+    "dung": [
+      {
+        "tu": "tiên quyết",
+        "han": "先決",
+        "giai_nghia": "Cần được giải quyết hoặc phải có trước tiên, làm điều kiện cho việc khác; hay đi trong \"điều kiện tiên quyết\".",
+        "vi_du": "Có mặt bằng sạch là điều kiện tiên quyết để khởi công dự án.",
+        "yeu_to": [
+          { "chu": "tiên", "han": "先", "nghia": "trước (như trong \"tiên phong\", \"ưu tiên\")" },
+          { "chu": "quyết", "han": "決", "nghia": "giải quyết, định đoạt", "nham": "chỉ chú ý \"quyết\", hiểu cả từ là \"quyết định\", \"then chốt\"" }
+        ]
+      }
+    ],
+    "hieu_nham": [
+      { "cach_hieu": "tiên quyết là có vai trò quyết định, quan trọng nhất", "ghi_chu": "Ví dụ \"yếu tố tiên quyết dẫn tới chiến thắng\" với ý yếu tố quyết định. Nên viết \"quyết định\", \"then chốt\"; \"tiên quyết\" nói về thứ tự (phải có trước), không nói về độ quan trọng." }
+    ],
+    "giai_thich": [
+      "Điều kiện tiên quyết là điều kiện phải có trước thì mới bắt đầu được việc khác; chưa chắc nó là yếu tố quyết định kết quả. Ví dụ: có bằng lái là điều kiện tiên quyết để lái xe, nhưng tay nghề mới quyết định lái giỏi hay không.",
+      "Trong giáo dục có \"học phần tiên quyết\": học phần phải học xong trước mới được học học phần khác."
+    ],
+    "meo_nho": "Tiên quyết là quyết trước: chuyện phải xong trước.",
+    "lien_quan": ["can-thiet", "quan-trong"],
+    "da_duyet": false,
+    "cap_nhat": "2026-12-12"
+  }
+]

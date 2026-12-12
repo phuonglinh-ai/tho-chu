@@ -14,8 +14,8 @@
       "not": { "const": "tim" }
     },
     "dang": {
-      "description": "Loại mục: nham_nghia (cặp/nhóm từ dễ nhầm nghĩa, cách dùng), chinh_ta (lỗi viết sai chính tả), han_viet (từ Hán Việt hay viết sai, đọc sai).",
-      "enum": ["nham_nghia", "chinh_ta", "han_viet"]
+      "description": "Loại mục: nham_nghia (cặp/nhóm từ dễ nhầm nghĩa, cách dùng), chinh_ta (lỗi viết sai chính tả), han_viet (từ Hán Việt hay viết sai, đọc sai), hieu_sai (từ hay bị hiểu sai nghĩa vì đoán sai nghĩa một tiếng, ví dụ \"vị tha\").",
+      "enum": ["nham_nghia", "chinh_ta", "han_viet", "hieu_sai"]
     },
     "tieu_de": {
       "description": "Tên hiển thị của mục. Lỗi chính tả: cách viết đúng (\"khơi dậy\"). Dễ nhầm: các từ nối bằng ' / ' (\"tiếp nhận / tiếp thu\").",
@@ -57,7 +57,8 @@
               "properties": {
                 "chu": { "type": "string", "minLength": 1, "description": "Tiếng (âm Hán Việt)." },
                 "han": { "type": "string", "minLength": 1, "description": "Chữ Hán." },
-                "nghia": { "type": "string", "minLength": 1, "description": "Nghĩa của tiếng trong từ này." }
+                "nghia": { "type": "string", "minLength": 1, "description": "Nghĩa của tiếng trong từ này." },
+                "nham": { "type": "string", "minLength": 1, "description": "Chỉ dùng ở mục hieu_sai: tiếng này hay bị hiểu nhầm thành gì (website tô nổi tiếng này)." }
               }
             }
           }
@@ -65,7 +66,7 @@
       }
     },
     "sai": {
-      "description": "Các cách viết sai hay gặp. Bắt buộc với chinh_ta và han_viet. Website nhận ra khi người dùng gõ đúng cách viết sai này (có dấu).",
+      "description": "Các cách viết sai hay gặp. Bắt buộc với chinh_ta và han_viet; không bắt buộc với nham_nghia, hieu_sai. Website nhận ra khi người dùng gõ đúng cách viết sai này (có dấu).",
       "type": "array",
       "minItems": 1,
       "items": {
@@ -75,6 +76,20 @@
         "properties": {
           "tu": { "type": "string", "minLength": 1, "description": "Cách viết sai." },
           "ghi_chu": { "type": "string", "minLength": 1, "description": "Vì sao hay viết sai, hoặc nghĩa khác của cách viết này." }
+        }
+      }
+    },
+    "hieu_nham": {
+      "description": "Các cách hiểu sai hay gặp. Bắt buộc với hieu_sai.",
+      "type": "array",
+      "minItems": 1,
+      "items": {
+        "type": "object",
+        "additionalProperties": false,
+        "required": ["cach_hieu"],
+        "properties": {
+          "cach_hieu": { "type": "string", "minLength": 1, "description": "Cách hiểu sai, ví dụ: vị tha là tha thứ, khoan dung." },
+          "ghi_chu": { "type": "string", "minLength": 1, "description": "Vì sao hay hiểu như vậy, hoặc mức độ phổ biến." }
         }
       }
     },
@@ -105,8 +120,20 @@
         "properties": {
           "dung": { "minItems": 2, "items": { "required": ["tu", "giai_nghia"] } }
         }
-      },
-      "else": { "required": ["sai"] }
+      }
+    },
+    {
+      "if": { "properties": { "dang": { "const": "hieu_sai" } } },
+      "then": {
+        "required": ["hieu_nham"],
+        "properties": {
+          "dung": { "items": { "required": ["tu", "giai_nghia"] }, "contains": { "required": ["yeu_to"] } }
+        }
+      }
+    },
+    {
+      "if": { "properties": { "dang": { "enum": ["chinh_ta", "han_viet"] } } },
+      "then": { "required": ["sai"] }
     }
   ]
 }
