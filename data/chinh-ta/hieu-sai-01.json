@@ -34,7 +34,7 @@
     "meo_nho": "Vị kỷ là vì mình, vị tha là vì người.",
     "chuan": "Trong lời nói hằng ngày, \"lòng vị tha\" hay được dùng gần với \"lòng bao dung\". Từ điển phổ thông chỉ ghi nghĩa \"vì người khác\"; khi muốn nói tha thứ, nên dùng \"bao dung\", \"độ lượng\", \"khoan dung\".",
     "lien_quan": ["ich-ky"],
-    "da_duyet": false,
+    "da_duyet": true,
     "cap_nhat": "2026-12-12"
   },
   {
@@ -65,7 +65,7 @@
     "meo_nho": "Phương tiện và cứu cánh: cách đi và cái đích. Cần nói tới người, vật cứu mình thì dùng \"cứu tinh\".",
     "chuan": "Nghĩa \"cái cứu giúp\" đã lan rộng, nhất là trên báo chí, và có người coi là nghĩa mới chấp nhận được. Từ điển phổ thông vẫn chỉ ghi nghĩa \"mục đích cuối cùng\"; văn bản cẩn trọng nên tránh dùng theo nghĩa \"cứu giúp\".",
     "lien_quan": ["muc-tieu"],
-    "da_duyet": false,
+    "da_duyet": true,
     "cap_nhat": "2026-12-12"
   },
   {
@@ -97,7 +97,7 @@
     "meo_nho": "Phổ cập là tới khắp nơi, bất cập là không tới nơi.",
     "chuan": "Cách dùng \"những bất cập\" theo nghĩa \"những chỗ chưa đáp ứng yêu cầu\" đã rất phổ biến trong văn bản hành chính và được chấp nhận. Chỗ cần tránh là dùng \"bất cập\" thay cho \"bất hợp lý\", \"mâu thuẫn\".",
     "lien_quan": ["han-che", "chua-phu-hop"],
-    "da_duyet": false,
+    "da_duyet": true,
     "cap_nhat": "2026-12-12"
   },
   {
@@ -128,7 +128,7 @@
     ],
     "meo_nho": "Hy hữu là hiếm hữu: hiếm khi có.",
     "lien_quan": ["ky-la"],
-    "da_duyet": false,
+    "da_duyet": true,
     "cap_nhat": "2026-12-12"
   },
   {
@@ -158,7 +158,7 @@
     ],
     "meo_nho": "Khánh kiệt như cạn kiệt: chữ \"kiệt\" giữ nghĩa cho cả từ.",
     "lien_quan": ["ngheo"],
-    "da_duyet": false,
+    "da_duyet": true,
     "cap_nhat": "2026-12-12"
   },
   {
@@ -198,7 +198,7 @@
       "\"Hậu sinh\" tự nó là từ trung tính, chỉ người sinh sau; không nên hiểu là \"non nớt\" hay \"kém\"."
     ],
     "meo_nho": "Khả úy là đáng nể, khả ái là đáng yêu: một chữ khác, nghĩa khác hẳn.",
-    "da_duyet": false,
+    "da_duyet": true,
     "cap_nhat": "2026-12-12"
   },
   {
@@ -233,7 +233,7 @@
     ],
     "meo_nho": "Độc thân: chưa có đôi. Đơn thân: một mình gánh con.",
     "chuan": "Trong thực tế \"mẹ độc thân\" và \"mẹ đơn thân\" đều gặp. Mục này khuyên dùng \"đơn thân\" khi muốn nói tới việc một mình nuôi con.",
-    "da_duyet": false,
+    "da_duyet": true,
     "cap_nhat": "2026-12-12"
   },
   {
@@ -264,7 +264,7 @@
     ],
     "meo_nho": "Tự tại đi với an nhiên, thong dong: nhẹ nhõm, không vướng bận.",
     "lien_quan": ["binh-tinh"],
-    "da_duyet": false,
+    "da_duyet": true,
     "cap_nhat": "2026-12-12"
   },
   {
@@ -298,7 +298,7 @@
       "Phép thử: thêm \"dần dần\" vào câu. Nếu câu vẫn hợp nghĩa (dần dần gần tới chuẩn) thì có thể dùng \"tiệm cận\"; nếu ý là \"có được, dùng được\" thì dùng \"tiếp cận\"."
     ],
     "meo_nho": "Tiệm cận là tiệm tiến: gần dần. Tiếp cận là tiếp xúc: chạm được.",
-    "da_duyet": false,
+    "da_duyet": true,
     "cap_nhat": "2026-12-12"
   },
   {
@@ -329,7 +329,7 @@
     "meo_nho": "Biện pháp và bao biện cùng một chữ \"biện\" (làm). Ngụy biện là một chữ \"biện\" khác (cãi).",
     "chuan": "Nghĩa \"biện bạch, chống chế\" nay đã rất phổ biến, nhiều người coi là nghĩa mới của từ. Từ điển phổ thông vẫn ghi nghĩa chính là \"làm thay\"; trong văn bản hành chính nên giữ nghĩa này để khỏi hiểu lẫn.",
     "lien_quan": ["phan-cap", "uy-quyen"],
-    "da_duyet": false,
+    "da_duyet": true,
     "cap_nhat": "2026-12-12"
   },
   {
@@ -360,7 +360,7 @@
     ],
     "meo_nho": "Chí công vô tư: công bằng, không có riêng tư.",
     "lien_quan": ["trung-thuc"],
-    "da_duyet": false,
+    "da_duyet": true,
     "cap_nhat": "2026-12-12"
   },
   {
@@ -389,7 +389,7 @@
       "\"Cố\" (固) cũng có trong thành ngữ \"thâm căn cố đế\" (rễ sâu, cuống chắc): thói xấu đã ăn sâu, khó nhổ."
     ],
     "meo_nho": "Cố hữu như kiên cố: chắc, khó đổi.",
-    "da_duyet": false,
+    "da_duyet": true,
     "cap_nhat": "2026-12-12"
   },
   {
@@ -418,7 +418,7 @@
       "\"Chung thủy\" đảo trật tự nhưng cùng nghĩa, nay còn phổ biến hơn trong lời nói về tình cảm vợ chồng."
     ],
     "meo_nho": "Thủy chung là đầu cuối, như nguyên thủy và chung kết.",
-    "da_duyet": false,
+    "da_duyet": true,
     "cap_nhat": "2026-12-12"
   },
   {
@@ -449,7 +449,7 @@
       "Chữ 甘 cũng có nghĩa mở rộng là cam lòng, bằng lòng (như \"cam tâm\", \"cam chịu\"), nhưng trong thành ngữ này là nghĩa gốc \"ngọt\"."
     ],
     "meo_nho": "Cam là ngọt, khổ là đắng: cùng nếm cả ngọt lẫn đắng.",
-    "da_duyet": false,
+    "da_duyet": true,
     "cap_nhat": "2026-12-12"
   },
   {
@@ -480,7 +480,7 @@
       "Lời chúc thuần Việt tương đương: \"đầu bạc răng long\", \"trăm năm hạnh phúc\"."
     ],
     "meo_nho": "Giai lão là cùng già: như \"đầu bạc răng long\".",
-    "da_duyet": false,
+    "da_duyet": true,
     "cap_nhat": "2026-12-12"
   },
   {
@@ -509,7 +509,7 @@
       "\"Lương\" (良) trong \"lương y\" là tốt, giỏi, như \"lương thiện\", \"lương tâm\"."
     ],
     "meo_nho": "Từ mẫu là mẹ hiền từ.",
-    "da_duyet": false,
+    "da_duyet": true,
     "cap_nhat": "2026-12-12"
   },
   {
@@ -539,7 +539,7 @@
     ],
     "meo_nho": "Tiên quyết là quyết trước: chuyện phải xong trước.",
     "lien_quan": ["can-thiet", "quan-trong"],
-    "da_duyet": false,
+    "da_duyet": true,
     "cap_nhat": "2026-12-12"
   }
 ]
