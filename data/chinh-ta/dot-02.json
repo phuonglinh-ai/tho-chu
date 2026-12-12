@@ -28,7 +28,7 @@
     ],
     "meo_nho": "Xót xa thì viết x như xa; sót lại thì viết s như sơ ý.",
     "lien_quan": ["buon"],
-    "da_duyet": false,
+    "da_duyet": true,
     "cap_nhat": "2026-12-12"
   },
   {
@@ -59,7 +59,7 @@
       "Đi với \"cho\" phía sau thường là \"dành\" (dành cho, để dành cho); kết quả có được nhờ cạnh tranh, đấu tranh thì là \"giành\"."
     ],
     "meo_nho": "Để dành thì d, giành giật thì gi: đã phải giật thì mới là giành.",
-    "da_duyet": false,
+    "da_duyet": true,
     "cap_nhat": "2026-12-12"
   },
   {
@@ -85,7 +85,7 @@
       "Có cặp dùng cả hai với nghĩa khác nhau: \"truyện cười\" là thể loại văn học dân gian; \"chuyện cười\" là một mẩu chuyện vui kể với nhau. \"Kể chuyện\" là việc kể nói chung; \"kể truyện cổ tích\" vẫn dùng \"truyện\" vì nói tới tác phẩm cụ thể."
     ],
     "meo_nho": "Truyện viết thành sách, có tr như trang sách; chuyện là chuyện trò.",
-    "da_duyet": false,
+    "da_duyet": true,
     "cap_nhat": "2026-12-12"
   },
   {
@@ -121,7 +121,7 @@
       "Trong toán học, một định lý gồm \"giả thiết\" và \"kết luận\". Trong khoa học thực nghiệm, người ta \"đặt giả thuyết\" rồi \"kiểm định giả thuyết\"."
     ],
     "meo_nho": "Thuyết là học thuyết, cần chứng minh; thiết là thiết đặt, cho sẵn.",
-    "da_duyet": false,
+    "da_duyet": true,
     "cap_nhat": "2026-12-12"
   },
   {
@@ -153,7 +153,7 @@
     ],
     "meo_nho": "Tri thức là cái biết; trí thức là người có trí.",
     "lien_quan": ["kien-thuc"],
-    "da_duyet": false,
+    "da_duyet": true,
     "cap_nhat": "2026-12-12"
   },
   {
@@ -178,7 +178,7 @@
       "\"Chặn\" là động từ (chặn lại, ngăn chặn); \"chặng\" là danh từ chỉ đoạn, quãng (chặng nghỉ, chặng đua). Câu nói về hành động cản trở dùng \"chặn\"; câu nói về một quãng, một giai đoạn dùng \"chặng\"."
     ],
     "meo_nho": "Chặng đường đếm được (chặng thứ nhất, chặng thứ hai); chặn đường thì không đếm.",
-    "da_duyet": false,
+    "da_duyet": true,
     "cap_nhat": "2026-12-12"
   },
   {
@@ -211,7 +211,7 @@
     "meo_nho": "Kết cục đi với cục diện; rốt cuộc là cuối cuộc.",
     "chuan": "Một số từ điển ghi nhận \"rốt cục\" như biến thể của \"rốt cuộc\", và \"kết cuộc\" cũng có gặp trong sách báo. Mục này theo cách viết phổ biến và được nhiều từ điển chọn làm chính: \"rốt cuộc\", \"kết cục\".",
     "lien_quan": ["ket-qua", "ket-thuc"],
-    "da_duyet": false,
+    "da_duyet": true,
     "cap_nhat": "2026-12-12"
   },
   {
@@ -238,7 +238,7 @@
     "meo_nho": "Muốn nhấn vào ý đều đặn, không đổi thì nghĩ tới \"hằng số\": hằng ngày.",
     "chuan": "Từ điển và sách hướng dẫn chính tả còn khác nhau: có tài liệu khuyên dùng \"hằng\" (hằng ngày, hằng năm) cho nghĩa đều đặn, có tài liệu coi \"hàng\" là chuẩn trong khẩu ngữ và báo chí. Không nên coi \"hàng ngày\" là lỗi chính tả.",
     "lien_quan": ["thuong-xuyen"],
-    "da_duyet": false,
+    "da_duyet": true,
     "cap_nhat": "2026-12-12"
   },
   {
@@ -261,7 +261,7 @@
       "\"Trau\" nghĩa là mài giũa, sửa sang cho đẹp, cho tốt hơn; gặp trong \"trau dồi\" (trau dồi kiến thức). \"Chuốt\" là vót, mài cho nhẵn bóng (chuốt đũa, bóng chuốt)."
     ],
     "meo_nho": "Trau chuốt, trau dồi: cùng là làm cho tốt hơn, cùng viết \"trau\".",
-    "da_duyet": false,
+    "da_duyet": true,
     "cap_nhat": "2026-12-12"
   },
   {
@@ -284,7 +284,7 @@
       "\"Xát\" là chà mạnh lên bề mặt, như trong \"xát muối\", \"xát gạo\", \"chà xát\". \"Sát\" là gần kề (sát cạnh, sát nút) hoặc giết (sát hại), không hợp nghĩa."
     ],
     "meo_nho": "Cọ xát như xát muối: có chà mới là xát.",
-    "da_duyet": false,
+    "da_duyet": true,
     "cap_nhat": "2026-12-12"
   },
   {
@@ -307,7 +307,7 @@
       "\"Suôn\" có nghĩa thẳng, đều, trơn tru (tóc suôn, câu văn suôn). \"Suôn sẻ\" là từ láy âm đầu s–s."
     ],
     "meo_nho": "Tóc suôn thì chải trơn tru: suôn sẻ. Nói suông là chỉ nói, không làm.",
-    "da_duyet": false,
+    "da_duyet": true,
     "cap_nhat": "2026-12-12"
   },
   {
@@ -330,7 +330,7 @@
       "\"Muồi\" chỉ mức chín kỹ, chín tới độ (thường chỉ gặp trong \"chín muồi\"), nên ít quen mắt và hay bị viết thành \"mùi\"."
     ],
     "meo_nho": "Thời cơ chín muồi, không phải thời cơ có mùi.",
-    "da_duyet": false,
+    "da_duyet": true,
     "cap_nhat": "2026-12-12"
   },
   {
@@ -353,7 +353,7 @@
       "Hai cách viết đều có nghĩa riêng: liều lĩnh, bất chấp là \"bạt mạng\"; số phận mỏng manh, bất hạnh là \"bạc mạng\", \"bạc mệnh\" (hồng nhan bạc mệnh)."
     ],
     "meo_nho": "Bạt mạng như bạt vía: liều đến mức bất chấp. Bạc mệnh là mệnh mỏng.",
-    "da_duyet": false,
+    "da_duyet": true,
     "cap_nhat": "2026-12-12"
   },
   {
@@ -378,7 +378,7 @@
     ],
     "meo_nho": "Sá là đường, xá là nhà: đường sá, nhà xá (ký túc xá).",
     "chuan": "Các nguồn chưa thống nhất: nhiều từ điển và sách hướng dẫn chọn \"đường sá\", một số từ điển ghi cả \"đường xá\". Mục này khuyên dùng \"đường sá\" trong văn bản; gặp \"đường xá\" thì không nên coi là lỗi nặng.",
-    "da_duyet": false,
+    "da_duyet": true,
     "cap_nhat": "2026-12-12"
   },
   {
@@ -403,7 +403,7 @@
     ],
     "meo_nho": "Giấu là cất đi thì viết gi; dấu là để lại vết thì viết d.",
     "chuan": "Cách viết \"giấu diếm\" khá thường gặp và có tài liệu ghi nhận; mục này theo \"giấu giếm\", vì láy đủ âm đầu gi–gi với tiếng gốc \"giấu\".",
-    "da_duyet": false,
+    "da_duyet": true,
     "cap_nhat": "2026-12-12"
   },
   {
@@ -427,7 +427,7 @@
     ],
     "meo_nho": "Dư thì dả, cùng chữ d.",
     "lien_quan": ["giau"],
-    "da_duyet": false,
+    "da_duyet": true,
     "cap_nhat": "2026-12-12"
   },
   {
@@ -451,7 +451,7 @@
     ],
     "meo_nho": "Khắt khe thì khắt có t; khắc nghiệt thì khắc có c.",
     "lien_quan": ["chat-che"],
-    "da_duyet": false,
+    "da_duyet": true,
     "cap_nhat": "2026-12-12"
   },
   {
@@ -475,7 +475,7 @@
     ],
     "meo_nho": "Suy nghĩ đã chín thì chín chắn.",
     "lien_quan": ["can-than"],
-    "da_duyet": false,
+    "da_duyet": true,
     "cap_nhat": "2026-12-12"
   },
   {
@@ -499,7 +499,7 @@
     ],
     "meo_nho": "Hung dữ, dữ tợn, dữ dội: cùng d.",
     "lien_quan": ["manh-me"],
-    "da_duyet": false,
+    "da_duyet": true,
     "cap_nhat": "2026-12-12"
   },
   {
@@ -522,7 +522,7 @@
       "\"Sẻn\" nghĩa là hà tiện, dùng ít (như \"sẻn so\"); \"dè\" là giữ gìn, dành dụm (dè dặt, dè chừng)."
     ],
     "meo_nho": "Dè sẻn là sẻn so, cùng s.",
-    "da_duyet": false,
+    "da_duyet": true,
     "cap_nhat": "2026-12-12"
   },
   {
@@ -545,7 +545,7 @@
       "\"Ắp\" (chữ ă) chỉ trạng thái đầy tràn, gặp trong \"đầy ắp\", \"ăm ắp\". \"Ấp\" (chữ â) là từ khác."
     ],
     "meo_nho": "Ăm ắp, đầy ắp: cùng chữ ă.",
-    "da_duyet": false,
+    "da_duyet": true,
     "cap_nhat": "2026-12-12"
   },
   {
@@ -568,7 +568,7 @@
       "\"Sỏi\" dấu hỏi ở đây cùng nghĩa với \"sỏi đời\" (từng trải, lõi đời). \"Sõi\" dấu ngã chỉ nói năng thạo, rõ (nói sõi tiếng Anh), nghĩa gần nên dễ lẫn."
     ],
     "meo_nho": "Sành sỏi như sỏi đời: cùng dấu hỏi.",
-    "da_duyet": false,
+    "da_duyet": true,
     "cap_nhat": "2026-12-12"
   },
   {
@@ -593,7 +593,7 @@
     ],
     "meo_nho": "Vững chãi: chắc chắn. Chắc có ch, nên chãi cũng ch.",
     "lien_quan": ["manh-me"],
-    "da_duyet": false,
+    "da_duyet": true,
     "cap_nhat": "2026-12-12"
   },
   {
@@ -617,7 +617,7 @@
     ],
     "meo_nho": "Hai tiếng láy cùng s: sừng sộ.",
     "lien_quan": ["tuc-gian"],
-    "da_duyet": false,
+    "da_duyet": true,
     "cap_nhat": "2026-12-12"
   },
   {
@@ -640,7 +640,7 @@
       "Tiếng đầu kết thúc bằng \"ch\" (trịch), không phải \"nh\". Từ này hay bị viết theo \"trịnh trọng\" vì cả hai cùng nói về dáng vẻ, thái độ."
     ],
     "meo_nho": "Trịnh trọng là tôn trọng người; trịch thượng là coi thường người.",
-    "da_duyet": false,
+    "da_duyet": true,
     "cap_nhat": "2026-12-12"
   },
   {
@@ -669,7 +669,7 @@
       "Phân biệt với \"hợp nhất\": sáp nhập là đơn vị này nhập vào đơn vị kia (đơn vị kia vẫn còn); hợp nhất là các đơn vị cùng gộp lại thành một đơn vị mới."
     ],
     "meo_nho": "Sáp nhập là cắm vào rồi nhập vào, không có chữ \"sát\".",
-    "da_duyet": false,
+    "da_duyet": true,
     "cap_nhat": "2026-12-12"
   },
   {
@@ -699,7 +699,7 @@
     ],
     "meo_nho": "Vô hình trung: ở trong cái vô hình.",
     "lien_quan": ["ct-tuu-trung"],
-    "da_duyet": false,
+    "da_duyet": true,
     "cap_nhat": "2026-12-12"
   },
   {
@@ -728,7 +728,7 @@
     ],
     "meo_nho": "Tựu trung, vô hình trung: cả hai đều là \"trung\" (trong).",
     "lien_quan": ["ct-vo-hinh-trung"],
-    "da_duyet": false,
+    "da_duyet": true,
     "cap_nhat": "2026-12-12"
   },
   {
@@ -763,7 +763,7 @@
       "\"Chẩn\" (診) là khám bệnh, gặp trong \"chẩn trị\", \"chẩn mạch\", \"hội chẩn\", \"phòng chẩn trị\". \"Chuẩn\" (準) là mức, mực, không liên quan tới khám bệnh."
     ],
     "meo_nho": "Chẩn là khám: chẩn mạch, hội chẩn, chẩn đoán.",
-    "da_duyet": false,
+    "da_duyet": true,
     "cap_nhat": "2026-12-12"
   },
   {
@@ -792,7 +792,7 @@
     ],
     "meo_nho": "Súc tích là chứa nhiều ý: chữ s như sức chứa.",
     "lien_quan": ["ro-rang"],
-    "da_duyet": false,
+    "da_duyet": true,
     "cap_nhat": "2026-12-12"
   },
   {
@@ -823,7 +823,7 @@
     ],
     "meo_nho": "Nhậm chức cùng nhà với nhiệm kỳ, nhiệm vụ.",
     "lien_quan": ["phan-cong"],
-    "da_duyet": false,
+    "da_duyet": true,
     "cap_nhat": "2026-12-12"
   },
   {
@@ -853,7 +853,7 @@
     "meo_nho": "Tham quan là tham dự để quan sát.",
     "chuan": "Từ điển phổ thông lấy \"tham quan\" làm mục chính. \"Thăm quan\" dùng rất rộng trong khẩu ngữ, quảng cáo du lịch, và có tài liệu coi là chấp nhận được; trong văn bản trang trọng nên viết \"tham quan\".",
     "lien_quan": ["ct-bang-quan"],
-    "da_duyet": false,
+    "da_duyet": true,
     "cap_nhat": "2026-12-12"
   },
   {
@@ -883,7 +883,7 @@
     ],
     "meo_nho": "Lãng mạn, tản mạn: cùng là \"mạn\", không có g.",
     "lien_quan": ["ct-lang-phi"],
-    "da_duyet": false,
+    "da_duyet": true,
     "cap_nhat": "2026-12-12"
   },
   {
@@ -911,7 +911,7 @@
     ],
     "meo_nho": "Chấp bút như chấp hành: cầm lấy mà làm.",
     "chuan": "Có tài liệu tổng hợp trên mạng ghi \"chắp bút\" là cách đúng; cách hiểu này không khớp với gốc Hán Việt 執筆. Mục này theo \"chấp bút\", là cách các từ điển phổ thông ghi.",
-    "da_duyet": false,
+    "da_duyet": true,
     "cap_nhat": "2026-12-12"
   },
   {
@@ -939,7 +939,7 @@
       "\"Xuyết\" (綴) là đính, kết những chi tiết nhỏ vào; điểm xuyết là chấm thêm, đính thêm cho đẹp. Từ \"xuyết\" ít gặp nên hay bị viết thành \"xuyến\" quen thuộc hơn."
     ],
     "meo_nho": "Điểm xuyết như đính thêm hạt cườm: xuyết có t.",
-    "da_duyet": false,
+    "da_duyet": true,
     "cap_nhat": "2026-12-12"
   },
   {
@@ -969,7 +969,7 @@
     ],
     "meo_nho": "Độc giả, khán giả, thính giả: người đọc, người xem, người nghe, đều Hán Việt.",
     "lien_quan": ["ct-xan-lan"],
-    "da_duyet": false,
+    "da_duyet": true,
     "cap_nhat": "2026-12-12"
   },
   {
@@ -1000,7 +1000,7 @@
     ],
     "meo_nho": "Trí mạng như \"trí\" trong gây ra: gây ra cái chết.",
     "chuan": "Chưa thống nhất. Theo gốc chữ Hán, \"trí mạng\" là cách viết đúng; \"chí mạng\" được dùng rộng rãi và có từ điển ghi như biến thể. Trên website, gõ \"chí mạng\" sẽ hiện lời nhắc về cách viết theo gốc, nhưng không nên coi là lỗi nặng.",
-    "da_duyet": false,
+    "da_duyet": true,
     "cap_nhat": "2026-12-12"
   },
   {
@@ -1029,7 +1029,7 @@
     ],
     "meo_nho": "Xa hoa, xa xỉ: cùng x.",
     "lien_quan": ["lang-phi"],
-    "da_duyet": false,
+    "da_duyet": true,
     "cap_nhat": "2026-12-12"
   },
   {
@@ -1057,7 +1057,7 @@
       "\"Xảo\" (巧) là khéo, gặp trong \"tinh xảo\", \"xảo quyệt\", \"xảo trá\", \"kỹ xảo\". Khi đi với \"gian\", \"trá\", \"quyệt\", cái khéo trở thành mánh khóe xấu."
     ],
     "meo_nho": "Xảo quyệt, xảo trá, gian xảo: cùng x.",
-    "da_duyet": false,
+    "da_duyet": true,
     "cap_nhat": "2026-12-12"
   },
   {
@@ -1087,7 +1087,7 @@
     ],
     "meo_nho": "Chân thành là chân thật; trân trọng là trân quý.",
     "lien_quan": ["trung-thuc", "cam-on"],
-    "da_duyet": false,
+    "da_duyet": true,
     "cap_nhat": "2026-12-12"
   }
 ]
