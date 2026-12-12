@@ -73,8 +73,8 @@
     ],
     "cam_xuc": "Muốn nằm nhà",
     "muc_xoa_diu": 80,
-    "loi_dap": "Hôm nay tớ phải làm 'cái loa' cho cái giường mất rồi. Cho tớ nợ nhé, cuối tuần tớ mời cà phê bù.",
-    "da_duyet": true,
+    "loi_dap": "Hôm nay tớ hết pin thật rồi, chỉ muốn về 'sạc' trên giường thôi. Cho tớ nợ nhé, cuối tuần tớ mời cà phê bù.",
+    "da_duyet": false,
     "cap_nhat": "2026-12-12"
   },
   {

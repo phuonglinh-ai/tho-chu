@@ -373,7 +373,7 @@ Một prompt mẫu để chủ repo dán vào Claude (hoặc dùng cùng skill t
    - Việc còn lại: chờ chủ repo cung cấp thêm từ đầu vào để soạn đợt 2 (`data/chinh-ta/dot-02.json`, dùng prompt riêng trong `docs/prompt-tao-du-lieu.md`), rồi dừng cho duyệt như đợt 1.
    - README mục 2c và prompt riêng trong `docs/prompt-tao-du-lieu.md`.
 6. Chức năng phụ mục 6.2 (dời ra sau 13.1): xem trước file JSON trên máy, PWA offline, chế độ tối.
-7. **Mục 14 (tab "Lời Tử tế"), làm xong trên máy 2026-12-12, chưa push:** chuyển 100 tình huống từ tu-dien-tu-te, 25 chủ đề, gắn bối cảnh, `da_duyet: true` theo yêu cầu chủ repo (chủ repo báo sai sót thì sửa sau). Đã sửa 2 lỗi gõ: `ltt-094` "người gia" → "người già", `ltt-090` "Chúngua" → "Chúng ta". `npm run check`: 309 mục, 0 cảnh báo.
+7. **Mục 14 (tab "Lời Tử tế"), làm xong trên máy 2026-12-12, chưa push:** chuyển 100 tình huống từ tu-dien-tu-te, 25 chủ đề, gắn bối cảnh, `da_duyet: true` theo yêu cầu chủ repo (chủ repo báo sai sót thì sửa sau). Đã sửa 2 lỗi gõ: `ltt-094` "người gia" → "người già", `ltt-090` "Chúngua" → "Chúng ta". `npm run check`: 309 mục, 0 cảnh báo. Sau đó chủ repo báo lời đáp `ltt-031` ("làm 'cái loa' cho cái giường") là AI soạn nhầm; Claude thay bằng câu mới ("hết pin thật rồi, chỉ muốn về 'sạc' trên giường"), để `da_duyet: false` chờ chủ repo duyệt.
 
 **Ghi chú làm việc:**
 - Chạy thử trên máy: `npm run build`, rồi mở `dist/` qua máy chủ tĩnh (file `.claude/launch.json` cấu hình `python3 -m http.server 8765 -d dist`; thư mục `.claude/` không commit).
