@@ -284,3 +284,71 @@ Lỗi hay gặp riêng của phần này:
 | Thiếu `cam_xuc` | Mỗi tình huống cần `cam_xuc`, hoặc `nguy_co` nếu là tình huống khen. |
 | Số ngoặc vuông / ngoặc tròn không khớp | Kiểm tra chỗ cần điền `[...]` và lời dẫn `(...)` trong `loi_dap`. |
 | Cảnh báo "chủ đề ... chưa có tình huống nào" | Chủ đề mới chưa có tình huống; không làm hỏng build, chủ đề chỉ chưa hiện trên website. |
+
+## Prompt cho phần Tiếng Việt giàu đẹp
+
+Dùng cho thư mục `data/giau-dep/` (schema ở `schema/giau-dep.schema.json`). Cách dùng giống phần trên: liệt kê `id` đã có, dán prompt, lưu kết quả thành file mới, ví dụ `data/giau-dep/dot-02.json`, rồi chạy `npm run check`. Hiện chỉ có dạng `da_nghia` (từ đa nghĩa).
+
+````text
+---
+Bạn là người biên soạn mục "Tiếng Việt giàu đẹp" cho website tiếng Việt "Thợ Chữ". Hãy soạn mục từ đa nghĩa cho các từ sau:
+
+[DANH SÁCH TỪ, mỗi dòng một từ]
+
+Các id đã có trong dữ liệu (không được tạo trùng; có thể dùng trong "lien_quan"):
+[DANH SÁCH ID ĐÃ CÓ]
+
+YÊU CẦU ĐẦU RA
+Chỉ trả về MỘT mảng JSON hợp lệ, không kèm lời giải thích, không bọc trong ``` . Mỗi phần tử có dạng:
+{
+  "id": "gd-chiu",                 // "gd-" + từ không dấu, nối bằng "-"
+  "dang": "da_nghia",
+  "tu": "chịu",
+  "tu_loai": "động từ",
+  "y_chung": "...",                // nét nghĩa chung nối các nghĩa; là cách nhìn gợi ý, không khẳng định từ nguyên
+  "nghia": [                       // ít nhất 2 nghĩa lớn, xếp từ nghĩa gốc tới nghĩa chuyển
+    {
+      "ten": "Gánh lấy về mình",   // tên ngắn, 2–5 chữ
+      "dinh_nghia": "...",
+      "nhan": ["khẩu ngữ"],        // không bắt buộc: khẩu ngữ, Nam Bộ, nói tránh, chê, văn chương...
+      "mau": "chịu + điều không hay", // không bắt buộc: mẫu kết hợp
+      "vi_du": ["chịu đòn", "chịu thiệt"], // cụm ví dụ ngắn; bắt buộc nếu không có nghia_con
+      "cau": ["..."],              // không bắt buộc: câu ví dụ đầy đủ
+      "dong_nghia": ["gánh chịu"], // không bắt buộc: từ thay được trong đúng nghĩa này
+      "phan_biet": "...",          // không bắt buộc: ranh giới với nghĩa bên cạnh
+      "nghia_con": [               // không bắt buộc; nếu có thì ít nhất 2, mỗi nghĩa con có dinh_nghia và vi_du
+        { "dinh_nghia": "...", "vi_du": ["..."] },
+        { "dinh_nghia": "...", "vi_du": ["..."] }
+      ]
+    }
+  ],
+  "ket_hop": [ { "cum": "chịu khó", "giai_thich": "...", "nghia": 8 } ],   // "nghia": số thứ tự nghĩa lớn, không bắt buộc
+  "thanh_ngu": [ { "cau": "Chịu thương chịu khó", "giai_thich": "..." } ],
+  "luu_y": ["..."],
+  "da_duyet": false,
+  "cap_nhat": "[NGÀY HÔM NAY, YYYY-MM-DD]"
+}
+(Các dòng // ở trên chỉ để giải thích, KHÔNG được có trong JSON trả về.)
+
+QUY TẮC CHẤT LƯỢNG
+- Chỉ đưa nghĩa có thật, đang dùng. Không bịa nghĩa, không bịa thành ngữ. Nghĩa nào chỉ dùng ở một vùng hoặc trong khẩu ngữ thì ghi "nhan".
+- Tách nghĩa lớn khi khác hẳn nhau; nét nghĩa gần nhau thì gộp thành nghia_con của một nghĩa lớn.
+- Đồng âm khác nghĩa (ví dụ "chân" trong "chân lý") KHÔNG gộp vào mục; nếu dễ nhầm thì ghi một dòng trong "luu_y".
+- Mỗi ví dụ chỉ minh họa một nghĩa. Hai nghĩa dễ lẫn thì ghi "phan_biet".
+- Định nghĩa, ví dụ, lời giải thích thành ngữ đều tự soạn, không chép từ từ điển, sách hay website khác.
+- Không thêm "doi_chieu": trường này để chủ repo ghi tên từ điển mình đã tự đối chiếu.
+- Tiếng Việt chuẩn, đúng chính tả, đúng dấu. Toàn bộ "da_duyet": false.
+
+Trước khi trả lời, hãy tự rà lại: JSON hợp lệ, id không trùng, mỗi mục có ít nhất 2 nghĩa lớn, nghĩa nào không có nghia_con thì có vi_du, "nghia" trong ket_hop/thanh_ngu không vượt quá số nghĩa lớn. Sau đó chỉ trả về mảng JSON.
+---
+````
+
+Lỗi hay gặp riêng của phần này:
+
+| Hiện tượng | Cách xử lý |
+|---|---|
+| `nghia` phải có ít nhất 2 phần tử | Từ chỉ có một nghĩa thì không thuộc dạng `da_nghia`. |
+| `nghia_con` phải có ít nhất 2 phần tử | Chỉ có một nghĩa con thì gộp vào nghĩa lớn. |
+| Thiếu `vi_du` | Nghĩa lớn không có `nghia_con` thì phải có ví dụ. |
+| `ket_hop[...].nghia` vượt quá số nghĩa | Sửa số thứ tự nghĩa (tính từ 1), hoặc bỏ trường này. |
+| Cảnh báo "ví dụ ... đã có ở nghĩa ..." | Một ví dụ đang minh họa hai nghĩa; giữ ở nghĩa đúng nhất. |

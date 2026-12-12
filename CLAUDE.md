@@ -46,14 +46,17 @@ Website là phiên bản "đóng gói sẵn" của một skill Claude đã có: 
 │   ├── ...
 │   ├── chinh-ta/              # Phần Chính tả & dễ nhầm (mục 13.1), schema riêng
 │   │   └── dot-01.json
-│   └── loi-tu-te/             # Phần Lời Tử tế (mục 14): chu-de.json + tinh-huong-*.json
-│       ├── chu-de.json
-│       └── tinh-huong-01.json
+│   ├── loi-tu-te/             # Phần Lời Tử tế (mục 14): chu-de.json + tinh-huong-*.json
+│   │   ├── chu-de.json
+│   │   └── tinh-huong-01.json
+│   └── giau-dep/              # Phần Tiếng Việt giàu đẹp (mục 15), schema riêng
+│       └── dot-01.json
 ├── schema/
 │   ├── entry.schema.json      # JSON Schema cho một mục từ
 │   ├── chinh-ta.schema.json   # JSON Schema cho một mục chính tả
 │   ├── loi-tu-te.schema.json  # JSON Schema cho một tình huống Lời Tử tế
-│   └── loi-tu-te-chu-de.schema.json  # JSON Schema cho danh sách chủ đề
+│   ├── loi-tu-te-chu-de.schema.json  # JSON Schema cho danh sách chủ đề
+│   └── giau-dep.schema.json   # JSON Schema cho một mục Tiếng Việt giàu đẹp
 ├── scripts/
 │   ├── build.mjs              # Kiểm tra + gộp dữ liệu + tạo chỉ mục tìm kiếm
 │   └── duyet.mjs              # npm run duyet: đánh dấu da_duyet cho danh sách id
@@ -69,7 +72,7 @@ Website là phiên bản "đóng gói sẵn" của một skill Claude đã có: 
 vercel.json                    # Cấu hình deploy Vercel (lệnh build, thư mục dist)
 ```
 
-Thư mục output khi build: `dist/` (không commit, chỉ dùng trong Actions). `dist/` gồm toàn bộ nội dung `site/` cộng với `dist/data/words.json`, `dist/data/search-index.json`, `dist/data/chinh-ta.json` và `dist/data/loi-tu-te.json` (`{ chu_de, tinh_huong }`).
+Thư mục output khi build: `dist/` (không commit, chỉ dùng trong Actions). `dist/` gồm toàn bộ nội dung `site/` cộng với `dist/data/words.json`, `dist/data/search-index.json`, `dist/data/chinh-ta.json`, `dist/data/loi-tu-te.json` (`{ chu_de, tinh_huong }`) và `dist/data/giau-dep.json`.
 
 ## 4. Định dạng dữ liệu (JSON)
 
@@ -375,6 +378,8 @@ Một prompt mẫu để chủ repo dán vào Claude (hoặc dùng cùng skill t
 6. Chức năng phụ mục 6.2 (dời ra sau 13.1): xem trước file JSON trên máy, PWA offline, chế độ tối.
 7. **Mục 14 (tab "Lời Tử tế"), xong 2026-12-12:** chuyển 100 tình huống từ tu-dien-tu-te, 25 chủ đề, gắn bối cảnh, `da_duyet: true` theo yêu cầu chủ repo (chủ repo báo sai sót thì sửa sau). Đã sửa 2 lỗi gõ: `ltt-094` "người gia" → "người già", `ltt-090` "Chúngua" → "Chúng ta". `npm run check`: 309 mục, 0 cảnh báo. Sau đó chủ repo báo lời đáp `ltt-031` ("làm 'cái loa' cho cái giường") là AI soạn nhầm; Claude thay bằng câu mới ("hết pin thật rồi, chỉ muốn về 'sạc' trên giường"). Cùng ngày Claude soát lại cả 100 tình huống, chủ repo duyệt toàn bộ đề xuất: sửa 27 tình huống (bỏ lời đáp khuyên nói dối ở 8, 59, 66, 74; sửa ý ở 4, 13, 18, 24, 34, 35, 52, 72; sửa câu chữ, xưng hô ở 3, 5, 12, 21, 22, 23, 25, 32, 40, 64, 92; đổi trường cảm xúc đang ghi mục đích ở 11–15; ghi chú nguy cơ ở 16), **bỏ 3 tình huống 50, 97, 98** (số còn lại giữ nguyên, không đánh lại). Mọi tình huống đã sửa (kể cả 31) đặt `da_duyet: true`. Còn 97 tình huống, `npm run check` 0 cảnh báo; đã push lên `main`.
 
+8. **Mục 15 (tab "Tiếng Việt giàu đẹp"), làm 2026-12-12:** khung tab xong (schema, `validateGiauDep()`/`giauDepWarnings()`/`DANG_GD` trong `site/shared.js`, build xuất `dist/data/giau-dep.json`, `duyet.mjs` đọc `data/giau-dep/`, giao diện `#/gd`, README mục 2e, prompt riêng trong `docs/prompt-tao-du-lieu.md`). Đợt 1 `data/giau-dep/dot-01.json`: 8 từ đa nghĩa do chủ repo chọn (ăn, đánh, chạy, bắt, đi, chịu, nặng, ngọt), `da_duyet: false`, **chưa đối chiếu từ điển** (không có `doi_chieu`). **Dừng cho chủ repo duyệt** trước khi soạn tiếp. `npm run check`: 0 cảnh báo.
+
 **Ghi chú làm việc:**
 - Chạy thử trên máy: `npm run build`, rồi mở `dist/` qua máy chủ tĩnh (file `.claude/launch.json` cấu hình `python3 -m http.server 8765 -d dist`; thư mục `.claude/` không commit).
 - Commit trên máy sau mỗi giai đoạn; chỉ push khi chủ repo đồng ý. Push lên `main` thì Vercel (và GitHub Pages) tự deploy.
@@ -426,3 +431,18 @@ Chuyển toàn bộ dữ liệu của tu-dien-tu-te (https://tu-dien-tu-te.verce
 - Giao diện: danh mục chia theo chủ đề (khối gập/mở `<details>`), ô "Chuyển tới chủ đề" thay bảng chữ cái, lọc theo bối cảnh; trang chi tiết có nhãn "Chủ đề N · … ❧ Tình huống NN", khối cảm xúc / nguy cơ / mức xoa dịu, khối lời đáp và nút "Sao chép lời nhắn", danh sách "Cùng chủ đề"; trang chủ đề liệt kê tình huống kèm lời đáp; màn chào có mục lục. Tìm theo tình huống; "Tìm cả trong nội dung" tìm thêm trong lời đáp, cảm xúc, tên chủ đề.
 - Website cũ tu-dien-tu-te giữ nguyên, không động tới.
 
+## 15. Tab "Tiếng Việt giàu đẹp" (chốt 2026-12-12)
+
+Lớp dữ liệu mới về từ đa nghĩa, mục lớn thứ tư của Thợ Chữ. Khác tab Đồng nghĩa: ở đây **nghĩa là nội dung chính** (định nghĩa, mẫu kết hợp, ví dụ, ranh giới giữa các nghĩa, thành ngữ), không phải chỗ treo từ thay thế.
+
+**Quyết định đã chốt (chủ repo trả lời qua poll, 2026-12-12):**
+- **Phương án tab riêng**, dữ liệu ở `data/giau-dep/*.json`, schema `schema/giau-dep.schema.json`, bộ kiểm tra `validateGiauDep()` trong `site/shared.js`. Đường dẫn `#/gd`, `#/gd/tim/<chuỗi>`, `#/gd/<id>`; `id` dạng `gd-<từ không dấu>`, không được là `tim`.
+- **Phạm vi để ngỏ:** có trường `dang`; đợt đầu chỉ `da_nghia`. Sau này có thể thêm dạng khác (từ láy đẹp, từ cổ, thành ngữ...) bằng một phần tử trong `DANG_GD`.
+- **Chia nghĩa:** nghĩa lớn (`nghia[]`, có `ten` ngắn) và nghĩa con (`nghia_con[]`, nếu có thì ít nhất 2). Số nghĩa lớn không cố định, **tối thiểu 2** (hai nghĩa đã là đa nghĩa).
+- **Đối chiếu:** trường `doi_chieu` chỉ ghi tên từ điển, tài liệu đã đối chiếu, không chép nội dung. Claude không tự điền trường này; chủ repo ghi khi đã tự soát.
+- **Đồng âm khác nghĩa** (ví dụ "chân" trong "chân lý") không gộp vào mục; dễ nhầm thì ghi một dòng trong `luu_y` (Claude đề xuất, chủ repo chưa phản đối).
+- **`y_chung`** (nét nghĩa chung) là cách nhìn gợi ý, không khẳng định từ nguyên.
+- **Đợt 1:** 8 từ do chủ repo chọn: ăn, đánh, chạy, bắt, đi, chịu, nặng, ngọt. Bản nháp 8 nghĩa của "chịu" do chủ repo đưa đã được soát lại: sửa "thích ướng" (nghĩa chống đỡ được, mở rộng sang vật liệu), tách "chịu ơn" khỏi nghĩa mua chịu (đưa vào `ket_hop`), tách rõ "bằng lòng làm" với "bỏ công sức", thêm nghĩa "nhận phần trách nhiệm, chi phí" (nghĩa con của "gánh lấy") và nghĩa khẩu ngữ Nam Bộ "ưng, thích".
+- Ràng buộc ở mục 2 giữ nguyên: nội dung tự soạn, dữ liệu AI soạn để `da_duyet: false`.
+
+**Giao diện:** danh mục theo bảng chữ cái, lọc theo từ loại; trang chi tiết có khung "Nét nghĩa chung", danh sách "Các nghĩa" bấm để nhảy tới, mỗi nghĩa một khối (nhãn "NGHĨA N · TÊN", nhãn phụ, định nghĩa, mẫu, ví dụ dạng thẻ, câu ví dụ, "Thay được bằng" có nút sao chép, "Phân biệt"), rồi "Kết hợp cố định", "Thành ngữ, tục ngữ", "Lưu ý". Trang đồng nghĩa và trang giàu đẹp cùng từ tự dẫn sang nhau. **Tìm kiếm:** từ gốc; cụm trong ví dụ, kết hợp, thành ngữ luôn tìm (khớp trọn tiếng, không khớp giữa chừng); câu ví dụ, định nghĩa khi bật "Tìm cả trong nội dung".

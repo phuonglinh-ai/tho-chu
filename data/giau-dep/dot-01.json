@@ -1,0 +1,818 @@
+[
+  {
+    "id": "gd-chiu",
+    "dang": "da_nghia",
+    "tu": "chịu",
+    "tu_loai": "động từ",
+    "y_chung": "Hầu hết các nghĩa xoay quanh một ý: nhận về mình cái đến từ bên ngoài. Đó có thể là điều bất lợi, một tác động, món hàng chưa trả tiền, cái hơn của người khác, phần thua của mình, hay một việc vất vả mà mình bằng lòng làm.",
+    "nghia": [
+      {
+        "ten": "Gánh lấy về mình",
+        "dinh_nghia": "Nhận lấy về phần mình một điều phải gánh, thường là điều không hay hoặc một khoản phải trả.",
+        "nghia_con": [
+          {
+            "dinh_nghia": "Nhận lấy điều không hay, bất lợi.",
+            "mau": "chịu + điều không hay",
+            "vi_du": ["chịu đòn", "chịu thiệt", "chịu phạt", "chịu trận"],
+            "cau": ["Làm sai thì phải chịu phạt, không đổ cho ai được."],
+            "dong_nghia": ["gánh chịu", "hứng"]
+          },
+          {
+            "dinh_nghia": "Nhận phần trách nhiệm, chi phí về mình (không nhất thiết là chuyện xấu).",
+            "mau": "chịu + trách nhiệm, chi phí",
+            "vi_du": ["chịu trách nhiệm", "chịu chi phí", "chịu thuế"],
+            "cau": ["Tiền xăng chuyến này để tôi chịu."],
+            "dong_nghia": ["đảm nhận", "gánh"]
+          }
+        ],
+        "phan_biet": "Khác nghĩa 2: ở đây người chịu thường phải trả giá hoặc bỏ ra một thứ gì đó; ở nghĩa 2 chỉ là ở thế bị tác động."
+      },
+      {
+        "ten": "Ở thế bị tác động",
+        "dinh_nghia": "Ở vào thế bị một sức mạnh, một tác động từ bên ngoài chi phối.",
+        "mau": "chịu + (sự) + tác động, chi phối",
+        "vi_du": ["chịu ảnh hưởng", "chịu sự quản lý", "chịu sức ép", "chịu tác động"],
+        "cau": ["Giá rau tháng này chịu ảnh hưởng của đợt mưa lớn."],
+        "dong_nghia": ["bị", "chịu sự"]
+      },
+      {
+        "ten": "Chống đỡ được",
+        "dinh_nghia": "Đứng vững, không bị tổn hại trước một tác động khó chịu hoặc mạnh.",
+        "nghia_con": [
+          {
+            "dinh_nghia": "(Người) chịu đựng được.",
+            "vi_du": ["chịu lạnh", "chịu đau", "chịu đói", "không chịu nổi"],
+            "cau": ["Bà cụ yếu nên không chịu được gió lạnh."],
+            "dong_nghia": ["chịu đựng", "chịu nổi"]
+          },
+          {
+            "dinh_nghia": "(Vật, vật liệu) không bị hư hại trước một tác động.",
+            "vi_du": ["gạch chịu lửa", "vải chịu nước", "cột chịu lực", "chịu nhiệt"],
+            "cau": ["Nồi này làm bằng thủy tinh chịu nhiệt, cho vào lò được."]
+          }
+        ]
+      },
+      {
+        "ten": "Mua bán nợ",
+        "dinh_nghia": "Nhận hàng, nhận dịch vụ trước và trả tiền sau; để người khác nợ lại.",
+        "vi_du": ["mua chịu", "bán chịu", "ăn chịu", "cho chịu"],
+        "cau": ["Hàng xóm quen nên bà cho mua chịu, cuối tháng trả cũng được."],
+        "dong_nghia": ["mua nợ", "ghi sổ"]
+      },
+      {
+        "ten": "Phục người khác",
+        "dinh_nghia": "Thừa nhận cái hay, cái hơn của người khác; phục.",
+        "mau": "chịu + người",
+        "vi_du": ["tôi chịu anh", "không ai chịu ai", "chịu phục"],
+        "cau": ["Hai đứa giỏi ngang nhau nên chẳng ai chịu ai."],
+        "dong_nghia": ["phục", "nể"]
+      },
+      {
+        "ten": "Bó tay",
+        "dinh_nghia": "Tự nhận là mình không làm được, không nghĩ ra được.",
+        "vi_du": ["chịu thua", "đành chịu", "chịu chết"],
+        "cau": ["Câu đố này khó quá, tôi chịu."],
+        "dong_nghia": ["bó tay", "đầu hàng"],
+        "phan_biet": "\"Chịu chết\" ở đây là khẩu ngữ, nghĩa là hoàn toàn bó tay, không phải chấp nhận cái chết."
+      },
+      {
+        "ten": "Bằng lòng làm",
+        "dinh_nghia": "Bằng lòng làm một việc, thường sau khi đã không muốn hoặc phải được thuyết phục; hay dùng với \"không\", \"mãi mới\".",
+        "mau": "(không, mãi mới) chịu + làm gì",
+        "vi_du": ["mãi mới chịu", "không chịu đi ngủ", "chịu ăn"],
+        "cau": ["Năn nỉ mãi thằng bé mới chịu đi ngủ.", "Dạo này cháu đã chịu ăn rau."],
+        "dong_nghia": ["chịu nghe", "bằng lòng", "đồng ý"],
+        "phan_biet": "Khác nghĩa 8: ở đây người ta vốn không muốn rồi mới nhận lời; ở nghĩa 8 người ta tự bỏ công sức ra."
+      },
+      {
+        "ten": "Bỏ công sức",
+        "dinh_nghia": "Tự nguyện bỏ công sức, kiên trì làm một việc.",
+        "mau": "chịu + làm gì (thường là việc cần công sức)",
+        "vi_du": ["chịu học", "chịu đọc sách", "chịu nghe góp ý"],
+        "cau": ["Em ấy không giỏi sẵn, nhưng chịu học nên tiến bộ nhanh."],
+        "dong_nghia": ["chăm", "chịu khó"]
+      },
+      {
+        "ten": "Ưng, thích",
+        "dinh_nghia": "Ưng, thích, hợp ý.",
+        "nhan": ["khẩu ngữ", "Nam Bộ"],
+        "vi_du": ["chịu món này", "chịu hông?"],
+        "cau": ["Món canh chua này tui chịu lắm."],
+        "dong_nghia": ["ưng", "thích", "khoái"]
+      }
+    ],
+    "ket_hop": [
+      { "cum": "chịu khó", "giai_thich": "Chăm chỉ, không ngại vất vả.", "nghia": 8 },
+      { "cum": "chịu ơn", "giai_thich": "Đã nhận ơn của ai nên mang ơn, mắc nợ ân tình.", "nghia": 1 },
+      { "cum": "chịu tang", "giai_thich": "Để tang người thân trong một thời gian." },
+      { "cum": "chịu nhịn", "giai_thich": "Nén lại, không đáp trả, để mọi chuyện yên ổn." },
+      { "cum": "chịu lép", "giai_thich": "Chấp nhận ở thế dưới, chịu thua thiệt so với người khác." },
+      { "cum": "chịu chơi", "giai_thich": "(Khẩu ngữ) dám bỏ tiền, dám làm cho thỏa, không tính toán." }
+    ],
+    "thanh_ngu": [
+      { "cau": "Chịu thương chịu khó", "giai_thich": "Cần cù, nhẫn nại, không quản vất vả.", "nghia": 8 },
+      { "cau": "Chịu đấm ăn xôi", "giai_thich": "Cam chịu bị đối xử tệ để đổi lấy chút lợi.", "nghia": 1 }
+    ],
+    "luu_y": [
+      "Nghĩa 9 là khẩu ngữ Nam Bộ, ít gặp trong văn viết.",
+      "Ranh giới giữa nghĩa 7 và nghĩa 8 không thật rạch ròi: \"chịu ăn\", \"chịu nghe\" có thể hiểu theo cả hai, tùy ngữ cảnh."
+    ],
+    "da_duyet": false,
+    "cap_nhat": "2026-12-12"
+  },
+  {
+    "id": "gd-an",
+    "dang": "da_nghia",
+    "tu": "ăn",
+    "tu_loai": "động từ",
+    "y_chung": "Gốc là đưa thức ăn vào cơ thể. Từ đó \"ăn\" chỉ việc nhận về mình, thu vào (ăn lương, máy ăn xăng), thắng được (ăn quân), và việc hai vật bám, khớp vào nhau (sơn ăn tường, ăn ý).",
+    "nghia": [
+      {
+        "ten": "Ăn uống",
+        "dinh_nghia": "Đưa thức ăn vào miệng, nhai, nuốt để nuôi sống cơ thể.",
+        "vi_du": ["ăn cơm", "ăn sáng", "ăn chay", "ăn kiêng"],
+        "cau": ["Cả nhà ngồi ăn cơm tối với nhau."],
+        "dong_nghia": ["xơi", "dùng", "chén"],
+        "phan_biet": "\"Xơi\", \"dùng\" lịch sự, dùng khi mời; \"chén\" là khẩu ngữ, thân mật."
+      },
+      {
+        "ten": "Dự tiệc, ăn mừng",
+        "dinh_nghia": "Ăn uống nhân một dịp vui, một lễ; dự bữa ăn đó.",
+        "vi_du": ["ăn cỗ", "ăn cưới", "ăn Tết", "ăn giỗ"],
+        "cau": ["Cuối tuần cả lớp đi ăn cưới cô giáo."]
+      },
+      {
+        "ten": "Nhận lấy, hưởng",
+        "dinh_nghia": "Nhận về mình một khoản tiền, một phần lợi.",
+        "nghia_con": [
+          {
+            "dinh_nghia": "Nhận tiền công, tiền lời một cách chính đáng.",
+            "vi_du": ["ăn lương", "ăn hoa hồng", "ăn lãi"],
+            "cau": ["Anh ấy làm đại lý, ăn hoa hồng theo số hàng bán được."],
+            "dong_nghia": ["hưởng", "nhận"]
+          },
+          {
+            "dinh_nghia": "Lấy của người khác một cách bất chính.",
+            "nhan": ["chê"],
+            "vi_du": ["ăn bớt", "ăn chặn", "ăn hối lộ"],
+            "cau": ["Tiền cứu trợ bị ăn chặn mất một nửa."],
+            "dong_nghia": ["xà xẻo", "bớt xén"]
+          }
+        ]
+      },
+      {
+        "ten": "Thắng, giành được",
+        "dinh_nghia": "Thắng, giành được (trong trò chơi, thi đấu, cá cược).",
+        "vi_du": ["ăn quân", "ăn giải", "ăn tiền cược"],
+        "cau": ["Nước này anh ăn được con xe của tôi rồi."],
+        "dong_nghia": ["thắng", "được"]
+      },
+      {
+        "ten": "Bám, khớp, hợp",
+        "dinh_nghia": "Hai vật, hai yếu tố bám chặt hoặc hợp với nhau.",
+        "nghia_con": [
+          {
+            "dinh_nghia": "Bám chặt, dính vào nhau.",
+            "vi_du": ["sơn ăn vào tường", "ốc ăn ren", "phấn ăn da"],
+            "cau": ["Tường còn ẩm nên sơn không ăn."]
+          },
+          {
+            "dinh_nghia": "Hợp nhau, làm tôn nhau lên.",
+            "vi_du": ["ăn ý", "ăn khớp", "màu áo ăn với da"],
+            "cau": ["Hai người diễn rất ăn ý với nhau."],
+            "dong_nghia": ["hợp", "khớp"]
+          }
+        ]
+      },
+      {
+        "ten": "Làm mòn dần",
+        "dinh_nghia": "Làm cho hư hại, mòn dần từng chút.",
+        "vi_du": ["ăn mòn", "gỉ ăn sắt", "nước mặn ăn chân"],
+        "cau": ["Hơi muối ăn thủng cả mái tôn."],
+        "dong_nghia": ["gặm", "làm mòn"]
+      },
+      {
+        "ten": "Tiêu tốn, thu nạp",
+        "dinh_nghia": "(Máy móc, phương tiện) tiêu tốn nhiên liệu, hoặc nhận hàng vào.",
+        "vi_du": ["xe ăn xăng", "máy ăn điện", "tàu ăn hàng"],
+        "cau": ["Xe cũ ăn xăng quá, đi mỗi tuần đổ hai lần."],
+        "dong_nghia": ["tốn", "hao"]
+      },
+      {
+        "ten": "Lan sâu, lan rộng",
+        "dinh_nghia": "Lan dần vào sâu hoặc ra rộng.",
+        "vi_du": ["rễ ăn sâu", "ăn sâu vào tiềm thức", "ăn sang đất nhà bên"],
+        "cau": ["Thói quen ấy đã ăn sâu, khó bỏ trong một sớm một chiều."],
+        "dong_nghia": ["thấm", "lan"]
+      },
+      {
+        "ten": "Quy đổi được",
+        "dinh_nghia": "Tương đương với bao nhiêu khi quy đổi.",
+        "nhan": ["khẩu ngữ"],
+        "mau": "một + đơn vị + ăn + bao nhiêu",
+        "vi_du": ["một đô ăn bao nhiêu"],
+        "cau": ["Hôm nay một đô ăn hơn hai mươi lăm nghìn đồng."],
+        "dong_nghia": ["bằng", "đổi được"]
+      }
+    ],
+    "ket_hop": [
+      { "cum": "ăn ảnh", "giai_thich": "Lên ảnh trông đẹp, có khi đẹp hơn ngoài đời.", "nghia": 5 },
+      { "cum": "ăn khách", "giai_thich": "Được nhiều người mua, nhiều người xem." },
+      { "cum": "ăn nói", "giai_thich": "Cách nói năng: \"ăn nói dễ nghe\", \"ăn nói bỗ bã\"." },
+      { "cum": "ăn ở", "giai_thich": "Cách cư xử, đối đãi với người khác: \"ăn ở có trước có sau\"." },
+      { "cum": "ăn mặc", "giai_thich": "Cách mặc quần áo, trang phục nói chung." },
+      { "cum": "ăn gian", "giai_thich": "Gian lận một chút để lợi cho mình, nhất là trong trò chơi." },
+      { "cum": "ăn theo", "giai_thich": "Dựa vào cái đang được chuộng để kiếm lợi." },
+      { "cum": "ăn tiền", "giai_thich": "(Khẩu ngữ) có hiệu quả, được việc: \"cách này ăn tiền đấy\"." }
+    ],
+    "thanh_ngu": [
+      { "cau": "Ăn quả nhớ kẻ trồng cây", "giai_thich": "Hưởng thành quả thì phải nhớ ơn người đã làm ra nó." },
+      { "cau": "Ăn cây nào rào cây ấy", "giai_thich": "Hưởng lợi ở đâu thì giữ gìn, bảo vệ nơi đó." },
+      { "cau": "Ăn trông nồi, ngồi trông hướng", "giai_thich": "Ăn uống, đi đứng phải ý tứ, biết để ý người xung quanh." },
+      { "cau": "Ăn có nhai, nói có nghĩ", "giai_thich": "Làm gì cũng phải cẩn thận, nhất là lời nói phải nghĩ trước." }
+    ],
+    "luu_y": [
+      "\"Ăn năn\" (hối hận) là một từ riêng, không liên quan tới các nghĩa trên."
+    ],
+    "da_duyet": false,
+    "cap_nhat": "2026-12-12"
+  },
+  {
+    "id": "gd-danh",
+    "dang": "da_nghia",
+    "tu": "đánh",
+    "tu_loai": "động từ",
+    "y_chung": "Gốc là dùng tay hoặc vật tác động mạnh vào một đối tượng. Từ đó nghĩa mở sang các thao tác tay lặp đi lặp lại (đánh trứng, đánh giày), việc làm phát ra âm thanh (đánh trống), chơi (đánh cờ), và việc làm cho một điều xảy ra (đánh rơi, đánh thuế).",
+    "nghia": [
+      {
+        "ten": "Đánh cho đau",
+        "dinh_nghia": "Dùng tay, chân hoặc vật tác động mạnh vào người, vật cho đau hoặc cho hỏng.",
+        "vi_du": ["đánh nhau", "đánh đòn", "sét đánh"],
+        "cau": ["Hai đứa giận nhau rồi đánh nhau ngay giữa sân."],
+        "dong_nghia": ["đập", "nện", "đánh đập"]
+      },
+      {
+        "ten": "Chiến đấu",
+        "dinh_nghia": "Tấn công, chiến đấu với đối phương.",
+        "vi_du": ["đánh giặc", "đánh trận", "đánh đồn"],
+        "cau": ["Ông nội từng đi đánh trận ở biên giới."],
+        "dong_nghia": ["chiến đấu", "tấn công"]
+      },
+      {
+        "ten": "Làm phát ra âm thanh, tín hiệu",
+        "dinh_nghia": "Tác động vào một vật để nó phát ra âm thanh, hoặc gửi đi một tín hiệu.",
+        "nghia_con": [
+          {
+            "dinh_nghia": "Gõ, gảy, chơi một nhạc cụ.",
+            "vi_du": ["đánh trống", "đánh đàn", "đánh chuông"],
+            "cau": ["Cô bé tự học đánh đàn qua mạng."],
+            "dong_nghia": ["chơi", "gảy", "gõ"]
+          },
+          {
+            "dinh_nghia": "Gửi tin đi.",
+            "vi_du": ["đánh điện", "đánh tiếng"],
+            "cau": ["Nhà trai đã đánh tiếng sang hỏi ý nhà gái."]
+          }
+        ]
+      },
+      {
+        "ten": "Chơi",
+        "dinh_nghia": "Chơi một trò chơi, một môn thể thao (nhất là môn có đánh, đẩy quả bóng hay quân cờ).",
+        "vi_du": ["đánh cờ", "đánh bài", "đánh cầu lông", "đánh bóng bàn"],
+        "cau": ["Chiều nào hai ông cũng ra công viên đánh cờ."],
+        "dong_nghia": ["chơi"]
+      },
+      {
+        "ten": "Thao tác bằng tay",
+        "dinh_nghia": "Làm một thao tác lặp đi lặp lại bằng tay để chế biến, làm sạch hoặc tạo ra cái gì.",
+        "nghia_con": [
+          {
+            "dinh_nghia": "Khuấy, trộn mạnh.",
+            "vi_du": ["đánh trứng", "đánh bột", "đánh kem"],
+            "dong_nghia": ["khuấy", "đảo"]
+          },
+          {
+            "dinh_nghia": "Chà xát cho sạch, cho bóng; thoa lên.",
+            "vi_du": ["đánh răng", "đánh giày", "đánh bóng", "đánh phấn"],
+            "dong_nghia": ["chải", "chà", "thoa"]
+          },
+          {
+            "dinh_nghia": "Tạo ra chữ, số, dấu.",
+            "vi_du": ["đánh máy", "đánh vần", "đánh số trang", "đánh dấu"],
+            "cau": ["Bé đang tập đánh vần từng chữ."]
+          }
+        ]
+      },
+      {
+        "ten": "Bắt thủy sản",
+        "dinh_nghia": "Bắt cá, tôm bằng lưới, chài và các dụng cụ khác.",
+        "vi_du": ["đánh cá", "đánh lưới", "đánh bắt xa bờ"],
+        "cau": ["Thuyền đi đánh cá từ tối, sáng sớm mới về."],
+        "dong_nghia": ["bắt", "đánh bắt"]
+      },
+      {
+        "ten": "Đưa, lùa đi",
+        "dinh_nghia": "Làm cho xe, con vật di chuyển tới một chỗ.",
+        "nhan": ["khẩu ngữ"],
+        "vi_du": ["đánh xe vào sân", "đánh trâu ra đồng"],
+        "dong_nghia": ["lái", "lùa"]
+      },
+      {
+        "ten": "Lỡ làm xảy ra",
+        "dinh_nghia": "Đặt trước một động từ chỉ kết quả: làm cho việc không mong muốn xảy ra, thường do vô ý.",
+        "mau": "đánh + rơi, mất, vỡ, đổ...",
+        "vi_du": ["đánh rơi", "đánh mất", "đánh vỡ", "đánh đổ"],
+        "cau": ["Tôi đánh rơi chìa khóa ở đâu đó trên đường về."],
+        "dong_nghia": ["làm rơi", "làm mất"]
+      },
+      {
+        "ten": "Áp khoản phải nộp",
+        "dinh_nghia": "Đặt ra và thu một khoản phải nộp.",
+        "vi_du": ["đánh thuế", "đánh phí"],
+        "cau": ["Nhiều nước đánh thuế cao vào thuốc lá."],
+        "dong_nghia": ["áp", "thu"]
+      },
+      {
+        "ten": "Làm một bữa cho thỏa",
+        "dinh_nghia": "Ăn, uống, ngủ một chặp cho thỏa.",
+        "nhan": ["khẩu ngữ"],
+        "vi_du": ["đánh một giấc", "đánh chén", "đánh một bữa no"],
+        "cau": ["Trưa nay về đánh một giấc cho đã."],
+        "dong_nghia": ["làm"]
+      }
+    ],
+    "ket_hop": [
+      { "cum": "đánh giá", "giai_thich": "Nhận định giá trị, mức độ của người hay việc." },
+      { "cum": "đánh đổi", "giai_thich": "Bỏ cái này để lấy cái kia, thường phải trả giá." },
+      { "cum": "đánh lừa", "giai_thich": "Làm cho người khác tin vào điều không thật." },
+      { "cum": "đánh liều", "giai_thich": "Liều làm, dù biết có thể không hay." },
+      { "cum": "đánh bạo", "giai_thich": "Mạnh dạn làm điều mình còn e ngại." }
+    ],
+    "thanh_ngu": [
+      { "cau": "Đánh trống lảng", "giai_thich": "Cố tình lái sang chuyện khác để tránh chuyện đang nói." },
+      { "cau": "Đánh trống bỏ dùi", "giai_thich": "Làm nửa chừng rồi bỏ dở, không theo tới cùng." },
+      { "cau": "Đánh rắn phải đánh dập đầu", "giai_thich": "Trị cái xấu thì phải trị tận gốc." },
+      { "cau": "Đánh bùn sang ao", "giai_thich": "Chuyển cái xấu từ chỗ này sang chỗ khác, rốt cuộc chẳng được việc gì." },
+      { "cau": "Đánh kẻ chạy đi, không ai đánh người chạy lại", "giai_thich": "Người biết lỗi quay về thì nên tha thứ." }
+    ],
+    "da_duyet": false,
+    "cap_nhat": "2026-12-12"
+  },
+  {
+    "id": "gd-chay",
+    "dang": "da_nghia",
+    "tu": "chạy",
+    "tu_loai": "động từ",
+    "y_chung": "Gốc là di chuyển nhanh bằng chân. Nghĩa mở sang sự vận hành của xe, máy (xe chạy, đồng hồ chạy), sự trải dài theo một hướng (con đường chạy dọc bờ sông), việc tránh xa điều nguy hiểm, và sự lo toan gấp gáp để có được điều gì (chạy tiền, chạy chữa).",
+    "nghia": [
+      {
+        "ten": "Di chuyển nhanh bằng chân",
+        "dinh_nghia": "Di chuyển nhanh bằng chân, có lúc cả hai chân đều không chạm đất.",
+        "vi_du": ["chạy bộ", "chạy thi", "chạy theo xe buýt"],
+        "cau": ["Sáng nào ông cũng chạy bộ quanh hồ."],
+        "dong_nghia": ["phóng", "chạy vụt"]
+      },
+      {
+        "ten": "Vận hành",
+        "dinh_nghia": "Xe, tàu hoặc máy móc di chuyển, hoạt động.",
+        "nghia_con": [
+          {
+            "dinh_nghia": "(Xe, tàu) đi lại, đi theo một tuyến.",
+            "vi_du": ["xe chạy", "tàu chạy tuyến Bắc – Nam"],
+            "cau": ["Xe buýt chạy mười lăm phút một chuyến."]
+          },
+          {
+            "dinh_nghia": "(Máy móc, chương trình) hoạt động.",
+            "vi_du": ["đồng hồ chạy", "máy chạy êm", "chạy thử", "chạy chương trình"],
+            "cau": ["Đồng hồ hết pin nên không chạy nữa."],
+            "dong_nghia": ["hoạt động", "vận hành"]
+          }
+        ]
+      },
+      {
+        "ten": "Tránh xa điều nguy hiểm",
+        "dinh_nghia": "Rời đi nhanh để tránh một điều nguy hiểm.",
+        "vi_du": ["chạy giặc", "chạy lũ", "chạy bão", "chạy trốn"],
+        "cau": ["Hồi ấy cả làng phải chạy lũ lên núi."],
+        "dong_nghia": ["trốn", "lánh", "tránh"]
+      },
+      {
+        "ten": "Lo toan cho được",
+        "dinh_nghia": "Lo liệu gấp gáp, tìm mọi cách để có được hay giải quyết được một việc.",
+        "nghia_con": [
+          {
+            "dinh_nghia": "Lo kiếm cho đủ cái cần.",
+            "vi_du": ["chạy gạo", "chạy tiền", "chạy ăn từng bữa"],
+            "cau": ["Cuối năm anh phải chạy tiền trả nợ."],
+            "dong_nghia": ["xoay", "lo"]
+          },
+          {
+            "dinh_nghia": "Lo lót, xin xỏ để có được điều không chính đáng.",
+            "nhan": ["chê"],
+            "vi_du": ["chạy chức", "chạy án", "chạy điểm"],
+            "cau": ["Chuyện chạy điểm làm mất đi ý nghĩa của kỳ thi."],
+            "dong_nghia": ["chạy chọt", "lo lót"]
+          }
+        ]
+      },
+      {
+        "ten": "Trải dài theo một hướng",
+        "dinh_nghia": "Kéo dài, trải theo một hướng nào đó.",
+        "vi_du": ["đường chạy dọc bờ sông", "dãy núi chạy theo hướng tây bắc", "đường viền chạy quanh mép áo"],
+        "cau": ["Con đường chạy dọc bờ sông, đi buổi chiều rất mát."],
+        "dong_nghia": ["chạy dài", "trải"]
+      },
+      {
+        "ten": "Trôi chảy, đắt hàng",
+        "dinh_nghia": "Diễn ra trôi chảy; (hàng) bán được nhanh.",
+        "nhan": ["khẩu ngữ"],
+        "vi_du": ["hàng bán chạy", "công việc chạy đều"],
+        "cau": ["Mẫu áo này bán chạy nhất tháng."],
+        "dong_nghia": ["trôi chảy", "đắt hàng"]
+      },
+      {
+        "ten": "Đi lại để làm việc",
+        "dinh_nghia": "Đi lại liên tục, nhiều nơi để làm một việc.",
+        "nhan": ["khẩu ngữ"],
+        "vi_du": ["chạy sô", "chạy việc vặt", "chạy bàn"],
+        "cau": ["Cuối tuần ca sĩ chạy sô ba nơi."]
+      }
+    ],
+    "ket_hop": [
+      { "cum": "chạy chữa", "giai_thich": "Tìm mọi cách chữa bệnh cho người ốm." },
+      { "cum": "chạy chọt", "giai_thich": "(Khẩu ngữ, chê) lo lót, nhờ vả để được việc.", "nghia": 4 },
+      { "cum": "chạy tội", "giai_thich": "Tìm cách để thoát tội." },
+      { "cum": "chạy đua", "giai_thich": "Ganh đua nhau cho hơn: \"chạy đua vũ trang\"." },
+      { "cum": "chạy theo", "giai_thich": "Đuổi theo cái bề ngoài, không bền: \"chạy theo thành tích\", \"chạy theo mốt\"." },
+      { "cum": "chạy làng", "giai_thich": "(Khẩu ngữ) bỏ ngang cuộc chơi, quỵt không trả." }
+    ],
+    "thanh_ngu": [
+      { "cau": "Chạy trời không khỏi nắng", "giai_thich": "Không sao tránh được điều đã phải đến.", "nghia": 3 },
+      { "cau": "Chạy ngược chạy xuôi", "giai_thich": "Đi khắp nơi lo toan, vất vả.", "nghia": 4 },
+      { "cau": "Chạy như cờ lông công", "giai_thich": "Chạy đi chạy lại nhiều nơi, vất vả mà không đâu vào đâu." }
+    ],
+    "da_duyet": false,
+    "cap_nhat": "2026-12-12"
+  },
+  {
+    "id": "gd-bat",
+    "dang": "da_nghia",
+    "tu": "bắt",
+    "tu_loai": "động từ",
+    "y_chung": "Gốc là nắm lấy, giữ lấy một vật đang di động. Từ đó là giữ người lại, đón lấy (bắt xe, bắt sóng), nối hai vật vào nhau (bắt vít), buộc người khác phải làm theo, và cả việc vật tự \"giữ\" lấy lửa, màu, bụi.",
+    "nghia": [
+      {
+        "ten": "Nắm, giữ lấy",
+        "dinh_nghia": "Nắm, giữ lấy một vật, con vật đang di động.",
+        "vi_du": ["bắt bóng", "bắt cá", "bắt chuột", "bắt sâu"],
+        "cau": ["Thủ môn bắt gọn quả bóng."],
+        "dong_nghia": ["chụp", "tóm"]
+      },
+      {
+        "ten": "Giữ người lại",
+        "dinh_nghia": "Giữ người lại, không cho tự do đi lại.",
+        "vi_du": ["bắt kẻ trộm", "bắt giam", "bị bắt"],
+        "cau": ["Kẻ gian bị bắt ngay tại chợ."],
+        "dong_nghia": ["bắt giữ", "tóm"]
+      },
+      {
+        "ten": "Đón, nhận lấy",
+        "dinh_nghia": "Đón lấy, nhận lấy cái đang tới.",
+        "nghia_con": [
+          {
+            "dinh_nghia": "Đón phương tiện để đi.",
+            "vi_du": ["bắt xe", "bắt taxi", "bắt tàu"],
+            "cau": ["Trời mưa, khó bắt taxi lắm."],
+            "dong_nghia": ["đón", "gọi"]
+          },
+          {
+            "dinh_nghia": "Thu được tín hiệu; nhận ra nhịp, ý.",
+            "vi_du": ["bắt sóng", "bắt mạch", "bắt nhịp"],
+            "cau": ["Ở trong hầm điện thoại không bắt sóng."]
+          }
+        ]
+      },
+      {
+        "ten": "Nối, gắn vào",
+        "dinh_nghia": "Nối, gắn hai vật vào nhau.",
+        "vi_du": ["bắt vít", "bắt điện", "bắt cầu", "bắt ống nước"],
+        "cau": ["Thợ đang bắt điện cho căn nhà mới."],
+        "dong_nghia": ["lắp", "nối"]
+      },
+      {
+        "ten": "Buộc phải làm",
+        "dinh_nghia": "Buộc người khác phải làm theo ý mình.",
+        "mau": "bắt + người + làm gì",
+        "vi_du": ["bắt học", "bắt đền", "bắt phạt"],
+        "cau": ["Mẹ bắt con ăn hết bát cơm mới được đi chơi."],
+        "dong_nghia": ["buộc", "ép"]
+      },
+      {
+        "ten": "Dễ nhận lấy và giữ lại",
+        "dinh_nghia": "(Vật) dễ nhận lấy và giữ lại lửa, màu, bụi...",
+        "vi_du": ["bắt lửa", "bắt màu", "bắt bụi"],
+        "cau": ["Áo màu tối dễ bắt bụi."],
+        "dong_nghia": ["ăn"],
+        "phan_biet": "\"Bắt màu\" cũng nói \"ăn màu\"; ở đây \"bắt\" và \"ăn\" gần nghĩa nhau."
+      },
+      {
+        "ten": "Mở đầu",
+        "dinh_nghia": "Khởi đầu, mở ra một câu chuyện, một bài hát.",
+        "vi_du": ["bắt chuyện", "bắt giọng", "bắt nhịp bài hát"],
+        "cau": ["Cậu ngượng mãi mới dám bắt chuyện với cô bạn mới."],
+        "dong_nghia": ["mở đầu", "khơi"]
+      },
+      {
+        "ten": "Tìm ra lỗi",
+        "dinh_nghia": "Tìm ra, chỉ ra lỗi hay sơ hở của người khác.",
+        "vi_du": ["bắt lỗi", "bắt bẻ", "bắt quả tang"],
+        "cau": ["Cô giáo bắt lỗi chính tả rất kỹ."],
+        "dong_nghia": ["soi", "vạch"]
+      }
+    ],
+    "ket_hop": [
+      { "cum": "bắt tay", "giai_thich": "Nắm tay nhau để chào; nghĩa rộng là hợp tác: \"hai công ty bắt tay nhau\"." },
+      { "cum": "bắt tay vào", "giai_thich": "Bắt đầu làm một việc: \"bắt tay vào việc\".", "nghia": 7 },
+      { "cum": "bắt nạt", "giai_thich": "Ỷ thế mạnh mà ức hiếp người yếu hơn." },
+      { "cum": "bắt chước", "giai_thich": "Làm theo y như người khác." },
+      { "cum": "bắt mắt", "giai_thich": "Dễ thu hút cái nhìn: \"bìa sách bắt mắt\"." },
+      { "cum": "bắt bài", "giai_thich": "(Khẩu ngữ) đoán trước được cách làm của người khác." }
+    ],
+    "thanh_ngu": [
+      { "cau": "Bắt cá hai tay", "giai_thich": "Cùng lúc theo đuổi hai đường, rốt cuộc dễ hỏng cả hai.", "nghia": 1 },
+      { "cau": "Bắt chạch đằng đuôi", "giai_thich": "Làm việc không nắm đúng chỗ chính nên khó thành." },
+      { "cau": "Bắt khoan bắt nhặt", "giai_thich": "Khắt khe, bắt bẻ từng chút một.", "nghia": 8 }
+    ],
+    "da_duyet": false,
+    "cap_nhat": "2026-12-12"
+  },
+  {
+    "id": "gd-di",
+    "dang": "da_nghia",
+    "tu": "đi",
+    "tu_loai": "động từ",
+    "y_chung": "Gốc là di chuyển bằng chân với tốc độ bình thường. Từ đó là mọi sự rời chỗ tới nơi khác, việc theo một hướng, một cách làm, và cả sự ra đi khỏi cõi đời. Đứng sau động từ hoặc cuối câu, \"đi\" còn chỉ sự xa dần, giảm dần, hoặc lời giục.",
+    "nghia": [
+      {
+        "ten": "Bước đi",
+        "dinh_nghia": "Di chuyển bằng chân với tốc độ bình thường.",
+        "vi_du": ["đi bộ", "đi chân đất", "bé tập đi"],
+        "cau": ["Bé mới một tuổi đã tập đi."],
+        "dong_nghia": ["bước"]
+      },
+      {
+        "ten": "Đến nơi khác",
+        "dinh_nghia": "Rời chỗ để đến một nơi khác hoặc để làm một việc, bằng bất cứ cách nào.",
+        "vi_du": ["đi chợ", "đi học", "đi làm", "đi xe máy", "đi Hà Nội"],
+        "cau": ["Sáng mai tôi đi Hà Nội bằng tàu."],
+        "dong_nghia": ["tới", "sang", "ra"]
+      },
+      {
+        "ten": "Mang vào chân, tay",
+        "dinh_nghia": "Mang giày, dép, tất, găng.",
+        "vi_du": ["đi giày", "đi dép", "đi tất"],
+        "cau": ["Trời lạnh nhớ đi tất cho ấm."],
+        "dong_nghia": ["mang"],
+        "phan_biet": "Miền Bắc hay nói \"đi giày\", miền Nam hay nói \"mang giày\"."
+      },
+      {
+        "ten": "Theo một nước, một hướng",
+        "dinh_nghia": "Thực hiện một bước trong ván cờ; theo một hướng, một cách làm.",
+        "nghia_con": [
+          {
+            "dinh_nghia": "Thực hiện một nước trong ván cờ, ván bài.",
+            "vi_du": ["đi quân", "đi nước xe", "đến lượt ai đi"],
+            "cau": ["Anh đi nước này thì mất con mã."]
+          },
+          {
+            "dinh_nghia": "Chọn và theo một hướng, một cách làm.",
+            "vi_du": ["đi đúng hướng", "đi đường tắt", "đi trước thời đại"],
+            "cau": ["Dự án đang đi đúng hướng."],
+            "dong_nghia": ["theo"]
+          }
+        ]
+      },
+      {
+        "ten": "Mất (nói tránh)",
+        "dinh_nghia": "Chết; cách nói tránh cho nhẹ nhàng.",
+        "nhan": ["nói tránh"],
+        "vi_du": ["ông cụ đi rồi", "đi thanh thản"],
+        "cau": ["Bà đi thanh thản trong giấc ngủ."],
+        "dong_nghia": ["mất", "qua đời", "khuất núi"]
+      },
+      {
+        "ten": "Tặng khi có việc",
+        "dinh_nghia": "Đưa tiền, quà mừng hay phúng viếng khi có việc hiếu, việc hỷ.",
+        "nhan": ["khẩu ngữ"],
+        "vi_du": ["đi phong bì", "đi tiền mừng", "đi đám cưới"],
+        "cau": ["Đám cưới đồng nghiệp, mỗi người đi một phong bì."],
+        "dong_nghia": ["mừng", "biếu"]
+      },
+      {
+        "ten": "Hợp với nhau",
+        "dinh_nghia": "(Hai thứ) hợp nhau khi đặt cạnh nhau.",
+        "nhan": ["khẩu ngữ"],
+        "mau": "A đi với B",
+        "vi_du": ["áo này đi với quần jean", "hai màu không đi với nhau"],
+        "cau": ["Đôi giày nâu đi với bộ vest xám rất đẹp."],
+        "dong_nghia": ["hợp", "ăn"]
+      },
+      {
+        "ten": "Xa dần, giảm dần",
+        "tu_loai": "phụ từ",
+        "dinh_nghia": "Đặt sau động từ, tính từ: chỉ sự rời xa, giảm bớt, hoặc chuyển sang trạng thái kém hơn.",
+        "mau": "động từ, tính từ + đi",
+        "vi_du": ["gầy đi", "nhạt đi", "bớt đi", "quên đi"],
+        "cau": ["Sau trận ốm, anh gầy đi trông thấy."],
+        "phan_biet": "Ngược với \"lên\": \"béo lên\", \"đẹp lên\" là đổi theo hướng tăng, \"gầy đi\", \"xấu đi\" là đổi theo hướng giảm."
+      },
+      {
+        "ten": "Giục, khuyên",
+        "tu_loai": "trợ từ",
+        "dinh_nghia": "Đặt cuối câu: giục, khuyên hoặc ra lệnh một cách nhẹ nhàng.",
+        "vi_du": ["ăn đi", "ngủ đi con", "đi đi"],
+        "cau": ["Muộn rồi, con ngủ đi."],
+        "dong_nghia": ["nào", "nhé"]
+      }
+    ],
+    "ket_hop": [
+      { "cum": "đi đời", "giai_thich": "(Khẩu ngữ) hỏng, tiêu tan: \"cái điện thoại đi đời rồi\"." },
+      { "cum": "đi đêm", "giai_thich": "Thỏa thuận ngầm, làm việc lén lút với nhau." },
+      { "cum": "đi lại", "giai_thich": "Qua lại thăm nhau, có quan hệ với nhau." },
+      { "cum": "đi đứng", "giai_thich": "Cách đi, dáng đi: \"đi đứng cẩn thận\"." },
+      { "cum": "đi tắt đón đầu", "giai_thich": "Bỏ qua bước trung gian để theo kịp cái mới nhất.", "nghia": 4 }
+    ],
+    "thanh_ngu": [
+      { "cau": "Đi một ngày đàng, học một sàng khôn", "giai_thich": "Đi nhiều nơi thì hiểu biết thêm nhiều.", "nghia": 2 },
+      { "cau": "Đi đêm lắm có ngày gặp ma", "giai_thich": "Làm việc mờ ám mãi thì có ngày bị lộ." },
+      { "cau": "Đi guốc trong bụng", "giai_thich": "Hiểu thấu ý nghĩ của người khác." },
+      { "cau": "Đi với Bụt mặc áo cà sa, đi với ma mặc áo giấy", "giai_thich": "Gặp người nào thì đổi cách cư xử cho hợp người ấy." }
+    ],
+    "luu_y": [
+      "Nghĩa 8 và 9 là cách dùng ngữ pháp: \"đi\" không còn chỉ sự di chuyển mà chỉ chiều thay đổi hoặc lời giục."
+    ],
+    "da_duyet": false,
+    "cap_nhat": "2026-12-12"
+  },
+  {
+    "id": "gd-nang",
+    "dang": "da_nghia",
+    "tu": "nặng",
+    "tu_loai": "tính từ",
+    "y_chung": "Gốc là có trọng lượng lớn, khó nhấc lên. Từ đó là mọi thứ \"đè\" lên người: mức độ cao (bệnh nặng), việc tốn sức, cảm giác khó chịu (nặng đầu), tình cảm gắn bó (nặng tình), lời nói gay gắt (nặng lời).",
+    "nghia": [
+      {
+        "ten": "Có trọng lượng lớn",
+        "dinh_nghia": "Có trọng lượng lớn, khó nhấc lên, khó mang đi.",
+        "vi_du": ["va li nặng", "gánh nặng", "nặng bao nhiêu cân"],
+        "cau": ["Thùng sách nặng quá, hai người khiêng mới nổi."],
+        "dong_nghia": ["nặng trịch", "nặng như chì"]
+      },
+      {
+        "ten": "Nghiêm trọng",
+        "dinh_nghia": "(Bệnh, lỗi, thiệt hại, hình phạt) ở mức cao, nghiêm trọng.",
+        "vi_du": ["ốm nặng", "lỗi nặng", "phạt nặng", "vết thương nặng"],
+        "cau": ["Ông bị ốm nặng, phải nằm viện cả tháng."],
+        "dong_nghia": ["nghiêm trọng", "trầm trọng"]
+      },
+      {
+        "ten": "Tốn sức, vất vả",
+        "dinh_nghia": "(Công việc) đòi hỏi nhiều sức lực, vất vả.",
+        "vi_du": ["việc nặng", "lao động nặng", "bài tập nặng"],
+        "cau": ["Bác sĩ dặn ông không được làm việc nặng."],
+        "dong_nghia": ["nặng nhọc", "vất vả"]
+      },
+      {
+        "ten": "Gây khó chịu",
+        "dinh_nghia": "Gây cảm giác khó chịu cho giác quan hoặc cơ thể.",
+        "nghia_con": [
+          {
+            "dinh_nghia": "(Mùi, vị) gắt, nồng, khó chịu.",
+            "vi_du": ["mùi nặng", "rượu nặng", "thuốc lá nặng"],
+            "dong_nghia": ["nồng", "gắt"]
+          },
+          {
+            "dinh_nghia": "(Cơ thể) có cảm giác nặng nề, không thoải mái; (giác quan) kém đi.",
+            "vi_du": ["nặng đầu", "nặng bụng", "nặng tai"],
+            "cau": ["Ăn tối muộn nên sáng dậy thấy nặng bụng."]
+          }
+        ]
+      },
+      {
+        "ten": "Gắn bó sâu",
+        "dinh_nghia": "Có tình cảm sâu, gắn bó khó dứt.",
+        "vi_du": ["nặng tình", "nặng lòng", "nặng nghĩa"],
+        "cau": ["Xa quê đã lâu mà chị vẫn nặng lòng với làng cũ."],
+        "dong_nghia": ["sâu nặng", "thắm thiết"]
+      },
+      {
+        "ten": "Thiên lệch về",
+        "dinh_nghia": "Thiên về, chú trọng quá mức vào một mặt (thường là lời chê).",
+        "nhan": ["chê"],
+        "mau": "nặng (về) + mặt nào đó",
+        "vi_du": ["nặng về lý thuyết", "nặng hình thức", "nặng thành tích"],
+        "cau": ["Chương trình học còn nặng về lý thuyết, ít thực hành."],
+        "dong_nghia": ["thiên về", "sa vào"]
+      },
+      {
+        "ten": "Gay gắt",
+        "dinh_nghia": "(Lời nói) gay gắt, làm người nghe khó chịu, tổn thương.",
+        "vi_du": ["nặng lời", "nói nặng", "câu nói nặng"],
+        "cau": ["Lúc giận anh lỡ nặng lời với vợ."],
+        "dong_nghia": ["gay gắt", "nặng nề"]
+      },
+      {
+        "ten": "Giọng đậm vùng miền",
+        "dinh_nghia": "(Giọng nói) mang đậm sắc thái một vùng, người vùng khác nghe khó.",
+        "vi_du": ["giọng nặng", "nặng giọng địa phương"],
+        "cau": ["Ông nói giọng nặng, mới nghe tôi chưa hiểu hết."],
+        "dong_nghia": ["đặc giọng"]
+      }
+    ],
+    "ket_hop": [
+      { "cum": "nặng nề", "giai_thich": "Nặng và chậm chạp; nghĩa rộng là nghiêm trọng hoặc gây khó chịu: \"thiệt hại nặng nề\", \"không khí nặng nề\"." },
+      { "cum": "nặng nhọc", "giai_thich": "Vất vả, tốn nhiều sức.", "nghia": 3 },
+      { "cum": "nặng lãi", "giai_thich": "Lãi suất cao: \"cho vay nặng lãi\"." },
+      { "cum": "nặng nợ", "giai_thich": "Mắc nợ nhiều; nghĩa rộng là còn vướng một mối ràng buộc, một món nợ ân tình." },
+      { "cum": "nặng gánh", "giai_thich": "Phải gánh vác nhiều việc, nhiều trách nhiệm." }
+    ],
+    "da_duyet": false,
+    "cap_nhat": "2026-12-12"
+  },
+  {
+    "id": "gd-ngot",
+    "dang": "da_nghia",
+    "tu": "ngọt",
+    "tu_loai": "tính từ",
+    "y_chung": "Gốc là vị của đường, mật. Từ đó \"ngọt\" chỉ những gì dễ chịu, êm và trơn tru: món ăn đậm đà, nước không mặn, lời nói dịu, âm thanh êm, nhát cắt gọn, và cả cái rét thấm dần.",
+    "nghia": [
+      {
+        "ten": "Vị đường, mật",
+        "dinh_nghia": "Có vị như vị của đường, mật.",
+        "vi_du": ["cam ngọt", "chè ngọt", "bánh ngọt"],
+        "cau": ["Xoài chín cây ngọt lịm."],
+        "dong_nghia": ["ngọt lịm", "ngọt ngào"]
+      },
+      {
+        "ten": "Đậm đà, ngon",
+        "dinh_nghia": "(Món ăn) có vị ngon đậm đà tự nhiên của thịt, xương, rau, không phải vị đường.",
+        "vi_du": ["nước dùng ngọt", "canh ngọt"],
+        "cau": ["Nồi nước dùng hầm xương cả đêm nên rất ngọt."],
+        "dong_nghia": ["đậm đà", "ngọt nước"]
+      },
+      {
+        "ten": "Không mặn",
+        "dinh_nghia": "(Nước) không mặn, khác với nước biển.",
+        "vi_du": ["nước ngọt", "cá nước ngọt", "hồ nước ngọt"],
+        "cau": ["Vùng ven biển mùa khô thiếu nước ngọt."]
+      },
+      {
+        "ten": "Dịu dàng, dễ nghe",
+        "dinh_nghia": "(Lời nói, cách cư xử) dịu dàng, dễ nghe, dễ làm người khác xuôi lòng.",
+        "vi_du": ["nói ngọt", "dỗ ngọt", "ngọt giọng"],
+        "cau": ["Mẹ dỗ ngọt mãi bé mới chịu uống thuốc."],
+        "dong_nghia": ["dịu dàng", "ngọt ngào"],
+        "phan_biet": "Có khi mang ý chê: lời ngọt để dụ dỗ, lấy lòng (\"ngọt nhạt\", \"đường mật\")."
+      },
+      {
+        "ten": "Êm tai",
+        "dinh_nghia": "(Âm thanh) êm, trong, dễ nghe.",
+        "vi_du": ["giọng hát ngọt", "tiếng đàn ngọt"],
+        "cau": ["Cô ca sĩ có chất giọng ngọt và trong."],
+        "dong_nghia": ["êm", "trong trẻo"]
+      },
+      {
+        "ten": "Gọn, trơn tru",
+        "dinh_nghia": "(Nhát cắt, động tác) gọn, trơn tru, không vấp váp.",
+        "vi_du": ["dao sắc ngọt", "cắt ngọt", "cú sút ngọt"],
+        "cau": ["Con dao mới mài, thái thịt ngọt xớt."],
+        "dong_nghia": ["ngọt xớt", "gọn"]
+      },
+      {
+        "ten": "Rét thấm dần",
+        "dinh_nghia": "(Cái rét) se sắt, thấm dần vào người mà không dữ dội.",
+        "vi_du": ["rét ngọt", "lạnh ngọt"],
+        "cau": ["Sáng nay trời rét ngọt, ra đường phải quàng khăn."],
+        "dong_nghia": ["se lạnh"],
+        "phan_biet": "Khác \"rét căm căm\" (buốt, dữ dội): rét ngọt là se lạnh, thấm dần."
+      }
+    ],
+    "ket_hop": [
+      { "cum": "ngọt ngào", "giai_thich": "Ngọt và dễ chịu; thường dùng cho tình cảm, lời nói." },
+      { "cum": "ngọt nhạt", "giai_thich": "Lời nói ngọt bề ngoài để dụ dỗ, lấy lòng.", "nghia": 4 },
+      { "cum": "ngọt xớt", "giai_thich": "(Khẩu ngữ) trơn tru, dễ dàng; cũng nói về lời nói ngọt mà trơn: \"nói ngọt xớt\".", "nghia": 6 },
+      { "cum": "ngọt lịm", "giai_thich": "Ngọt đậm, ngọt như tan ra.", "nghia": 1 }
+    ],
+    "thanh_ngu": [
+      { "cau": "Mật ngọt chết ruồi", "giai_thich": "Lời ngon ngọt dễ khiến người cả tin mắc lừa.", "nghia": 4 },
+      { "cau": "Chia ngọt sẻ bùi", "giai_thich": "Cùng nhau chia sẻ những gì mình có, gắn bó với nhau." },
+      { "cau": "Đắng cay ngọt bùi", "giai_thich": "Đủ mọi nỗi vui buồn, sướng khổ trong đời." }
+    ],
+    "luu_y": [
+      "\"Nước ngọt\" có hai nghĩa: đồ uống có đường (nghĩa 1) và nước không mặn (nghĩa 3).",
+      "\"Ngọt xớt\" ở nghĩa 6 là khẩu ngữ, không nên dùng trong văn viết trang trọng."
+    ],
+    "da_duyet": false,
+    "cap_nhat": "2026-12-12"
+  }
+]

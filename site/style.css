@@ -677,3 +677,37 @@ textarea.export { font-family: ui-monospace, 'SFMono-Regular', Menlo, Consolas, 
 @media (prefers-reduced-motion: reduce) {
   * { transition: none !important; scroll-behavior: auto !important; }
 }
+
+/* ---------- Tiếng Việt giàu đẹp ---------- */
+.gd-map { margin: 4px 0 8px; }
+.gd-map ol { margin: 8px 0 0; padding-left: 1.6em; columns: 2 220px; column-gap: 24px; }
+.gd-map li { margin: 0 0 6px; break-inside: avoid; }
+.gd-map li::marker { color: var(--ink-faint); font-variant-numeric: tabular-nums; }
+.gd-map .link-btn { font: inherit; text-align: left; padding: 2px 0; }
+.gd-sense .sense-def { margin-bottom: 12px; }
+.gd-num { color: var(--accent); }
+.gd-tags { display: inline-flex; flex-wrap: wrap; gap: 4px; margin: 6px 0 0; vertical-align: middle; }
+.gd-label {
+  display: inline-block; margin-right: 6px; font-size: 0.6875rem; font-weight: 600;
+  letter-spacing: 0.12em; text-transform: uppercase; color: var(--ink-faint);
+}
+.gd-mau { margin: 0 0 8px; color: var(--ink-soft); }
+.gd-ex { display: flex; flex-wrap: wrap; gap: 4px 6px; list-style: none; margin: 0 0 8px; padding: 0; }
+.gd-ex li {
+  padding: 2px 10px; border: 1px solid var(--rule-strong); border-radius: 16px;
+  background: var(--paper); font-size: 0.9375rem;
+}
+.gd-sense .example { margin: 0 0 4px; }
+.gd-syn { display: flex; flex-wrap: wrap; align-items: center; gap: 4px; margin: 10px 0 0; }
+.gd-sub { margin: 10px 0 0; padding-left: 1.6em; list-style: lower-alpha; }
+.gd-sub > li { margin: 0 0 14px; }
+.gd-sub > li::marker { color: var(--ink-faint); }
+.gd-sub-def { margin: 0 0 6px; }
+.gd-note { margin: 12px 0 8px; padding-left: 10px; border-left: 2px solid var(--rule-strong); color: var(--ink-soft); font-size: 0.9375rem; }
+.gd-phrases { margin: 8px 0 0; }
+.gd-phrases > div { padding: 8px 0; border-top: 1px solid var(--rule); }
+.gd-phrases > div:first-child { border-top: 0; padding-top: 0; }
+.gd-phrases dt { display: flex; align-items: center; gap: 2px; font-weight: 600; }
+.gd-phrases dd { margin: 0; color: var(--ink-soft); }
+.gd-to { font-size: 0.875rem; white-space: nowrap; }
+.gd-doi-chieu { margin: 0 0 18px; }

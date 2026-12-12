@@ -581,3 +581,148 @@ export function loiTuTeWarnings(entry) {
   if (!loiDapCopy(entry.loi_dap)) out.push({ truong: 'loi_dap', loi: 'lời đáp chỉ có lời dẫn trong ngoặc tròn, không có câu nói nào để sao chép.' });
   return out;
 }
+
+/* ---------- Tiếng Việt giàu đẹp (data/giau-dep/*.json) ---------- */
+
+/** Các dạng mục của phần Tiếng Việt giàu đẹp (để ngỏ, sau này thêm dạng mới ở đây). */
+export const DANG_GD = {
+  da_nghia: 'Từ đa nghĩa',
+};
+
+/** id dành riêng cho đường dẫn #/gd/tim/..., không dùng làm id mục. */
+const GD_RESERVED_IDS = ['tim'];
+
+/**
+ * Kiểm tra một mục Tiếng Việt giàu đẹp theo schema/giau-dep.schema.json.
+ * Trả về mảng lỗi dạng { truong, loi }; mảng rỗng nghĩa là hợp lệ.
+ */
+export function validateGiauDep(entry) {
+  const errors = [];
+  const err = (truong, loi) => errors.push({ truong, loi });
+  const isObj = (v) => v !== null && typeof v === 'object' && !Array.isArray(v);
+  const join = (path, key) => (path ? `${path}.${key}` : key);
+  const checkKeys = (obj, path, allowed) => {
+    for (const k of Object.keys(obj)) {
+      if (!allowed.includes(k)) err(join(path, k), `trường lạ, không có trong schema (các trường hợp lệ: ${allowed.join(', ')}). Kiểm tra lỗi gõ tên trường.`);
+    }
+  };
+  const str = (obj, key, path, required) => {
+    const p = join(path, key);
+    if (!(key in obj)) { if (required) err(p, 'thiếu trường bắt buộc.'); return false; }
+    const v = obj[key];
+    if (typeof v !== 'string') { err(p, `phải là chuỗi, đang là ${typeName(v)}.`); return false; }
+    if (!v.trim()) { err(p, 'không được để trống.'); return false; }
+    return true;
+  };
+  const arr = (obj, key, path, required, minItems = 0, why = '') => {
+    const p = join(path, key);
+    if (!(key in obj)) { if (required) err(p, `thiếu trường bắt buộc${why}.`); return null; }
+    const v = obj[key];
+    if (!Array.isArray(v)) { err(p, `phải là mảng, đang là ${typeName(v)}.`); return null; }
+    if (v.length < minItems) { err(p, `phải có ít nhất ${minItems} phần tử${why}.`); return null; }
+    return v;
+  };
+  const strArray = (obj, key, path, { required = false, minItems = 0, pattern, patternMsg } = {}) => {
+    const list = arr(obj, key, path, required, minItems);
+    if (!list) return;
+    const p = join(path, key);
+    const seen = new Set();
+    list.forEach((v, i) => {
+      if (typeof v !== 'string') return err(`${p}[${i}]`, `phải là chuỗi, đang là ${typeName(v)}.`);
+      if (!v.trim()) return err(`${p}[${i}]`, 'không được để trống.');
+      if (pattern && !pattern.test(v)) err(`${p}[${i}]`, patternMsg);
+      if (seen.has(v)) err(`${p}[${i}]`, `giá trị "${v}" bị lặp.`);
+      seen.add(v);
+    });
+  };
+  /** Một nghĩa (lớn hoặc con): định nghĩa, nhãn, mẫu kết hợp, ví dụ, câu ví dụ. */
+  const sense = (n, p, big) => {
+    if (!isObj(n)) return err(p, `phải là đối tượng, đang là ${typeName(n)}.`);
+    checkKeys(n, p, big
+      ? ['ten', 'dinh_nghia', 'tu_loai', 'nhan', 'mau', 'vi_du', 'cau', 'dong_nghia', 'phan_biet', 'nghia_con']
+      : ['dinh_nghia', 'nhan', 'mau', 'vi_du', 'cau', 'dong_nghia']);
+    if (big) str(n, 'ten', p, true);
+    str(n, 'dinh_nghia', p, true);
+    if (big && 'tu_loai' in n) str(n, 'tu_loai', p, false);
+    strArray(n, 'nhan', p);
+    if ('mau' in n) str(n, 'mau', p, false);
+    const con = big ? arr(n, 'nghia_con', p, false, 2, ' (đã tách nghĩa con thì cần ít nhất 2; chỉ có một thì gộp vào nghĩa lớn)') : null;
+    // Nghĩa lớn có nghĩa con thì ví dụ nằm ở nghĩa con; còn lại phải có ví dụ
+    strArray(n, 'vi_du', p, { required: !con, minItems: con ? 0 : 1 });
+    strArray(n, 'cau', p);
+    strArray(n, 'dong_nghia', p);
+    if (big && 'phan_biet' in n) str(n, 'phan_biet', p, false);
+    if (con) con.forEach((c, j) => sense(c, `${p}.nghia_con[${j}]`, false));
+  };
+  /** Kết hợp cố định, thành ngữ: { <khoa>, giai_thich, nghia? }. */
+  const phrases = (key, khoa, max) => {
+    const list = arr(entry, key, '', false, 1);
+    if (!list) return;
+    list.forEach((x, i) => {
+      const p = `${key}[${i}]`;
+      if (!isObj(x)) return err(p, `phải là đối tượng { "${khoa}": ..., "giai_thich": ... }, đang là ${typeName(x)}.`);
+      checkKeys(x, p, [khoa, 'giai_thich', 'nghia']);
+      str(x, khoa, p, true);
+      str(x, 'giai_thich', p, true);
+      if ('nghia' in x && (!Number.isInteger(x.nghia) || x.nghia < 1 || (max && x.nghia > max))) {
+        err(`${p}.nghia`, `phải là số thứ tự của một nghĩa lớn (1${max ? `–${max}` : ' trở lên'}, không có ngoặc kép), đang là ${JSON.stringify(x.nghia)}.`);
+      }
+    });
+  };
+
+  if (!isObj(entry)) {
+    err('(cả mục)', `mỗi mục phải là một đối tượng { ... }, đang là ${typeName(entry)}.`);
+    return errors;
+  }
+  checkKeys(entry, '', ['id', 'dang', 'tu', 'tu_loai', 'y_chung', 'nghia', 'ket_hop', 'thanh_ngu', 'luu_y', 'doi_chieu', 'lien_quan', 'da_duyet', 'cap_nhat']);
+
+  if (str(entry, 'id', '', true)) {
+    if (!SLUG.test(entry.id)) err('id', `"${entry.id}" không hợp lệ: chỉ dùng chữ thường không dấu, số và dấu "-" (ví dụ "gd-chiu").`);
+    else if (GD_RESERVED_IDS.includes(entry.id)) err('id', `"${entry.id}" là từ dành riêng cho đường dẫn của website, hãy đặt id khác.`);
+  }
+  if (!('dang' in entry)) err('dang', 'thiếu trường bắt buộc.');
+  else if (!(entry.dang in DANG_GD)) err('dang', `phải là ${Object.keys(DANG_GD).map((k) => `"${k}"`).join(', ')}, đang là ${JSON.stringify(entry.dang)}.`);
+
+  str(entry, 'tu', '', true);
+  if ('tu_loai' in entry) str(entry, 'tu_loai', '', false);
+  if ('y_chung' in entry) str(entry, 'y_chung', '', false);
+
+  const daNghia = entry.dang === 'da_nghia';
+  const nghia = arr(entry, 'nghia', '', true, daNghia ? 2 : 1, daNghia ? ' (từ đa nghĩa cần ít nhất 2 nghĩa lớn)' : '');
+  if (nghia) nghia.forEach((n, i) => sense(n, `nghia[${i}]`, true));
+  const max = nghia ? nghia.length : 0;
+  phrases('ket_hop', 'cum', max);
+  phrases('thanh_ngu', 'cau', max);
+
+  strArray(entry, 'luu_y', '');
+  strArray(entry, 'doi_chieu', '');
+  strArray(entry, 'lien_quan', '', {
+    pattern: SLUG,
+    patternMsg: 'phải là id của một mục (chữ thường không dấu, nối bằng "-").',
+  });
+
+  if (!('da_duyet' in entry)) err('da_duyet', 'thiếu trường bắt buộc (dữ liệu chưa rà soát thì ghi false).');
+  else if (typeof entry.da_duyet !== 'boolean') err('da_duyet', `phải là true hoặc false (không có ngoặc kép), đang là ${JSON.stringify(entry.da_duyet)}.`);
+
+  if ('cap_nhat' in entry && str(entry, 'cap_nhat', '', false)) {
+    const ok = DATE.test(entry.cap_nhat) && !Number.isNaN(Date.parse(entry.cap_nhat + 'T00:00:00Z'));
+    if (!ok) err('cap_nhat', `phải là ngày dạng YYYY-MM-DD (ví dụ "2026-12-09"), đang là "${entry.cap_nhat}".`);
+  }
+  return errors;
+}
+
+/** Cảnh báo cho một mục Tiếng Việt giàu đẹp đã hợp lệ. */
+export function giauDepWarnings(entry) {
+  const out = [];
+  const seen = new Map();
+  entry.nghia.forEach((n, i) => {
+    if (n.dinh_nghia.trim().length < 10) out.push({ truong: `nghia[${i}].dinh_nghia`, loi: 'định nghĩa quá ngắn, nên ghi cụ thể hơn.' });
+    const ex = [...(n.vi_du || []), ...(n.nghia_con || []).flatMap((c) => c.vi_du || [])];
+    for (const v of ex) {
+      const k = exactKey(v); // giữ dấu: "đánh đòn" khác "đánh đồn"
+      if (seen.has(k) && seen.get(k) !== i) out.push({ truong: `nghia[${i}].vi_du`, loi: `ví dụ "${v}" đã có ở nghĩa ${seen.get(k) + 1}; một ví dụ chỉ nên minh họa một nghĩa.` });
+      else seen.set(k, i);
+    }
+  });
+  return out;
+}

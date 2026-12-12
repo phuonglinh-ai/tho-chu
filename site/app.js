@@ -1,5 +1,5 @@
 // Thợ Chữ · website tra cứu (JavaScript thuần, chỉ đọc JSON).
-import { normalize, levenshtein, MUC_DO, LOAI, DANG, exactKey, collator, firstLetter, ALPHABET, loiDapParts, loiDapCopy } from './shared.js';
+import { normalize, levenshtein, MUC_DO, LOAI, DANG, exactKey, collator, firstLetter, ALPHABET, loiDapParts, loiDapCopy, DANG_GD } from './shared.js';
 
 const SITE = 'Thợ Chữ';
 const SLOGAN = 'Gọt giũa từng con chữ';
@@ -88,8 +88,27 @@ const SEC = {
     tries: ['từ chối', 'xin lỗi', 'khen'],
     items: [], fields: [], field: '',
   },
+  gd: {
+    key: 'gd',
+    label: 'Tiếng Việt giàu đẹp',
+    home: '#/gd',
+    entryPrefix: '#/gd/',
+    searchPrefix: '#/gd/tim/',
+    intro: 'Một từ, nhiều nghĩa: những từ tiếng Việt quen thuộc mà nghĩa trải rộng, kèm ví dụ, kết hợp cố định và thành ngữ.',
+    searchLabel: 'Tìm từ hoặc một cách nói',
+    placeholder: 'chịu, mua chịu, ăn ảnh…',
+    hint: 'Gõ cả một cách nói (mua chịu, ăn ảnh) cũng tìm được; có dấu hay không dấu đều được.',
+    contentToggle: true,
+    contentHint: '(cả trong câu ví dụ và định nghĩa)',
+    contentWhere: 'trong câu ví dụ và định nghĩa',
+    insideLabel: 'Có trong ví dụ, kết hợp, thành ngữ',
+    filterLabel: 'Lọc theo từ loại',
+    facetName: 'từ loại',
+    tries: ['chịu', 'mua chịu', 'ăn ảnh'],
+    items: [], fields: [], field: '',
+  },
 };
-const SEC_ORDER = ['dn', 'ct', 'ltt'];
+const SEC_ORDER = ['dn', 'ct', 'ltt', 'gd'];
 
 const state = {
   sec: 'dn',          // mục lớn đang xem
@@ -102,6 +121,7 @@ const state = {
   topics: [],         // chủ đề Lời Tử tế, theo thứ tự hiển thị
   topicById: new Map(),
   openTopics: new Set(), // chủ đề đang mở trong danh mục Lời Tử tế
+  gdByKey: new Map(), // khóa chuẩn hóa của từ → mục Tiếng Việt giàu đẹp
   query: '',          // chuỗi đang tìm
   rendered: null,     // hash đã hiển thị gần nhất
   cameFromList: false,
@@ -378,12 +398,13 @@ function addFacets(s, items) {
 }
 
 async function loadData() {
-  const [words, index, ct, ltt] = await Promise.all([
+  const [words, index, ct, ltt, gd] = await Promise.all([
     getJson('data/words.json'),
     getJson('data/search-index.json'),
     // Bản build cũ chưa có phần chính tả thì coi như rỗng
     getJson('data/chinh-ta.json').catch(() => []),
     getJson('data/loi-tu-te.json').catch(() => ({ chu_de: [], tinh_huong: [] })),
+    getJson('data/giau-dep.json').catch(() => []),
   ]);
   state.index = index;
 
@@ -433,6 +454,31 @@ async function loadData() {
   });
   SEC.ltt.items = lttItems;
   addFacets(SEC.ltt, lttItems);
+
+  // Tiếng Việt giàu đẹp: gom mọi ví dụ, kết hợp, thành ngữ để tìm
+  gd.forEach((w, i) => {
+    const content = [];
+    // ngan: cụm ngắn (luôn tìm); dai: câu, định nghĩa (chỉ khi bật "Tìm cả trong nội dung")
+    const add = (text, n, kind, ngan) => content.push({ text, n, kind, ngan, k: alignedKey(text) });
+    w.nghia.forEach((n, j) => {
+      for (const x of n.vi_du || []) add(x, j + 1, 'vi_du', true);
+      for (const c of n.nghia_con || []) for (const x of c.vi_du || []) add(x, j + 1, 'vi_du', true);
+      add(n.dinh_nghia, j + 1, 'dinh_nghia', false);
+      for (const c of n.nghia_con || []) add(c.dinh_nghia, j + 1, 'dinh_nghia', false);
+      for (const x of n.cau || []) add(x, j + 1, 'cau', false);
+      for (const c of n.nghia_con || []) for (const x of c.cau || []) add(x, j + 1, 'cau', false);
+    });
+    for (const x of w.ket_hop || []) add(x.cum, x.nghia || null, 'ket_hop', true);
+    for (const x of w.thanh_ngu || []) add(x.cau, x.nghia || null, 'thanh_ngu', true);
+    Object.assign(w, {
+      _sec: 'gd', _i: i, _title: w.tu, _k: normalize(w.tu), _content: content,
+      _facets: w.tu_loai ? [w.tu_loai] : [],
+    });
+    state.byId.set(w.id, w);
+    if (!state.gdByKey.has(w._k)) state.gdByKey.set(w._k, w);
+  });
+  SEC.gd.items = gd;
+  addFacets(SEC.gd, gd);
 
   // Liên kết chéo: mục đồng nghĩa → mục chính tả (theo lien_quan, hoặc cùng một cách viết đúng)
   for (const w of ct) {
@@ -517,9 +563,8 @@ function alignedKey(text) {
 }
 
 /** Đoạn trích quanh chỗ khớp, chữ khớp in đậm. */
-function snippet(text, key, q) {
+function snippet(text, key, q, at = key.indexOf(q)) {
   const chars = [...String(text).normalize('NFC')];
-  const at = key.indexOf(q);
   if (at < 0) return esc(text);
   const from = Math.max(0, at - 28);
   const to = Math.min(chars.length, at + q.length + 36);
@@ -545,7 +590,50 @@ function searchLtt(raw, { inContent }) {
   return out.sort((a, b) => a.tier - b.tier || a.sub - b.sub || a.w._i - b.w._i);
 }
 
-const searchIn = (sec, raw, opts = {}) => (sec === 'ct' ? searchCt(raw) : sec === 'ltt' ? searchLtt(raw, opts) : searchDn(raw, opts));
+/** Vị trí khớp trọn chữ (không khớp giữa chừng một tiếng, ví dụ "an anh" không khớp "giận anh"); -1 nếu không có. */
+function wordIndexOf(key, q) {
+  for (let at = key.indexOf(q); at >= 0; at = key.indexOf(q, at + 1)) {
+    const before = at === 0 || !/\p{L}|\d/u.test(key[at - 1]);
+    const end = at + q.length;
+    const after = end === key.length || !/\p{L}|\d/u.test(key[end]);
+    if (before && after) return at;
+  }
+  return -1;
+}
+
+const GD_KIND = { vi_du: 'Ví dụ', ket_hop: 'Kết hợp', thanh_ngu: 'Thành ngữ', cau: 'Câu', dinh_nghia: 'Định nghĩa' };
+const GD_KIND_ORDER = ['vi_du', 'ket_hop', 'thanh_ngu', 'dinh_nghia', 'cau'];
+
+/**
+ * Phần Tiếng Việt giàu đẹp. Thứ tự: 0–2 khớp từ gốc (đúng, bắt đầu bằng, chứa),
+ * 3 khớp trong ví dụ, kết hợp, thành ngữ (luôn tìm) hoặc câu, định nghĩa (khi bật tìm trong nội dung).
+ */
+function searchGd(raw, { inContent }) {
+  const q = normalize(raw);
+  if (!q) return [];
+  const out = [];
+  for (const w of SEC.gd.items) {
+    const tier = tierOf(w._k, q);
+    if (tier >= 0) { out.push({ w, tier, sub: 0, note: `${w.nghia.length} nghĩa` }); continue; }
+    let best = null;
+    for (const c of w._content) {
+      if (!c.ngan && !inContent) continue;
+      const at = wordIndexOf(c.k, q);
+      if (at < 0) continue;
+      // cụm khớp trọn vẹn được ưu tiên, rồi theo loại nội dung
+      const exact = c.ngan && c.k.trim() === q ? 0 : 1;
+      const sub = exact * 10 + GD_KIND_ORDER.indexOf(c.kind);
+      if (!best || sub < best.sub) best = { c, sub, at };
+    }
+    if (best) {
+      const { c } = best;
+      out.push({ w, tier: 3, sub: best.sub, note: `${GD_KIND[c.kind]}${c.n ? ` · nghĩa ${c.n}` : ''}: ${snippet(c.text, c.k, q, best.at)}` });
+    }
+  }
+  return out.sort((a, b) => a.tier - b.tier || a.sub - b.sub || collator.compare(a.w.tu, b.w.tu));
+}
+
+const searchIn = (sec, raw, opts = {}) => (sec === 'ct' ? searchCt(raw) : sec === 'ltt' ? searchLtt(raw, opts) : sec === 'gd' ? searchGd(raw, opts) : searchDn(raw, opts));
 
 /** Gõ đúng một cách viết sai (có dấu) mà không trùng cách viết đúng nào: trả về các mục cần nhắc. */
 function wrongHits(raw) {
@@ -577,6 +665,11 @@ function suggestions(raw) {
   };
   if (state.sec === 'ltt') {
     for (const w of SEC.ltt.items) consider(w._k, w.id);
+  } else if (state.sec === 'gd') {
+    for (const w of SEC.gd.items) {
+      consider(w._k, w.id);
+      for (const c of w._content) if (c.ngan) consider(normalize(c.text), w.id);
+    }
   } else if (state.sec === 'ct') {
     for (const w of SEC.ct.items) {
       for (const k of w._keys) consider(k, w.id);
@@ -643,7 +736,7 @@ function renderAlphabet(pool) {
 }
 
 function entryLink(w, extra = '', currentId) {
-  const posText = w._sec === 'ct' ? DANG[w.dang] : w._sec === 'ltt' ? '' : w.tu_loai;
+  const posText = w._sec === 'ct' ? DANG[w.dang] : w._sec === 'ltt' ? '' : w._sec === 'gd' ? `${w.nghia.length} nghĩa` : w.tu_loai;
   const pos = posText ? `<span class="pos">${esc(posText)}</span>` : '';
   const cur = w.id === currentId ? ' aria-current="page"' : '';
   const badge = review.on ? rvBadge(reviewStatus(w)) : '';
@@ -796,7 +889,9 @@ function renderWelcome() {
   const total = s.items.length;
   const approved = s.items.filter((w) => w.da_duyet).length;
   const samples = s.tries.filter((t) => searchIn(s.key, t, { inContent: true }).length);
-  const intro = s.key === 'ltt'
+  const intro = s.key === 'gd'
+    ? 'Một từ quen thuộc có thể mang nhiều nghĩa: “chịu” là gánh lấy, là chống đỡ được, là mua nợ, là phục, là bó tay, là bằng lòng. Mỗi mục xếp các nghĩa từ gốc tới chuyển, kèm ví dụ, kết hợp cố định và thành ngữ.'
+    : s.key === 'ltt'
     ? 'Những tình huống khó nói hằng ngày: bị chê, phải từ chối, lỡ nói sai, cần an ủi. Mỗi tình huống có cảm xúc dễ nổi lên, mức độ xoa dịu và một lời hồi đáp tử tế để tham khảo, xếp theo chủ đề.'
     : s.key === 'ct'
     ? 'Những từ hay viết sai chính tả, từ Hán Việt dễ viết nhầm và các cặp từ dễ dùng lẫn. Mỗi mục cho biết cách viết đúng, vì sao, và một mẹo nhỏ để nhớ.'
@@ -914,6 +1009,94 @@ function renderEntry(w) {
       <h2 class="eyebrow" id="de-nham-nhan">Dễ nhầm, dễ viết sai</h2>
       <ul>${ctItems.map((c) => `<li><a href="${hrefItem(c)}">${esc(c._title)}</a><span class="gc">${esc(c.tom_tat)}</span></li>`).join('')}</ul>
     </section>` : ''}
+    ${gdLinkHtml(w.tu)}
+    ${relatedHtml(w)}
+    ${review.on ? reviewBarHtml(w) : ''}
+    ${pagerHtml(w)}
+  </article>`;
+}
+
+/** Khối dẫn sang mục Tiếng Việt giàu đẹp cùng từ (nếu có). */
+function gdLinkHtml(tu) {
+  const g = state.gdByKey.get(normalize(tu));
+  if (!g || exactKey(g.tu) !== exactKey(tu)) return '';
+  return `<section class="ct-links" aria-labelledby="gd-link-nhan">
+    <h2 class="eyebrow" id="gd-link-nhan">Tiếng Việt giàu đẹp</h2>
+    <ul><li><a href="${hrefItem(g)}">Các nghĩa của “${esc(g.tu)}”</a><span class="gc">${g.nghia.length} nghĩa: ${g.nghia.map((n) => esc(n.ten.toLowerCase())).join(', ')}.</span></li></ul>
+  </section>`;
+}
+
+/* ---------- Trang chi tiết: Tiếng Việt giàu đẹp ---------- */
+const gdTags = (list) => (list?.length ? `<span class="gd-tags">${list.map((t) => `<span class="tag">${esc(t)}</span>`).join('')}</span>` : '');
+
+function gdExamplesHtml(x, entryId) {
+  let html = '';
+  if (x.mau) html += `<p class="gd-mau"><span class="gd-label">Mẫu</span> ${esc(x.mau)}</p>`;
+  if (x.vi_du?.length) html += `<ul class="gd-ex" aria-label="Ví dụ">${x.vi_du.map((v) => `<li>${esc(v)}</li>`).join('')}</ul>`;
+  if (x.cau?.length) html += x.cau.map((c) => `<p class="example">${esc(c)}</p>`).join('');
+  if (x.dong_nghia?.length) {
+    html += `<p class="gd-syn"><span class="gd-label">Thay được bằng</span> <span class="pills">${x.dong_nghia.map((t) =>
+      `<span class="pill">${wordHtml(t, entryId)}${copyBtn(t)}</span>`).join('')}</span></p>`;
+  }
+  return html;
+}
+
+function gdSenseHtml(n, i, w) {
+  const num = i + 1;
+  const tags = [n.tu_loai && n.tu_loai !== w.tu_loai ? n.tu_loai : null, ...(n.nhan || [])].filter(Boolean);
+  return `<section class="sense gd-sense" id="nghia-${num}" aria-labelledby="nghia-${num}-nhan">
+    <h2 class="eyebrow" id="nghia-${num}-nhan"><span class="gd-num">Nghĩa ${num}</span> · ${esc(n.ten)}</h2>
+    ${gdTags(tags)}
+    <p class="sense-def">${esc(n.dinh_nghia)}</p>
+    ${gdExamplesHtml(n, w.id)}
+    ${n.nghia_con?.length ? `<ol class="gd-sub">${n.nghia_con.map((c) => `<li>
+      <p class="gd-sub-def">${esc(c.dinh_nghia)} ${gdTags(c.nhan)}</p>
+      ${gdExamplesHtml(c, w.id)}
+    </li>`).join('')}</ol>` : ''}
+    ${n.phan_biet ? `<p class="gd-note"><span class="gd-label">Phân biệt</span> ${esc(n.phan_biet)}</p>` : ''}
+  </section>`;
+}
+
+function gdPhrasesHtml(list, key, title, id) {
+  if (!list?.length) return '';
+  return `<section class="block gd-phrases-block" aria-labelledby="${id}">
+    <h2 class="eyebrow" id="${id}">${title}</h2>
+    <dl class="gd-phrases">${list.map((x) => `<div>
+      <dt>${esc(x[key])}${copyBtn(x[key])}</dt>
+      <dd>${esc(x.giai_thich)}${x.nghia ? ` <button type="button" class="link-btn gd-to" data-sense="${x.nghia}">nghĩa ${x.nghia}</button>` : ''}</dd>
+    </div>`).join('')}</dl>
+  </section>`;
+}
+
+function renderGd(w) {
+  const total = w.nghia.length;
+  const tags = [
+    w.tu_loai ? `<span class="tag">${esc(w.tu_loai)}</span>` : '',
+    `<span class="tag">${total} nghĩa</span>`,
+    pendingTag(w),
+    review.on ? rvJumpTag(w) : '',
+  ].join('');
+  const dnId = state.mainKey.get(w._k);
+  const dn = dnId && exactKey(state.byId.get(dnId).tu) === exactKey(w.tu) ? state.byId.get(dnId) : null;
+
+  els.detail.innerHTML = `<article class="entry entry-gd">
+    <a class="back-link only-narrow" href="${backHref()}" data-back>${icon('back')} Danh mục</a>
+    <header class="entry-head">
+      <p class="eyebrow">Tiếng Việt giàu đẹp · ${esc(DANG_GD[w.dang])}</p>
+      <h1 class="entry-title" tabindex="-1"><em>“${esc(w.tu)}”</em> ${copyBtn(w.tu)}</h1>
+      <div class="tags">${tags}</div>
+    </header>
+    ${w.y_chung ? `<aside class="tip" aria-label="Nét nghĩa chung"><h2 class="eyebrow">Nét nghĩa chung</h2><p>${esc(w.y_chung)}</p></aside>` : ''}
+    <nav class="gd-map" aria-labelledby="ban-do-nhan">
+      <h2 class="eyebrow" id="ban-do-nhan">Các nghĩa</h2>
+      <ol>${w.nghia.map((n, i) => `<li><button type="button" class="link-btn" data-sense="${i + 1}">${esc(n.ten)}</button></li>`).join('')}</ol>
+    </nav>
+    ${w.nghia.map((n, i) => gdSenseHtml(n, i, w)).join('')}
+    ${gdPhrasesHtml(w.ket_hop, 'cum', 'Kết hợp cố định', 'ket-hop-nhan')}
+    ${gdPhrasesHtml(w.thanh_ngu, 'cau', 'Thành ngữ, tục ngữ', 'thanh-ngu-nhan')}
+    ${w.luu_y?.length ? `<section class="block"><h2 class="eyebrow">Lưu ý</h2><ul class="notes">${w.luu_y.map((l) => `<li>${esc(l)}</li>`).join('')}</ul></section>` : ''}
+    ${dn ? `<section class="ct-links"><h2 class="eyebrow">Từ đồng nghĩa</h2><ul><li><a href="${hrefItem(dn)}">Từ đồng nghĩa với “${esc(dn.tu)}”</a></li></ul></section>` : ''}
+    ${w.doi_chieu?.length ? `<p class="hint gd-doi-chieu">Đã đối chiếu: ${w.doi_chieu.map(esc).join('; ')}.</p>` : ''}
     ${relatedHtml(w)}
     ${review.on ? reviewBarHtml(w) : ''}
     ${pagerHtml(w)}
@@ -1096,6 +1279,11 @@ function parseRoute() {
   if (m) return { name: 'chu-de', sec: 'ltt', topic: safeDecode(m[1]) };
   m = /^\/ltt\/(.+)$/.exec(h);
   if (m) return { name: 'tu', sec: 'ltt', id: safeDecode(m[1]) };
+  if (/^\/gd\/?$/.test(h)) return { name: 'home', sec: 'gd' };
+  m = /^\/gd\/tim\/(.*)$/.exec(h);
+  if (m) return { name: 'tim', sec: 'gd', q: safeDecode(m[1]) };
+  m = /^\/gd\/(.+)$/.exec(h);
+  if (m) return { name: 'tu', sec: 'gd', id: safeDecode(m[1]) };
   if (/^\/duyet\/?$/.test(h)) return { name: 'duyet', sec: state.sec };
   return { name: 'home', sec: 'dn' };
 }
@@ -1159,6 +1347,7 @@ function render({ fromTyping = false } = {}) {
     if (w) {
       if (w._sec === 'ct') renderCt(w);
       else if (w._sec === 'ltt') renderLtt(w);
+      else if (w._sec === 'gd') renderGd(w);
       else renderEntry(w);
       document.title = `${w._title} · ${SITE}`;
     } else {
@@ -1399,7 +1588,7 @@ function bindEvents() {
       return;
     }
     // Ghi nhận việc mở mục từ danh mục, để nút "← Danh mục" dùng Back của trình duyệt
-    const link = e.target.closest('a[href^="#/tu/"], a[href^="#/ct/"], a[href^="#/ltt/"]');
+    const link = e.target.closest('a[href^="#/tu/"], a[href^="#/ct/"], a[href^="#/ltt/"], a[href^="#/gd/"]');
     if (link) state.cameFromList = !!link.closest('#danh-muc');
     // Chuyển mục lớn: bắt đầu lại từ danh mục của mục đó
     if (e.target.closest('#cac-muc a')) state.cameFromList = false;

@@ -189,12 +189,13 @@ function scanTopLevel(text) {
 /* ---------- Tìm và sửa ---------- */
 if (!existsSync(DATA_DIR)) fail('Không tìm thấy thư mục data/.');
 const jsonIn = (dir) => (existsSync(dir) ? readdirSync(dir).filter((f) => f.toLowerCase().endsWith('.json')).sort() : []);
-// Dữ liệu đồng nghĩa (data/*.json), chính tả (data/chinh-ta/*.json) và Lời Tử tế (data/loi-tu-te/*.json,
-// trừ file danh sách chủ đề); đường dẫn tính từ data/.
+// Dữ liệu đồng nghĩa (data/*.json), chính tả (data/chinh-ta/*.json), Lời Tử tế (data/loi-tu-te/*.json,
+// trừ file danh sách chủ đề) và Tiếng Việt giàu đẹp (data/giau-dep/*.json); đường dẫn tính từ data/.
 const files = [
   ...jsonIn(DATA_DIR),
   ...jsonIn(join(DATA_DIR, 'chinh-ta')).map((f) => `chinh-ta/${f}`),
   ...jsonIn(join(DATA_DIR, 'loi-tu-te')).filter((f) => f !== LTT_CHU_DE_FILE).map((f) => `loi-tu-te/${f}`),
+  ...jsonIn(join(DATA_DIR, 'giau-dep')).map((f) => `giau-dep/${f}`),
 ];
 const wanted = new Set(ids);
 const found = new Map();       // id → file

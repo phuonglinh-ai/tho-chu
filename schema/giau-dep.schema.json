@@ -1,0 +1,100 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://phuonglinh-ai.github.io/tho-chu/schema/giau-dep.schema.json",
+  "title": "Một mục Tiếng Việt giàu đẹp của Thợ Chữ",
+  "description": "Mỗi file trong data/giau-dep/ là một mảng các mục theo schema này. Bộ kiểm tra thực tế khi build nằm ở site/shared.js (validateGiauDep, thông báo lỗi tiếng Việt); file này dùng làm tài liệu và để trình soạn thảo gợi ý.",
+  "type": "object",
+  "additionalProperties": false,
+  "required": ["id", "dang", "tu", "nghia", "da_duyet"],
+  "properties": {
+    "id": {
+      "description": "Slug không dấu, chữ thường, nối bằng '-'. Duy nhất trên toàn bộ dữ liệu. Nên bắt đầu bằng 'gd-' (ví dụ 'gd-chiu'). Không được là 'tim'.",
+      "type": "string",
+      "pattern": "^[a-z0-9]+(-[a-z0-9]+)*$",
+      "not": { "const": "tim" }
+    },
+    "dang": {
+      "description": "Dạng mục. Hiện chỉ có da_nghia (từ đa nghĩa); để ngỏ cho các dạng khác sau này.",
+      "enum": ["da_nghia"]
+    },
+    "tu": { "description": "Từ gốc, viết đúng chính tả, có dấu, chữ thường.", "type": "string", "minLength": 1 },
+    "tu_loai": { "description": "Từ loại chung của mục (động từ, tính từ...). Nghĩa nào khác từ loại thì ghi ở nghia[].tu_loai.", "type": "string", "minLength": 1 },
+    "y_chung": { "description": "Nét nghĩa chung nối các nghĩa với nhau. Là cách nhìn gợi ý, không phải kết luận từ nguyên.", "type": "string", "minLength": 1 },
+    "nghia": {
+      "description": "Các nghĩa lớn, xếp từ nghĩa gốc tới nghĩa chuyển. Từ đa nghĩa cần ít nhất 2 nghĩa lớn.",
+      "type": "array",
+      "minItems": 2,
+      "items": { "$ref": "#/$defs/nghiaLon" }
+    },
+    "ket_hop": {
+      "description": "Kết hợp cố định, từ ghép đáng chú ý.",
+      "type": "array",
+      "minItems": 1,
+      "items": { "$ref": "#/$defs/cum" }
+    },
+    "thanh_ngu": {
+      "description": "Thành ngữ, tục ngữ có từ này. Lời giải thích tự soạn.",
+      "type": "array",
+      "minItems": 1,
+      "items": {
+        "type": "object",
+        "additionalProperties": false,
+        "required": ["cau", "giai_thich"],
+        "properties": {
+          "cau": { "type": "string", "minLength": 1 },
+          "giai_thich": { "type": "string", "minLength": 1 },
+          "nghia": { "description": "Số thứ tự nghĩa lớn liên quan (tính từ 1).", "type": "integer", "minimum": 1 }
+        }
+      }
+    },
+    "luu_y": { "description": "Lưu ý chung: từ đồng âm khác nghĩa, chỗ còn tranh luận...", "type": "array", "items": { "type": "string", "minLength": 1 } },
+    "doi_chieu": { "description": "Tên từ điển, tài liệu đã đối chiếu (chỉ ghi tên, không chép nội dung).", "type": "array", "items": { "type": "string", "minLength": 1 } },
+    "lien_quan": { "type": "array", "uniqueItems": true, "items": { "type": "string", "pattern": "^[a-z0-9]+(-[a-z0-9]+)*$" } },
+    "da_duyet": { "description": "true nếu chủ repo đã rà soát; dữ liệu AI soạn để false.", "type": "boolean" },
+    "cap_nhat": { "type": "string", "pattern": "^\\d{4}-\\d{2}-\\d{2}$" }
+  },
+  "$defs": {
+    "chuoi": { "type": "array", "items": { "type": "string", "minLength": 1 } },
+    "cum": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": ["cum", "giai_thich"],
+      "properties": {
+        "cum": { "type": "string", "minLength": 1 },
+        "giai_thich": { "type": "string", "minLength": 1 },
+        "nghia": { "description": "Số thứ tự nghĩa lớn liên quan (tính từ 1).", "type": "integer", "minimum": 1 }
+      }
+    },
+    "nghiaCon": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": ["dinh_nghia", "vi_du"],
+      "properties": {
+        "dinh_nghia": { "type": "string", "minLength": 1 },
+        "nhan": { "description": "Nhãn: khẩu ngữ, phương ngữ, văn chương, cũ...", "$ref": "#/$defs/chuoi" },
+        "mau": { "description": "Mẫu kết hợp, ví dụ: 'chịu + điều không hay'.", "type": "string", "minLength": 1 },
+        "vi_du": { "description": "Cụm ví dụ ngắn.", "$ref": "#/$defs/chuoi", "minItems": 1 },
+        "cau": { "description": "Câu ví dụ đầy đủ.", "$ref": "#/$defs/chuoi" },
+        "dong_nghia": { "description": "Từ thay được trong nghĩa này.", "$ref": "#/$defs/chuoi" }
+      }
+    },
+    "nghiaLon": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": ["ten", "dinh_nghia"],
+      "description": "Nghĩa lớn. Có nghia_con thì vi_du không bắt buộc; không có thì phải có vi_du.",
+      "properties": {
+        "ten": { "description": "Tên ngắn của nghĩa, hiện thành nhãn (ví dụ 'Gánh lấy điều bất lợi').", "type": "string", "minLength": 1 },
+        "dinh_nghia": { "type": "string", "minLength": 1 },
+        "tu_loai": { "type": "string", "minLength": 1 },
+        "nhan": { "$ref": "#/$defs/chuoi" },
+        "mau": { "type": "string", "minLength": 1 },
+        "vi_du": { "$ref": "#/$defs/chuoi" },
+        "cau": { "$ref": "#/$defs/chuoi" },
+        "dong_nghia": { "$ref": "#/$defs/chuoi" },
+        "phan_biet": { "description": "Ranh giới với nghĩa bên cạnh.", "type": "string", "minLength": 1 },
+        "nghia_con": { "type": "array", "minItems": 2, "items": { "$ref": "#/$defs/nghiaCon" } }
+      }
+    }
+  }
+}

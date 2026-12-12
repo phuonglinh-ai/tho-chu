@@ -10,6 +10,7 @@ Website tra cứu từ đồng nghĩa, gần nghĩa tiếng Việt, **phân nhó
 - Tra ngược: gõ "trở ngại" cũng ra mục "gây khó khăn", vì "gây trở ngại" nằm trong một nhóm đồng nghĩa của mục đó.
 - Phần **Chính tả & dễ nhầm**: từ hay viết sai, từ Hán Việt dễ viết nhầm, cặp từ dễ dùng lẫn (xem mục 2c).
 - Phần **Lời Tử tế**: 97 tình huống khó nói hằng ngày, mỗi tình huống một lời hồi đáp tử tế, xếp theo 25 chủ đề (xem mục 2d).
+- Phần **Tiếng Việt giàu đẹp**: từ đa nghĩa, mỗi nghĩa kèm ví dụ, kết hợp cố định và thành ngữ (xem mục 2e).
 - Website hoàn toàn tĩnh: chỉ đọc dữ liệu JSON trong thư mục `data/`, không có máy chủ, không lưu gì của người dùng.
 
 ---
@@ -141,6 +142,18 @@ Mục thứ ba ở đầu trang (địa chỉ `#/ltt`), chuyển từ website c�
 - **Tìm kiếm:** tìm theo tình huống; bật "Tìm cả trong nội dung" thì tìm cả trong lời đáp, cảm xúc và tên chủ đề.
 - **Soạn thêm:** dùng prompt riêng ở cuối [docs/prompt-tao-du-lieu.md](docs/prompt-tao-du-lieu.md). Chế độ duyệt và `npm run duyet` dùng chung.
 
+## 2e. Phần "Tiếng Việt giàu đẹp"
+
+Mục thứ tư ở đầu trang (địa chỉ `#/gd`). Đợt đầu chỉ có **từ đa nghĩa** (`"dang": "da_nghia"`); trường `dang` để ngỏ cho các dạng khác sau này (từ láy đẹp, từ cổ, thành ngữ...).
+
+- **Dữ liệu** nằm ở `data/giau-dep/*.json` (mỗi file là một mảng), định dạng trong `schema/giau-dep.schema.json`. `id` nên bắt đầu bằng `gd-` (ví dụ `gd-chiu`), không được là `tim`.
+- **Một mục** gồm: từ (`tu`), từ loại, nét nghĩa chung (`y_chung`, cách nhìn gợi ý, không phải từ nguyên), các **nghĩa lớn** (`nghia`, ít nhất 2), kết hợp cố định (`ket_hop`), thành ngữ (`thanh_ngu`), lưu ý (`luu_y`), tên từ điển đã đối chiếu (`doi_chieu`, chỉ ghi tên, không chép nội dung).
+- **Mỗi nghĩa lớn** có tên ngắn (`ten`), định nghĩa, nhãn (khẩu ngữ, Nam Bộ, nói tránh...), mẫu kết hợp (`mau`), ví dụ ngắn (`vi_du`), câu ví dụ (`cau`), từ thay được (`dong_nghia`), ranh giới với nghĩa bên cạnh (`phan_biet`). Nghĩa nào cần chia nhỏ thì dùng `nghia_con` (ít nhất 2 nghĩa con, mỗi nghĩa con có ví dụ riêng).
+- **Đồng âm khác nghĩa** (ví dụ "chân" trong "chân lý") không gộp vào mục; nếu dễ nhầm thì ghi một dòng trong `luu_y`.
+- **Tìm kiếm:** gõ từ gốc ("chịu"), hoặc một cách nói nằm trong ví dụ, kết hợp, thành ngữ ("mua chịu", "ăn ảnh") đều ra mục; bật "Tìm cả trong nội dung" thì tìm thêm trong câu ví dụ và định nghĩa.
+- **Liên kết chéo:** nếu tab Đồng nghĩa có mục cùng từ, hai trang tự dẫn sang nhau.
+- **Duyệt:** chế độ duyệt và `npm run duyet` dùng chung.
+
 ---
 
 ## 3. Khi build thất bại
@@ -252,7 +265,8 @@ Cùng một bản build chạy được ở cả hai nơi (website dùng đườ
 data/          Dữ liệu nguồn (mỗi file là một mảng các mục)
 data/chinh-ta/ Dữ liệu phần Chính tả & dễ nhầm
 data/loi-tu-te/ Dữ liệu phần Lời Tử tế: chu-de.json (danh sách chủ đề) và tinh-huong-*.json
-schema/        JSON Schema: entry (đồng nghĩa), chinh-ta, loi-tu-te, loi-tu-te-chu-de (tài liệu, gợi ý khi soạn trong VS Code)
+data/giau-dep/ Dữ liệu phần Tiếng Việt giàu đẹp
+schema/        JSON Schema: entry (đồng nghĩa), chinh-ta, loi-tu-te, loi-tu-te-chu-de, giau-dep (tài liệu, gợi ý khi soạn trong VS Code)
 scripts/       build.mjs: kiểm tra, gộp dữ liệu, tạo chỉ mục tìm kiếm; duyet.mjs: đánh dấu đã duyệt
 site/          Mã nguồn website (HTML, CSS, JavaScript thuần, font)
 docs/          Prompt mẫu để nhờ Claude soạn dữ liệu
