@@ -9,7 +9,7 @@ Website tra cứu từ đồng nghĩa, gần nghĩa tiếng Việt, **phân nhó
 - Tìm được cả khi gõ có dấu lẫn không dấu ("khó khăn" hay "kho khan").
 - Tra ngược: gõ "trở ngại" cũng ra mục "gây khó khăn", vì "gây trở ngại" nằm trong một nhóm đồng nghĩa của mục đó.
 - Phần **Chính tả & dễ nhầm**: từ hay viết sai, từ Hán Việt dễ viết nhầm, cặp từ dễ dùng lẫn (xem mục 2c).
-- Phần **Lời Tử tế**: 100 tình huống khó nói hằng ngày, mỗi tình huống một lời hồi đáp tử tế, xếp theo 25 chủ đề (xem mục 2d).
+- Phần **Lời Tử tế**: 97 tình huống khó nói hằng ngày, mỗi tình huống một lời hồi đáp tử tế, xếp theo 25 chủ đề (xem mục 2d).
 - Website hoàn toàn tĩnh: chỉ đọc dữ liệu JSON trong thư mục `data/`, không có máy chủ, không lưu gì của người dùng.
 
 ---

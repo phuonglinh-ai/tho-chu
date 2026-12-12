@@ -74,7 +74,7 @@
     "cam_xuc": "Muốn nằm nhà",
     "muc_xoa_diu": 80,
     "loi_dap": "Hôm nay tớ hết pin thật rồi, chỉ muốn về 'sạc' trên giường thôi. Cho tớ nợ nhé, cuối tuần tớ mời cà phê bù.",
-    "da_duyet": false,
+    "da_duyet": true,
     "cap_nhat": "2026-12-12"
   },
   {
@@ -86,7 +86,7 @@
     ],
     "cam_xuc": "Chán ngán",
     "muc_xoa_diu": 45,
-    "loi_dap": "Nghe cậu kể mình cũng thấy buồn lây. Cậu có muốn thử cách giải quyết khác không, hay chỉ cần tớ ở đây nghe?",
+    "loi_dap": "Nghe cậu kể tớ cũng buồn lây. Cậu có muốn thử cách giải quyết khác không, hay chỉ cần tớ ở đây nghe?",
     "da_duyet": true,
     "cap_nhat": "2026-12-12"
   },
@@ -105,7 +105,7 @@
   },
   {
     "id": "ltt-034",
-    "tinh_huong": "Bạn tỏ tình nhưng bạn chỉ coi là bạn",
+    "tinh_huong": "Bạn thân tỏ tình nhưng bạn chỉ coi họ là bạn",
     "chu_de": "ban-be-xa-giao",
     "boi_canh": [
       "bạn bè",
@@ -113,20 +113,20 @@
     ],
     "cam_xuc": "Khó xử/Mất bạn",
     "muc_xoa_diu": 70,
-    "loi_dap": "Tớ thực sự trân trọng cậu và tình bạn này. Nên tớ không dám nói gì làm cậu hy vọng vì sợ mất cậu.",
+    "loi_dap": "Tớ thật sự trân trọng cậu và tình bạn này. Tớ chỉ coi cậu là bạn, nên không muốn nói gì làm cậu hy vọng. Tớ mong mình vẫn giữ được tình bạn này.",
     "da_duyet": true,
     "cap_nhat": "2026-12-12"
   },
   {
     "id": "ltt-035",
-    "tinh_huong": "Bạn lỡ miệng tiết lộ bí mật của bạn",
+    "tinh_huong": "Bạn lỡ miệng kể bí mật của mình cho người khác",
     "chu_de": "ban-be-xa-giao",
     "boi_canh": [
       "bạn bè"
     ],
     "cam_xuc": "Cay cú",
     "muc_xoa_diu": 60,
-    "loi_dap": "Tớ biết cậu không cố ý. Nhưng lần sau chuyện tế nhị thế này tớ sẽ thì thầm nhỏ hơn để cậu khó kể lại nhé.",
+    "loi_dap": "Tớ biết cậu không cố ý. Nhưng chuyện đó tớ chỉ muốn kể với cậu thôi, lần sau cậu giữ giúp tớ nhé.",
     "da_duyet": true,
     "cap_nhat": "2026-12-12"
   },
@@ -193,7 +193,7 @@
     ],
     "cam_xuc": "Hy sinh/Vào sau",
     "muc_xoa_diu": 90,
-    "loi_dap": "Thôi em/cháu ở tầng thấp, em ra cho bác đi trước ạ.",
+    "loi_dap": "Thôi cháu ở tầng thấp, cháu ra để bác đi trước ạ.",
     "da_duyet": true,
     "cap_nhat": "2026-12-12"
   },
@@ -314,19 +314,6 @@
     "cam_xuc": "Đau đớn/Nói dối",
     "muc_xoa_diu": 50,
     "loi_dap": "Bác sĩ nói bây giờ quan trọng nhất là tinh thần. Mình cùng nhau chiến đấu với nó.",
-    "da_duyet": true,
-    "cap_nhat": "2026-12-12"
-  },
-  {
-    "id": "ltt-050",
-    "tinh_huong": "Bị người lạ hỏi 'Cháu có yêu Đảng không?'",
-    "chu_de": "te-nhi-kho-noi",
-    "boi_canh": [
-      "người lạ"
-    ],
-    "cam_xuc": "Cảnh giác/Chính trị",
-    "muc_xoa_diu": 50,
-    "loi_dap": "Cháu yêu hòa bình và sự phát triển của đất nước mình ạ.",
     "da_duyet": true,
     "cap_nhat": "2026-12-12"
   }

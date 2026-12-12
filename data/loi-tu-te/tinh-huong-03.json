@@ -21,7 +21,7 @@
     ],
     "cam_xuc": "Áp lực/Tránh né",
     "muc_xoa_diu": 80,
-    "loi_dap": "Đây là cuộc trò chuyện khó khăn nhất tuần này. Tôi sẽ dành 30 phút giải thích rõ quyền lợi của bạn.",
+    "loi_dap": "Đây là tin khó nói, và tôi muốn tự mình nói với bạn. Tôi sẽ dành 30 phút giải thích rõ quyền lợi của bạn và những gì công ty hỗ trợ.",
     "da_duyet": true,
     "cap_nhat": "2026-12-12"
   },
@@ -114,7 +114,7 @@
     ],
     "cam_xuc": "Nhiều chuyện hay can?",
     "muc_xoa_diu": 30,
-    "loi_dap": "(Gọi to) Công an phường tới kìa mọi người ơi! (Lùi ra xa và gọi 113)",
+    "loi_dap": "(Đứng ra xa, gọi 113 trước) Mọi người bình tĩnh, có gì từ từ nói, tôi đã báo công an rồi!",
     "da_duyet": true,
     "cap_nhat": "2026-12-12"
   },
@@ -179,7 +179,7 @@
     ],
     "cam_xuc": "Ân hận/Chối tội",
     "muc_xoa_diu": 75,
-    "loi_dap": "Tớ biết xin lỗi rất vô nghĩa. Tớ sẽ tìm mua bé khác, nhưng hiểu tình cảm không thể thay thế. Cho tớ trả góp lời xin lỗi nhé.",
+    "loi_dap": "Tớ biết lời xin lỗi lúc này chẳng bù đắp được gì. Tớ sẽ tìm mua bé khác, dù hiểu tình cảm thì không thay được. Cho tớ trả góp lời xin lỗi nhé.",
     "da_duyet": true,
     "cap_nhat": "2026-12-12"
   },
@@ -206,7 +206,7 @@
     ],
     "cam_xuc": "Tim ngừng đập",
     "muc_xoa_diu": 70,
-    "loi_dap": "(Ngay lập tức) Sếp và mọi người ơi, em vừa bị hack tài khoản. Ai nhận được tin nhắn lạ bỏ qua và báo em với ạ!",
+    "loi_dap": "(Ngay lập tức) Em xin lỗi sếp và mọi người, em nhắn vội và dùng lời không đúng mực. Em xin phép gặp riêng sếp để trình bày ạ.",
     "da_duyet": true,
     "cap_nhat": "2026-12-12"
   },
@@ -285,7 +285,7 @@
     ],
     "cam_xuc": "Ngại ngùng/Sợ mất lòng",
     "muc_xoa_diu": 65,
-    "loi_dap": "Em muốn giữ khoảnh khắc này cho riêng mình trước. Khi nào đẹp đôi hơn mình 'thả bom' một thể.",
+    "loi_dap": "Em muốn giữ khoảnh khắc này cho riêng hai đứa thêm một thời gian. Lúc nào thật sẵn sàng, mình 'thả bom' một thể nhé.",
     "da_duyet": true,
     "cap_nhat": "2026-12-12"
   },
@@ -311,7 +311,7 @@
     ],
     "cam_xuc": "Áp lực đồng nghiệp",
     "muc_xoa_diu": 75,
-    "loi_dap": "Tiếc quá, em có lịch khám bệnh từ tuần trước. Cả nhà ăn vui nhé, chụp ảnh gửi group cho em ké với.",
+    "loi_dap": "Tiếc quá, em có hẹn từ trước không dời được ạ. Cả nhà ăn vui nhé, chụp ảnh gửi group cho em ké với.",
     "da_duyet": true,
     "cap_nhat": "2026-12-12"
   },

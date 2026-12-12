@@ -34,7 +34,7 @@
     ],
     "cam_xuc": "Tức giận/Tủi thân",
     "muc_xoa_diu": 90,
-    "loi_dap": "Anh/Em xin lỗi vì khiến em cảm thấy vậy. Anh/Em im lặng bây giờ để nghe em nói hết đây.",
+    "loi_dap": "Anh/Em xin lỗi vì đã khiến em/anh cảm thấy vậy. Giờ anh/em im lặng để nghe em/anh nói hết đây.",
     "da_duyet": true,
     "cap_nhat": "2026-12-12"
   },
@@ -47,7 +47,7 @@
     ],
     "cam_xuc": "Phản bác",
     "muc_xoa_diu": 80,
-    "loi_dap": "Vâng, tôi hiểu mức giá là quan trọng. Nếu xét về [Bảo hành/Hậu mãi], phần chênh lệch đó đảm bảo sản phẩm bền hơn 3 năm.",
+    "loi_dap": "Vâng, tôi hiểu mức giá là quan trọng. Phần chênh lệch đó đổi lại [Bảo hành/Hậu mãi], giúp anh/chị yên tâm dùng lâu dài hơn.",
     "da_duyet": true,
     "cap_nhat": "2026-12-12"
   },
@@ -60,7 +60,7 @@
     ],
     "cam_xuc": "Tổn thương",
     "muc_xoa_diu": 75,
-    "loi_dap": "Chết thật, tay mình hôm nay nặng muối rồi. Có cần gọi thêm cơm trắng hay pha ấm trà đỡ mặn nhé?",
+    "loi_dap": "Chết thật, hôm nay tay mình nặng muối rồi. Để mình lấy thêm cơm trắng hay pha ấm trà cho đỡ mặn nhé.",
     "da_duyet": true,
     "cap_nhat": "2026-12-12"
   },
@@ -100,7 +100,7 @@
     ],
     "cam_xuc": "Từ chối dứt khoát",
     "muc_xoa_diu": 80,
-    "loi_dap": "Bác sĩ dặn em dùng thuốc kỵ rượu rồi ạ. Em xin phép uống trà và rót mời các anh cho trọn tình cảm.",
+    "loi_dap": "Em xin phép không uống rượu bia ạ, người em không hợp. Em xin lấy trà thay rượu, mời các anh cho trọn tình cảm.",
     "da_duyet": true,
     "cap_nhat": "2026-12-12"
   },
@@ -138,7 +138,7 @@
     "boi_canh": [
       "công sở"
     ],
-    "cam_xuc": "Không gây khó chịu",
+    "cam_xuc": "Lúng túng/Sợ im lặng",
     "muc_xoa_diu": 60,
     "loi_dap": "Em thấy dự án [Tên dự án] có vẻ đang chạy suôn sẻ ạ. Không khí team phấn khích lắm.",
     "da_duyet": true,
@@ -152,9 +152,9 @@
       "tình yêu",
       "gia đình"
     ],
-    "cam_xuc": "Tạo ấn tượng ngoan",
+    "cam_xuc": "Hồi hộp/Muốn ghi điểm",
     "muc_xoa_diu": 75,
-    "loi_dap": "Cháu nghe [Tên ny] kể bác có vườn lan đẹp lắm. Sáng sớm tưới cây ở đây chắc mát lắm ạ?",
+    "loi_dap": "Cháu nghe [Tên người yêu] kể bác có vườn lan đẹp lắm. Sáng sớm tưới cây ở đây chắc mát lắm ạ?",
     "da_duyet": true,
     "cap_nhat": "2026-12-12"
   },
@@ -165,9 +165,9 @@
     "boi_canh": [
       "công sở"
     ],
-    "cam_xuc": "Tránh bị đánh giá",
+    "cam_xuc": "Sợ bị đánh giá",
     "muc_xoa_diu": 85,
-    "loi_dap": "Em thật sự xin lỗi vì đến muộn. Đường [Địa điểm] đang phong tỏa. Em đã gửi mail slide, mọi người cứ bắt đầu ạ.",
+    "loi_dap": "Em thật sự xin lỗi vì đến muộn, đường [Địa điểm] tắc quá. Em đã gửi slide qua mail, mọi người cứ bắt đầu trước ạ.",
     "da_duyet": true,
     "cap_nhat": "2026-12-12"
   },
@@ -179,7 +179,7 @@
       "người lạ",
       "nơi công cộng"
     ],
-    "cam_xuc": "Thay đổi hành vi",
+    "cam_xuc": "Bực mình/Ngại va chạm",
     "muc_xoa_diu": 80,
     "loi_dap": "Anh/Chị ơi, chắc lúc nãy anh chị không để ý thùng rác đằng kia. Để em cầm giúp cho ạ.",
     "da_duyet": true,
@@ -192,7 +192,7 @@
     "boi_canh": [
       "người lạ"
     ],
-    "cam_xuc": "Tránh bị chửi",
+    "cam_xuc": "Ngượng/Sợ bị mắng",
     "muc_xoa_diu": 99,
     "loi_dap": "Ôi cháu xin lỗi bác vì gọi nhầm ạ. Chúc bác buổi chiều vui vẻ!",
     "da_duyet": true,
@@ -207,7 +207,7 @@
     ],
     "nguy_co": {
       "muc": 70,
-      "ghi_chu": "nguy cơ lộ"
+      "ghi_chu": "dễ lộ là khen cho có"
     },
     "muc_xoa_diu": 70,
     "loi_dap": "Cái cổ áo này hợp với kiểu tóc hôm nay của cậu thật đấy.",
@@ -242,7 +242,7 @@
       "ghi_chu": "nguy cơ nịnh"
     },
     "muc_xoa_diu": 60,
-    "loi_dap": "Cháu nó lanh lợi quá, đúng là gen của sếp.",
+    "loi_dap": "Cháu lanh lợi quá ạ, vừa nãy cháu còn chào cả phòng rất lễ phép.",
     "da_duyet": true,
     "cap_nhat": "2026-12-12"
   },
@@ -288,7 +288,7 @@
     ],
     "cam_xuc": "Hoảng loạn/Lấp liếm",
     "muc_xoa_diu": 80,
-    "loi_dap": "Đó là một câu hỏi rất đúng trọng tâm. Để không làm mất thời gian hội nghị, cho phép em ghi nhận lại và trả lời chi tiết qua email sau buổi họp.",
+    "loi_dap": "Đó là một câu hỏi rất đúng trọng tâm. Để không làm mất thời gian của buổi họp, cho phép em ghi nhận lại và trả lời chi tiết qua email sau buổi họp.",
     "da_duyet": true,
     "cap_nhat": "2026-12-12"
   },
@@ -301,7 +301,7 @@
     ],
     "cam_xuc": "Tự ái/Bảo vệ",
     "muc_xoa_diu": 60,
-    "loi_dap": "Em xin cảm ơn góc nhìn của anh. Để chắc chắn hơn, chúng ta có thể thử test A/B trong 1 tuần trước khi quyết định không ạ?",
+    "loi_dap": "Em xin cảm ơn góc nhìn của anh. Để chắc chắn hơn, chúng ta có thể thử nghiệm A/B trong 1 tuần trước khi quyết định không ạ?",
     "da_duyet": true,
     "cap_nhat": "2026-12-12"
   },
@@ -314,7 +314,7 @@
     ],
     "cam_xuc": "Băn khoăn/Im lặng",
     "muc_xoa_diu": 65,
-    "loi_dap": "Dạ em có một thông tin bổ sung ạ. Số liệu ở báo cáo mới nhất của Vụ Kế hoạch đang là [Số mới].",
+    "loi_dap": "Dạ em có một thông tin bổ sung ạ. Theo [Nguồn số liệu mới nhất], số liệu này đang là [Số mới].",
     "da_duyet": true,
     "cap_nhat": "2026-12-12"
   },
@@ -327,7 +327,7 @@
     ],
     "cam_xuc": "Tim đập nhanh",
     "muc_xoa_diu": 85,
-    "loi_dap": "Cảm ơn vì đã cho tôi thêm vài giây. Tôi muốn nghe thêm một ý kiến nữa trước khi tổng hợp quan điểm của mình.",
+    "loi_dap": "Xin lỗi, tôi chưa theo kịp ý vừa rồi. Anh/chị nhắc lại giúp câu hỏi để tôi trả lời cho đúng nhé.",
     "da_duyet": true,
     "cap_nhat": "2026-12-12"
   },
@@ -340,7 +340,7 @@
     ],
     "cam_xuc": "Ức chế/Can thiệp",
     "muc_xoa_diu": 75,
-    "loi_dap": "Tôi thấy cả hai bạn đều muốn dự án tốt lên. Chúng ta dừng ở đây 5 phút uống nước, sau đó chỉ tập trung vào dữ liệu file Excel nhé.",
+    "loi_dap": "Tôi thấy cả hai bạn đều muốn dự án tốt lên. Chúng ta dừng ở đây 5 phút uống nước, sau đó chỉ tập trung vào số liệu cụ thể nhé.",
     "da_duyet": true,
     "cap_nhat": "2026-12-12"
   }

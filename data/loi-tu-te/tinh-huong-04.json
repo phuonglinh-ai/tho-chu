@@ -222,7 +222,7 @@
     ],
     "cam_xuc": "Sợ hãi/Cầu nguyện",
     "muc_xoa_diu": 70,
-    "loi_dap": "(Nói với người bên cạnh) Hơi sợ nhỉ. Tôi đang tự nhủ 'Xe bus trên trời đi vào ổ gà' cho đỡ run.",
+    "loi_dap": "(Nói với người bên cạnh) Hơi sợ nhỉ. Tôi đang tự nhủ 'Xe buýt trên trời đi vào ổ gà' cho đỡ run.",
     "da_duyet": true,
     "cap_nhat": "2026-12-12"
   },
@@ -276,26 +276,6 @@
     "cam_xuc": "Run/Hào hứng",
     "muc_xoa_diu": 90,
     "loi_dap": "Go straight, then turn left. Big building, red sign. Can't miss it!",
-    "da_duyet": true,
-    "cap_nhat": "2026-12-12"
-  },
-  {
-    "id": "ltt-097",
-    "tinh_huong": "Trước khi rời cuộc trò chuyện dài",
-    "chu_de": "loi-cuoi",
-    "cam_xuc": "Mệt mỏi/Biết ơn",
-    "muc_xoa_diu": 100,
-    "loi_dap": "Cảm ơn bạn đã kiên nhẫn đến tận dòng này. Chúc bạn ngày 'xác suất tử tế' ở mức cao nhất!",
-    "da_duyet": true,
-    "cap_nhat": "2026-12-12"
-  },
-  {
-    "id": "ltt-098",
-    "tinh_huong": "Khi ai đó hỏi: 'AI có thật lòng tử tế không?'",
-    "chu_de": "loi-cuoi",
-    "cam_xuc": "Triết lý",
-    "muc_xoa_diu": 100,
-    "loi_dap": "AI chỉ làm theo xác suất ngôn ngữ loài người dạy. Nếu nó tử tế, vì con người ghi vào sách: 'Tử tế là cách cư xử đúng đắn'.",
     "da_duyet": true,
     "cap_nhat": "2026-12-12"
   },

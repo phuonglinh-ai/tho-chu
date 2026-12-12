@@ -373,7 +373,7 @@ Một prompt mẫu để chủ repo dán vào Claude (hoặc dùng cùng skill t
    - Việc còn lại: chờ chủ repo cung cấp thêm từ đầu vào để soạn đợt 2 (`data/chinh-ta/dot-02.json`, dùng prompt riêng trong `docs/prompt-tao-du-lieu.md`), rồi dừng cho duyệt như đợt 1.
    - README mục 2c và prompt riêng trong `docs/prompt-tao-du-lieu.md`.
 6. Chức năng phụ mục 6.2 (dời ra sau 13.1): xem trước file JSON trên máy, PWA offline, chế độ tối.
-7. **Mục 14 (tab "Lời Tử tế"), làm xong trên máy 2026-12-12, chưa push:** chuyển 100 tình huống từ tu-dien-tu-te, 25 chủ đề, gắn bối cảnh, `da_duyet: true` theo yêu cầu chủ repo (chủ repo báo sai sót thì sửa sau). Đã sửa 2 lỗi gõ: `ltt-094` "người gia" → "người già", `ltt-090` "Chúngua" → "Chúng ta". `npm run check`: 309 mục, 0 cảnh báo. Sau đó chủ repo báo lời đáp `ltt-031` ("làm 'cái loa' cho cái giường") là AI soạn nhầm; Claude thay bằng câu mới ("hết pin thật rồi, chỉ muốn về 'sạc' trên giường"), để `da_duyet: false` chờ chủ repo duyệt.
+7. **Mục 14 (tab "Lời Tử tế"), xong 2026-12-12:** chuyển 100 tình huống từ tu-dien-tu-te, 25 chủ đề, gắn bối cảnh, `da_duyet: true` theo yêu cầu chủ repo (chủ repo báo sai sót thì sửa sau). Đã sửa 2 lỗi gõ: `ltt-094` "người gia" → "người già", `ltt-090` "Chúngua" → "Chúng ta". `npm run check`: 309 mục, 0 cảnh báo. Sau đó chủ repo báo lời đáp `ltt-031` ("làm 'cái loa' cho cái giường") là AI soạn nhầm; Claude thay bằng câu mới ("hết pin thật rồi, chỉ muốn về 'sạc' trên giường"). Cùng ngày Claude soát lại cả 100 tình huống, chủ repo duyệt toàn bộ đề xuất: sửa 27 tình huống (bỏ lời đáp khuyên nói dối ở 8, 59, 66, 74; sửa ý ở 4, 13, 18, 24, 34, 35, 52, 72; sửa câu chữ, xưng hô ở 3, 5, 12, 21, 22, 23, 25, 32, 40, 64, 92; đổi trường cảm xúc đang ghi mục đích ở 11–15; ghi chú nguy cơ ở 16), **bỏ 3 tình huống 50, 97, 98** (số còn lại giữ nguyên, không đánh lại). Mọi tình huống đã sửa (kể cả 31) đặt `da_duyet: true`. Còn 97 tình huống, `npm run check` 0 cảnh báo; đã push lên `main`.
 
 **Ghi chú làm việc:**
 - Chạy thử trên máy: `npm run build`, rồi mở `dist/` qua máy chủ tĩnh (file `.claude/launch.json` cấu hình `python3 -m http.server 8765 -d dist`; thư mục `.claude/` không commit).
@@ -413,15 +413,15 @@ Ràng buộc ở mục 2 vẫn giữ: nội dung tự soạn, không chép từ 
 
 ## 14. Tab "Lời Tử tế" (chốt 2026-12-12)
 
-Chuyển toàn bộ dữ liệu của tu-dien-tu-te (https://tu-dien-tu-te.vercel.app, 100 tình huống, 25 chương) thành mục lớn thứ ba của Thợ Chữ. Chủ repo xác nhận nội dung này do mình tự soạn (xem ngoại lệ ở mục 2).
+Chuyển toàn bộ dữ liệu của tu-dien-tu-te (https://tu-dien-tu-te.vercel.app, 100 tình huống, 25 chương) thành mục lớn thứ ba của Thợ Chữ. Sau khi soát lại, bỏ 3 tình huống (50, 97, 98), còn 97. Chủ repo xác nhận nội dung này do mình tự soạn (xem ngoại lệ ở mục 2).
 
 **Quyết định đã chốt:**
 - Tên tab: **"Lời Tử tế"**; đường dẫn `#/ltt` (danh mục), `#/ltt/tim/<chuỗi>`, `#/ltt/chu-de/<id>` (trang chủ đề), `#/ltt/<id>` (chi tiết). `id` không được là `tim` hay `chu-de`.
 - **Giữ nguyên 25 chương**, gọi là "chủ đề", bỏ chữ "Chương N:"; tên giữ đúng như bản gốc. Danh sách nằm riêng trong `data/loi-tu-te/chu-de.json`, thứ tự mảng là thứ tự hiển thị; tình huống trỏ tới bằng `chu_de`.
-- **Nhãn bối cảnh** (`boi_canh`, nhiều nhãn, dùng để lọc): công sở, gia đình, tình yêu, bạn bè, người lạ, nơi công cộng, trên mạng, kinh doanh, người lớn tuổi. Do Claude gắn; tình huống 97–100 (chủ đề "Lời cuối") không gắn.
+- **Nhãn bối cảnh** (`boi_canh`, nhiều nhãn, dùng để lọc): công sở, gia đình, tình yêu, bạn bè, người lạ, nơi công cộng, trên mạng, kinh doanh, người lớn tuổi. Do Claude gắn; tình huống 99–100 (chủ đề "Lời cuối") không gắn.
 - Trường: `id` (`ltt-001`…, số giữ đúng số tình huống cũ), `tinh_huong`, `chu_de`, `boi_canh`, `cam_xuc`, `nguy_co` (`{ muc, ghi_chu }`, riêng chủ đề "Khen không Nịnh": điểm số từng nằm lẫn trong trường cảm xúc), `muc_xoa_diu` (số 0–100), `loi_dap`, `lien_quan`, `da_duyet`, `cap_nhat`.
 - Lời đáp: `[...]` là chỗ cần điền (tô nổi, vẫn chép); `(...)` là lời dẫn hành động (in nghiêng, không chép khi bấm sao chép).
-- **`da_duyet: true`** cho cả 100 tình huống ngay khi chuyển (theo yêu cầu chủ repo; có sai sót thì chủ repo báo để sửa).
+- **`da_duyet: true`** cho mọi tình huống ngay khi chuyển (theo yêu cầu chủ repo; có sai sót thì chủ repo báo để sửa).
 - Bộ kiểm tra `validateChuDe()`, `validateLoiTuTe()` trong `site/shared.js`; build kiểm tra `chu_de` tồn tại, cảnh báo chủ đề chưa có tình huống; `duyet.mjs` đọc cả `data/loi-tu-te/` (trừ `chu-de.json`).
 - Giao diện: danh mục chia theo chủ đề (khối gập/mở `<details>`), ô "Chuyển tới chủ đề" thay bảng chữ cái, lọc theo bối cảnh; trang chi tiết có nhãn "Chủ đề N · … ❧ Tình huống NN", khối cảm xúc / nguy cơ / mức xoa dịu, khối lời đáp và nút "Sao chép lời nhắn", danh sách "Cùng chủ đề"; trang chủ đề liệt kê tình huống kèm lời đáp; màn chào có mục lục. Tìm theo tình huống; "Tìm cả trong nội dung" tìm thêm trong lời đáp, cảm xúc, tên chủ đề.
 - Website cũ tu-dien-tu-te giữ nguyên, không động tới.
