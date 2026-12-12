@@ -1,0 +1,1093 @@
+[
+  {
+    "id": "ct-xot-sot",
+    "dang": "nham_nghia",
+    "tieu_de": "xót / sót",
+    "nhan": ["s/x"],
+    "tom_tat": "\"Xót\" là đau, thương (chua xót, xót xa); \"sót\" là bị bỏ quên, còn thiếu (sai sót, bỏ sót).",
+    "dung": [
+      {
+        "tu": "xót",
+        "giai_nghia": "Cảm giác rát, đau; thương cảm, đau lòng trước nỗi khổ của người khác hoặc khi mất mát. Gặp trong: chua xót, xót xa, thương xót, xót ruột.",
+        "vi_du": "Nhìn cánh đồng bị lũ cuốn trắng, ai cũng thấy xót."
+      },
+      {
+        "tu": "sót",
+        "giai_nghia": "Bị bỏ quên, bỏ qua, còn lại do sơ ý. Gặp trong: sai sót, bỏ sót, sót lại, thiếu sót.",
+        "vi_du": "Danh sách còn sót hai hộ chưa được nhận hỗ trợ."
+      }
+    ],
+    "sai": [
+      { "tu": "chua sót", "ghi_chu": "Ý ở đây là đau đớn, xót xa, nên viết \"chua xót\"." },
+      { "tu": "sai xót", "ghi_chu": "Ý ở đây là có chỗ sai, chỗ bị bỏ sót, nên viết \"sai sót\"." },
+      { "tu": "bỏ xót", "ghi_chu": "Bỏ qua do sơ ý là \"bỏ sót\"." }
+    ],
+    "giai_thich": [
+      "Hai tiếng đọc giống nhau ở nhiều vùng nên chỉ phân biệt được bằng nghĩa: nói về cảm xúc, nỗi đau là \"xót\"; nói về chỗ thiếu, chỗ bị bỏ qua là \"sót\".",
+      "\"Sai sót\" và \"thiếu sót\" đều là \"còn chỗ chưa đủ, chưa đúng\", không liên quan tới nỗi đau, nên viết s."
+    ],
+    "meo_nho": "Xót xa thì viết x như xa; sót lại thì viết s như sơ ý.",
+    "lien_quan": ["buon"],
+    "da_duyet": false,
+    "cap_nhat": "2026-12-12"
+  },
+  {
+    "id": "ct-danh-gianh",
+    "dang": "nham_nghia",
+    "tieu_de": "dành / giành",
+    "nhan": ["d/gi/r"],
+    "tom_tat": "\"Dành\" là để riêng ra (dành dụm, để dành, dành cho); \"giành\" là tranh lấy về mình (giành giật, giành giải, tranh giành).",
+    "dung": [
+      {
+        "tu": "dành",
+        "giai_nghia": "Để riêng ra cho ai, cho việc gì; giữ lại để dùng về sau. Gặp trong: dành dụm, để dành, dành riêng, dành thời gian.",
+        "vi_du": "Bà dành phần bánh ngon nhất cho đứa cháu út."
+      },
+      {
+        "tu": "giành",
+        "giai_nghia": "Cố sức tranh lấy, chiếm lấy về phía mình, thường phải hơn người khác hoặc vượt qua trở ngại. Gặp trong: giành giật, tranh giành, giành độc lập, giành chiến thắng, giành quyền.",
+        "vi_du": "Đội tuyển đã giành huy chương vàng sau trận chung kết kịch tính."
+      }
+    ],
+    "sai": [
+      { "tu": "dành giật", "ghi_chu": "Ý tranh đoạt nên viết \"giành giật\"." },
+      { "tu": "giành dụm", "ghi_chu": "Ý tích góp, để riêng nên viết \"dành dụm\"." },
+      { "tu": "tranh dành", "ghi_chu": "Ý tranh đoạt nên viết \"tranh giành\"." }
+    ],
+    "giai_thich": [
+      "Cùng một câu có thể đổi nghĩa theo cách viết: \"dành phần cho em\" là để riêng phần cho em; \"giành phần của em\" là tranh lấy phần của em.",
+      "Đi với \"cho\" phía sau thường là \"dành\" (dành cho, để dành cho); kết quả có được nhờ cạnh tranh, đấu tranh thì là \"giành\"."
+    ],
+    "meo_nho": "Để dành thì d, giành giật thì gi: đã phải giật thì mới là giành.",
+    "da_duyet": false,
+    "cap_nhat": "2026-12-12"
+  },
+  {
+    "id": "ct-chuyen-truyen",
+    "dang": "nham_nghia",
+    "tieu_de": "chuyện / truyện",
+    "nhan": ["ch/tr"],
+    "tom_tat": "\"Chuyện\" là sự việc, điều được kể, được bàn; \"truyện\" là tác phẩm văn học kể lại sự việc bằng văn bản.",
+    "dung": [
+      {
+        "tu": "chuyện",
+        "giai_nghia": "Sự việc xảy ra, điều được nói tới, được kể lại hay đem ra bàn bạc. Gặp trong: câu chuyện, kể chuyện, nói chuyện, chuyện nhà, chuyện lạ.",
+        "vi_du": "Ông kể cho chúng tôi nghe chuyện hồi đi bộ đội."
+      },
+      {
+        "tu": "truyện",
+        "giai_nghia": "Tác phẩm văn học (thường bằng văn xuôi, có khi bằng thơ) kể lại sự việc, có nhân vật, có cốt truyện. Gặp trong: truyện ngắn, truyện dài, truyện cổ tích, truyện tranh, cốt truyện, Truyện Kiều.",
+        "vi_du": "Em vừa đọc xong tập truyện ngắn của Nam Cao."
+      }
+    ],
+    "giai_thich": [
+      "Có thể thử thay bằng \"tác phẩm\": thay được thì thường là \"truyện\" (đọc truyện, viết truyện); nếu là việc đời, lời kể miệng, điều bàn tán thì là \"chuyện\" (nói chuyện, chuyện riêng).",
+      "Có cặp dùng cả hai với nghĩa khác nhau: \"truyện cười\" là thể loại văn học dân gian; \"chuyện cười\" là một mẩu chuyện vui kể với nhau. \"Kể chuyện\" là việc kể nói chung; \"kể truyện cổ tích\" vẫn dùng \"truyện\" vì nói tới tác phẩm cụ thể."
+    ],
+    "meo_nho": "Truyện viết thành sách, có tr như trang sách; chuyện là chuyện trò.",
+    "da_duyet": false,
+    "cap_nhat": "2026-12-12"
+  },
+  {
+    "id": "ct-gia-thuyet-gia-thiet",
+    "dang": "nham_nghia",
+    "tieu_de": "giả thuyết / giả thiết",
+    "nhan": ["Hán Việt", "vần"],
+    "tom_tat": "\"Giả thuyết\" là điều nêu ra để giải thích, còn phải kiểm chứng; \"giả thiết\" là điều cho trước, coi như đúng để làm căn cứ suy luận.",
+    "dung": [
+      {
+        "tu": "giả thuyết",
+        "han": "假說",
+        "giai_nghia": "Điều nêu ra để giải thích một hiện tượng hay một vấn đề, chưa được chứng minh, cần kiểm nghiệm bằng thực nghiệm hoặc bằng chứng.",
+        "vi_du": "Nhóm nghiên cứu đưa ra giả thuyết rằng dịch bệnh lây qua nguồn nước.",
+        "yeu_to": [
+          { "chu": "giả", "han": "假", "nghia": "tạm, chưa phải thật" },
+          { "chu": "thuyết", "han": "說", "nghia": "lời giải thích, học thuyết" }
+        ]
+      },
+      {
+        "tu": "giả thiết",
+        "han": "假設",
+        "giai_nghia": "Điều được đặt ra, coi như đã có hoặc đã đúng, làm điểm xuất phát để suy ra điều khác; trong toán học là phần \"cho\" của một bài toán, một định lý.",
+        "vi_du": "Từ giả thiết tam giác ABC cân tại A, hãy chứng minh hai góc đáy bằng nhau.",
+        "yeu_to": [
+          { "chu": "giả", "han": "假", "nghia": "tạm, chưa phải thật" },
+          { "chu": "thiết", "han": "設", "nghia": "đặt ra, bày ra" }
+        ]
+      }
+    ],
+    "giai_thich": [
+      "Giả thuyết là cái cần kiểm chứng (đi tìm xem có đúng không); giả thiết là cái được chấp nhận trước để lập luận (không bàn có đúng hay không).",
+      "Trong toán học, một định lý gồm \"giả thiết\" và \"kết luận\". Trong khoa học thực nghiệm, người ta \"đặt giả thuyết\" rồi \"kiểm định giả thuyết\"."
+    ],
+    "meo_nho": "Thuyết là học thuyết, cần chứng minh; thiết là thiết đặt, cho sẵn.",
+    "da_duyet": false,
+    "cap_nhat": "2026-12-12"
+  },
+  {
+    "id": "ct-tri-thuc-tri-thuc",
+    "dang": "nham_nghia",
+    "tieu_de": "tri thức / trí thức",
+    "nhan": ["Hán Việt"],
+    "tom_tat": "\"Tri thức\" (dấu ngang) là hiểu biết; \"trí thức\" (dấu sắc) là người làm nghề lao động trí óc.",
+    "dung": [
+      {
+        "tu": "tri thức",
+        "han": "知識",
+        "giai_nghia": "Những hiểu biết về tự nhiên, xã hội, con người có được qua học tập, nghiên cứu, kinh nghiệm.",
+        "vi_du": "Sách là kho tri thức của nhân loại.",
+        "yeu_to": [
+          { "chu": "tri", "han": "知", "nghia": "biết" },
+          { "chu": "thức", "han": "識", "nghia": "hiểu biết, nhận ra" }
+        ]
+      },
+      {
+        "tu": "trí thức",
+        "giai_nghia": "Người chuyên làm công việc lao động trí óc, có trình độ học vấn cao; cũng dùng làm tính từ (giới trí thức, gia đình trí thức).",
+        "vi_du": "Đội ngũ trí thức đóng góp nhiều ý kiến cho dự thảo luật."
+      }
+    ],
+    "giai_thich": [
+      "Nói về cái biết (nền tri thức, tiếp thu tri thức, kinh tế tri thức) thì dùng \"tri thức\"; nói về con người, tầng lớp (người trí thức, giới trí thức, trí thức trẻ) thì dùng \"trí thức\".",
+      "\"Trí\" dấu sắc gần với \"trí tuệ\", \"trí óc\", nên thường gắn với con người có trí tuệ."
+    ],
+    "meo_nho": "Tri thức là cái biết; trí thức là người có trí.",
+    "lien_quan": ["kien-thuc"],
+    "da_duyet": false,
+    "cap_nhat": "2026-12-12"
+  },
+  {
+    "id": "ct-chan-duong-chang-duong",
+    "dang": "nham_nghia",
+    "tieu_de": "chặn đường / chặng đường",
+    "nhan": ["n/ng"],
+    "tom_tat": "\"Chặn đường\" là ngăn không cho đi qua; \"chặng đường\" là một đoạn của hành trình, một giai đoạn.",
+    "dung": [
+      {
+        "tu": "chặn đường",
+        "giai_nghia": "Ngăn lại, chắn ngang đường đi, không cho người hoặc xe qua; nghĩa bóng là cản trở sự phát triển.",
+        "vi_du": "Cây đổ chặn đường vào thôn suốt buổi sáng."
+      },
+      {
+        "tu": "chặng đường",
+        "giai_nghia": "Một đoạn của quãng đường dài; nghĩa bóng là một giai đoạn trong quá trình hoạt động, phát triển.",
+        "vi_du": "Sau chặng đường 40 năm, trường đã đào tạo hàng vạn học sinh."
+      }
+    ],
+    "giai_thich": [
+      "\"Chặn\" là động từ (chặn lại, ngăn chặn); \"chặng\" là danh từ chỉ đoạn, quãng (chặng nghỉ, chặng đua). Câu nói về hành động cản trở dùng \"chặn\"; câu nói về một quãng, một giai đoạn dùng \"chặng\"."
+    ],
+    "meo_nho": "Chặng đường đếm được (chặng thứ nhất, chặng thứ hai); chặn đường thì không đếm.",
+    "da_duyet": false,
+    "cap_nhat": "2026-12-12"
+  },
+  {
+    "id": "ct-rot-cuoc-ket-cuc",
+    "dang": "nham_nghia",
+    "tieu_de": "rốt cuộc / kết cục",
+    "nhan": ["vần"],
+    "tom_tat": "\"Rốt cuộc\" là phó từ \"cuối cùng thì\"; \"kết cục\" là danh từ chỉ cái kết, kết quả cuối cùng. Chú ý vần: rốt cuộc, kết cục.",
+    "dung": [
+      {
+        "tu": "rốt cuộc",
+        "giai_nghia": "Cuối cùng thì, sau tất cả; dùng để dẫn ra điều xảy ra sau cùng hoặc để hỏi dồn.",
+        "vi_du": "Bàn bạc mãi, rốt cuộc cuộc họp vẫn chưa đi đến quyết định."
+      },
+      {
+        "tu": "kết cục",
+        "han": "結局",
+        "giai_nghia": "Cái kết, tình trạng sau cùng của một sự việc, một câu chuyện; thường nói về kết quả không như mong muốn.",
+        "vi_du": "Kết cục của việc làm ẩu là cả công trình phải phá đi làm lại.",
+        "yeu_to": [
+          { "chu": "kết", "han": "結", "nghia": "thắt lại, kết thúc" },
+          { "chu": "cục", "han": "局", "nghia": "cuộc, ván, cục diện" }
+        ]
+      }
+    ],
+    "giai_thich": [
+      "Hai từ khác từ loại nên không thay cho nhau: \"rốt cuộc\" đứng đầu câu hoặc trước vị ngữ (rốt cuộc anh ấy đã đến); \"kết cục\" làm chủ ngữ, bổ ngữ (một kết cục buồn).",
+      "\"Kết cục\" là từ Hán Việt, tiếng thứ hai là \"cục\" (局); \"rốt cuộc\" gồm \"rốt\" (cuối) và \"cuộc\". Vì \"cục\" và \"cuộc\" vốn cùng gốc nên hay bị viết lẫn thành \"kết cuộc\", \"rốt cục\"."
+    ],
+    "meo_nho": "Kết cục đi với cục diện; rốt cuộc là cuối cuộc.",
+    "chuan": "Một số từ điển ghi nhận \"rốt cục\" như biến thể của \"rốt cuộc\", và \"kết cuộc\" cũng có gặp trong sách báo. Mục này theo cách viết phổ biến và được nhiều từ điển chọn làm chính: \"rốt cuộc\", \"kết cục\".",
+    "lien_quan": ["ket-qua", "ket-thuc"],
+    "da_duyet": false,
+    "cap_nhat": "2026-12-12"
+  },
+  {
+    "id": "ct-hang-ngay",
+    "dang": "nham_nghia",
+    "tieu_de": "hằng ngày / hàng ngày",
+    "tom_tat": "Cả \"hằng ngày\" và \"hàng ngày\" đều được dùng với nghĩa \"ngày nào cũng vậy\"; văn bản trang trọng nên chọn một cách và dùng thống nhất.",
+    "dung": [
+      {
+        "tu": "hằng ngày",
+        "giai_nghia": "Ngày nào cũng vậy, đều đặn mỗi ngày. \"Hằng\" là yếu tố Hán Việt (恆) nghĩa là thường, lâu bền, như trong \"hằng số\", \"hằng tâm\".",
+        "vi_du": "Bác sĩ dặn đi bộ hằng ngày ít nhất ba mươi phút."
+      },
+      {
+        "tu": "hàng ngày",
+        "giai_nghia": "Mỗi ngày, ngày nào cũng vậy. \"Hàng\" thuần Việt chỉ từng đơn vị lặp lại, như trong \"hàng tuần\", \"hàng tháng\", \"hàng năm\"; cũng chỉ số lượng nhiều (hàng ngày trời, hàng trăm).",
+        "vi_du": "Giá rau ở chợ thay đổi hàng ngày."
+      }
+    ],
+    "giai_thich": [
+      "Khác với nhiều cặp trong mục này, đây không phải một đúng một sai: các từ điển phổ biến ghi nhận cả hai cách viết.",
+      "Một điểm có thể khác: \"hàng\" còn có nghĩa \"nhiều, kéo dài\". \"Chờ hàng giờ\" là chờ nhiều giờ liền, không có nghĩa \"giờ nào cũng chờ\"; nghĩa đều đặn thì nói \"hằng giờ\" hoặc \"mỗi giờ\"."
+    ],
+    "meo_nho": "Muốn nhấn vào ý đều đặn, không đổi thì nghĩ tới \"hằng số\": hằng ngày.",
+    "chuan": "Từ điển và sách hướng dẫn chính tả còn khác nhau: có tài liệu khuyên dùng \"hằng\" (hằng ngày, hằng năm) cho nghĩa đều đặn, có tài liệu coi \"hàng\" là chuẩn trong khẩu ngữ và báo chí. Không nên coi \"hàng ngày\" là lỗi chính tả.",
+    "lien_quan": ["thuong-xuyen"],
+    "da_duyet": false,
+    "cap_nhat": "2026-12-12"
+  },
+  {
+    "id": "ct-trau-chuot",
+    "dang": "chinh_ta",
+    "tieu_de": "trau chuốt",
+    "nhan": ["vần"],
+    "tom_tat": "Viết \"trau chuốt\" (cùng \"trau\" với \"trau dồi\"), không viết \"trao chuốt\".",
+    "dung": [
+      {
+        "tu": "trau chuốt",
+        "giai_nghia": "Sửa sang, chăm chút kỹ cho đẹp, cho bóng bẩy (câu văn, lời nói, dáng vẻ); đôi khi hàm ý chăm chút quá mức.",
+        "vi_du": "Bài diễn văn được trau chuốt từng câu."
+      }
+    ],
+    "sai": [
+      { "tu": "trao chuốt", "ghi_chu": "\"Trao\" là đưa cho người khác (trao tặng, trao đổi), không hợp nghĩa." }
+    ],
+    "giai_thich": [
+      "\"Trau\" nghĩa là mài giũa, sửa sang cho đẹp, cho tốt hơn; gặp trong \"trau dồi\" (trau dồi kiến thức). \"Chuốt\" là vót, mài cho nhẵn bóng (chuốt đũa, bóng chuốt)."
+    ],
+    "meo_nho": "Trau chuốt, trau dồi: cùng là làm cho tốt hơn, cùng viết \"trau\".",
+    "da_duyet": false,
+    "cap_nhat": "2026-12-12"
+  },
+  {
+    "id": "ct-co-xat",
+    "dang": "chinh_ta",
+    "tieu_de": "cọ xát",
+    "nhan": ["s/x"],
+    "tom_tat": "Viết \"cọ xát\" (xát: chà mạnh), không viết \"cọ sát\".",
+    "dung": [
+      {
+        "tu": "cọ xát",
+        "giai_nghia": "Chà đi xát lại vào nhau; nghĩa bóng là va chạm, tiếp xúc nhiều với thực tế, với người khác để học hỏi, rèn luyện, hoặc va chạm gây mâu thuẫn.",
+        "vi_du": "Các cầu thủ trẻ cần được cọ xát ở những giải đấu lớn."
+      }
+    ],
+    "sai": [
+      { "tu": "cọ sát", "ghi_chu": "Do liên tưởng tới \"sát\" (gần, sát nhau)." }
+    ],
+    "giai_thich": [
+      "\"Xát\" là chà mạnh lên bề mặt, như trong \"xát muối\", \"xát gạo\", \"chà xát\". \"Sát\" là gần kề (sát cạnh, sát nút) hoặc giết (sát hại), không hợp nghĩa."
+    ],
+    "meo_nho": "Cọ xát như xát muối: có chà mới là xát.",
+    "da_duyet": false,
+    "cap_nhat": "2026-12-12"
+  },
+  {
+    "id": "ct-suon-se",
+    "dang": "chinh_ta",
+    "tieu_de": "suôn sẻ",
+    "nhan": ["n/ng", "từ láy"],
+    "tom_tat": "Viết \"suôn sẻ\", không viết \"suông sẻ\".",
+    "dung": [
+      {
+        "tu": "suôn sẻ",
+        "giai_nghia": "Trôi chảy, thuận lợi, không gặp vướng mắc.",
+        "vi_du": "Chúc chuyến công tác của anh suôn sẻ."
+      }
+    ],
+    "sai": [
+      { "tu": "suông sẻ", "ghi_chu": "\"Suông\" nghĩa là nhạt, không có thực chất (nói suông, trăng suông), trái hẳn ý thuận lợi." }
+    ],
+    "giai_thich": [
+      "\"Suôn\" có nghĩa thẳng, đều, trơn tru (tóc suôn, câu văn suôn). \"Suôn sẻ\" là từ láy âm đầu s–s."
+    ],
+    "meo_nho": "Tóc suôn thì chải trơn tru: suôn sẻ. Nói suông là chỉ nói, không làm.",
+    "da_duyet": false,
+    "cap_nhat": "2026-12-12"
+  },
+  {
+    "id": "ct-chin-muoi",
+    "dang": "chinh_ta",
+    "tieu_de": "chín muồi",
+    "nhan": ["vần"],
+    "tom_tat": "Viết \"chín muồi\", không viết \"chín mùi\".",
+    "dung": [
+      {
+        "tu": "chín muồi",
+        "giai_nghia": "(Quả) chín kỹ, chín hẳn; nghĩa bóng là đã phát triển đầy đủ, đến lúc thuận lợi nhất để làm việc gì.",
+        "vi_du": "Khi thời cơ đã chín muồi, dự án được khởi động."
+      }
+    ],
+    "sai": [
+      { "tu": "chín mùi", "ghi_chu": "Do liên tưởng quả chín thì có mùi thơm; \"mùi\" là hương vị, không chỉ mức độ chín." }
+    ],
+    "giai_thich": [
+      "\"Muồi\" chỉ mức chín kỹ, chín tới độ (thường chỉ gặp trong \"chín muồi\"), nên ít quen mắt và hay bị viết thành \"mùi\"."
+    ],
+    "meo_nho": "Thời cơ chín muồi, không phải thời cơ có mùi.",
+    "da_duyet": false,
+    "cap_nhat": "2026-12-12"
+  },
+  {
+    "id": "ct-bat-mang",
+    "dang": "chinh_ta",
+    "tieu_de": "bạt mạng",
+    "nhan": ["c/t"],
+    "tom_tat": "Viết \"bạt mạng\" (liều lĩnh), không viết \"bạc mạng\" với nghĩa này.",
+    "dung": [
+      {
+        "tu": "bạt mạng",
+        "giai_nghia": "(Khẩu ngữ) liều lĩnh, bất chấp nguy hiểm, không đếm xỉa gì tới hậu quả.",
+        "vi_du": "Mấy thanh niên phóng xe bạt mạng trên quốc lộ."
+      }
+    ],
+    "sai": [
+      { "tu": "bạc mạng", "ghi_chu": "\"Bạc mạng\" (như \"bạc mệnh\") là từ khác, nghĩa là số phận hẩm hiu, chết sớm; không mang nghĩa liều lĩnh." }
+    ],
+    "giai_thich": [
+      "Hai cách viết đều có nghĩa riêng: liều lĩnh, bất chấp là \"bạt mạng\"; số phận mỏng manh, bất hạnh là \"bạc mạng\", \"bạc mệnh\" (hồng nhan bạc mệnh)."
+    ],
+    "meo_nho": "Bạt mạng như bạt vía: liều đến mức bất chấp. Bạc mệnh là mệnh mỏng.",
+    "da_duyet": false,
+    "cap_nhat": "2026-12-12"
+  },
+  {
+    "id": "ct-duong-sa",
+    "dang": "chinh_ta",
+    "tieu_de": "đường sá",
+    "nhan": ["s/x"],
+    "tom_tat": "Nên viết \"đường sá\" (đường đi lại nói chung); \"đường xá\" cũng gặp nhưng ít được chọn làm chuẩn.",
+    "dung": [
+      {
+        "tu": "đường sá",
+        "giai_nghia": "Đường đi lại nói chung (danh từ tổng hợp).",
+        "vi_du": "Đường sá ở vùng cao còn khó khăn, nhất là vào mùa mưa."
+      }
+    ],
+    "sai": [
+      { "tu": "đường xá", "ghi_chu": "Hay viết theo \"xá\" trong \"quán xá\", \"phố xá\". Một số từ điển vẫn ghi nhận cách viết này." }
+    ],
+    "giai_thich": [
+      "\"Sá\" là từ cổ nghĩa là đường; ghép \"đường sá\" thành danh từ chỉ đường nói chung, giống cách ghép \"chợ búa\", \"nhà cửa\".",
+      "\"Xá\" (như trong \"quán xá\", \"phố xá\", \"ký túc xá\") lại chỉ nhà cửa, nơi ở, không phải đường."
+    ],
+    "meo_nho": "Sá là đường, xá là nhà: đường sá, nhà xá (ký túc xá).",
+    "chuan": "Các nguồn chưa thống nhất: nhiều từ điển và sách hướng dẫn chọn \"đường sá\", một số từ điển ghi cả \"đường xá\". Mục này khuyên dùng \"đường sá\" trong văn bản; gặp \"đường xá\" thì không nên coi là lỗi nặng.",
+    "da_duyet": false,
+    "cap_nhat": "2026-12-12"
+  },
+  {
+    "id": "ct-giau-giem",
+    "dang": "chinh_ta",
+    "tieu_de": "giấu giếm",
+    "nhan": ["d/gi/r", "từ láy"],
+    "tom_tat": "Viết \"giấu giếm\" (giấu: che đi), không viết \"dấu diếm\".",
+    "dung": [
+      {
+        "tu": "giấu giếm",
+        "giai_nghia": "Giấu kín, che đậy, không cho người khác biết (thường nói về điều không muốn lộ ra).",
+        "vi_du": "Không được giấu giếm sai phạm khi kiểm tra nội bộ."
+      }
+    ],
+    "sai": [
+      { "tu": "dấu diếm", "ghi_chu": "\"Dấu\" là dấu vết, dấu hiệu, con dấu; không phải hành động che giấu." },
+      { "tu": "dấu giếm", "ghi_chu": "Tiếng đầu phải là \"giấu\" (cất kín)." }
+    ],
+    "giai_thich": [
+      "\"Giấu\" là động từ (giấu đồ, che giấu, cất giấu); \"dấu\" là danh từ (dấu chân, dấu hỏi, đóng dấu). \"Giấu giếm\" là từ láy âm đầu gi–gi dựa trên \"giấu\"."
+    ],
+    "meo_nho": "Giấu là cất đi thì viết gi; dấu là để lại vết thì viết d.",
+    "chuan": "Cách viết \"giấu diếm\" khá thường gặp và có tài liệu ghi nhận; mục này theo \"giấu giếm\", vì láy đủ âm đầu gi–gi với tiếng gốc \"giấu\".",
+    "da_duyet": false,
+    "cap_nhat": "2026-12-12"
+  },
+  {
+    "id": "ct-du-da",
+    "dang": "chinh_ta",
+    "tieu_de": "dư dả",
+    "nhan": ["d/gi/r", "từ láy"],
+    "tom_tat": "Viết \"dư dả\", không viết \"dư giả\".",
+    "dung": [
+      {
+        "tu": "dư dả",
+        "giai_nghia": "Có nhiều hơn mức cần, thừa ra để chi dùng thoải mái (thường nói về tiền bạc, của cải, thời gian).",
+        "vi_du": "Năm nay được mùa, nhà nào cũng dư dả hơn."
+      }
+    ],
+    "sai": [
+      { "tu": "dư giả", "ghi_chu": "\"Giả\" (giả dối, giả vờ) không hợp nghĩa; tiếng thứ hai láy theo âm đầu d của \"dư\"." }
+    ],
+    "giai_thich": [
+      "\"Dư dả\" là từ láy âm đầu d–d dựa trên \"dư\" (thừa). Tiếng láy mang dấu hỏi: dả."
+    ],
+    "meo_nho": "Dư thì dả, cùng chữ d.",
+    "lien_quan": ["giau"],
+    "da_duyet": false,
+    "cap_nhat": "2026-12-12"
+  },
+  {
+    "id": "ct-khat-khe",
+    "dang": "chinh_ta",
+    "tieu_de": "khắt khe",
+    "nhan": ["c/t", "từ láy"],
+    "tom_tat": "Viết \"khắt khe\", không viết \"khắc khe\".",
+    "dung": [
+      {
+        "tu": "khắt khe",
+        "giai_nghia": "Đòi hỏi quá chặt, nghiêm đến mức khó đáp ứng; ít chịu thông cảm, châm chước.",
+        "vi_du": "Tiêu chuẩn tuyển chọn năm nay rất khắt khe."
+      }
+    ],
+    "sai": [
+      { "tu": "khắc khe", "ghi_chu": "Do liên tưởng tới \"khắc nghiệt\", \"hà khắc\"." }
+    ],
+    "giai_thich": [
+      "\"Khắt khe\" là từ láy âm đầu kh–kh; tiếng đầu kết thúc bằng t. \"Khắc\" (khắc nghiệt, hà khắc) là yếu tố Hán Việt khác, nghĩa gần nên dễ lẫn."
+    ],
+    "meo_nho": "Khắt khe thì khắt có t; khắc nghiệt thì khắc có c.",
+    "lien_quan": ["chat-che"],
+    "da_duyet": false,
+    "cap_nhat": "2026-12-12"
+  },
+  {
+    "id": "ct-chin-chan",
+    "dang": "chinh_ta",
+    "tieu_de": "chín chắn",
+    "nhan": ["n/nh"],
+    "tom_tat": "Viết \"chín chắn\", không viết \"chính chắn\".",
+    "dung": [
+      {
+        "tu": "chín chắn",
+        "giai_nghia": "Biết suy nghĩ kỹ, cân nhắc thấu đáo trước khi nói, làm; tỏ ra trưởng thành.",
+        "vi_du": "Cậu bé mới mười lăm tuổi mà ăn nói rất chín chắn."
+      }
+    ],
+    "sai": [
+      { "tu": "chính chắn", "ghi_chu": "Do liên tưởng tới \"chính\" trong \"chính xác\", \"chính đáng\", lại thêm vần \"-nh\" của \"chắn\" kéo theo." }
+    ],
+    "giai_thich": [
+      "\"Chín\" ở đây hiểu theo nghĩa \"chín chắn\" như quả đã chín: đã đủ độ, đã trưởng thành (suy nghĩ chín). \"Chính\" là ngay thẳng, đúng, không hợp nghĩa."
+    ],
+    "meo_nho": "Suy nghĩ đã chín thì chín chắn.",
+    "lien_quan": ["can-than"],
+    "da_duyet": false,
+    "cap_nhat": "2026-12-12"
+  },
+  {
+    "id": "ct-du-doi",
+    "dang": "chinh_ta",
+    "tieu_de": "dữ dội",
+    "nhan": ["d/gi/r", "từ láy"],
+    "tom_tat": "Viết \"dữ dội\", không viết \"giữ dội\".",
+    "dung": [
+      {
+        "tu": "dữ dội",
+        "giai_nghia": "Mạnh mẽ, ác liệt, có sức tác động lớn (cơn bão, trận đánh, cơn đau, phản ứng).",
+        "vi_du": "Cơn bão đổ bộ với sức gió dữ dội."
+      }
+    ],
+    "sai": [
+      { "tu": "giữ dội", "ghi_chu": "\"Giữ\" là giữ lại, giữ gìn; không hợp nghĩa." }
+    ],
+    "giai_thich": [
+      "\"Dữ dội\" là từ láy âm đầu d–d dựa trên \"dữ\" (hung dữ, dữ tợn)."
+    ],
+    "meo_nho": "Hung dữ, dữ tợn, dữ dội: cùng d.",
+    "lien_quan": ["manh-me"],
+    "da_duyet": false,
+    "cap_nhat": "2026-12-12"
+  },
+  {
+    "id": "ct-de-sen",
+    "dang": "chinh_ta",
+    "tieu_de": "dè sẻn",
+    "nhan": ["s/x", "từ láy"],
+    "tom_tat": "Viết \"dè sẻn\", không viết \"dè xẻn\".",
+    "dung": [
+      {
+        "tu": "dè sẻn",
+        "giai_nghia": "Dùng rất ít, tiết kiệm từng chút vì sợ hết.",
+        "vi_du": "Mùa khô, cả làng phải dè sẻn từng can nước."
+      }
+    ],
+    "sai": [
+      { "tu": "dè xẻn", "ghi_chu": "Do lẫn với \"xẻn\" trong \"bủn xỉn\", \"xén\" (cắt bớt)." }
+    ],
+    "giai_thich": [
+      "\"Sẻn\" nghĩa là hà tiện, dùng ít (như \"sẻn so\"); \"dè\" là giữ gìn, dành dụm (dè dặt, dè chừng)."
+    ],
+    "meo_nho": "Dè sẻn là sẻn so, cùng s.",
+    "da_duyet": false,
+    "cap_nhat": "2026-12-12"
+  },
+  {
+    "id": "ct-day-ap",
+    "dang": "chinh_ta",
+    "tieu_de": "đầy ắp",
+    "nhan": ["vần"],
+    "tom_tat": "Viết \"đầy ắp\" (dấu sắc, chữ ă), không viết \"đầy ấp\".",
+    "dung": [
+      {
+        "tu": "đầy ắp",
+        "giai_nghia": "Đầy đến mức tràn ra, không còn chỗ trống; nghĩa bóng là chứa chan, dạt dào (đầy ắp kỷ niệm).",
+        "vi_du": "Thuyền về bến, khoang đầy ắp cá."
+      }
+    ],
+    "sai": [
+      { "tu": "đầy ấp", "ghi_chu": "\"Ấp\" là ấp trứng, ấp ủ hoặc làng ấp; không hợp nghĩa." }
+    ],
+    "giai_thich": [
+      "\"Ắp\" (chữ ă) chỉ trạng thái đầy tràn, gặp trong \"đầy ắp\", \"ăm ắp\". \"Ấp\" (chữ â) là từ khác."
+    ],
+    "meo_nho": "Ăm ắp, đầy ắp: cùng chữ ă.",
+    "da_duyet": false,
+    "cap_nhat": "2026-12-12"
+  },
+  {
+    "id": "ct-sanh-soi",
+    "dang": "chinh_ta",
+    "tieu_de": "sành sỏi",
+    "nhan": ["hỏi/ngã"],
+    "tom_tat": "Viết \"sành sỏi\" (dấu hỏi), không viết \"sành sõi\".",
+    "dung": [
+      {
+        "tu": "sành sỏi",
+        "giai_nghia": "Hiểu biết sâu, thành thạo nhờ từng trải nhiều (sành sỏi việc đời, sành sỏi về rượu).",
+        "vi_du": "Ông là người sành sỏi trong nghề buôn gỗ."
+      }
+    ],
+    "sai": [
+      { "tu": "sành sõi", "ghi_chu": "Do lẫn với \"sõi\" (nói sõi, nói thạo, trẻ nói sõi)." }
+    ],
+    "giai_thich": [
+      "\"Sỏi\" dấu hỏi ở đây cùng nghĩa với \"sỏi đời\" (từng trải, lõi đời). \"Sõi\" dấu ngã chỉ nói năng thạo, rõ (nói sõi tiếng Anh), nghĩa gần nên dễ lẫn."
+    ],
+    "meo_nho": "Sành sỏi như sỏi đời: cùng dấu hỏi.",
+    "da_duyet": false,
+    "cap_nhat": "2026-12-12"
+  },
+  {
+    "id": "ct-vung-chai",
+    "dang": "chinh_ta",
+    "tieu_de": "vững chãi",
+    "nhan": ["ch/tr", "hỏi/ngã"],
+    "tom_tat": "Viết \"vững chãi\", không viết \"vững trãi\" hay \"vững chải\".",
+    "dung": [
+      {
+        "tu": "vững chãi",
+        "giai_nghia": "Vững vàng, chắc chắn, khó lay chuyển (nói về vật, dáng đứng, chỗ dựa).",
+        "vi_du": "Người cha là chỗ dựa vững chãi của cả nhà."
+      }
+    ],
+    "sai": [
+      { "tu": "vững trãi", "ghi_chu": "Lẫn âm đầu ch/tr." },
+      { "tu": "vững chải", "ghi_chu": "Lẫn dấu hỏi/ngã." }
+    ],
+    "giai_thich": [
+      "\"Chãi\" chỉ gặp trong \"vững chãi\" nên không có nghĩa riêng dễ nhớ; cần nhớ cả từ: âm đầu ch, dấu ngã."
+    ],
+    "meo_nho": "Vững chãi: chắc chắn. Chắc có ch, nên chãi cũng ch.",
+    "lien_quan": ["manh-me"],
+    "da_duyet": false,
+    "cap_nhat": "2026-12-12"
+  },
+  {
+    "id": "ct-sung-so",
+    "dang": "chinh_ta",
+    "tieu_de": "sừng sộ",
+    "nhan": ["s/x", "từ láy"],
+    "tom_tat": "Viết \"sừng sộ\", không viết \"sừng xộ\".",
+    "dung": [
+      {
+        "tu": "sừng sộ",
+        "giai_nghia": "Tỏ thái độ hung hăng, gay gắt, như chực gây sự.",
+        "vi_du": "Bị nhắc nhở, anh ta sừng sộ quát lại nhân viên."
+      }
+    ],
+    "sai": [
+      { "tu": "sừng xộ", "ghi_chu": "Lẫn s/x ở tiếng thứ hai." }
+    ],
+    "giai_thich": [
+      "\"Sừng sộ\" là từ láy âm đầu s–s; hai tiếng cùng âm đầu."
+    ],
+    "meo_nho": "Hai tiếng láy cùng s: sừng sộ.",
+    "lien_quan": ["tuc-gian"],
+    "da_duyet": false,
+    "cap_nhat": "2026-12-12"
+  },
+  {
+    "id": "ct-trich-thuong",
+    "dang": "chinh_ta",
+    "tieu_de": "trịch thượng",
+    "nhan": ["vần"],
+    "tom_tat": "Viết \"trịch thượng\", không viết \"trịnh thượng\".",
+    "dung": [
+      {
+        "tu": "trịch thượng",
+        "giai_nghia": "Có thái độ tự coi mình ở bậc trên, nói năng, đối xử kẻ cả, coi thường người khác.",
+        "vi_du": "Cán bộ tiếp dân không được có thái độ trịch thượng."
+      }
+    ],
+    "sai": [
+      { "tu": "trịnh thượng", "ghi_chu": "Do lẫn với \"trịnh trọng\", \"Trịnh\" (họ)." }
+    ],
+    "giai_thich": [
+      "Tiếng đầu kết thúc bằng \"ch\" (trịch), không phải \"nh\". Từ này hay bị viết theo \"trịnh trọng\" vì cả hai cùng nói về dáng vẻ, thái độ."
+    ],
+    "meo_nho": "Trịnh trọng là tôn trọng người; trịch thượng là coi thường người.",
+    "da_duyet": false,
+    "cap_nhat": "2026-12-12"
+  },
+  {
+    "id": "ct-sap-nhap",
+    "dang": "han_viet",
+    "tieu_de": "sáp nhập",
+    "nhan": ["vần"],
+    "tom_tat": "Viết \"sáp nhập\", không viết \"sát nhập\".",
+    "dung": [
+      {
+        "tu": "sáp nhập",
+        "han": "插入",
+        "giai_nghia": "Nhập một bộ phận, một đơn vị vào một đơn vị khác để thành một (sáp nhập xã, sáp nhập doanh nghiệp).",
+        "vi_du": "Hai xã được sáp nhập thành một đơn vị hành chính mới.",
+        "yeu_to": [
+          { "chu": "sáp", "han": "插", "nghia": "cắm vào, xen vào" },
+          { "chu": "nhập", "han": "入", "nghia": "vào" }
+        ]
+      }
+    ],
+    "sai": [
+      { "tu": "sát nhập", "ghi_chu": "Do hiểu nhầm là \"đặt sát vào nhau rồi nhập\"; \"sát\" không có trong từ này." }
+    ],
+    "giai_thich": [
+      "Văn bản pháp luật (Luật Doanh nghiệp, các nghị quyết về sắp xếp đơn vị hành chính) đều viết \"sáp nhập\".",
+      "Phân biệt với \"hợp nhất\": sáp nhập là đơn vị này nhập vào đơn vị kia (đơn vị kia vẫn còn); hợp nhất là các đơn vị cùng gộp lại thành một đơn vị mới."
+    ],
+    "meo_nho": "Sáp nhập là cắm vào rồi nhập vào, không có chữ \"sát\".",
+    "da_duyet": false,
+    "cap_nhat": "2026-12-12"
+  },
+  {
+    "id": "ct-vo-hinh-trung",
+    "dang": "han_viet",
+    "tieu_de": "vô hình trung",
+    "nhan": ["ch/tr"],
+    "tom_tat": "Viết \"vô hình trung\", không viết \"vô hình chung\".",
+    "dung": [
+      {
+        "tu": "vô hình trung",
+        "han": "無形中",
+        "giai_nghia": "Không ai cố ý, không thấy rõ, nhưng thực tế lại dẫn tới (thường là kết quả không mong muốn).",
+        "vi_du": "Quy định quá ngặt vô hình trung đẩy người dân ra xa dịch vụ công.",
+        "yeu_to": [
+          { "chu": "vô", "han": "無", "nghia": "không" },
+          { "chu": "hình", "han": "形", "nghia": "hình dạng, cái thấy được" },
+          { "chu": "trung", "han": "中", "nghia": "trong" }
+        ]
+      }
+    ],
+    "sai": [
+      { "tu": "vô hình chung", "ghi_chu": "Do lẫn với \"chung\" thuần Việt (nói chung, chung chung)." }
+    ],
+    "giai_thich": [
+      "Nghĩa đen là \"trong cái không có hình\", tức là ở chỗ không nhìn thấy. \"Trung\" ở đây là \"trong\", như trong \"trung tâm\", \"tập trung\"."
+    ],
+    "meo_nho": "Vô hình trung: ở trong cái vô hình.",
+    "lien_quan": ["ct-tuu-trung"],
+    "da_duyet": false,
+    "cap_nhat": "2026-12-12"
+  },
+  {
+    "id": "ct-tuu-trung",
+    "dang": "han_viet",
+    "tieu_de": "tựu trung",
+    "nhan": ["ch/tr"],
+    "tom_tat": "Viết \"tựu trung\", không viết \"tựu chung\".",
+    "dung": [
+      {
+        "tu": "tựu trung",
+        "han": "就中",
+        "giai_nghia": "Tóm lại, xét cho cùng, điểm chính trong số những điều đã nêu.",
+        "vi_du": "Ý kiến rất nhiều, nhưng tựu trung đều mong thủ tục được rút gọn.",
+        "yeu_to": [
+          { "chu": "tựu", "han": "就", "nghia": "đi tới, hướng vào" },
+          { "chu": "trung", "han": "中", "nghia": "trong, giữa" }
+        ]
+      }
+    ],
+    "sai": [
+      { "tu": "tựu chung", "ghi_chu": "Do nghĩa \"tóm lại\" gần với \"nói chung\"." }
+    ],
+    "giai_thich": [
+      "Nghĩa gốc là \"đi vào trong (số đó)\", tức là xét trong toàn bộ các điều đã nêu; từ đó có nghĩa \"tóm lại\". Vì nghĩa gần với \"nói chung\" nên rất hay bị viết thành \"tựu chung\"."
+    ],
+    "meo_nho": "Tựu trung, vô hình trung: cả hai đều là \"trung\" (trong).",
+    "lien_quan": ["ct-vo-hinh-trung"],
+    "da_duyet": false,
+    "cap_nhat": "2026-12-12"
+  },
+  {
+    "id": "ct-chan-doan",
+    "dang": "han_viet",
+    "tieu_de": "chẩn đoán",
+    "nhan": ["vần"],
+    "tom_tat": "Viết \"chẩn đoán\", \"hội chẩn\" (chẩn: khám bệnh), không viết \"chuẩn đoán\", \"hội chuẩn\".",
+    "dung": [
+      {
+        "tu": "chẩn đoán",
+        "han": "診斷",
+        "giai_nghia": "Xác định bệnh dựa vào triệu chứng, thăm khám và xét nghiệm; nghĩa rộng là xác định nguyên nhân trục trặc của máy móc, hệ thống.",
+        "vi_du": "Bác sĩ chẩn đoán bệnh nhân bị viêm phổi.",
+        "yeu_to": [
+          { "chu": "chẩn", "han": "診", "nghia": "khám, xem bệnh" },
+          { "chu": "đoán", "han": "斷", "nghia": "phán đoán, quyết định" }
+        ]
+      },
+      {
+        "tu": "hội chẩn",
+        "han": "會診",
+        "giai_nghia": "Nhiều bác sĩ cùng họp lại để khám và bàn cách chữa cho một ca bệnh.",
+        "vi_du": "Bệnh viện tổ chức hội chẩn liên viện cho ca bệnh nặng."
+      }
+    ],
+    "sai": [
+      { "tu": "chuẩn đoán", "ghi_chu": "Do lẫn với \"chuẩn\" (chuẩn xác, tiêu chuẩn), như thể chẩn đoán là \"đoán cho chuẩn\"." },
+      { "tu": "hội chuẩn", "ghi_chu": "Cùng lỗi như \"chuẩn đoán\"." }
+    ],
+    "giai_thich": [
+      "\"Chẩn\" (診) là khám bệnh, gặp trong \"chẩn trị\", \"chẩn mạch\", \"hội chẩn\", \"phòng chẩn trị\". \"Chuẩn\" (準) là mức, mực, không liên quan tới khám bệnh."
+    ],
+    "meo_nho": "Chẩn là khám: chẩn mạch, hội chẩn, chẩn đoán.",
+    "da_duyet": false,
+    "cap_nhat": "2026-12-12"
+  },
+  {
+    "id": "ct-suc-tich",
+    "dang": "han_viet",
+    "tieu_de": "súc tích",
+    "nhan": ["s/x"],
+    "tom_tat": "Viết \"súc tích\", không viết \"xúc tích\".",
+    "dung": [
+      {
+        "tu": "súc tích",
+        "han": "蓄積",
+        "giai_nghia": "(Lời văn) ngắn gọn mà chứa nhiều ý; nghĩa gốc là chứa chất, tích trữ.",
+        "vi_du": "Bản tóm tắt cần súc tích, không quá một trang.",
+        "yeu_to": [
+          { "chu": "súc", "han": "蓄", "nghia": "chứa, trữ lại" },
+          { "chu": "tích", "han": "積", "nghia": "dồn lại, chất lại" }
+        ]
+      }
+    ],
+    "sai": [
+      { "tu": "xúc tích", "ghi_chu": "Do lẫn với \"xúc\" quen thuộc hơn trong \"xúc động\", \"tiếp xúc\"." }
+    ],
+    "giai_thich": [
+      "\"Súc\" (蓄) là chứa, trữ, như trong \"súc tích\", \"tích súc\"; lời văn súc tích là lời văn chứa được nhiều ý trong ít chữ. \"Xúc\" (觸, 促) là chạm, thúc, không hợp nghĩa."
+    ],
+    "meo_nho": "Súc tích là chứa nhiều ý: chữ s như sức chứa.",
+    "lien_quan": ["ro-rang"],
+    "da_duyet": false,
+    "cap_nhat": "2026-12-12"
+  },
+  {
+    "id": "ct-nham-chuc",
+    "dang": "han_viet",
+    "tieu_de": "nhậm chức",
+    "nhan": ["n/ng"],
+    "tom_tat": "Viết \"nhậm chức\" (lễ nhậm chức, tuyên thệ nhậm chức), không viết \"nhận chức\" trong các cụm này.",
+    "dung": [
+      {
+        "tu": "nhậm chức",
+        "han": "任職",
+        "giai_nghia": "Chính thức bắt đầu giữ và đảm nhiệm một chức vụ.",
+        "vi_du": "Tân Chủ tịch tuyên thệ nhậm chức trước Quốc hội.",
+        "yeu_to": [
+          { "chu": "nhậm", "han": "任", "nghia": "gánh vác, đảm nhận" },
+          { "chu": "chức", "han": "職", "nghia": "chức vụ" }
+        ]
+      }
+    ],
+    "sai": [
+      { "tu": "lễ nhận chức", "ghi_chu": "Tên nghi lễ là \"lễ nhậm chức\"." },
+      { "tu": "tuyên thệ nhận chức", "ghi_chu": "Cụm cố định là \"tuyên thệ nhậm chức\"." }
+    ],
+    "giai_thich": [
+      "\"Nhậm\" (任) cũng đọc là \"nhiệm\", cùng chữ với \"nhiệm vụ\", \"nhiệm kỳ\", \"bổ nhiệm\", \"tín nhiệm\". Nghĩa là gánh vác, không phải \"nhận\".",
+      "Không phải mọi chỗ có \"nhận chức\" đều sai: \"nhận chức vụ mới\", \"nhận chức trưởng phòng\" là cách nói thông thường (nhận = tiếp nhận). Chỉ các cụm cố định như \"nhậm chức\", \"lễ nhậm chức\", \"tuyên thệ nhậm chức\", \"thời gian nhậm chức\" mới phải viết \"nhậm\"."
+    ],
+    "meo_nho": "Nhậm chức cùng nhà với nhiệm kỳ, nhiệm vụ.",
+    "lien_quan": ["phan-cong"],
+    "da_duyet": false,
+    "cap_nhat": "2026-12-12"
+  },
+  {
+    "id": "ct-tham-quan",
+    "dang": "han_viet",
+    "tieu_de": "tham quan",
+    "tom_tat": "Trong văn bản nên viết \"tham quan\" (xem tận nơi); \"thăm quan\" phổ biến trong lời nói nhưng không đúng gốc.",
+    "dung": [
+      {
+        "tu": "tham quan",
+        "han": "參觀",
+        "giai_nghia": "Đến xem tận nơi để mở mang hiểu biết hoặc học hỏi kinh nghiệm.",
+        "vi_du": "Học sinh đi tham quan Bảo tàng Lịch sử quốc gia.",
+        "yeu_to": [
+          { "chu": "tham", "han": "參", "nghia": "dự vào, tham dự" },
+          { "chu": "quan", "han": "觀", "nghia": "xem, nhìn" }
+        ]
+      }
+    ],
+    "sai": [
+      { "tu": "thăm quan", "ghi_chu": "Do lẫn với \"thăm\" thuần Việt (thăm hỏi, đi thăm). Cách viết này rất phổ biến." }
+    ],
+    "giai_thich": [
+      "\"Tham quan\" là từ Hán Việt, \"tham\" như trong \"tham dự\", \"tham gia\", \"quan\" như trong \"quan sát\", \"bàng quan\". Thay \"tham\" bằng \"thăm\" là ghép lai một tiếng thuần Việt vào từ Hán Việt.",
+      "Lưu ý \"tham quan\" (參觀) khác hẳn \"tham quan\" (貪官) là quan tham, quan ăn hối lộ; hai từ đồng âm, phân biệt nhờ ngữ cảnh."
+    ],
+    "meo_nho": "Tham quan là tham dự để quan sát.",
+    "chuan": "Từ điển phổ thông lấy \"tham quan\" làm mục chính. \"Thăm quan\" dùng rất rộng trong khẩu ngữ, quảng cáo du lịch, và có tài liệu coi là chấp nhận được; trong văn bản trang trọng nên viết \"tham quan\".",
+    "lien_quan": ["ct-bang-quan"],
+    "da_duyet": false,
+    "cap_nhat": "2026-12-12"
+  },
+  {
+    "id": "ct-lang-man",
+    "dang": "han_viet",
+    "tieu_de": "lãng mạn",
+    "nhan": ["n/ng", "hỏi/ngã"],
+    "tom_tat": "Viết \"lãng mạn\", không viết \"lãng mạng\".",
+    "dung": [
+      {
+        "tu": "lãng mạn",
+        "han": "浪漫",
+        "giai_nghia": "Thiên về cảm xúc, mơ mộng, bay bổng, ít thực tế; cũng chỉ trào lưu văn học, nghệ thuật đề cao cảm xúc và trí tưởng tượng (chủ nghĩa lãng mạn).",
+        "vi_du": "Họ chọn một buổi tối lãng mạn bên hồ để kỷ niệm ngày cưới.",
+        "yeu_to": [
+          { "chu": "lãng", "han": "浪", "nghia": "sóng, phóng túng" },
+          { "chu": "mạn", "han": "漫", "nghia": "tràn ra, tản mạn" }
+        ]
+      }
+    ],
+    "sai": [
+      { "tu": "lãng mạng", "ghi_chu": "\"Mạng\" (mạng sống, mạng lưới) không có trong từ này." }
+    ],
+    "giai_thich": [
+      "\"Mạn\" (漫) như trong \"tản mạn\", \"lan man\", \"mạn đàm\": tràn ra, không gò bó. Từ \"lãng mạn\" được dùng để dịch khái niệm \"romantic\" của phương Tây.",
+      "\"Lãng\" mang dấu ngã như trong \"lãng phí\", \"lãng du\"."
+    ],
+    "meo_nho": "Lãng mạn, tản mạn: cùng là \"mạn\", không có g.",
+    "lien_quan": ["ct-lang-phi"],
+    "da_duyet": false,
+    "cap_nhat": "2026-12-12"
+  },
+  {
+    "id": "ct-chap-but",
+    "dang": "han_viet",
+    "tieu_de": "chấp bút",
+    "tom_tat": "Viết \"chấp bút\" (cầm bút), không viết \"chắp bút\".",
+    "dung": [
+      {
+        "tu": "chấp bút",
+        "han": "執筆",
+        "giai_nghia": "Trực tiếp cầm bút viết, soạn thảo một văn bản, một bài viết (thường là viết thay hoặc viết cho một tập thể).",
+        "vi_du": "Ông là người chấp bút cuốn hồi ký của vị tướng.",
+        "yeu_to": [
+          { "chu": "chấp", "han": "執", "nghia": "cầm, nắm" },
+          { "chu": "bút", "han": "筆", "nghia": "cây bút" }
+        ]
+      }
+    ],
+    "sai": [
+      { "tu": "chắp bút", "ghi_chu": "Do lẫn với \"chắp\" thuần Việt (chắp nối, chắp vá, chắp tay)." }
+    ],
+    "giai_thich": [
+      "\"Chấp\" (執) là cầm, giữ, như trong \"chấp hành\", \"chấp chính\", \"cố chấp\". Chấp bút là cầm bút viết."
+    ],
+    "meo_nho": "Chấp bút như chấp hành: cầm lấy mà làm.",
+    "chuan": "Có tài liệu tổng hợp trên mạng ghi \"chắp bút\" là cách đúng; cách hiểu này không khớp với gốc Hán Việt 執筆. Mục này theo \"chấp bút\", là cách các từ điển phổ thông ghi.",
+    "da_duyet": false,
+    "cap_nhat": "2026-12-12"
+  },
+  {
+    "id": "ct-diem-xuyet",
+    "dang": "han_viet",
+    "tieu_de": "điểm xuyết",
+    "nhan": ["c/t", "n/ng"],
+    "tom_tat": "Viết \"điểm xuyết\", không viết \"điểm xuyến\".",
+    "dung": [
+      {
+        "tu": "điểm xuyết",
+        "han": "點綴",
+        "giai_nghia": "Thêm vào vài nét, vài chi tiết nhỏ cho đẹp, cho sinh động hơn.",
+        "vi_du": "Cánh đồng xanh điểm xuyết vài mái nhà đỏ.",
+        "yeu_to": [
+          { "chu": "điểm", "han": "點", "nghia": "chấm, tô điểm" },
+          { "chu": "xuyết", "han": "綴", "nghia": "khâu, đính, kết vào" }
+        ]
+      }
+    ],
+    "sai": [
+      { "tu": "điểm xuyến", "ghi_chu": "\"Xuyến\" là vòng đeo tay (vòng xuyến) hoặc tên loại vải; không hợp nghĩa." }
+    ],
+    "giai_thich": [
+      "\"Xuyết\" (綴) là đính, kết những chi tiết nhỏ vào; điểm xuyết là chấm thêm, đính thêm cho đẹp. Từ \"xuyết\" ít gặp nên hay bị viết thành \"xuyến\" quen thuộc hơn."
+    ],
+    "meo_nho": "Điểm xuyết như đính thêm hạt cườm: xuyết có t.",
+    "da_duyet": false,
+    "cap_nhat": "2026-12-12"
+  },
+  {
+    "id": "ct-doc-gia",
+    "dang": "han_viet",
+    "tieu_de": "độc giả",
+    "nhan": ["vần"],
+    "tom_tat": "Viết \"độc giả\" (dấu nặng), không viết \"đọc giả\".",
+    "dung": [
+      {
+        "tu": "độc giả",
+        "han": "讀者",
+        "giai_nghia": "Người đọc sách, báo, tác phẩm (nói chung hoặc của một ấn phẩm cụ thể).",
+        "vi_du": "Tờ báo nhận được nhiều thư góp ý của độc giả.",
+        "yeu_to": [
+          { "chu": "độc", "han": "讀", "nghia": "đọc" },
+          { "chu": "giả", "han": "者", "nghia": "người (làm việc gì đó)" }
+        ]
+      }
+    ],
+    "sai": [
+      { "tu": "đọc giả", "ghi_chu": "\"Độc\" Hán Việt có nghĩa là đọc, nên dễ bị thay bằng \"đọc\" thuần Việt." }
+    ],
+    "giai_thich": [
+      "\"Độc giả\" là từ Hán Việt trọn vẹn: \"độc\" (讀, đọc) và \"giả\" (者, người), như \"tác giả\", \"học giả\", \"khán giả\", \"thính giả\". Viết \"đọc giả\" là ghép lai nửa thuần Việt nửa Hán Việt, giống lỗi \"sáng lạn\".",
+      "Đừng lẫn với \"độc\" (獨, một mình) trong \"độc lập\", \"độc thoại\": đó là một chữ khác, chỉ trùng âm."
+    ],
+    "meo_nho": "Độc giả, khán giả, thính giả: người đọc, người xem, người nghe, đều Hán Việt.",
+    "lien_quan": ["ct-xan-lan"],
+    "da_duyet": false,
+    "cap_nhat": "2026-12-12"
+  },
+  {
+    "id": "ct-tri-mang",
+    "dang": "han_viet",
+    "tieu_de": "trí mạng",
+    "nhan": ["ch/tr"],
+    "tom_tat": "Theo gốc Hán Việt viết \"trí mạng\" (đưa tới cái chết); \"chí mạng\" là cách viết rất phổ biến, cùng nghĩa, không phải một từ khác.",
+    "dung": [
+      {
+        "tu": "trí mạng",
+        "han": "致命",
+        "giai_nghia": "Có thể làm chết người; nghĩa bóng là gây tổn hại nặng nề, quyết định thất bại (đòn trí mạng, sai lầm trí mạng).",
+        "vi_du": "Một sai lầm trí mạng ở phút cuối khiến đội nhà mất chức vô địch.",
+        "yeu_to": [
+          { "chu": "trí", "han": "致", "nghia": "đưa đến, gây ra" },
+          { "chu": "mạng", "han": "命", "nghia": "mạng sống" }
+        ]
+      }
+    ],
+    "sai": [
+      { "tu": "chí mạng", "ghi_chu": "Cách viết phổ biến, cùng nghĩa với \"trí mạng\"; có từ điển ghi nhận. Nhiều người viết theo \"chí tử\" (đánh chí tử)." }
+    ],
+    "giai_thich": [
+      "\"Trí\" (致) là đưa đến, gây ra, như trong \"trí mạng\" và \"trí sĩ\" (thôi làm quan). Trí mạng là đưa tới chỗ mất mạng.",
+      "Có tài liệu cho rằng \"trí mạng\" và \"chí mạng\" là hai từ khác nghĩa; cách giải thích đó không có căn cứ rõ. Trong thực tế hai cách viết dùng như nhau.",
+      "Phân biệt với \"chí tử\" (至死, \"đến chết\"): đánh chí tử, can ngăn chí tử. Chữ \"chí\" (至) này nghĩa là đến, tới mức cực điểm."
+    ],
+    "meo_nho": "Trí mạng như \"trí\" trong gây ra: gây ra cái chết.",
+    "chuan": "Chưa thống nhất. Theo gốc chữ Hán, \"trí mạng\" là cách viết đúng; \"chí mạng\" được dùng rộng rãi và có từ điển ghi như biến thể. Trên website, gõ \"chí mạng\" sẽ hiện lời nhắc về cách viết theo gốc, nhưng không nên coi là lỗi nặng.",
+    "da_duyet": false,
+    "cap_nhat": "2026-12-12"
+  },
+  {
+    "id": "ct-xa-hoa",
+    "dang": "han_viet",
+    "tieu_de": "xa hoa",
+    "nhan": ["s/x"],
+    "tom_tat": "Viết \"xa hoa\" (cùng \"xa\" với \"xa xỉ\"), không viết \"sa hoa\".",
+    "dung": [
+      {
+        "tu": "xa hoa",
+        "han": "奢華",
+        "giai_nghia": "Phô trương, tốn kém quá mức trong ăn tiêu, sinh hoạt.",
+        "vi_du": "Đám cưới tổ chức xa hoa trong khi nhà vẫn còn nợ.",
+        "yeu_to": [
+          { "chu": "xa", "han": "奢", "nghia": "tiêu xài quá mức" },
+          { "chu": "hoa", "han": "華", "nghia": "lộng lẫy, đẹp đẽ bề ngoài" }
+        ]
+      }
+    ],
+    "sai": [
+      { "tu": "sa hoa", "ghi_chu": "Do lẫn với \"sa\" (sa đọa, sa ngã)." }
+    ],
+    "giai_thich": [
+      "\"Xa\" (奢) là tiêu xài quá mức, cùng chữ với \"xa xỉ\". Nghĩ tới \"xa xỉ\" sẽ nhớ cách viết."
+    ],
+    "meo_nho": "Xa hoa, xa xỉ: cùng x.",
+    "lien_quan": ["lang-phi"],
+    "da_duyet": false,
+    "cap_nhat": "2026-12-12"
+  },
+  {
+    "id": "ct-gian-xao",
+    "dang": "han_viet",
+    "tieu_de": "gian xảo",
+    "nhan": ["s/x", "hỏi/ngã"],
+    "tom_tat": "Viết \"gian xảo\", không viết \"gian sảo\".",
+    "dung": [
+      {
+        "tu": "gian xảo",
+        "han": "奸巧",
+        "giai_nghia": "Gian dối và quỷ quyệt, khéo dùng mánh khóe để lừa người.",
+        "vi_du": "Thủ đoạn gian xảo của đường dây lừa đảo đã bị vạch trần.",
+        "yeu_to": [
+          { "chu": "gian", "han": "奸", "nghia": "gian dối" },
+          { "chu": "xảo", "han": "巧", "nghia": "khéo, mánh lới" }
+        ]
+      }
+    ],
+    "sai": [
+      { "tu": "gian sảo", "ghi_chu": "Lẫn s/x." }
+    ],
+    "giai_thich": [
+      "\"Xảo\" (巧) là khéo, gặp trong \"tinh xảo\", \"xảo quyệt\", \"xảo trá\", \"kỹ xảo\". Khi đi với \"gian\", \"trá\", \"quyệt\", cái khéo trở thành mánh khóe xấu."
+    ],
+    "meo_nho": "Xảo quyệt, xảo trá, gian xảo: cùng x.",
+    "da_duyet": false,
+    "cap_nhat": "2026-12-12"
+  },
+  {
+    "id": "ct-chan-thanh",
+    "dang": "han_viet",
+    "tieu_de": "chân thành",
+    "nhan": ["ch/tr"],
+    "tom_tat": "Viết \"chân thành\" (thật lòng), không viết \"trân thành\".",
+    "dung": [
+      {
+        "tu": "chân thành",
+        "han": "真誠",
+        "giai_nghia": "Thật lòng, xuất phát từ tình cảm thật, không giả dối.",
+        "vi_du": "Xin gửi lời cảm ơn chân thành tới quý vị đại biểu.",
+        "yeu_to": [
+          { "chu": "chân", "han": "真", "nghia": "thật" },
+          { "chu": "thành", "han": "誠", "nghia": "thành thật, hết lòng" }
+        ]
+      }
+    ],
+    "sai": [
+      { "tu": "trân thành", "ghi_chu": "Do lẫn với \"trân\" trong \"trân trọng\", hay đi cùng trong lời cảm ơn, lời mời." }
+    ],
+    "giai_thich": [
+      "\"Chân\" (真) là thật, như trong \"chân thật\", \"chân lý\", \"chân dung\". \"Trân\" (珍) là quý, như trong \"trân trọng\", \"trân quý\"; cả hai đều đúng ở vị trí của mình.",
+      "Trong thư từ: \"trân trọng kính mời\", \"trân trọng cảm ơn\" (tr) nhưng \"chân thành cảm ơn\" (ch)."
+    ],
+    "meo_nho": "Chân thành là chân thật; trân trọng là trân quý.",
+    "lien_quan": ["trung-thuc", "cam-on"],
+    "da_duyet": false,
+    "cap_nhat": "2026-12-12"
+  }
+]
