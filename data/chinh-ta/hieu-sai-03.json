@@ -25,8 +25,8 @@
       "\"Triệu chứng lâm sàng\" là triệu chứng thấy được khi khám người bệnh. Các xét nghiệm hỗ trợ (xét nghiệm máu, chụp chiếu...) gọi là \"cận lâm sàng\"."
     ],
     "meo_nho": "Lâm sàng là bên giường bệnh; cận lâm sàng là xét nghiệm đứng bên cạnh.",
-    "da_duyet": false,
-    "cap_nhat": "2026-12-12"
+    "da_duyet": true,
+    "cap_nhat": "2026-12-14"
   },
   {
     "id": "ct-co-nhan",
@@ -55,8 +55,8 @@
     ],
     "meo_nho": "Cố nhân như cố hương: người cũ, quê cũ.",
     "chuan": "Trong Hán văn, \"cố nhân\" có khi cũng chỉ người đã chết, và một số từ điển tiếng Việt ghi cả nghĩa này. Ở đây chỉ lưu ý cách dùng phổ biến, không coi cách hiểu \"người đã khuất\" là sai hoàn toàn.",
-    "da_duyet": false,
-    "cap_nhat": "2026-12-12"
+    "da_duyet": true,
+    "cap_nhat": "2026-12-14"
   },
   {
     "id": "ct-mao-muoi",
@@ -85,8 +85,8 @@
     ],
     "meo_nho": "Mạo muội là mạo hiểm lúc mông muội: liều khi chưa rõ.",
     "lien_quan": ["ct-dao-mao"],
-    "da_duyet": false,
-    "cap_nhat": "2026-12-12"
+    "da_duyet": true,
+    "cap_nhat": "2026-12-14"
   },
   {
     "id": "ct-hong-nhan-bac-menh",
@@ -117,8 +117,8 @@
     ],
     "meo_nho": "Bạc mệnh là mệnh mỏng; bạc tình mới là lòng mỏng.",
     "lien_quan": ["ct-da-doan", "ct-doan-truong"],
-    "da_duyet": false,
-    "cap_nhat": "2026-12-12"
+    "da_duyet": true,
+    "cap_nhat": "2026-12-14"
   },
   {
     "id": "ct-thuong-hai-tang-dien",
@@ -149,8 +149,8 @@
     ],
     "meo_nho": "Thương hải tang điền là bể dâu: biển hóa ruộng dâu.",
     "lien_quan": ["ct-tang-thuong"],
-    "da_duyet": false,
-    "cap_nhat": "2026-12-12"
+    "da_duyet": true,
+    "cap_nhat": "2026-12-14"
   },
   {
     "id": "ct-tang-thuong",
@@ -180,8 +180,8 @@
     "meo_nho": "Tang thương là dâu và biển: bãi bể nương dâu.",
     "chuan": "Thứ tự chữ 桑滄 ứng với cách đọc tiếng Việt \"tang thương\"; tiếng Hán hiện đại thường viết 滄桑. Nên đối chiếu lại khi cần dẫn chữ Hán.",
     "lien_quan": ["ct-thuong-hai-tang-dien"],
-    "da_duyet": false,
-    "cap_nhat": "2026-12-12"
+    "da_duyet": true,
+    "cap_nhat": "2026-12-14"
   },
   {
     "id": "ct-tam-phuc",
@@ -210,8 +210,8 @@
     ],
     "meo_nho": "Tâm phúc là tim với bụng: thân như ruột gan.",
     "lien_quan": ["ct-phe-phu"],
-    "da_duyet": false,
-    "cap_nhat": "2026-12-12"
+    "da_duyet": true,
+    "cap_nhat": "2026-12-14"
   },
   {
     "id": "ct-phe-phu",
@@ -240,8 +240,8 @@
     ],
     "meo_nho": "Phế phủ như phế quản: phổi, ruột gan, tận trong lòng.",
     "lien_quan": ["ct-tam-phuc"],
-    "da_duyet": false,
-    "cap_nhat": "2026-12-12"
+    "da_duyet": true,
+    "cap_nhat": "2026-12-14"
   },
   {
     "id": "ct-tham-can-co-de",
@@ -271,8 +271,8 @@
       "Thành ngữ thường dùng cho cái xấu khó bỏ, ít khi dùng để khen."
     ],
     "meo_nho": "Rễ sâu, cuống chắc: thâm căn cố đế.",
-    "da_duyet": false,
-    "cap_nhat": "2026-12-12"
+    "da_duyet": true,
+    "cap_nhat": "2026-12-14"
   },
   {
     "id": "ct-khuc-chiet",
@@ -302,8 +302,8 @@
     "meo_nho": "Khúc chiết là chia từng khúc: rõ từng đoạn, không vòng vo.",
     "chuan": "Nghĩa \"rõ ràng, mạch lạc\" là nghĩa các từ điển tiếng Việt ghi cho \"khúc chiết\". Nghĩa \"quanh co\" là nghĩa của từ này trong tiếng Hán; không nên đem nghĩa đó vào câu tiếng Việt.",
     "lien_quan": ["ro-rang"],
-    "da_duyet": false,
-    "cap_nhat": "2026-12-12"
+    "da_duyet": true,
+    "cap_nhat": "2026-12-14"
   },
   {
     "id": "ct-tien-phong-xung-phong",
@@ -341,8 +341,8 @@
       "Khác với \"phong\" (風) là gió trong \"phong trào\", \"phong cách\", hay trong \"tiên phong đạo cốt\" (仙風道骨, dáng vẻ thanh cao như tiên). Hai cụm \"tiên phong\" đọc như nhau nhưng khác cả hai chữ."
     ],
     "meo_nho": "Tiên phong, xung phong: mũi giáo đi đầu.",
-    "da_duyet": false,
-    "cap_nhat": "2026-12-12"
+    "da_duyet": true,
+    "cap_nhat": "2026-12-14"
   },
   {
     "id": "ct-tri-ky",
@@ -371,8 +371,8 @@
     ],
     "meo_nho": "Tri kỷ như ích kỷ: chữ \"kỷ\" là mình.",
     "lien_quan": ["ct-khac-ky", "ich-ky"],
-    "da_duyet": false,
-    "cap_nhat": "2026-12-12"
+    "da_duyet": true,
+    "cap_nhat": "2026-12-14"
   },
   {
     "id": "ct-khac-ky",
@@ -401,8 +401,8 @@
     ],
     "meo_nho": "Khắc kỷ là khắc phục chính mình.",
     "lien_quan": ["ct-tri-ky", "khac-phuc"],
-    "da_duyet": false,
-    "cap_nhat": "2026-12-12"
+    "da_duyet": true,
+    "cap_nhat": "2026-12-14"
   },
   {
     "id": "ct-thich-khach",
@@ -431,8 +431,8 @@
     ],
     "meo_nho": "Thích khách là kẻ đâm: \"thích\" như kích thích.",
     "lien_quan": ["ct-tao-nhan-mac-khach"],
-    "da_duyet": false,
-    "cap_nhat": "2026-12-12"
+    "da_duyet": true,
+    "cap_nhat": "2026-12-14"
   },
   {
     "id": "ct-tuy-nghi",
@@ -460,8 +460,8 @@
       "Chữ \"nghi\" (疑) là ngờ, có trong \"nghi ngờ\", \"khả nghi\", \"đa nghi\". Hai chữ đọc giống nhau, nghĩa khác hẳn."
     ],
     "meo_nho": "Tùy nghi như thích nghi: theo chỗ hợp.",
-    "da_duyet": false,
-    "cap_nhat": "2026-12-12"
+    "da_duyet": true,
+    "cap_nhat": "2026-12-14"
   },
   {
     "id": "ct-dao-mao",
@@ -491,8 +491,8 @@
     "meo_nho": "Đạo mạo là diện mạo đạo đức.",
     "chuan": "Tiếng Hán có thành ngữ \"đạo mạo ngạn nhiên\" (道貌岸然), thường dùng để mỉa kẻ ra vẻ đạo đức. Vì vậy sắc thái mỉa của \"đạo mạo\" là có thật; điều cần lưu ý chỉ là chữ \"mạo\" không có nghĩa \"giả\".",
     "lien_quan": ["ct-mao-muoi"],
-    "da_duyet": false,
-    "cap_nhat": "2026-12-12"
+    "da_duyet": true,
+    "cap_nhat": "2026-12-14"
   },
   {
     "id": "ct-vong-nien",
@@ -520,8 +520,8 @@
       "Chữ \"vong\" (亡) là mất, chết: \"vong hồn\", \"vong quốc\", \"tử vong\". Hai chữ đọc như nhau."
     ],
     "meo_nho": "Vong niên như vong ân: quên tuổi, chứ không mất người.",
-    "da_duyet": false,
-    "cap_nhat": "2026-12-12"
+    "da_duyet": true,
+    "cap_nhat": "2026-12-14"
   },
   {
     "id": "ct-ai-ngai",
@@ -549,8 +549,8 @@
     ],
     "meo_nho": "Ái ngại là ngại vì thương người.",
     "chuan": "Một số từ điển ghi thêm nghĩa \"e ngại, ngần ngại\" vì cách dùng này đã khá phổ biến. Ở đây chỉ lưu ý nghĩa gốc là thương cảm cho người khác, không coi cách dùng mới là sai hoàn toàn. Không ghi chữ Hán cho cả từ vì chưa đối chiếu được.",
-    "da_duyet": false,
-    "cap_nhat": "2026-12-12"
+    "da_duyet": true,
+    "cap_nhat": "2026-12-14"
   },
   {
     "id": "ct-he-luy",
@@ -578,8 +578,8 @@
     ],
     "meo_nho": "Hệ lụy là liên lụy kéo theo, không phải lụy rơi.",
     "chuan": "Nghĩa gốc trong từ điển là \"sự ràng buộc làm khổ\"; nghĩa \"hậu quả xấu\" là nghĩa đã lan rộng và được nhiều từ điển mới ghi. Không ghi chữ Hán cho cả từ vì chữ \"hệ\" có hai cách viết (系, 繫) chưa đối chiếu.",
-    "da_duyet": false,
-    "cap_nhat": "2026-12-12"
+    "da_duyet": true,
+    "cap_nhat": "2026-12-14"
   },
   {
     "id": "ct-thien-co",
@@ -608,8 +608,8 @@
     ],
     "meo_nho": "Thiên cổ như thiên thu: nghìn năm, không phải trời.",
     "lien_quan": ["ct-ta-the"],
-    "da_duyet": false,
-    "cap_nhat": "2026-12-12"
+    "da_duyet": true,
+    "cap_nhat": "2026-12-14"
   },
   {
     "id": "ct-ta-the",
@@ -638,8 +638,8 @@
     ],
     "meo_nho": "Tạ thế là tạ từ cõi thế: từ biệt cõi đời.",
     "lien_quan": ["ct-thien-co"],
-    "da_duyet": false,
-    "cap_nhat": "2026-12-12"
+    "da_duyet": true,
+    "cap_nhat": "2026-12-14"
   },
   {
     "id": "ct-yeu-nhan",
@@ -668,8 +668,8 @@
     ],
     "meo_nho": "Yếu nhân là người trọng yếu.",
     "lien_quan": ["ct-yeu-diem-diem-yeu"],
-    "da_duyet": false,
-    "cap_nhat": "2026-12-12"
+    "da_duyet": true,
+    "cap_nhat": "2026-12-14"
   },
   {
     "id": "ct-lenh-ai",
@@ -697,8 +697,8 @@
       "Cùng kiểu: \"phu nhân\" là lời tôn xưng vợ người khác. Khi nói về vợ mình, lối cũ dùng lời khiêm như \"nhà tôi\", \"tiện nội\"."
     ],
     "meo_nho": "Lệnh ái là con gái nhà người, không phải con nhà mình.",
-    "da_duyet": false,
-    "cap_nhat": "2026-12-12"
+    "da_duyet": true,
+    "cap_nhat": "2026-12-14"
   },
   {
     "id": "ct-thi-phi",
@@ -727,8 +727,8 @@
     ],
     "meo_nho": "Thị phi là phải trái: người ta bàn ai phải ai trái.",
     "lien_quan": ["ct-cau-thi"],
-    "da_duyet": false,
-    "cap_nhat": "2026-12-12"
+    "da_duyet": true,
+    "cap_nhat": "2026-12-14"
   },
   {
     "id": "ct-cau-thi",
@@ -768,8 +768,8 @@
     "meo_nho": "Thực sự cầu thị: từ sự thật mà tìm điều đúng.",
     "chuan": "Văn bản hiện nay thường viết \"thực sự cầu thị\" theo cách đọc Hán Việt; cũng có nơi viết \"thật sự cầu thị\" vì hiểu \"thực sự\" là \"thật sự\". Ở đây chỉ nêu gốc của thành ngữ, không coi cách viết kia là lỗi.",
     "lien_quan": ["ct-thi-phi", "thuc-chat"],
-    "da_duyet": false,
-    "cap_nhat": "2026-12-12"
+    "da_duyet": true,
+    "cap_nhat": "2026-12-14"
   },
   {
     "id": "ct-tao-nhan-mac-khach",
@@ -800,8 +800,8 @@
     ],
     "meo_nho": "Mặc khách là khách của mực: người cầm bút.",
     "lien_quan": ["ct-thich-khach"],
-    "da_duyet": false,
-    "cap_nhat": "2026-12-12"
+    "da_duyet": true,
+    "cap_nhat": "2026-12-14"
   },
   {
     "id": "ct-sinh-linh-do-than",
@@ -831,8 +831,8 @@
       "Tiếng Việt có từ \"lầm than\" gợi cùng một hình ảnh: \"cảnh lầm than\", \"đời lầm than\"."
     ],
     "meo_nho": "Đồ thán là bùn với than, như \"lầm than\".",
-    "da_duyet": false,
-    "cap_nhat": "2026-12-12"
+    "da_duyet": true,
+    "cap_nhat": "2026-12-14"
   },
   {
     "id": "ct-huu-xa-tu-nhien-huong",
@@ -862,8 +862,8 @@
       "Chữ \"xạ\" (射) là bắn, có trong \"xạ thủ\", \"phóng xạ\", \"bức xạ\". Hai chữ đọc như nhau."
     ],
     "meo_nho": "Hữu xạ là có xạ hương: thơm mà không cần khoe.",
-    "da_duyet": false,
-    "cap_nhat": "2026-12-12"
+    "da_duyet": true,
+    "cap_nhat": "2026-12-14"
   },
   {
     "id": "ct-an-cu-lac-nghiep",
@@ -894,8 +894,8 @@
     ],
     "meo_nho": "Lạc nghiệp là vui nghề, như lạc quan là vui nhìn.",
     "chuan": "\"An cư lập nghiệp\" đã thành cách nói phổ biến. Ở đây chỉ nêu câu gốc, không coi cách nói kia là lỗi.",
-    "da_duyet": false,
-    "cap_nhat": "2026-12-12"
+    "da_duyet": true,
+    "cap_nhat": "2026-12-14"
   },
   {
     "id": "ct-kho-tan-cam-lai",
@@ -926,8 +926,8 @@
     ],
     "meo_nho": "Khổ tận cam lai: đắng hết, ngọt sang.",
     "lien_quan": ["ct-dong-cam-cong-kho"],
-    "da_duyet": false,
-    "cap_nhat": "2026-12-12"
+    "da_duyet": true,
+    "cap_nhat": "2026-12-14"
   },
   {
     "id": "ct-cu-an-te-mi",
@@ -958,8 +958,8 @@
     ],
     "meo_nho": "Cử án tề mi: nâng mâm ngang mày.",
     "lien_quan": ["ct-bach-nien-giai-lao"],
-    "da_duyet": false,
-    "cap_nhat": "2026-12-12"
+    "da_duyet": true,
+    "cap_nhat": "2026-12-14"
   },
   {
     "id": "ct-tham-son-cung-coc",
@@ -989,8 +989,8 @@
       "\"Cốc\" (谷) là khe, thung giữa hai núi. Chữ \"cốc\" (穀) trong \"ngũ cốc\" là hạt lúa, khác chữ."
     ],
     "meo_nho": "Thâm sơn cùng cốc: núi sâu, khe tận cùng.",
-    "da_duyet": false,
-    "cap_nhat": "2026-12-12"
+    "da_duyet": true,
+    "cap_nhat": "2026-12-14"
   },
   {
     "id": "ct-tien-tram-hau-tau",
@@ -1021,8 +1021,8 @@
     ],
     "meo_nho": "Trảm trước, tấu sau: chém rồi mới tâu.",
     "chuan": "Câu chữ Hán là 先斬後奏, đọc đúng âm là \"tiên trảm hậu tấu\"; tiếng Việt quen nói \"tiền trảm hậu tấu\". Cả hai cách đều gặp và đều được hiểu.",
-    "da_duyet": false,
-    "cap_nhat": "2026-12-12"
+    "da_duyet": true,
+    "cap_nhat": "2026-12-14"
   },
   {
     "id": "ct-cao-luong-my-vi",
@@ -1052,8 +1052,8 @@
       "Cây cao lương (lúa miến) viết 高粱: chữ \"cao\" là cao lớn. Hai từ chỉ trùng âm."
     ],
     "meo_nho": "Cao lương mỹ vị: mỡ béo, gạo ngon, vị đẹp.",
-    "da_duyet": false,
-    "cap_nhat": "2026-12-12"
+    "da_duyet": true,
+    "cap_nhat": "2026-12-14"
   },
   {
     "id": "ct-tu-dai-giai-khong",
@@ -1084,8 +1084,8 @@
     ],
     "meo_nho": "Tứ đại là đất, nước, lửa, gió.",
     "chuan": "Cách hiểu \"tửu, sắc, tài, khí\" là cách nói dân gian, có khi dùng để đùa. Khi viết nghiêm túc về Phật học nên dùng nghĩa bốn yếu tố.",
-    "da_duyet": false,
-    "cap_nhat": "2026-12-12"
+    "da_duyet": true,
+    "cap_nhat": "2026-12-14"
   },
   {
     "id": "ct-danh-lam-thang-canh",
@@ -1116,8 +1116,8 @@
     ],
     "meo_nho": "Danh lam là chùa danh tiếng, thắng cảnh là cảnh đẹp.",
     "chuan": "Nghĩa rộng (nơi đẹp, nổi tiếng nói chung) đã phổ biến và được chấp nhận. Lưu ý ở đây chỉ để biết gốc của chữ \"lam\".",
-    "da_duyet": false,
-    "cap_nhat": "2026-12-12"
+    "da_duyet": true,
+    "cap_nhat": "2026-12-14"
   },
   {
     "id": "ct-doan-truong",
@@ -1156,8 +1156,8 @@
     ],
     "meo_nho": "Đoạn trường là đứt ruột, như đại tràng là ruột già.",
     "lien_quan": ["ct-hong-nhan-bac-menh"],
-    "da_duyet": false,
-    "cap_nhat": "2026-12-12"
+    "da_duyet": true,
+    "cap_nhat": "2026-12-14"
   },
   {
     "id": "ct-suong-phu",
@@ -1185,8 +1185,8 @@
       "Hay gặp trong văn cũ, câu đối, truyện. Lời thường ngày dùng \"góa phụ\", \"người vợ góa\", \"quả phụ\"."
     ],
     "meo_nho": "Sương phụ là góa phụ.",
-    "da_duyet": false,
-    "cap_nhat": "2026-12-12"
+    "da_duyet": true,
+    "cap_nhat": "2026-12-14"
   },
   {
     "id": "ct-so-truong",
@@ -1215,8 +1215,8 @@
     ],
     "meo_nho": "Sở trường dài, sở đoản ngắn: hơn và kém.",
     "lien_quan": ["ct-yeu-diem-diem-yeu"],
-    "da_duyet": false,
-    "cap_nhat": "2026-12-12"
+    "da_duyet": true,
+    "cap_nhat": "2026-12-14"
   },
   {
     "id": "ct-tai-ong-that-ma",
@@ -1246,8 +1246,8 @@
       "\"Tái\" (塞) là vùng biên ải: \"biên tái\", \"quan tái\". Cùng chữ đọc \"tắc\" là lấp, nghẽn: \"bế tắc\"."
     ],
     "meo_nho": "Tái ông là ông lão biên tái.",
-    "da_duyet": false,
-    "cap_nhat": "2026-12-12"
+    "da_duyet": true,
+    "cap_nhat": "2026-12-14"
   },
   {
     "id": "ct-bat-trac",
@@ -1275,8 +1275,8 @@
       "\"Trắc trở\" là từ khác, nói về sự gập ghềnh, khó khăn. Hai từ có nghĩa gần nhau trong đời thường nên dễ lẫn."
     ],
     "meo_nho": "Bất trắc là không trắc được: không đo, không đoán trước.",
-    "da_duyet": false,
-    "cap_nhat": "2026-12-12"
+    "da_duyet": true,
+    "cap_nhat": "2026-12-14"
   },
   {
     "id": "ct-tu-tuat",
@@ -1303,8 +1303,8 @@
       "Chữ \"tuất\" (戌) là chi thứ mười một trong mười hai địa chi (Tý, Sửu... Tuất, Hợi). Hai chữ đọc giống nhau."
     ],
     "meo_nho": "Tuất có bộ tâm: thương xót người có tang.",
-    "da_duyet": false,
-    "cap_nhat": "2026-12-12"
+    "da_duyet": true,
+    "cap_nhat": "2026-12-14"
   },
   {
     "id": "ct-nghiep-du",
@@ -1333,8 +1333,8 @@
     ],
     "meo_nho": "Nghiệp dư là ngoài nghề: làm vì thích, không phải vì kém.",
     "chuan": "Nghĩa chê \"thiếu chuyên nghiệp, non kém\" đã được nhiều người dùng và có từ điển ghi. Ở đây không coi là sai, chỉ lưu ý nghĩa gốc trung tính.",
-    "da_duyet": false,
-    "cap_nhat": "2026-12-12"
+    "da_duyet": true,
+    "cap_nhat": "2026-12-14"
   },
   {
     "id": "ct-khuyen-mai-khuyen-mai",
@@ -1373,8 +1373,8 @@
     ],
     "meo_nho": "Mại là bán (mại dâm), mãi là mua (mãi lộ).",
     "chuan": "Luật Thương mại dùng \"khuyến mại\". \"Khuyến mãi\" là cách nói phổ biến, nhiều từ điển ghi nhận; không coi là sai chính tả.",
-    "da_duyet": false,
-    "cap_nhat": "2026-12-12"
+    "da_duyet": true,
+    "cap_nhat": "2026-12-14"
   },
   {
     "id": "ct-lung-doan",
@@ -1402,8 +1402,8 @@
       "Nghĩa hiện nay trong tiếng Việt: thao túng, nắm độc quyền. Gần nghĩa với \"độc quyền\", \"thao túng\", \"chi phối\"."
     ],
     "meo_nho": "Lũng đoạn là đứng gò cao mà vơ lợi.",
-    "da_duyet": false,
-    "cap_nhat": "2026-12-12"
+    "da_duyet": true,
+    "cap_nhat": "2026-12-14"
   },
   {
     "id": "ct-phien-dien",
@@ -1432,8 +1432,8 @@
     ],
     "meo_nho": "Phiến diện là một phiến, một mặt; toàn diện là mọi mặt.",
     "lien_quan": ["toan-dien", "ct-thien-kien"],
-    "da_duyet": false,
-    "cap_nhat": "2026-12-12"
+    "da_duyet": true,
+    "cap_nhat": "2026-12-14"
   },
   {
     "id": "ct-thien-tu",
@@ -1472,8 +1472,8 @@
     ],
     "meo_nho": "Thiên tư trời cho là tài; thiên tư lệch lòng là thiên vị.",
     "lien_quan": ["ct-thien-kien"],
-    "da_duyet": false,
-    "cap_nhat": "2026-12-12"
+    "da_duyet": true,
+    "cap_nhat": "2026-12-14"
   },
   {
     "id": "ct-bang-ha",
@@ -1512,8 +1512,8 @@
     ],
     "meo_nho": "Vua băng hà như núi lở; sông băng hà là sông nước đá.",
     "chuan": "Chữ Hán 崩遐 cho nghĩa vua mất là theo cách ghi phổ biến; nên đối chiếu thêm khi cần dẫn chữ Hán.",
-    "da_duyet": false,
-    "cap_nhat": "2026-12-12"
+    "da_duyet": true,
+    "cap_nhat": "2026-12-14"
   },
   {
     "id": "ct-pho-ma",
@@ -1541,8 +1541,8 @@
       "Chữ \"phò\" (扶) là giúp đỡ, có trong \"phò tá\", \"phò vua\", khác chữ với \"phò mã\"."
     ],
     "meo_nho": "Phò mã gốc là quan coi ngựa phụ.",
-    "da_duyet": false,
-    "cap_nhat": "2026-12-12"
+    "da_duyet": true,
+    "cap_nhat": "2026-12-14"
   },
   {
     "id": "ct-vu-quy",
@@ -1570,8 +1570,8 @@
       "Trên thiệp cưới: nhà gái dùng \"vu quy\", nhà trai dùng \"thành hôn\" hoặc \"tân hôn\". Nếu hai họ cùng tổ chức chung một tiệc, có thể ghi \"lễ thành hôn\"."
     ],
     "meo_nho": "Vu quy là cô dâu đi về nhà chồng: lễ nhà gái.",
-    "da_duyet": false,
-    "cap_nhat": "2026-12-12"
+    "da_duyet": true,
+    "cap_nhat": "2026-12-14"
   },
   {
     "id": "ct-yeu-dieu",
@@ -1600,8 +1600,8 @@
     ],
     "meo_nho": "Yểu điệu thục nữ: dịu dàng, hiền thục, không phải làm điệu.",
     "chuan": "Nghĩa chê \"õng ẹo, làm dáng\" có gặp trong khẩu ngữ, nhất là khi nói đùa về nam giới. Đó là cách dùng mở rộng, không phải nghĩa gốc.",
-    "da_duyet": false,
-    "cap_nhat": "2026-12-12"
+    "da_duyet": true,
+    "cap_nhat": "2026-12-14"
   },
   {
     "id": "ct-hong-phuc",
@@ -1630,8 +1630,8 @@
     ],
     "meo_nho": "Hồng phúc như hồng thủy: lớn lắm.",
     "lien_quan": ["ct-hong-nhan-bac-menh"],
-    "da_duyet": false,
-    "cap_nhat": "2026-12-12"
+    "da_duyet": true,
+    "cap_nhat": "2026-12-14"
   },
   {
     "id": "ct-kha-o",
@@ -1659,8 +1659,8 @@
       "Cùng chữ 惡 đọc \"ác\" thì là xấu, độc ác. Vết ố trên vải là \"ố\" thuần Việt, không liên quan."
     ],
     "meo_nho": "Khả ố là đáng ghét, đối với khả ái là đáng yêu.",
-    "da_duyet": false,
-    "cap_nhat": "2026-12-12"
+    "da_duyet": true,
+    "cap_nhat": "2026-12-14"
   },
   {
     "id": "ct-bat-dac-di",
@@ -1689,8 +1689,8 @@
       "Tiếng Việt có cách nói tương đương: \"chẳng đặng đừng\", \"chẳng đừng được\", \"đành phải\". \"Vạn bất đắc dĩ\" là nhấn mạnh: hết cách rồi mới làm."
     ],
     "meo_nho": "Bất đắc dĩ là không được thôi: đành phải làm.",
-    "da_duyet": false,
-    "cap_nhat": "2026-12-12"
+    "da_duyet": true,
+    "cap_nhat": "2026-12-14"
   },
   {
     "id": "ct-triet-de",
@@ -1719,8 +1719,8 @@
     ],
     "meo_nho": "Triệt để là quán triệt tới đáy.",
     "lien_quan": ["quan-triet"],
-    "da_duyet": false,
-    "cap_nhat": "2026-12-12"
+    "da_duyet": true,
+    "cap_nhat": "2026-12-14"
   },
   {
     "id": "ct-quan-tu-tieu-nhan",
@@ -1759,8 +1759,8 @@
       "Ngày xưa \"tiểu nhân\" còn là lời tự xưng khiêm nhường của dân với quan (\"tiểu nhân xin bẩm\"). Nay chủ yếu còn nghĩa chê."
     ],
     "meo_nho": "Quân tử là bậc trên về đức, tiểu nhân là kẻ nhỏ về lòng.",
-    "da_duyet": false,
-    "cap_nhat": "2026-12-12"
+    "da_duyet": true,
+    "cap_nhat": "2026-12-14"
   },
   {
     "id": "ct-phan-phuc",
@@ -1798,7 +1798,7 @@
       "\"Phúc\" trong \"phúc đáp\", \"phúc trình\", \"phúc khảo\" là lặp lại, xét lại, đáp lại. Ở đây không ghi chữ Hán cho \"phúc đáp\" vì các nguồn còn viết khác nhau (復, 覆)."
     ],
     "meo_nho": "Phản phúc là lật đi lật lại; phúc đáp là đáp lại.",
-    "da_duyet": false,
-    "cap_nhat": "2026-12-12"
+    "da_duyet": true,
+    "cap_nhat": "2026-12-14"
   }
 ]
